@@ -14,7 +14,7 @@ Power is a social game played everywhere, by the same rules a royal court once t
 
 ## Power as a game
 
-Greene opens with the claim that the feeling of having no power over people and events is generally unbearable. Since no one can opt out of the game of power, he argues, the only choice is to play it well. His model is the old aristocratic court, where the successful courtier learned to make all of his moves indirect, flattering, yielding and maneuvering to gain advantage while appearing harmless. Greene argues that modern offices and social circles work the same way.
+His model is the old aristocratic court, where the successful courtier learned to make all of his moves indirect, flattering, yielding and maneuvering to gain advantage while appearing harmless. Greene argues that modern offices and social circles work the same way.
 
 From this follows his central rule of judgment: "Power is a game—this cannot be repeated too often—and in games you do not judge your opponents by their intentions but by the effect of their actions." Good intentions that produce bad results count for nothing; appearances matter more than reality, so the player must learn to manage them.
 
