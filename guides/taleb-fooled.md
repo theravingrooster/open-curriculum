@@ -14,7 +14,7 @@ People systematically mistake luck for skill and noise for information, and in m
 
 ## Alternative histories
 
-Taleb argues that a result should be judged by the costs and outcomes of the histories that did not happen as well as the one that did. His case: an eccentric, bored tycoon offers $10 million to play Russian roulette with one bullet in six chambers. There are six equally likely histories. In five, the player walks away rich; in one, the result is an obituary. Anyone who played and won has $10 million, and an observer who sees only the winner sees wealth and nerve. Taleb holds that $10 million won this way is not worth the same as $10 million earned through a career in dentistry, even though the bank balances are identical, because the dentist's alternative histories are nearly all good and the gambler's include death.
+His case: an eccentric, bored tycoon offers $10 million to play Russian roulette with one bullet in six chambers. There are six equally likely histories. In five, the player walks away rich; in one, the result is an obituary. Anyone who played and won has $10 million, and an observer who sees only the winner sees wealth and nerve. Taleb holds that $10 million won this way is not worth the same as $10 million earned through a career in dentistry, even though the bank balances are identical, because the dentist's alternative histories are nearly all good and the gambler's include death.
 
 He calls the tool for thinking this way a Monte Carlo engine: generate many possible sample paths of a strategy and look at the whole distribution, not the single path reality produced. In life the other five chambers are never shown, so the reasoning has to supply them.
 
