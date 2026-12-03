@@ -14,7 +14,7 @@ Good judgment in business and life comes less from brilliance than from carrying
 
 ## The latticework of mental models
 
-Munger argues that worldly wisdom comes from knowing the big ideas of the basic disciplines, including mathematics, accounting, engineering, physics, biology, psychology and microeconomics, and using them together. Isolated facts do not help; they have to hang on a latticework of models. In his 1994 talk at USC Business School he says that "eighty or ninety important models will carry about 90 percent of the freight in making you a worldly-wise person," and that a mere handful of those carry very heavy freight.
+In his 1994 talk at USC Business School he says that "eighty or ninety important models will carry about 90 percent of the freight in making you a worldly-wise person," and that a mere handful of those carry very heavy freight.
 
 The mechanism is the one in the proverb he cites: to a man with a hammer, every problem looks pretty much like a nail. A specialist who knows one discipline sees every problem through it and misses the causes that belong to other fields. Munger treats this as the main defect of professional training. Because most important problems cross disciplines, the thinker with more models makes fewer forced errors.
 
