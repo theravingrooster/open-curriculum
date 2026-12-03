@@ -14,7 +14,7 @@ Human judgment runs mostly on a fast, automatic system that produces confident a
 
 ## System 1, System 2 and substitution
 
-Kahneman argues that most judgments come from System 1, which answers instantly, and that System 2 checks those answers only when it is forced to, because checking takes effort. The evidence is the bat-and-ball problem: a bat and ball cost $1.10, and the bat costs $1 more than the ball. The answer that comes to mind is 10 cents; the correct answer is 5 cents. More than 50% of students at Harvard, MIT and Princeton gave the intuitive answer, and more than 80% at less selective universities.
+The bat-and-ball problem shows the pattern: a bat and ball cost $1.10, and the bat costs $1 more than the ball. The answer that comes to mind is 10 cents; the correct answer is 5 cents. More than 50% of students at Harvard, MIT and Princeton gave the intuitive answer, and more than 80% at less selective universities.
 
 The main way System 1 handles hard questions is substitution: it answers an easier, related question. Asked how happy they are with their life, people report their current mood. In a study of German students, asking "How happy are you?" first and then "How many dates did you have last month?" produced a correlation near zero. Reversing the order made the correlation about as high as correlations between psychological measures get, because the dating question had become the answer to the happiness one.
 
