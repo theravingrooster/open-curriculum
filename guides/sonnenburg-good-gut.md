@@ -63,7 +63,7 @@ For a severely damaged microbiota, the book discusses more drastic reprogramming
 
 The mechanism is that the resident community responds to what it is fed. Diverse fiber supports diverse species, while fermented foods add microbes and their products directly.
 
-Implication: build meals around plants and add fermented foods regularly. Measure progress by how much and how many kinds of fiber you eat each day.
+Implication: meals are built around plants and fermented foods are added regularly. Progress is measured by how much and how many kinds of fiber are eaten each day.
 
 ## Limits
 
