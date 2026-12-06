@@ -57,7 +57,7 @@ The book's later chapters, including "Freeing Our Ancestral Burden," "Beyond the
 
 The mechanism is habit. A practice continued daily for months has effects that one attempted occasionally does not.
 
-Implication: decide in advance when and how you will practice, and judge the method only after weeks of regular practice, not after a single session.
+Implication: when and how to practice is decided in advance. The method is judged only after weeks of regular practice, not after a single session.
 
 ## The science
 
