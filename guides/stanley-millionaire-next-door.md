@@ -29,7 +29,7 @@ The opposite type the authors call "Big Hat, No Cattle," a Texan expression for 
 
 The mechanism is that status spending is never finished. People who define success by visible consumption compare themselves with ever-wealthier neighbors and keep spending; those who define it by independence keep saving. Millionaires, in the authors' account, budget carefully and spend more time planning their investments than under accumulators do.
 
-Implication: decide whether you want to look rich or be financially independent, because on an ordinary income you cannot do both.
+Implication: looking rich and being financially independent are different aims. On an ordinary income, both cannot be done.
 
 ## The wealth formula
 
@@ -39,7 +39,7 @@ People with twice the expected figure or more they call prodigious accumulators 
 
 The mechanism is that, at any given income, differences in wealth come from choices about spending and investing, so comparing people of similar age and income isolates those choices.
 
-Implication: calculate your own expected net worth by the formula, and if you fall well short, look at your spending rather than your income.
+Implication: expected net worth is calculated by the formula. Falling well short points to spending rather than income.
 
 ## Economic outpatient care
 
@@ -57,7 +57,7 @@ Many of the millionaires surveyed owned what the authors call dull-normal busine
 
 The authors argue that millionaires are proficient in targeting market opportunities and chose the right occupation. A final chapter compares self-made millionaires with heirs, who are more often found in high-status but lower-accumulating professions.
 
-Implication: when choosing work or a business, weigh how much of the income you will be able to keep and invest, not how impressive the work appears.
+Implication: when choosing work or a business, how much of the income can be kept and invested is weighed, not how impressive the work appears.
 
 ## Limits
 
