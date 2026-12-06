@@ -20,7 +20,7 @@ The circle of competence, from Warren Buffett and Charlie Munger, is the area wh
 
 First principles thinking separates what is known to be true from what is assumed, using Socratic questioning or repeated "why" questions. The book's case is the medical belief that bacteria could not survive in the stomach, so ulcers were blamed on stress, until Robin Warren and Barry Marshall showed that the bacterium *Helicobacter pylori* caused most of them. Thought experiments extend the method to tests that cannot be run, from Einstein's reasoning about relativity to John Rawls's veil of ignorance.
 
-Implication: before relying on a model, a report or your own judgment, ask what it was built for, whether the problem is inside your circle, and which constraints are facts rather than habits.
+Implication: before relying on a model, a report or one's own judgment, the questions are what it was built for, whether the problem is inside the circle of competence, and which constraints are facts rather than habits.
 
 ## Consequences, odds and inversion
 
@@ -48,7 +48,7 @@ An ecosystem is a web in which removing one species changes the rest. Sea otters
 
 Incentives explain behaviour across both: in the thalidomide case, money and incentives overrode safety. The tendency to minimize energy output means organisms, people included, default to the least costly response, which is why habits and heuristics persist.
 
-Implication: in any competitive setting, assume rivals are adapting; ask what niche you occupy and what would remove it; and before blaming character, look at the incentives and the energy the right behaviour costs.
+Implication: in any competitive setting, rivals are assumed to be adapting. The niche occupied and what would remove it are asked. Before blaming character, the incentives and the energy the right behaviour costs are examined.
 
 ## Systems
 
@@ -58,7 +58,7 @@ A bottleneck is the slowest part of a system, and it sets the pace of the whole.
 
 Churn, the steady replacement of parts, keeps systems healthy; Synanon, an organization that tried to stop people leaving, slid into coercion and violence. An algorithm is a repeatable process that turns inputs into outputs: in the 1920s, Bayer tested compounds systematically against deadly bacteria, and the process produced the first broad-spectrum antibacterial drug in 1932. Critical mass is the point at which a change becomes self-sustaining.
 
-Implication: find the bottleneck before improving anything else, build in a margin for the extremes rather than the average, and watch for reinforcing loops you are feeding without meaning to.
+Implication: the bottleneck is found before anything else is improved. A margin is built for the extremes rather than the average. Reinforcing loops being fed without meaning to are watched for.
 
 ## Mathematics
 
