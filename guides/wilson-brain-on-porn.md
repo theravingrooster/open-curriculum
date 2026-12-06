@@ -54,7 +54,7 @@ The evidence is disputed. A 2015 study by Landripet and Štulhofer of several la
 
 The mechanism Wilson proposes is that the brain conditions sexual arousal to the specific cues of pornography, such as novelty and the screen, which a real partner cannot match.
 
-Implication: if you experience sexual problems and use pornography heavily, a trial period without it is a low-cost test, though it does not replace medical advice.
+Implication: for sexual problems with heavy pornography use, a trial period without it is a low-cost test. It does not replace medical advice.
 
 ## Rebooting
 
@@ -66,7 +66,7 @@ These accounts come from self-selected men who chose to quit and chose to report
 
 The mechanism, in his account, is that removing the supernormal stimulus allows the brain to readjust to ordinary levels of reward.
 
-Implication: when a habit seems to be harming you, a complete break for a set period can show you more about its effects than moderation can.
+Implication: when a habit seems to be harming, a complete break for a set period can show more about its effects than moderation can.
 
 ## The scientific dispute
 
