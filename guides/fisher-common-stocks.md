@@ -51,7 +51,7 @@ Selling because the price has risen, or because the market seems likely to fall,
 
 The mechanism is that the gains from an outstanding company come from many years of compounding growth. Selling to lock in a gain, or to avoid a decline, risks missing far larger gains and replacing the company with a weaker one.
 
-Implication: write down why you bought each holding, and sell only when one of those reasons is no longer true, not because the price has moved.
+Implication: write down why each holding was bought, and sell only when one of those reasons is no longer true, not because the price has moved.
 
 ## Dividends
 
@@ -67,7 +67,7 @@ Fisher closes with two chapters of warnings. Don't buy into promotional companie
 
 Don't overstress diversification. Owning many companies you know little about is riskier, Fisher argues, than owning a few you know well. Don't be afraid of buying on a war scare. Don't forget your Gilbert and Sullivan: past price ranges and old per-share figures have nothing to do with the case. Don't fail to consider time as well as price in buying true growth stocks. And don't follow the crowd.
 
-Implication: concentrate on a small number of companies you understand thoroughly, ignore irrelevant statistics and market fashions, and do not let small price differences keep you out of an outstanding company.
+Implication: concentrate on a small number of companies understood thoroughly, ignore irrelevant statistics and market fashions, and do not let small price differences keep an outstanding company out of the portfolio.
 
 ## Limits
 
