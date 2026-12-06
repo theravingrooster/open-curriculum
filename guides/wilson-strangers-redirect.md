@@ -19,7 +19,7 @@ The processing that handles the rest is what Wilson calls the adaptive unconscio
 
 Wilson separates his view from Freud's. Freud was right that people lack access to many of their own motives. But the adaptive unconscious is not a store of desires kept out of awareness because they are unacceptable. It is an efficient information processor, and it is inaccessible because it operates outside consciousness, not because its contents are threatening.
 
-Implication: a person's account of why they did something is not privileged evidence about the cause. Treat it as a hypothesis, including when the person is you.
+Implication: a person's account of why they did something is not privileged evidence about the cause. It is a hypothesis, including when the person is oneself.
 
 ## Self-narratives
 
@@ -27,7 +27,7 @@ Because the adaptive unconscious cannot be observed, conscious self-knowledge is
 
 The mechanism of error is that the conscious story and the unconscious processes are separate systems. A person's sincere self-description can contradict their behavior, which follows the unconscious. When people fail to know themselves, Wilson argues, it is usually because they have constructed a plausible narrative that is out of touch with their adaptive unconscious, not because a hidden truth is being repressed.
 
-Implication: when your self-description and your record of behavior disagree, trust the record.
+Implication: when self-description and the record of behavior disagree, the record is trusted.
 
 ## Thinking too much about reasons
 
@@ -43,7 +43,7 @@ If introspection cannot reach the adaptive unconscious, Wilson argues, self-know
 
 Wilson extends this to changing oneself. Because people infer their traits from their behavior, acting in a new way changes the self-story that follows. His summary is "do good, be good": people who act in helpful and caring ways come to see themselves as helpful and caring, and the new self-view then supports further behavior of the same kind.
 
-Implication: to learn what you are like, ask people who see you often and watch what you do when no one is asking. To become different, act the part first; the self-view follows the action.
+Implication: what one is like is learned by asking people who see one often and watching what is done when no one is asking. To become different, the part is acted first; the self-view follows the action.
 
 ## Story editing
 
