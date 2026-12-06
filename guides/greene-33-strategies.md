@@ -49,7 +49,7 @@ Greene argues that resources are always limited, so a defender must fight only w
 
 The mechanism is that an attacker commits resources and exposes himself, while a patient defender can conserve strength and choose the moment of response.
 
-Implication: in a conflict you did not choose, do not respond to every provocation. Conserve your resources, let the opponent overextend and act when the balance has shifted.
+Implication: in a conflict not chosen, not every provocation needs a response. Resources are conserved, the opponent is allowed to overextend, and action comes when the balance has shifted.
 
 ## Offensive war
 
@@ -69,7 +69,7 @@ Greene's argument is that in daily life, where open conflict is socially costly,
 
 The mechanism is that indirect methods avoid the resistance that open attack provokes, by working through perception, morality and other people's interests.
 
-Implication: learn to recognize indirect tactics when they are used against you, and respond to the strategy rather than to the surface of each move.
+Implication: indirect tactics used against one are worth recognizing, and the response belongs to the strategy rather than to the surface of each move.
 
 ## Limits
 
