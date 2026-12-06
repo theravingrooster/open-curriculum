@@ -20,7 +20,7 @@ His account of their method is the book's foundation. A Patel family buys a stru
 
 Pabrai calls this Dhandho, a Gujarati word for endeavors that create wealth, and summarizes the attitude in the line he uses throughout: heads, I win; tails, I don't lose that much.
 
-Implication: before any investment, ask what you lose if it fails and what you gain if it succeeds. Look for situations where the second is much larger than the first.
+Implication: before any investment, what is lost if it fails and what is gained if it succeeds are compared. Situations where the second is much larger than the first are the ones sought.
 
 ## Low risk, high uncertainty
 
@@ -50,7 +50,7 @@ He uses the Kelly formula, a mathematical rule from gambling theory for sizing b
 
 His chapters on selling and on index funds complete the method. The selling chapter, named after Abhimanyu, a warrior in the *Mahabharata* who knew how to enter a battle formation but not how to leave it, addresses the hardest decision in investing: when to get out.
 
-Implication: concentrate capital in the few opportunities where the odds are clearly in your favor, and keep the rest of the time for waiting.
+Implication: capital is concentrated in the few opportunities where the odds are clearly favorable. The rest of the time is for waiting.
 
 ## Limits
 
