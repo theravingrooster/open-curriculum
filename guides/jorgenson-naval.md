@@ -18,7 +18,7 @@ Naval Ravikant is an entrepreneur and investor, a co-founder of the review site 
 
 Eric Jorgenson, a product strategist and writer, compiled Ravikant's tweets, podcasts, essays and interviews from about a decade into *The Almanack of Naval Ravikant*, published in 2020 with a foreword by Tim Ferriss. The book was released free online as well as in print and has sold more than a million copies. Jorgenson says it is not a how-to book but a collection of Ravikant's thinking, arranged in two parts: wealth and happiness.
 
-Implication: read it as a collection of principles to test against your own experience, not as a step-by-step plan.
+Implication: it is a collection of principles to test against experience, not a step-by-step plan.
 
 ## Wealth, not money or status
 
@@ -28,7 +28,7 @@ The distinction matters because the games differ. Creating wealth is a positive-
 
 He also argues that no one gets rich by renting out their time, since time cannot be multiplied. Wealth requires owning part of something that can earn without your direct effort.
 
-Implication: aim to own equity in something, whether a business or your own product, rather than relying only on a wage for your hours.
+Implication: equity in something, whether a business or one's own product, is preferable to relying only on a wage for hours.
 
 ## Specific knowledge
 
@@ -38,7 +38,7 @@ Such knowledge, he argues, is found by pursuing what you are genuinely curious a
 
 The mechanism is that knowledge rooted in your particular interests and abilities is scarce, and scarcity is what the market pays for.
 
-Implication: look for the work that comes naturally to you but seems hard to others, and build skills there.
+Implication: the work that comes naturally but seems hard to others is the place to build skills.
 
 ## Leverage and accountability
 
@@ -48,7 +48,7 @@ Leverage is paired with accountability. "Embrace accountability, and take busine
 
 The mechanism is that leverage multiplies the effect of each decision, and accountability earns the trust that grants access to leverage.
 
-Implication: build something, in code or media, that can work without your hourly presence, and put your name on it.
+Implication: something built in code or media that can work without hourly presence, and that carries a name, is the asset.
 
 ## Judgment and long-term games
 
@@ -58,7 +58,7 @@ He recommends building judgment through reading widely and thinking clearly abou
 
 He also stresses time. The great returns in life, in wealth, relationships and knowledge, come from compounding, so it pays to play long-term games with long-term people: to choose partners carefully and stay with them.
 
-Implication: invest in your ability to make good decisions, and choose people to work with whom you would want to work with for decades.
+Implication: the ability to make good decisions is the investment. People to work with are chosen as those one would want to work with for decades.
 
 ## Happiness as a skill
 
@@ -70,7 +70,7 @@ He discusses meditation and other practices for quieting the mind and attending 
 
 The mechanism is that happiness depends less on what one has than on the gap between what one has and what one wants, and that gap can be closed from either side.
 
-Implication: before pursuing a new goal, notice the dissatisfaction you are agreeing to until you reach it, and decide whether it is worth the price.
+Implication: before pursuing a new goal, the dissatisfaction agreed to until it is reached is noticed, and the price is weighed.
 
 ## Limits
 
