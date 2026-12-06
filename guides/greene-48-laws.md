@@ -20,7 +20,7 @@ From this follows his central rule of judgment: "Power is a game—this cannot b
 
 Each of the 48 laws is presented in the same structure: a judgment stating the law; a transgression, a historical case of someone who broke it; an observance, a case of someone who followed it; keys to power, Greene's analysis; an image, a short emblem of the law; an authority, a quotation from a figure such as Sun Tzu or Baltasar Gracián; and a reversal, explaining when the law does not apply.
 
-Implication: in any organization, read the moves around you by their effects. A colleague's intentions, however good, do not change what their actions do to your position.
+Implication: in any organization, moves are read by their effects. A colleague's intentions, however good, do not change what their actions do to a position.
 
 ## Never outshine the master
 
@@ -30,7 +30,7 @@ The mechanism is insecurity. Those in power want to feel superior, and a subordi
 
 The law fits a broader theme in the book: power is held through the feelings of those above you, so a talent that threatens them is a liability unless it is presented as theirs.
 
-Implication: when you are rising, make your superiors look good and let them take credit for your best ideas. Display your gifts where they cannot be read as competition with the person who controls your advancement.
+Implication: when rising, superiors are made to look good and allowed to take credit for the best ideas. Gifts are displayed where they cannot be read as competition with the person who controls advancement.
 
 ## Conceal your intentions and say little
 
@@ -40,7 +40,7 @@ Law 4, always say less than necessary, holds that the more one says, the more co
 
 The mechanism is that information gives others a way to read, anticipate and oppose you. Silence and misdirection keep them guessing.
 
-Implication: in negotiation or competition, reveal your goals only when revealing them helps you. When unsure what to say, say less.
+Implication: in negotiation or competition, goals are revealed only when revealing them helps. When unsure what to say, say less.
 
 ## Reputation and attention
 
@@ -50,7 +50,7 @@ Greene's case for Law 6 is P. T. Barnum, who built his American Museum by manufa
 
 The mechanism is visibility. In a crowded field, what is noticed gains the power to be chosen, and the person or product that people talk about outweighs one that is better but unseen.
 
-Implication: guard your reputation as a primary asset, and when you need attention, create something people want to look at. Being overlooked is a cost, not a safe position.
+Implication: reputation is a primary asset. When attention is needed, create something people want to look at. Being overlooked is a cost, not a safe position.
 
 ## Win through actions, not argument
 
@@ -68,7 +68,7 @@ Greene's case for Law 12 is the con man Victor Lustig, who took $50,000 from Al 
 
 The mechanism is that people respond to their own interests and weaknesses, not to abstract claims of justice or debt.
 
-Implication: when you need something, frame it around what the other person gains. Before negotiating, find out what they most want or fear.
+Implication: when something is needed, frame it around what the other person gains. Before negotiating, find out what they most want or fear.
 
 ## Crush, withdraw, re-create
 
@@ -80,7 +80,7 @@ Law 25, re-create yourself, holds that a person should forge their own identity 
 
 Law 48, assume formlessness, closes the book: rigid powers become targets, while adaptable ones survive. Greene's transgression is Sparta, which after defeating Athens remained rigid and was corrupted by the wealth it had captured.
 
-Implication: finish what you start against a rival, control your availability, and treat your identity and your strategy as things to shape, not fixed facts.
+Implication: what is started against a rival is finished. Availability is controlled. Identity and strategy are things to shape, not fixed facts.
 
 ## Limits
 
