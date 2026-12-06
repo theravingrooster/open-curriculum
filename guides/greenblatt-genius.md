@@ -55,7 +55,7 @@ Some special situations offer leverage without borrowing. In a recapitalization,
 
 LEAPS, long-term listed options, offer similar leverage on a single idea. Greenblatt describes buying LEAPS on Wells Fargo in 1992 and 1993, with the stock near $77, when he estimated normalized earnings of about $18 a share and a fair value of $160 to $180. He used LEAPS because he knew little about the California real estate on which the bank's loans depended, and wanted limited downside.
 
-Implication: where you have a strong view on a single situation, consider instruments that magnify the result while capping the loss, and keep them a small part of the portfolio.
+Implication: where there is a strong view on a single situation, instruments that magnify the result while capping the loss can be used, kept as a small part of the portfolio.
 
 ## Concentration
 
@@ -63,7 +63,7 @@ Greenblatt rejects wide diversification. Owning six or eight stocks in different
 
 The mechanism is diminishing returns. Each additional stock removes less risk than the last, while diluting the investor's best ideas and their capacity to research each holding.
 
-Implication: hold enough positions in different industries to protect against a single disaster, then concentrate your money in the ideas you understand best.
+Implication: enough positions in different industries protect against a single disaster. Concentration belongs in the ideas understood best.
 
 ## Limits
 
