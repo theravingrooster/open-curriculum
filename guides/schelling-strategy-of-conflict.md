@@ -29,7 +29,7 @@ The mechanism is that the answer is not the best option on its merits but the on
 
 Focal points also govern bargaining with opposed interests. In a negotiation, a round number, an equal split, a precedent or a natural boundary can settle the outcome, because once both sides see a point as salient, moving away from it seems arbitrary and conceding past it seems like a defeat.
 
-Implication: in a negotiation, a proposal anchored on an obvious, simple or precedented point is harder to resist than one that is merely reasonable. Choose the frame that makes your preferred outcome the salient one.
+Implication: in a negotiation, a proposal anchored on an obvious, simple or precedented point is harder to resist than one that is merely reasonable. The frame that makes the preferred outcome the salient one is chosen.
 
 ## Commitment
 
@@ -39,7 +39,7 @@ His illustration is two trucks loaded with dynamite meeting on a road wide enoug
 
 The mechanism is that bargaining outcomes depend on what each side believes the other will accept. A party that has removed its own ability to accept less changes the other's calculation: the other side must either concede or accept the shared loss.
 
-Implication: in a negotiation, a credible public commitment that you cannot retract is worth more than a strong argument. Watch for the other side doing the same, and avoid committing yourself to positions you are unwilling to be held to.
+Implication: in a negotiation, a credible public commitment that cannot be retracted is worth more than a strong argument. The other side doing the same is watched for, and positions one is unwilling to be held to are not committed to.
 
 ## Tacit bargaining and limited war
 
@@ -69,7 +69,7 @@ The mechanism is compounding expectation: I may strike because I fear you will s
 
 Schelling's conclusion is that the ability to retaliate can be more useful than the ability to resist an attack, and that the balance is stable only when retaliatory forces are invulnerable. Arms control should therefore aim at reducing the advantage of striking first, by protecting retaliatory forces, more than at reducing the number of weapons.
 
-Implication: in any rivalry, look for arrangements in which moving first pays. Make your own position one that cannot be destroyed by a first move, and the incentive to make that move disappears for both sides.
+Implication: in any rivalry, arrangements in which moving first pays are looked for. A position that cannot be destroyed by a first move removes the incentive to make that move for both sides.
 
 ## Limits
 
