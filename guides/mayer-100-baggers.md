@@ -47,7 +47,7 @@ The lesson is to buy good stocks and leave them alone for years, as if they were
 
 He also argues for concentrating on the best ideas, drawing on the Kelly formula from betting theory, and against holding dozens of stocks in what he calls Noah's ark portfolios.
 
-Implication: once you own a company you believe in, set a rule that you will not sell for years except for a fundamental change, and keep your best ideas large.
+Implication: once a company is owned and believed in, a rule is set not to sell for years except for a fundamental change, and the best ideas are kept large.
 
 ## Holding through declines
 
