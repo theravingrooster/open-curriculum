@@ -20,7 +20,7 @@ Tribes are ancient, Godin argues, but for most of the twentieth century they wer
 
 His examples range widely: Joel Spolsky, whose job board drew a tribe of top programmers; the Grateful Dead, whose fans became a community; Gary Vaynerchuk, a wine expert with a devoted following; and the rock climber Chris Sharma, who led a tribe of climbers. The book, published in 2008, is a collection of brief essay-like sections rather than a sustained argument.
 
-Implication: whatever your field, the people who care about the same thing as you can now be found and connected cheaply. The question is whether anyone will lead them.
+Implication: in any field, the people who care about the same thing can now be found and connected cheaply. The question is whether anyone will lead them.
 
 ## Leadership, not management
 
@@ -30,7 +30,7 @@ He describes most organizations as factories, built to produce predictable outpu
 
 The mechanism is that change cannot be ordered. People join a change because they believe in it, which requires a leader with a vision, not a manager with authority.
 
-Implication: if your work involves creating something new, stop waiting for authority to be granted and start persuading people to join you.
+Implication: when the work involves creating something new, waiting for authority to be granted is the wrong step. The work is to persuade people to join.
 
 ## Sheepwalking
 
@@ -40,7 +40,7 @@ Against the sheepwalker he sets the heretic, the person who challenges the accep
 
 He distinguishes faith from religion. Faith is belief in an idea; religion is the set of rules and practices that grows up around it, in companies as well as churches. Religion can protect faith, but it can also block change. Heretics challenge the religion while keeping the faith.
 
-Implication: ask whether the rules you follow at work still serve the purpose they were created for, and be willing to challenge those that do not.
+Implication: the question is whether the rules followed at work still serve the purpose they were created for. Those that do not are worth challenging.
 
 ## Fear of criticism
 
@@ -50,7 +50,7 @@ His advice is to seek forgiveness rather than permission, acting first and accep
 
 The mechanism is that most people would rather avoid criticism than create change, so leadership opportunities go unclaimed by those who could take them.
 
-Implication: treat criticism as a sign that you are attempting something that matters, and decide whether the change is worth it rather than whether it will be popular.
+Implication: criticism is a sign that something that matters is being attempted. The decision is whether the change is worth it, not whether it will be popular.
 
 ## Micromovements
 
@@ -60,7 +60,7 @@ He adds principles for keeping movements alive, among them transparency, a purpo
 
 The mechanism is that a movement's strength lies in the connections among its members, not only in their connection to the leader. When followers can talk to one another, the tribe sustains itself.
 
-Implication: if you want to build a following, invest as much in connecting your followers to one another as in reaching them yourself.
+Implication: building a following requires as much investment in connecting the followers to one another as in reaching them directly.
 
 ## Limits
 
