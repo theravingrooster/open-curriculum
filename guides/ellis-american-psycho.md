@@ -21,7 +21,7 @@ Bateman, the narrator, a Harvard graduate in his late twenties, describes his wo
 
 Ellis wrote the book as a satire of the Wall Street culture of the 1980s. Its publication became a scandal: Simon & Schuster, which had paid for it, cancelled it in November 1990 after violent excerpts leaked and its own staff objected, and Vintage published it in March 1991.
 
-Implication: a life organized entirely around status and possessions leaves nothing underneath. Notice when you are describing yourself, or others, mainly by what they own.
+Implication: a life organized entirely around status and possessions leaves nothing underneath. Describing oneself or others mainly by what they own is the signal.
 
 ## Interchangeable men
 
@@ -41,7 +41,7 @@ His relationships are equally hollow. He is engaged to a woman, Evelyn, whom he 
 
 The mechanism is flattening. When consumer opinions, social ambitions and atrocities are all registered in the same voice, nothing has more weight than anything else, and moral distinction disappears.
 
-Implication: notice when everything in your life is given the same weight. The ability to see that some things matter more than others is a moral capacity, and it can be lost.
+Implication: when everything is given the same weight, the ability to see that some things matter more than others has been lost. That ability is a moral capacity.
 
 ## Violence that nobody sees
 
