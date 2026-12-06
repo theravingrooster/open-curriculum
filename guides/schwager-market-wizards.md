@@ -19,7 +19,7 @@ Ed Seykota, an MIT-trained engineer, ran a largely computerized trend-following 
 
 The common thread, Schwager concludes, is attitude. In *The Little Book of Market Wizards* (2014), his distillation of nearly four dozen interviews, he makes trading your own personality one of the core lessons: a method has to fit the person using it.
 
-Implication: do not copy another trader's system. Find an approach whose holding period, risk and style you can follow through losses, because a method you abandon is worth nothing.
+Implication: another trader's system is not copied. An approach is found whose holding period, risk and style can be followed through losses, because a method abandoned is worth nothing.
 
 ## Size and the risk of ruin
 
@@ -29,7 +29,7 @@ The second element is deciding the exit before entering. Kovner sets his stop in
 
 The mechanism is survival. A trader with a real edge still has losing streaks; small position sizes let them last long enough for the edge to show. Bill Lipschutz, in *The New Market Wizards*, grew a $12,000 inheritance to $250,000 over about four years and then lost it through excessive leverage.
 
-Implication: fix the maximum loss on any position before you take it, keep it to a small fraction of capital, and size the position from that loss, not from your conviction.
+Implication: the maximum loss on any position is fixed before it is taken, kept to a small fraction of capital, and the position is sized from that loss, not from conviction.
 
 ## Losing is part of the game
 
@@ -49,7 +49,7 @@ The series repeatedly finds that psychology decides results. Seykota's chapter t
 
 The mechanism is that decisions driven by emotion serve the emotion, not the account. A trader who notices those impulses can choose not to act on them.
 
-Implication: before each trade, ask what you want from it besides profit. If the answer is relief, excitement or proof that you were right, reduce the size or stay out.
+Implication: before each trade, what is wanted from it besides profit is asked. If the answer is relief, excitement or proof that one was right, the size is reduced or the trade is not taken.
 
 ## The shape of an exceptional record
 
@@ -59,7 +59,7 @@ The later volumes extend the search to people with no public profile. *Unknown M
 
 The mechanism Schwager points to is that high returns alone can come from luck or leverage, but high returns with shallow drawdowns, sustained for years, are much harder to produce by chance. He uses risk-adjusted measures such as the Sortino ratio, which compares return with downside volatility, to rank them.
 
-Implication: when judging a trader, a fund or your own results, look at the worst drawdown and the consistency of returns, not only the average return.
+Implication: when judging a trader, a fund or one's own results, the worst drawdown and the consistency of returns are examined, not only the average return.
 
 ## Limits
 
