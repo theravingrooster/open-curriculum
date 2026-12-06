@@ -20,7 +20,7 @@ Greene names six biases through which emotion distorts thinking: confirmation, c
 
 The mechanism is that emotion arrives first and reasoning is recruited afterward to justify it. Because the process feels like thinking, people rarely notice it. The rational self is not a fixed trait but a capacity built by noticing one's own emotional reactions and delaying action until they subside.
 
-Implication: before a consequential decision, identify the emotion attached to it and ask what you would decide if it were absent. Treat a feeling of certainty, especially in a group or after a sudden gain or loss, as a warning.
+Implication: before a consequential decision, the emotion attached to it is identified, and the question is what would be decided if it were absent. A feeling of certainty, especially in a group or after a sudden gain or loss, is a warning.
 
 ## Narcissism and defensiveness
 
@@ -30,7 +30,7 @@ The law of defensiveness follows. People resist being persuaded because it threa
 
 The mechanism is that self-love is a constant, so it can be turned into a tool. Attention directed at another person's feelings becomes empathy, and empathy shows what will persuade them.
 
-Implication: when you need someone's agreement, find what they believe about themselves and frame the request so that agreeing confirms it. Argument that threatens their self-image hardens resistance.
+Implication: when agreement is needed, find what the other person believes about themselves and frame the request so that agreeing confirms it. Argument that threatens their self-image hardens resistance.
 
 ## Reading people
 
@@ -52,7 +52,7 @@ The law of shortsightedness holds that people see what is immediately in front o
 
 The mechanism is that immediate signals, such as rising prices, the success of others or the fear of missing out, are vivid. Longer-term consequences are abstract, and the mind weights the vivid. Newton's intelligence did not protect him.
 
-Implication: when you feel urgency to act, step back and ask how the situation will look in a year. Distrust any decision whose main reason is that others are profiting. To keep others' interest, leave something unsaid and do not be too available.
+Implication: urgency to act is a reason to step back and ask how the situation will look in a year. Any decision whose main reason is that others are profiting is worth distrusting. To keep others' interest, leave something unsaid and do not be too available.
 
 ## The dark side
 
@@ -64,7 +64,7 @@ Grandiosity is the belief that one's success is entirely one's own work. Michael
 
 The mechanism is that denial removes the possibility of control. Traits a person admits can be watched and channeled; traits they deny act without supervision.
 
-Implication: identify your own envy, resentment and grandiosity, and treat them as forces to be managed. After a success, list what luck and other people contributed before you take on larger risks.
+Implication: one's own envy, resentment and grandiosity are forces to be managed. After a success, what luck and other people contributed is listed before larger risks are taken.
 
 ## Attitude, gender and purpose
 
@@ -76,7 +76,7 @@ The law of aimlessness holds that people without a purpose drift and fill the ga
 
 The mechanism common to all three is that a person's outer life follows inner orientation. A defensive attitude, a suppressed side of the personality or an absent purpose each narrows what a person can do.
 
-Implication: before trying to change your circumstances, examine your attitude toward them. Look for the inclinations you have shown since childhood and organize your work around them.
+Implication: before trying to change circumstances, the attitude toward them is examined. The inclinations shown since childhood are the ones to organize work around.
 
 ## Groups and leaders
 
@@ -86,7 +86,7 @@ The law of fickleness holds that people both want to follow leaders and resent t
 
 The law of aggression holds that hostility often hides behind a friendly front. John D. Rockefeller, in Greene's account a sophisticated aggressor, rose from bookkeeper in Cleveland to the head of Standard Oil, maneuvering partners such as Maurice Clark out of his way. Greene traces the drive to a childhood of poverty and an unreliable father.
 
-Implication: in a group, notice when your opinions start to match everyone else's, and keep your judgment independent. As a leader, show both direction and attention to followers' needs. Watch for aggression behind cooperative surfaces.
+Implication: in a group, when opinions start to match everyone else's, judgment is kept independent. A leader shows both direction and attention to followers' needs. Aggression behind cooperative surfaces is worth watching for.
 
 ## Generations and mortality
 
@@ -96,7 +96,7 @@ The last law is death denial. People avoid thinking about their mortality, and t
 
 The mechanism Greene draws from both is perspective. Seeing oneself as a product of one's generation loosens its hold. Seeing one's life as finite gives each choice urgency and makes petty concerns fall away.
 
-Implication: identify the assumptions your generation takes for granted and test them against the generation after you. Use awareness of mortality to decide what is worth your time.
+Implication: the assumptions a generation takes for granted are identified and tested against the generation after. Awareness of mortality decides what is worth time.
 
 ## Limits
 
