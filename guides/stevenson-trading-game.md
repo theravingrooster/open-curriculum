@@ -29,7 +29,7 @@ Stevenson looked instead at his own world: the families he grew up among in East
 
 The mechanism is that forecasters relied on models of how economies normally recover, while the conditions of ordinary life suggested that the normal pattern had broken.
 
-Implication: when forecasts and what you can see around you disagree, take what you can see seriously. It may be evidence the models are missing.
+Implication: when forecasts and what can be seen around disagree, what can be seen is taken seriously. It may be evidence the models are missing.
 
 ## The bet on inequality
 
@@ -49,7 +49,7 @@ When he tried to leave, he found it difficult. In his account, the bank's deferr
 
 He left trading in 2014.
 
-Implication: when an employer defers large parts of your pay, understand that it is designed to keep you, and weigh what staying will cost you beyond money.
+Implication: when an employer defers large parts of pay, it is designed to keep the employee. What staying will cost beyond money is weighed.
 
 ## From trader to campaigner
 
