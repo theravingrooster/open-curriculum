@@ -40,7 +40,7 @@ He argues that both kinds of firm misdescribe their markets. A monopolist descri
 
 Thiel adapts Tolstoy: all happy companies are different, each earning a monopoly by solving a unique problem; all failed companies are the same, having failed to escape competition.
 
-Implication: define your market honestly. If it is crowded, look for one where you can be the only serious option.
+Implication: the market is defined honestly. If it is crowded, one where the firm can be the only serious option is looked for.
 
 ## Building a monopoly
 
@@ -52,7 +52,7 @@ He adds the idea of last-mover advantage. Being first matters less than being th
 
 The mechanism is that a monopoly's value lies in its cash flows far in the future, so the question is not how much a company earns now but whether it will still be dominant in ten or twenty years.
 
-Implication: start where you can win completely, build an advantage that compounds with scale, and judge a business by its durability.
+Implication: the start is where a complete win is possible. An advantage that compounds with scale is built. A business is judged by its durability.
 
 ## Definite optimism and the power law
 
@@ -72,7 +72,7 @@ He argues that people have stopped looking for secrets because of incrementalism
 
 Secrets come in two kinds: about nature, what the physical world allows, and about people, what they do not know about themselves or hide from others.
 
-Implication: look for truths that seem obvious once stated but that no established business acts on, and keep them to yourself until you have built on them.
+Implication: truths that seem obvious once stated but that no established business acts on are looked for. They are kept until something has been built on them.
 
 ## Foundations, people and distribution
 
