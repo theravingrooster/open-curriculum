@@ -28,7 +28,7 @@ A general who compares their own side with the enemy's on each factor, in the te
 
 The mechanism is that most outcomes are decided by conditions that exist before the fighting starts, so the decisive work is done in assessment, not on the battlefield.
 
-Implication: before any contest, compare your position honestly against your opponent's on each factor that matters, and do not begin if the comparison is against you.
+Implication: before any contest, the position is compared honestly against the opponent's on each factor that matters. The contest is not begun if the comparison is unfavorable.
 
 ## Winning without fighting
 
@@ -38,7 +38,7 @@ He is equally concerned with cost. An army in the field drains the state's treas
 
 The mechanism is that fighting destroys resources on both sides, so the victor who wins by maneuver keeps what the victor who wins by battle loses.
 
-Implication: in any conflict, look first for ways to make the opponent's plan fail before contemplating a direct fight, and count the cost of a long struggle even if you expect to win.
+Implication: in any conflict, ways to make the opponent's plan fail are looked for first, before a direct fight is contemplated. The cost of a long struggle is counted even if a win is expected.
 
 ## Deception
 
@@ -48,7 +48,7 @@ The aim is to make the enemy misjudge where, when and how you will act, so that 
 
 The mechanism is that an opponent can defend only against what they anticipate, so controlling their perception controls where they are weak.
 
-Implication: in competition, treat what you reveal of your intentions as a choice, and assume your opponent does the same.
+Implication: in competition, what is revealed of intentions is a choice. The opponent is assumed to do the same.
 
 ## Shape and energy
 
@@ -60,7 +60,7 @@ He distinguishes direct and indirect forces: the direct engages the enemy, the i
 
 The mechanism is that strength concentrated against weakness wins at little cost, while strength thrown against strength wastes itself.
 
-Implication: secure your own position first, then look for where your opponent is weakest, rather than meeting them where they are prepared.
+Implication: one's own position is secured first. Then where the opponent is weakest is looked for, rather than meeting them where they are prepared.
 
 ## Knowing the enemy
 
@@ -70,7 +70,7 @@ Knowledge of the enemy, he argues, cannot be obtained from spirits, inferred fro
 
 The mechanism is that the side with better information can apply all the other principles; the side without it is guessing.
 
-Implication: invest in learning what your opponent actually intends and can do, and do not let pride stop you from paying for that knowledge.
+Implication: what the opponent actually intends and can do is learned. Pride does not stop payment for that knowledge.
 
 ## Limits
 
