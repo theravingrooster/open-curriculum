@@ -22,7 +22,7 @@ The consequence is that a buyer of a short-dated out-of-the-money call needs thr
 
 The seller's position changes the other way: a large premium received, and a liability that shrinks only slowly while the stock and volatility can move against it.
 
-Implication: before buying any option, decide how long your view needs to play out, and choose an expiration that does not require it to happen faster.
+Implication: before buying any option, how long the view needs to play out is decided, and an expiration is chosen that does not require it to happen faster.
 
 ## Surrogate and replacement therapy
 
@@ -32,7 +32,7 @@ The requirements are strict. Delta must be high, time value a small part of the 
 
 Replacement therapy applies the same idea to shares already held: sell the stock, buy the deep call and invest the freed cash. The test is arithmetic. Time value paid, plus dividends given up, plus commissions, minus interest earned on the freed cash, is the price of capping the loss.
 
-Implication: before substituting a call for shares, compute that net cost over your actual horizon. If it is small, the call is a hedge that frees capital; if the call is heavy with time value, it is a wasting asset bought in place of a real one.
+Implication: before substituting a call for shares, that net cost is computed over the actual horizon. If it is small, the call is a hedge that frees capital; if the call is heavy with time value, it is a wasting asset bought in place of a real one.
 
 ## Writing LEAPS against shares and cash
 
@@ -44,7 +44,7 @@ A covered straddle, shares plus a short call and short put at the same strike, c
 
 The operational risk is early assignment. A short call deep in the money can be exercised before a dividend, a year earlier than planned.
 
-Implication: write LEAPS only against outcomes you would accept, and watch time value against upcoming dividends on any short call.
+Implication: LEAPS are written only against outcomes that would be accepted. Time value is watched against upcoming dividends on any short call.
 
 ## Puts, fences and rearrangements
 
@@ -54,7 +54,7 @@ A married put, shares and a put bought together, has the same payoff as a call. 
 
 Roth's point is that these are not separate strategies but rearrangements of two rights, linked by put-call parity, the relationship that makes long stock plus a put equivalent to a call, adjusted for interest and dividends. When two structures have the same payoff, the one to hold is the cheaper after dividends, interest and bid-ask spreads.
 
-Implication: when you have designed a position, find its equivalents and compare their costs before choosing which to hold.
+Implication: when a position has been designed, its equivalents are found and their costs compared before choosing which to hold.
 
 ## Time is of the essence
 
