@@ -19,7 +19,7 @@ In 2020, by his publisher's account, he was 29 years old and broke, living as a 
 
 *Generation Desperation*, published in 2026, is his first book. It is a memoir of the next eighteen months, which his publisher calls a psychological roller coaster.
 
-Implication: notice how insecurity changes the bets people are willing to make, starting with your own.
+Implication: insecurity changes the bets people are willing to make, including one's own.
 
 ## WallStreetBets
 
@@ -29,7 +29,7 @@ He traded options, contracts that give the right to buy or sell a stock at a set
 
 The mechanism is that a community celebrating spectacular wins makes extreme risk feel normal, while those who lose quietly leave the conversation.
 
-Implication: if you learn about investing from a community that celebrates winners, remember that the losers are mostly invisible.
+Implication: a community that celebrates winners leaves the losers mostly invisible.
 
 ## The million
 
@@ -49,7 +49,7 @@ The book examines class and status and what they mean in late-stage capitalism, 
 
 The mechanism is that when work and saving no longer seem to lead to security, the expected value of a long shot matters less to people than the hope it offers.
 
-Implication: before judging people who take reckless financial risks, ask what safer paths were actually open to them, and recognize the same pull in yourself.
+Implication: before judging people who take reckless financial risks, the question is what safer paths were actually open to them. The same pull is present in most people.
 
 ## Limits
 
