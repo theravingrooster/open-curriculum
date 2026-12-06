@@ -29,7 +29,7 @@ In the life of Pericles he explains why virtue, unlike other admirable things, i
 
 The pairing of lives serves the same purpose. Setting a Greek beside a Roman, Plutarch compares them, and most pairs end with a formal comparison weighing which man showed greater virtue in which respect.
 
-Implication: read about the lives of others as a way of examining your own conduct, asking which of their choices you would imitate and which you would avoid.
+Implication: the lives of others are a way of examining one's own conduct, asking which of their choices would be imitated and which avoided.
 
 ## Lawgivers
 
@@ -59,7 +59,7 @@ Plutarch also records his decline. Late in his campaigns, after a drunken quarre
 
 The mechanism is that unchecked power and success erode the restraint that made a person admirable.
 
-Implication: watch for the moment when success removes the checks on a person's temper and judgment, including your own.
+Implication: the moment when success removes the checks on a person's temper and judgment, including one's own, is watched for.
 
 ## The fall of the Republic
 
