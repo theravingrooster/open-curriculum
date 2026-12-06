@@ -48,7 +48,7 @@ Gao's own position was precarious in the same way: a participant in the attacks 
 
 Pye wrote that the book drove another nail into the coffin of the once-popular theory that the Cultural Revolution was an idealistic, consciousness-raising movement.
 
-Implication: in a campaign of denunciation, past loyalty and good background offer no lasting protection. Look for a way out before the targets reach you.
+Implication: in a campaign of denunciation, past loyalty and good background offer no lasting protection. A way out is needed before the targets arrive.
 
 ## Limits
 
