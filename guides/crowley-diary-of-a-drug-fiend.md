@@ -23,7 +23,7 @@ At first the drugs seem to open a new world. Peter describes the euphoria, the e
 
 The mechanism is that the first experiences of a drug feel like a revelation, which makes the user believe the drug is the source of a better life.
 
-Implication: be suspicious of anything that seems to offer a shortcut to a heightened life, since its promise is how it captures you.
+Implication: anything that seems to offer a shortcut to a heightened life is worth suspicion, since its promise is how it captures.
 
 ## The descent
 
@@ -65,7 +65,7 @@ Peter and Louise come to see that they turned to drugs because their lives lacke
 
 The mechanism is that a person absorbed in meaningful work has less room and less need for a substance that fills emptiness.
 
-Implication: if you are trying to break a habit, look for what it is replacing. Something must fill the place it held.
+Implication: when trying to break a habit, look for what it is replacing. Something must fill the place it held.
 
 ## Where it falls short
 
