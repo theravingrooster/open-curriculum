@@ -20,7 +20,7 @@ Greene's account of fear is historical. It began as an emotion that kept humans 
 
 Against this he sets the fearless type: people who grew up amid danger and adversity and learned to convert the defensive need to overcome fear into an offensive attitude. They act with urgency, ignore convention and create their own models instead of following others'.
 
-Implication: treat caution as a choice to be justified, not a default. Ask which of your decisions are driven by a real danger and which by a general fear of change, conflict or failure.
+Implication: caution is a choice to be justified, not a default. The question is which decisions are driven by a real danger and which by a general fear of change, conflict or failure.
 
 ## Intense realism
 
@@ -32,7 +32,7 @@ His historical examples include Abraham Lincoln, whom Greene presents as a reali
 
 The mechanism is that every strategy rests on a reading of the situation. A realistic reading allows effective action; a hopeful one guarantees surprises.
 
-Implication: before acting, separate what you know from what you hope. Seek out the information you would rather not hear, especially about your own position.
+Implication: before acting, what is known is separated from what is hoped. The information one would rather not hear, especially about one's own position, is the information worth seeking.
 
 ## Ownership
 
@@ -42,7 +42,7 @@ The goal, he argues, is ownership in every arrangement, which he describes in th
 
 The mechanism is that ownership ties reward to effort and gives control over the future, while dependence leaves a person exposed to decisions others make for their own reasons. The fear Greene identifies behind dependence is of standing alone: people accept being owned because it spares them the risk of relying on themselves.
 
-Implication: in any deal, look for the arrangement that gives you a stake in what you build, even at the cost of a smaller immediate payment.
+Implication: in any deal, the arrangement that gives a stake in what is built is worth looking for, even at the cost of a smaller immediate payment.
 
 ## Opportunism and momentum
 
@@ -64,7 +64,7 @@ The sixth fear is of responsibility. Greene's principle, "Lead from the Front," 
 
 The mechanism common to both is that people respond to what others do, not to what they say. A person known to avoid conflict invites encroachment; a leader seen to avoid hardship invites resentment.
 
-Implication: decide in advance which interests you will defend and be prepared to defend them openly. If you lead others, demonstrate the standard you expect.
+Implication: the interests to be defended are decided in advance and defended openly. A leader demonstrates the standard expected.
 
 ## Connection, mastery and self-belief
 
