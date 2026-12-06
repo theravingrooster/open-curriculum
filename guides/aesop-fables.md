@@ -44,7 +44,7 @@ In another, a crow sits in a tree with a piece of cheese. A fox praises her beau
 
 The mechanism is that people deceive themselves to avoid admitting failure, and are deceived by others through their vanity.
 
-Implication: when you dismiss something you failed to get, ask whether you have changed your mind about it or only protected your pride. Be most careful with people who praise you.
+Implication: when something is dismissed after failing to get it, the question is whether the judgment changed or only pride was protected. People who praise deserve particular care.
 
 ## The boy who cried wolf
 
@@ -74,7 +74,7 @@ In another fable, a lion spares a mouse that begs for its life, laughing at the 
 
 The mechanism is that force provokes resistance while warmth produces cooperation, and the small can help the strong in ways the strong cannot foresee.
 
-Implication: try persuasion before force, and treat people who seem unimportant well, since you may need them.
+Implication: persuasion is worth trying before force, and people who seem unimportant may become useful later.
 
 ## The frogs who wanted a king
 
@@ -82,7 +82,7 @@ The frogs, living freely in a pond, ask the god Zeus to give them a king. He thr
 
 The mechanism is that people dissatisfied with a weak or passive ruler may demand a strong one, without considering what strength will be used for.
 
-Implication: before wishing for a more forceful leader, consider what that force might do to you.
+Implication: a more forceful leader is worth weighing against what that force can do to the people who asked for it.
 
 ## Where it falls short
 
