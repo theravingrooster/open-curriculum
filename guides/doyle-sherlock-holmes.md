@@ -56,7 +56,7 @@ The case that follows rescues him from boredom. At its end, Watson announces tha
 
 The mechanism is that a mind tuned for intense problem-solving finds ordinary life intolerable, and seeks stimulation wherever it can.
 
-Implication: if your work is the main source of your stimulation, consider what fills the gaps between challenges, and whether it does you harm.
+Implication: when work is the main source of stimulation, the gaps between challenges, and what fills them, are worth examining for harm.
 
 ## The Agra treasure
 
