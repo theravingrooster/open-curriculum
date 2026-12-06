@@ -20,7 +20,7 @@ The book is built for executives, investors, dealmakers and entrepreneurs who bu
 
 David has argued that forecasts made years before a drug launches are bound to be imprecise. Their value lies in forcing a team to set out its key assumptions where others can see and challenge them.
 
-Implication: when you read a drug forecast, ask for the assumption behind each input and the evidence for it, not just the final number.
+Implication: a drug forecast is worth checking for the assumption behind each input and the evidence for it, not just the final number.
 
 ## The size of the market
 
