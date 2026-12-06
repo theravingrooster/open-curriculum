@@ -22,7 +22,7 @@ The second chapter, "Live With an Open Heart Even If It Hurts," sets the counter
 
 The mechanism, as Deida describes it, is that waiting for completion postpones life indefinitely, while living openly in the present makes every task and relationship a place to give fully.
 
-Implication: stop treating the present as preparation for a future in which you will finally be at ease. Act fully in what you are doing now.
+Implication: the present is not preparation for a future of ease. The action is in what is being done now.
 
 ## Purpose first
 
@@ -42,7 +42,7 @@ The companion chapter, "Always Hold to Your Deepest Realization," asks a man to 
 
 The mechanism is that faking strength or depth produces brittleness, while working honestly at the real limit produces actual growth.
 
-Implication: be precise about where fear limits you now, and press against that point rather than performing a confidence you do not yet have.
+Implication: precision about where fear limits action now is more useful than performing a confidence that is not yet real.
 
 ## Sexual essence and polarity
 
