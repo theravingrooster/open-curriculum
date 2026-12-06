@@ -40,7 +40,7 @@ The mechanism is that losers leave no record. Successful writers, entrepreneurs 
 
 Silent evidence also hides the cost of risk. People who survived a risky course of action conclude it was less dangerous than it was, because the cases that would show the danger are the ones that are missing.
 
-Implication: before inferring a cause from a set of successes, ask how many others did the same thing and failed. When you have survived a risk, do not take the survival as evidence that the risk was small.
+Implication: before inferring a cause from a set of successes, how many others did the same thing and failed is asked. Survival of a risk is not evidence that the risk was small.
 
 ## Epistemic arrogance and the Procrustean bed
 
