@@ -49,7 +49,7 @@ When the crisis came, the bets paid enormously. Scion returned about 489 percent
 
 The mechanism is that a bet against a bubble pays only when the bubble breaks, and until then looks like a mistake to everyone, including the bettor's own investors.
 
-Implication: if you take a contrarian position, make sure you can survive, financially and in the eyes of your backers, for longer than you expect to be wrong.
+Implication: a contrarian position requires the ability to survive, financially and in the eyes of backers, for longer than the expected period of being wrong.
 
 ## Who lost
 
