@@ -39,7 +39,7 @@ The case was settled in 2014 for $157.5 million in cash, with no equity, an amou
 
 The mechanism is that disputes over who did what at a company's founding grow more expensive as the company grows, because the stakes rise while memories and documents remain unclear.
 
-Implication: if you start a company with others, put ownership and roles in writing at the beginning, when the stakes are small.
+Implication: when starting a company with others, ownership and roles belong in writing at the beginning, when the stakes are small.
 
 ## Teenagers first
 
@@ -59,7 +59,7 @@ Gallagher presents the refusal as an expression of Spiegel's conviction that Sna
 
 The mechanism is that a founder who believes a company's long-term value far exceeds a current offer, and who controls the decision, can refuse money that would make most people rich.
 
-Implication: before selling, estimate what the business could be worth if it succeeds on its own, and weigh how much you are willing to bet on that estimate.
+Implication: before selling, estimate what the business could be worth if it succeeds on its own, and weigh how much is being bet on that estimate.
 
 ## Growing up in public
 
@@ -69,7 +69,7 @@ The same month, Snapchat settled charges from the Federal Trade Commission that 
 
 The mechanism is that a product built on a promise, here that messages vanish, invites people to test whether the promise is true.
 
-Implication: if your product's appeal rests on a promise, make sure it is technically true, because users and regulators will check.
+Implication: if a product's appeal rests on a promise, it needs to be technically true, because users and regulators will check.
 
 ## Stories and the copycat
 
@@ -81,7 +81,7 @@ But in August 2016, Facebook's Instagram had launched its own Stories, a near-co
 
 The mechanism is that a feature without network effects or other protections can be copied by a rival that already has a larger audience.
 
-Implication: if your advantage is a product feature, assume larger competitors will copy it, and keep building what they cannot.
+Implication: if the advantage is a product feature, larger competitors will copy it. The work is to keep building what they cannot.
 
 ## Limits
 
