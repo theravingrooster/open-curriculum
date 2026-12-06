@@ -49,7 +49,7 @@ His successes come from the opposite. He sells Union Pacific short on his own re
 
 The mechanism is that tips and advice substitute someone else's reasons for your own, so you cannot know when those reasons have stopped applying.
 
-Implication: do not act on tips, however reliable their source seems. A position you cannot explain in your own terms is one you will not know how to manage.
+Implication: tips are not acted on, however reliable their source seems. A position that cannot be explained in one's own terms is one that cannot be managed.
 
 ## Corners, manipulation and ruin
 
@@ -59,7 +59,7 @@ He also describes his bankruptcies. At one point he owes more than a million dol
 
 The mechanism the book shows is that the same speculator who wins by following rules loses by breaking them, through overconfidence, outside advice or forcing trades when the market offers nothing.
 
-Implication: expect your own success to tempt you into larger, looser bets. The rules matter most just after they have made you rich.
+Implication: success tempts larger, looser bets. The rules matter most just after they have produced wealth.
 
 ## Limits
 
