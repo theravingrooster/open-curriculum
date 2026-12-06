@@ -51,7 +51,7 @@ Horowitz rejected the shortcuts. Opsware spent about nine months of engineering 
 
 The mechanism is that when a company is losing in its main market, the problem is usually that its product is not good enough. Strategic maneuvers, new markets or acquisitions avoid that problem without solving it, and the company keeps losing.
 
-Implication: when a competitor is beating you, first ask whether your core product is worse. If it is, the remedy is the hard work of making it better, not a change of strategy.
+Implication: when a competitor is winning, the first question is whether the core product is worse. If it is, the remedy is the hard work of making it better, not a change of strategy.
 
 ## People, products and profits
 
@@ -71,7 +71,7 @@ When a company is in trouble, there are always reasons: a bad market, departing 
 
 The mechanism is that time spent on explanations and self-pity is time not spent on the problem. Accepting that nobody will rescue the company focuses the leader on what can be changed.
 
-Implication: when things go wrong, skip the explanation of why it is not your fault and put the energy into what you can still do.
+Implication: when things go wrong, the explanation of why it is not one's fault is skipped, and the energy goes into what can still be done.
 
 ## Limits
 
