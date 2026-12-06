@@ -20,7 +20,7 @@ The amateur's advantage is proximity. Lynch's tenbaggers, stocks that rose tenfo
 
 But noticing is not buying. Lynch insists that "Investing without research is like playing stud poker and never looking at the cards." A product you like is a lead to investigate, not a reason to buy the stock.
 
-Implication: pay attention to the companies you know through work and daily life, and use that knowledge to decide which ones to research. Then do the research before buying.
+Implication: the companies known through work and daily life are the ones to research. The research comes before buying.
 
 ## Six kinds of stock
 
@@ -28,7 +28,7 @@ Lynch sorts companies into six categories, because each behaves differently and 
 
 The mechanism is that a stock's prospects, risks and right selling point depend on its category. Holding a stalwart for tenbagger returns, or a cyclical as if it were a stalwart, leads to disappointment.
 
-Implication: before buying, decide which category a company is in, and set your expectations and selling rules to match.
+Implication: before buying, the category a company is in is decided, and expectations and selling rules are set to match.
 
 ## The perfect stock and the ones to avoid
 
@@ -48,7 +48,7 @@ His example of a story told in a sentence is La Quinta Motor Inns. An executive 
 
 The mechanism is that putting the reason for a purchase into words exposes whether there is a reason at all. If the story cannot be told simply, the investor does not understand the business.
 
-Implication: write down, in a few sentences, why you own each stock and what would make you sell. Recheck the story periodically, not the price.
+Implication: why each stock is owned, and what would make it be sold, is written down in a few sentences. The story is rechecked periodically, not the price.
 
 ## Price against growth
 
@@ -66,7 +66,7 @@ Lynch does not believe market timing works, and illustrates the market's moods w
 
 He offers the theory half in jest. His serious point is that nobody can predict the market, so an investor's time is better spent studying companies.
 
-Implication: ignore market forecasts, including your own, and spend the time on the businesses you own.
+Implication: market forecasts, including one's own, are ignored. The time is spent on the businesses owned.
 
 ## Limits
 
