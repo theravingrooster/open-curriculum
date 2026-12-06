@@ -29,7 +29,7 @@ Losses, by contrast, have only a few causes. Investors lose money either because
 
 The mechanism is that avoiding the shared causes of loss is achievable for anyone, while copying a particular winner's method depends on circumstances that cannot be reproduced. Paul and Moynihan argue that learning how not to lose comes before learning how to make money.
 
-Implication: when you study markets, spend more time on why positions fail than on why famous investors succeeded, and focus on the psychological failures that override good analysis.
+Implication: when studying markets, more time is spent on why positions fail than on why famous investors succeeded. The focus is on the psychological failures that override good analysis.
 
 ## Internal and external losses
 
@@ -39,7 +39,7 @@ The danger lies in treating an external loss as an internal one. A trader who se
 
 The mechanism is that money can be replaced while a sense of self feels irreplaceable, so people fight far harder to avoid an internal loss than an external one.
 
-Implication: when a position goes against you, describe the loss to yourself only in money. Keep your judgment of yourself out of it.
+Implication: when a position goes against, the loss is described only in money. Judgment of oneself is kept out of it.
 
 ## The stages of loss
 
@@ -49,7 +49,7 @@ Paul recognized each stage in his own collapse. The stages delay the decision to
 
 The mechanism is that these are natural responses to loss in any part of life, but in a market each stage costs money, because prices keep moving while the trader moves slowly toward acceptance.
 
-Implication: learn to recognize denial, anger and bargaining in yourself when a position goes wrong, and treat them as signals to act, not to wait.
+Implication: denial, anger and bargaining are recognized when a position goes wrong, and treated as signals to act, not to wait.
 
 ## Personalizing positions
 
@@ -59,7 +59,7 @@ This produces two predictable errors. Traders take profits too quickly, to lock 
 
 The authors also distinguish among kinds of market participation, investing, trading, speculating, betting and gambling, and argue that losses often come from confusing one activity with another.
 
-Implication: decide before entering a position what would prove it wrong and at what point you will exit, write it down, and follow the plan regardless of how you feel about being right.
+Implication: before entering a position, what would prove it wrong and the exit point are decided, written down, and followed regardless of how one feels about being right.
 
 ## Limits
 
