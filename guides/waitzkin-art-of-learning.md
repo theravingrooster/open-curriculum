@@ -20,7 +20,7 @@ Its foundation is a distinction he takes from the psychologist Carol Dweck. Enti
 
 Waitzkin traces this to how children are praised and taught. A child praised for being a natural learns to avoid situations where that label could be disproved; a child who learns that skill comes from effort welcomes difficult problems. In his words, believing that success depends on ingrained ability rather than resilience and hard work leaves a person "brittle in the face of adversity."
 
-Implication: praise effort and process rather than talent, in yourself and in anyone you teach, and treat difficulty as the sign of learning rather than the limit of ability.
+Implication: effort and process are praised rather than talent, in oneself and in anyone taught. Difficulty is treated as the sign of learning rather than the limit of ability.
 
 ## Numbers to leave numbers
 
@@ -40,7 +40,7 @@ His example is a tournament in his youth in which a song stuck in his head ruine
 
 He describes a progression in three steps: learning to flow with whatever happens, then learning to use whatever happens to one's advantage, and finally becoming self-sufficient enough to create one's own challenges rather than depend on outside ones. He applied it when he broke his hand before a national Push Hands championship: instead of withdrawing, he trained his other side intensively, and when the injured hand healed, his weaker side had become far stronger.
 
-Implication: train under the conditions you will compete in, including noise and disruption, and look for the use in each setback instead of waiting for ideal conditions.
+Implication: training is done under the conditions of competition, including noise and disruption. The use in each setback is looked for instead of waiting for ideal conditions.
 
 ## The downward spiral
 
@@ -62,7 +62,7 @@ Waitzkin describes months of being slammed by a much larger training partner. He
 
 The mechanism is that protecting the ego, by avoiding stronger opponents or relying on strengths one already has, prevents the losses through which new skills are learned.
 
-Implication: seek out training partners and problems that will beat you, and judge progress by what you learn from each loss, not by your record.
+Implication: training partners and problems that will win are sought. Progress is judged by what is learned from each loss, not by the record.
 
 ## Making smaller circles
 
@@ -72,7 +72,7 @@ The principle is depth over breadth. In his phrase, depth beats breadth any day 
 
 The same idea governs his account of how expertise speeds up perception, which he calls slowing down time. Through chunking, the mind's ability to assimilate many pieces of information into a single file accessed as one, an expert perceives more in a moment with less conscious effort. What looks to observers like mystical intuition, such as a Tai Chi master seeming to read an opponent's mind, is refined perception of small cues built through this kind of layered practice.
 
-Implication: spend your practice time on fewer things, in greater depth, until the principles behind them are internalized.
+Implication: practice time is spent on fewer things, in greater depth, until the principles behind them are internalized.
 
 ## Building your trigger
 
@@ -84,7 +84,7 @@ Waitzkin then compresses the routine in the manner of smaller circles, shortenin
 
 The mechanism is conditioning: a routine reliably paired with a mental state comes to produce that state, and once established, the routine can be shortened.
 
-Implication: identify the activity in which you are most focused and calm, build a fixed routine around it, then shorten the routine until it can be used before any high-pressure event.
+Implication: the activity in which focus and calm are highest is identified. A fixed routine is built around it, then shortened until it can be used before any high-pressure event.
 
 ## Limits
 
