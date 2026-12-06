@@ -34,7 +34,7 @@ Once people commit to a position, especially actively, publicly and with effort,
 
 Cialdini's clearest case is the treatment of American prisoners in Chinese camps during the Korean War. Rather than use brutality, captors asked for small statements, such as agreeing that the United States was not perfect, then asked prisoners to write out and elaborate them, and entered essays in political contests with small prizes. Having written the statements, many prisoners came to believe them. In a Palo Alto study by Freedman and Fraser, homeowners were asked to allow a large, badly lettered "Drive Carefully" sign on their front lawn. Only 17% agreed. Among those who had first agreed to a three-inch "Be a safe driver" sign in their window, 76% agreed to the large one.
 
-Implication: be wary of small first requests, and of written or public commitments, because they bind later choices. Ask of a commitment you are defending, "knowing what I know now, would I make it again?"
+Implication: small first requests and written or public commitments bind later choices. Of a commitment being defended, the question is whether it would be made again with present knowledge.
 
 ## Social proof
 
@@ -42,7 +42,7 @@ When people are unsure what to do, they look at what others like them are doing 
 
 Cialdini's heaviest cases are about imitation under uncertainty. David Phillips found that front-page stories about suicides were followed by increases in suicides, and by increases in fatal car and plane crashes. The mass deaths at Jonestown in 1978, in which more than 900 members of the Peoples Temple died, happened in an isolated jungle settlement where members had no one to compare themselves with but each other. Cialdini also tells the 1964 murder of Kitty Genovese in New York, reported as watched by 38 witnesses who did nothing, as an illustration of pluralistic ignorance: each bystander looking to the others, seeing no one act, and concluding there was no emergency.
 
-Implication: in an emergency, single out one person and give a direct instruction. When a crowd's behaviour is your evidence, ask whether the crowd knows more than you do or is just as uncertain.
+Implication: in an emergency, single out one person and give a direct instruction. When a crowd's behaviour is the evidence, the question is whether the crowd knows more or is just as uncertain.
 
 ## Liking
 
@@ -50,7 +50,7 @@ People say yes more readily to those they like, and liking can be produced delib
 
 The mechanism is that liking is a quick proxy for trust, and it transfers to whatever the liked person is attached to. That is why sellers stress shared backgrounds, why compliments work even when people know they are flattery, and why brands pay for association with things people already like.
 
-Implication: when you notice you like a salesperson or negotiator unusually quickly, separate your feelings about the person from your judgment of the deal.
+Implication: when a salesperson or negotiator becomes unusually likable very quickly, separate the feelings about the person from the judgment of the deal.
 
 ## Authority
 
@@ -66,7 +66,7 @@ Things seem more valuable as they become less available, and the loss of a freed
 
 The cookie study by Worchel and colleagues isolates the effect. People rated identical cookies as more desirable when they came from a jar holding two than from a jar holding ten. They rated them higher still when the jar had just gone from ten to two, and highest of all when the drop was blamed on high demand from others. Newly scarce things and things competed for are valued most. Cialdini applies the same logic to "limited number" and "deadline" tactics and to parental interference in romance, citing research in which couples reported more love as parental opposition increased.
 
-Implication: when you feel a rush to act before something runs out, ask whether you want the thing for its use or for its scarcity. The cookies tasted no better from the smaller jar.
+Implication: a rush to act before something runs out is worth checking against whether the thing is wanted for its use or for its scarcity. The cookies tasted no better from the smaller jar.
 
 ## Limits
 
