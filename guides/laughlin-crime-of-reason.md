@@ -40,7 +40,7 @@ As a result, a person who independently works out a useful idea may find that so
 
 The mechanism is that when information becomes a valuable asset, its owners have strong incentives to extend and enforce their rights over it, steadily shrinking the public domain.
 
-Implication: before building on an idea, check who may already own it, and consider how much of what you know you are free to use.
+Implication: before building on an idea, who may already own it is checked, and how much of what is known is free to use is considered.
 
 ## Breaking the locks
 
