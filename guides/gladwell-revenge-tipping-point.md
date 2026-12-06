@@ -19,7 +19,7 @@ Malcolm Gladwell's *The Tipping Point* (2000) argued that ideas and behaviors sp
 
 Gladwell has since disowned part of the earlier book. He has said he was too taken with the broken-windows idea and overstated its importance, and he has apologized for his role in promoting a policing approach that led to stop-and-frisk tactics. After a 2013 court ruling, New York's stops fell from hundreds of thousands a year to tens of thousands without the rise in crime that defenders had predicted.
 
-Implication: revisit the ideas you have promoted when new evidence arrives, especially those that shaped public policy.
+Implication: ideas that have been promoted deserve revisiting when new evidence arrives, especially those that shaped public policy.
 
 ## Superspreaders
 
