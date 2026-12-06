@@ -26,7 +26,7 @@ Kahneman's name for System 1's central habit is WYSIATI: it builds the best stor
 
 WYSIATI explains several of the book's other effects. The halo effect, in which one known trait colors the judgment of all others, works because early information sets the story that later information is fitted into. Overconfidence follows directly: people with little information have little to contradict their conclusions.
 
-Implication: before a decision, list the information you would want and do not have. A conclusion that feels certain on thin evidence is a sign of WYSIATI, not of a strong case.
+Implication: before a decision, the information wanted and not had is listed. A conclusion that feels certain on thin evidence is a sign of WYSIATI, not of a strong case.
 
 ## Anchoring
 
@@ -66,13 +66,13 @@ Kahneman and Tversky's prospect theory holds that people evaluate outcomes as ga
 
 Combined with the overweighting of small probabilities, this produces the fourfold pattern. People are risk averse for likely gains (they accept a sure settlement below a strong case's value) and risk seeking for likely losses (they gamble to avoid a sure loss). For unlikely outcomes the pattern flips: they buy lottery tickets and overpay for insurance. The second cell is the costly one: a losing position invites desperate bets because accepting the sure loss is painful.
 
-Implication: set the reference point deliberately. Judge a portfolio or a business line by whether you would enter it today, not by gain or loss from the purchase price, and treat a string of small bets as one policy so each loss is not felt alone.
+Implication: the reference point is set deliberately. A portfolio or a business line is judged by whether it would be entered today, not by gain or loss from the purchase price, and a string of small bets is treated as one policy so each loss is not felt alone.
 
 ## The two selves
 
 Kahneman separates the experiencing self, which lives through each moment, from the remembering self, which keeps score and makes decisions. The remembering self follows the peak-end rule, rating an episode by the average of its worst moment and its end, and it neglects duration. In colonoscopy studies, a patient whose procedure lasted 24 minutes and ended at a low pain level remembered it as less bad than a patient whose 8-minute procedure ended at peak pain, although the first endured more total pain. In the cold-hand experiment, participants held one hand in 14°C water for 60 seconds, and the other hand for 90 seconds, the last 30 with the water warmed by about 1°C. Given a choice of which trial to repeat, about 80% of those who noticed the pain diminish chose the longer one: more pain, better memory.
 
-Because decisions are made on memories, people choose for the remembering self and impose the costs on the experiencing self. Implication: when designing any experience you control, such as a negotiation, a project or a customer process, the ending carries disproportionate weight.
+Because decisions are made on memories, people choose for the remembering self and impose the costs on the experiencing self. Implication: when designing any experience under one's control, such as a negotiation, a project or a customer process, the ending carries disproportionate weight.
 
 ## Limits
 
