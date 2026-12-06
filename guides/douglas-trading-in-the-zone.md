@@ -30,7 +30,7 @@ He formalizes this as five fundamental truths. Anything can happen. You don't ne
 
 The mechanism is that a trader who believes a particular outcome must happen will treat a loss as an error and resist it, while one who accepts that anything can happen treats each loss as an expected part of the distribution.
 
-Implication: before a trade, accept that the outcome is unknown, and judge yourself on whether you followed your method, not on whether the trade won.
+Implication: before a trade, the outcome is unknown. Judgment belongs on whether the method was followed, not on whether the trade won.
 
 ## Thinking in probabilities
 
@@ -50,7 +50,7 @@ Fear does damage by narrowing perception. A trader afraid of being wrong focuses
 
 The state Douglas aims for, the zone of the title, is carefree: confident but not euphoric, accepting risk at an emotional level and perceiving whatever the market is offering in the moment, without the distortion of fear or hope.
 
-Implication: when you hesitate or act impulsively, identify which of the four fears is driving the decision. If you could not accept the loss in advance, the position is too large.
+Implication: hesitation or impulsive action points to one of the four fears. A position whose loss could not be accepted in advance is too large.
 
 ## Beliefs
 
@@ -60,7 +60,7 @@ He attributes three characteristics to beliefs. They take on a life of their own
 
 Beliefs about markets work the same way. A trader who has been hurt by losses carries beliefs that make certain market information feel threatening, and acts on the threat rather than on the market. Douglas argues that beliefs cannot be destroyed, but can be drained of energy and replaced, and that self-discipline is not a personality trait but a technique for building new beliefs.
 
-Implication: if you repeatedly break your own rules, treat it as a conflict between the belief your rules require and an older belief, and work deliberately to install the new one.
+Implication: repeatedly breaking one's own rules is a conflict between the belief the rules require and an older belief. The new belief has to be installed deliberately.
 
 ## Trading an edge like a casino
 
