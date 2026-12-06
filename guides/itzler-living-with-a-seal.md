@@ -19,7 +19,7 @@ But he felt he was living on autopilot. At a 100-mile race in San Diego, which h
 
 The SEAL moved into Itzler's apartment in Manhattan in 2010, alongside Itzler, Sara and their infant son. Itzler kept a diary of each day, and the book, published in 2015, follows it day by day.
 
-Implication: a comfortable life can quietly stop stretching you, so look for people who live by different standards and spend time near them.
+Implication: a comfortable life can quietly stop stretching. People who live by different standards are worth finding and spending time near.
 
 ## If it doesn't suck
 
@@ -31,7 +31,7 @@ Itzler's diary records his disbelief, exhaustion and resentment, and his gradual
 
 The mechanism is that discomfort experienced voluntarily and repeatedly becomes familiar, so that the next challenge seems less daunting.
 
-Implication: choose to do something hard regularly, not because it serves an immediate goal but because it trains you to tolerate difficulty.
+Implication: something hard done regularly trains tolerance for difficulty, independent of any immediate goal.
 
 ## The 40 percent rule
 
@@ -41,7 +41,7 @@ The rule is a heuristic, not a measurement. Its point is that the feeling of bei
 
 The mechanism is that the brain signals exhaustion well before the body reaches its true limits, and most people obey the signal without testing it.
 
-Implication: when you feel you have nothing left, treat the feeling as information rather than fact, and see whether you can do a little more.
+Implication: the feeling of having nothing left is information rather than fact. The question is whether a little more is possible.
 
 ## Appreciation for difficulty
 
@@ -53,7 +53,7 @@ He has since built much of his public life around the idea, organizing endurance
 
 The mechanism is that people who seek out difficulty rather than avoiding it stop treating obstacles as reasons to stop.
 
-Implication: change your relationship to difficulty. Seek it out on purpose, and the hard things you cannot avoid will weigh less.
+Implication: the relationship to difficulty can be changed. Seeking it out on purpose makes the hard things that cannot be avoided weigh less.
 
 ## The SEAL
 
