@@ -20,7 +20,7 @@ What struck him about the three was their explanatory power. Their followers saw
 
 The point is that each earlier case had itself been interpreted in the light of the theory and then counted as a confirmation. A theory that can interpret every case in its own terms is confirmed by every case, which means that no case tests it.
 
-Implication: when a theory or an expert explains every outcome, including opposite ones, treat that as a weakness. Ask what result would show it wrong; if there is none, it is not telling you anything about the world.
+Implication: when a theory or an expert explains every outcome, including opposite ones, that is a weakness. The question is what result would show it wrong. If there is none, it is not telling anything about the world.
 
 ## Risky predictions
 
