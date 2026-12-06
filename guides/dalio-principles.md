@@ -20,7 +20,7 @@ Its central story is a failure. In 1982 Dalio foresaw the Latin American debt cr
 
 "I saw that I was being an arrogant jerk who was totally confident in a totally incorrect view," he writes. He came to call going broke one of the best things that ever happened to him, because it gave him "the humility I needed to balance my audacity." His lesson was to replace the conviction that he was right with the question of how he knew he was right, to seek out people who disagreed with him, and to diversify his bets.
 
-Implication: when you feel most certain, look for the smartest people who disagree with you and find out why.
+Implication: when certainty is highest, the smartest people who disagree are sought, and why is found out.
 
 ## Embrace reality
 
@@ -32,7 +32,7 @@ His formula for learning is "Pain + Reflection = Progress." Mistakes and setback
 
 The mechanism is that people who examine their failures accumulate an increasingly accurate picture of how the world works, while those who look away repeat their errors.
 
-Implication: after a painful mistake, write down what caused it and the rule you will follow next time.
+Implication: after a painful mistake, what caused it and the rule to follow next time are written down.
 
 ## The five-step process
 
@@ -42,7 +42,7 @@ He insists on doing the steps one at a time and in order, and on not confusing t
 
 He adds that people are rarely good at all five steps. Some are strong at setting goals but poor at execution; others are good at spotting problems but not at designing fixes. Anyone can succeed, he argues, by recognizing their weaker steps and getting help from people strong in them.
 
-Implication: when a plan fails, find which of the five steps broke down, and get help with the steps you are weakest at.
+Implication: when a plan fails, find which of the five steps broke down, and get help with the weakest steps.
 
 ## Radical open-mindedness
 
@@ -52,7 +52,7 @@ The remedy is to sincerely believe that you might not know the best path, and to
 
 The mechanism is that two people who see different things can together see more than either alone, but only if neither is defending an ego.
 
-Implication: in a disagreement, try to understand the other person's reasoning well enough to explain it before arguing for your own.
+Implication: in a disagreement, the other person's reasoning is understood well enough to explain it before one's own is argued.
 
 ## People are wired differently
 
@@ -62,7 +62,7 @@ Bridgewater uses personality assessments, including the Myers-Briggs Type Indica
 
 His fifth principle, on decision making, follows. Decision making is a two-step process, learning and then deciding, and harmful emotions are the greatest threat to it. Because people differ in their abilities, their opinions should not count equally: weigh each by the person's believability on the question.
 
-Implication: learn your own strengths and weaknesses accurately, and build your work and team around them rather than pretending to be good at everything.
+Implication: strengths and weaknesses are learned accurately. Work and team are built around them rather than pretending to be good at everything.
 
 ## Idea meritocracy
 
@@ -74,7 +74,7 @@ Decisions are believability-weighted: people's views count according to their tr
 
 He describes the organization as a machine made of two parts, its design and its people, which together produce outcomes. Managers compare outcomes against goals and, when something goes wrong, diagnose whether the design or the people failed.
 
-Implication: if you want honest feedback in an organization, make it systematic and expected rather than occasional and personal.
+Implication: honest feedback in an organization is more likely when it is systematic and expected rather than occasional and personal.
 
 ## Limits
 
