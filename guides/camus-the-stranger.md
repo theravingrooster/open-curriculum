@@ -65,7 +65,7 @@ Meursault is not a philosopher, but he lives the absurd before he understands it
 
 The mechanism is that a person who refuses shared fictions threatens the people who rely on them, and they respond by casting that person out.
 
-Implication: consider which shared fictions you depend on, and how you treat people who decline to share them.
+Implication: the shared fictions a person depends on, and the treatment of those who decline to share them, are worth examining.
 
 ## Where it falls short
 
