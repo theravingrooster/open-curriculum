@@ -57,7 +57,7 @@ Allied's troubles deepened in the financial crisis. In 2009 it defaulted on cove
 
 Einhorn pledged his share of the profits from the short, and the book's proceeds, to charity, including organizations that investigate government and corporate wrongdoing.
 
-Implication: a short seller can be right on the facts and still wait years for the market to agree. Size short positions so you can survive the wait.
+Implication: a short seller can be right on the facts and still wait years for the market to agree. Short positions need to be sized to survive the wait.
 
 ## Limits
 
