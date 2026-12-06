@@ -22,7 +22,7 @@ The book is in two parts. The first describes the seductive character: nine type
 
 The mechanism common to all of it is that people defend themselves against open influence but not against influence they experience as their own desire.
 
-Implication: when you want to persuade, work through what the other person already wants, not through argument or pressure.
+Implication: when persuasion is needed, the path is through what the other person already wants, not through argument or pressure.
 
 ## The seductive character
 
@@ -32,7 +32,7 @@ The Dandy plays with conventions of gender and style, as Rudolph Valentino and M
 
 The mechanism common to the types is that each supplies something the target lacks, and each keeps a quality in reserve that cannot be fully possessed.
 
-Implication: identify which of these qualities you naturally have, and develop it rather than imitating a type that does not fit you.
+Implication: the qualities that are natural are the ones to develop, rather than imitating a type that does not fit.
 
 ## The Anti-Seducer and the victim
 
@@ -44,7 +44,7 @@ The other half of the character is the target. Greene lists eighteen types, amon
 
 The mechanism is that desire grows out of lack. A person who feels complete cannot be seduced; the seducer's task is to find the gap and appear to fill it.
 
-Implication: before trying to persuade anyone, ask what they feel is missing from their situation, and examine whether your own behavior shows the self-absorption of the Anti-Seducer.
+Implication: before trying to persuade, the question is what the other person feels is missing from their situation, and whether one's own behavior shows the self-absorption of the Anti-Seducer.
 
 ## Separation: stirring interest and desire
 
@@ -54,7 +54,7 @@ The next maneuvers rest on indirection. Create a false sense of security by appr
 
 The mechanism is that direct pursuit triggers resistance, while ambiguity and apparent indifference make the target do the work of pursuit in their own imagination.
 
-Implication: when you need to win someone over, approach indirectly, let them discover your value rather than announcing it, and let them believe the key ideas are their own.
+Implication: when someone needs to be won over, the approach is indirect. Value is discovered rather than announced, and the key ideas are left as theirs.
 
 ## Lead astray: pleasure and confusion
 
