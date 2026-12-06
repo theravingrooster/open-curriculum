@@ -21,7 +21,7 @@ From this he builds his central claim. Most people identify completely with thei
 
 Tolle borrows the Buddha's definition of enlightenment as the end of suffering, and describes it as a state of oneness with Being, his word for the life shared by all forms, which can be felt but not grasped by thought.
 
-Implication: treat a stream of anxious or repetitive thinking as an activity of the mind, not as a description of who you are or of what is true.
+Implication: a stream of anxious or repetitive thinking is an activity of the mind, not a description of who one is or of what is true.
 
 ## Watching the thinker
 
@@ -53,7 +53,7 @@ Clock time is necessary. The error is to use it and then remain in the future, r
 
 He argues that the present moment is all anyone ever has, since life is always experienced now. A later chapter catalogues the mind's strategies for avoiding the present, including waiting, worry and complaint.
 
-Implication: plan as much as practical matters require, then return attention to the task in front of you instead of rehearsing outcomes.
+Implication: planning is done as much as practical matters require. Attention then returns to the task in front instead of rehearsing outcomes.
 
 ## Surrender
 
