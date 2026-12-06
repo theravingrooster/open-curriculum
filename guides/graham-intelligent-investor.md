@@ -19,7 +19,7 @@ Each part of the definition does work. Thorough analysis excludes buying on tips
 
 Graham does not condemn speculation outright. He condemns speculation that is mistaken for investment: buying a popular stock at a high price in the belief that it is safe. The mechanism of loss, in his account, is usually not a bad company but a good company bought at too high a price, by someone who thought they were investing.
 
-Implication: before buying anything, ask whether the decision rests on analysis of what you are getting for your money or on expectations about where the price will go. If it is the second, treat it as speculation and size it accordingly.
+Implication: before buying, the question is whether the decision rests on analysis of what is received for the money or on expectations about where the price will go. The second is speculation and should be sized accordingly.
 
 ## The defensive and the enterprising investor
 
@@ -29,7 +29,7 @@ The book gives each a separate program. The defensive investor follows simple ru
 
 The mechanism is that results follow effort and competence, not ambition. An investor who wants enterprising results without enterprising work ends up with neither the safety of the first approach nor the skill of the second.
 
-Implication: decide honestly how much time and skill you will bring to investing, then follow the program that matches. Choosing the defensive path is a sound decision, not a failure.
+Implication: the amount of time and skill available for investing determines the program. Choosing the defensive path is a sound decision, not a failure.
 
 ## The stock and bond mix
 
@@ -49,7 +49,7 @@ The investor is free to ignore him. A price quoted by an emotional partner says 
 
 The mechanism Graham describes is that market prices swing far more than business values, because they reflect the moods of buyers and sellers. An investor who takes those swings as information about value will buy at peaks and sell at bottoms.
 
-Implication: treat a falling price on a sound holding as a possible opportunity, not a verdict. Judge your investments by the businesses' results, not by daily quotations.
+Implication: a falling price on a sound holding is a possible opportunity, not a verdict. Investments are judged by the businesses' results, not by daily quotations.
 
 ## The defensive investor's stocks
 
@@ -59,7 +59,7 @@ He adds a combined test: the product of the price-earnings multiple and the pric
 
 The mechanism is that each criterion screens out a common way to lose money: small and fragile companies, weak balance sheets, erratic earnings, and above all overpaying.
 
-Implication: write down your own criteria before you look at individual stocks, and reject anything that fails them, however good its story sounds.
+Implication: criteria are written down before individual stocks are examined, and anything that fails them is rejected, however good its story sounds.
 
 ## The margin of safety
 
@@ -69,7 +69,7 @@ For the enterprising investor, the clearest case is the bargain issue: a common 
 
 The postscript adds a humbling note. Graham describes two partners whose single investment in a growing enterprise later produced more profit than everything else they did over 20 years, and asks whether one lucky break and one supremely shrewd decision can be told apart.
 
-Implication: insist on a gap between price and value large enough to survive your own mistakes. When there is no margin, there is no investment.
+Implication: the gap between price and value needs to be large enough to survive mistakes. When there is no margin, there is no investment.
 
 ## Limits
 
