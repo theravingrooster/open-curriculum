@@ -41,7 +41,7 @@ Older children are taught by hypnopaedia, sleep-teaching, in which slogans are r
 
 The mechanism is that beliefs installed below conscious thought are not experienced as beliefs at all, but as simple truths. People defend them as their own and cannot imagine thinking otherwise.
 
-Implication: the views you hold most automatically, and repeat most easily, are the ones most worth examining. Ask where a belief came from before deciding that it is yours.
+Implication: the views held most automatically, and repeated most easily, are the ones most worth examining. Where a belief came from is asked before deciding that it is one's own.
 
 ## Pleasure as control
 
@@ -51,7 +51,7 @@ Consumption is part of the design. Citizens are conditioned to throw away rather
 
 The mechanism is that a population that is always entertained and never left alone has no occasion to ask whether its life is good. Discomfort, boredom and solitude are where questions begin, and the State has eliminated all three.
 
-Implication: watch what you reach for to escape discomfort or boredom. A habit of instant relief can remove the very experiences that lead to reflection and change.
+Implication: what is reached for to escape discomfort or boredom is worth watching. A habit of instant relief can remove the experiences that lead to reflection and change.
 
 ## The outsider
 
@@ -61,7 +61,7 @@ The phrase sours quickly. London treats John as a curiosity. Linda, who has long
 
 The mechanism is contrast. Shakespeare gives John a language for love, grief, honor and sin, and the World State has no words for any of them. Through his eyes, a society that looked like paradise appears empty.
 
-Implication: reading deeply in another age's literature gives you a vantage point outside your own society's assumptions. Without one, it is hard to see what your society has lost.
+Implication: reading deeply in another age's literature gives a vantage point outside one's own society's assumptions. Without one, it is hard to see what the society has lost.
 
 ## The right to be unhappy
 
