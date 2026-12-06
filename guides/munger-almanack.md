@@ -20,7 +20,7 @@ The mechanism is the one in the proverb he cites: to a man with a hammer, every 
 
 His prescription for the models themselves is to learn the elementary version of each thoroughly, including compound interest, basic probability, and the reliable principles of each field, and to use them routinely, not only when a problem looks like it belongs to that field.
 
-Implication: when analyzing a business, a policy or a person, run the problem through the main models of several disciplines before trusting the answer your own specialty produces.
+Implication: when analyzing a business, a policy or a person, the problem is run through the main models of several disciplines before the answer one's own specialty produces is trusted.
 
 ## Interests first, then psychology
 
@@ -30,7 +30,7 @@ His catalog for the second pass is "The Psychology of Human Misjudgment," first 
 
 The 25th is the lollapalooza tendency: extreme consequences come from several tendencies acting together in favor of the same outcome. Munger holds that the most extreme outcomes, in good businesses and in disasters, almost always involve such a combination, so the analyst should look for where several forces align in the same direction.
 
-Implication: when an outcome is far larger than any single cause would explain, a stock mania, a cult, a runaway product, look for several psychological tendencies stacking. When you want to produce a big result yourself, arrange for several to work together.
+Implication: when an outcome is far larger than any single cause would explain, a stock mania, a cult, a runaway product, several psychological tendencies are stacking. A big result is produced by arranging for several to work together.
 
 ## Incentives
 
