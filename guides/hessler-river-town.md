@@ -19,7 +19,7 @@ The book follows his gradual change of position. At first he is an object of cur
 
 The mechanism is that language is not only a means of communication but a means of belonging. Speaking Chinese let him enter conversations, friendships and arguments that were closed to him as a foreigner who needed an interpreter.
 
-Implication: to understand a place, learn its language well enough to be wrong in it, and stay long enough for people to stop performing for you.
+Implication: to understand a place, its language is learned well enough to be wrong in it, and the stay is long enough for people to stop performing.
 
 ## Shakespeare with Chinese characteristics
 
@@ -39,7 +39,7 @@ The handover set off what amounted to Hessler's personal Opium War. One of his t
 
 The mechanism is that national humiliation, taught as the core of modern Chinese history, was felt as a personal injury, and a Westerner became its representative whether he wished to or not.
 
-Implication: in another country, expect history to be present and personal, and expect to be held responsible for the record of the country you come from.
+Implication: in another country, history is present and personal, and one is held responsible for the record of the country one comes from.
 
 ## Being watched
 
@@ -49,7 +49,7 @@ The book records how this changed. As Hessler spoke more Chinese, became known i
 
 The mechanism is that much of the hostility was a response to strangeness rather than to the person. Familiarity, repeated contact and the ability to answer back in the local language reduced it.
 
-Implication: when you are the outsider, treat initial hostility as a reaction to your strangeness, and expect patience and presence to change it.
+Implication: when one is the outsider, initial hostility is a reaction to strangeness. Patience and presence change it.
 
 ## The marks of the revolution
 
