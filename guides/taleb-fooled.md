@@ -26,7 +26,7 @@ A population of people taking random bets will throw up some who look like geniu
 
 The mechanism is that success is sampled from the survivors and failures leave no trace. The fewer the losers anyone counts, the more the winners' records look like skill. Taleb argues that the question to ask about a record is not how good it is but how many people started out and how likely a record this good would be among them by chance.
 
-Implication: a track record is evidence only in proportion to the number of people who took similar bets and failed. Before paying for a manager, a founder's advice or a strategy, estimate the size of the starting population you are not seeing.
+Implication: a track record is evidence only in proportion to the number of people who took similar bets and failed. Before paying for a manager, a founder's advice or a strategy, the size of the starting population not seen is estimated.
 
 ## Frequency is not expectation
 
@@ -66,7 +66,7 @@ The first part of the book takes its name from Solon, who told the rich king Cro
 
 The traders in the book fail because they infer from early wins that their method works and then scale it up.
 
-Implication: do not increase the size of a bet because it has paid; increase it only when you can show why the edge exists and why it will persist.
+Implication: the size of a bet is not increased because it has paid. It is increased only when why the edge exists and why it will persist can be shown.
 
 ## Limits
 
