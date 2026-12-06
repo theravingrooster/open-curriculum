@@ -60,7 +60,7 @@ Auxiliaries, the armies of another power lent to help, are worse still: if they 
 
 From this he concludes in chapter 14 that a prince should have no other object or thought than war and its discipline, even in peace, by hunting to learn terrain and by studying the actions of great commanders.
 
-Implication: do not depend for your security on forces whose loyalty you have not earned and cannot command. Build capabilities of your own.
+Implication: security does not depend on forces whose loyalty has not been earned and cannot be commanded. Capabilities of one's own are built.
 
 ## Feared rather than loved
 
