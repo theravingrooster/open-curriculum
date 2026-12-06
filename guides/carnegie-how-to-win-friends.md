@@ -19,7 +19,7 @@ The mechanism is self-justification. Carnegie's first example is "Two Gun" Crowl
 
 His historical case is Abraham Lincoln after Gettysburg. When General George Meade failed to attack Lee's trapped army and let it escape across the Potomac, Lincoln wrote him a bitterly critical letter, then never sent it; it was found among his papers after his death. Carnegie also quotes Benjamin Franklin's resolution: "I will speak ill of no man ... and speak all the good I know of everybody."
 
-Implication: before criticizing, assume the other person has reasons that seem good to them. Write the angry letter if you must, then don't send it.
+Implication: before criticizing, assume the other person has reasons that seem good to them. The angry letter can be written, then not sent.
 
 ## The desire to be important
 
@@ -31,7 +31,7 @@ The principle is to give honest and sincere appreciation. Carnegie distinguishes
 
 The same insight drives his principle to arouse in the other person an eager want: to talk about what they want rather than what you want, because that is the only thing that moves them.
 
-Implication: when you want someone's cooperation, start with what you genuinely value in their work, and frame the request in terms of what they want.
+Implication: when cooperation is needed, start with what is genuinely valued in the other person's work, and frame the request in terms of what they want.
 
 ## Interest in others
 
@@ -53,7 +53,7 @@ Carnegie's conclusion is that the only way to get the best of an argument is to 
 
 The related principles follow: show respect for the other person's opinions and never tell them they are wrong; if you are wrong, admit it quickly and emphatically. Franklin, Carnegie notes, trained himself out of contradicting people by dropping words like "certainly" and "undoubtedly" for phrases such as "I conceive" or "I apprehend," which left others room to agree.
 
-Implication: when you disagree, ask yourself whether winning the point is worth the relationship. Where it matters, state your view tentatively and leave the other person a way to change their mind without losing face.
+Implication: when disagreeing, the question is whether winning the point is worth the relationship. Where it matters, state the view tentatively and leave the other person a way to change their mind without losing face.
 
 ## The way to agreement
 
@@ -73,7 +73,7 @@ Carnegie's principle for encouraging improvement is to praise the slightest impr
 
 The mechanism, consistent through the book, is that people resist direct pressure that threatens their sense of importance and cooperate with requests that respect it.
 
-Implication: when correcting someone, start with what is going well, frame the problem as easy to fix and attribute to them the standard you hope they will meet.
+Implication: when correcting someone, start with what is going well, frame the problem as easy to fix, and attribute to them the standard that is hoped for.
 
 ## Limits
 
