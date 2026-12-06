@@ -43,7 +43,7 @@ By admitting what they do not know, Ridge argues, chief executives give everyone
 
 The mechanism is that people copy the behavior of those with power. A leader's candor about the limits of their own knowledge sets the standard for everyone else.
 
-Implication: say "I don't know" when it is true, especially in front of the people who report to you.
+Implication: "I don't know" is said when it is true, especially in front of the people who report.
 
 ## The tribe
 
@@ -53,7 +53,7 @@ He argues that the desire to belong is one of the strongest human motives, and t
 
 The mechanism is that people work harder and stay longer when they feel they belong to something, and they look after colleagues they see as members of the same community.
 
-Implication: ask whether the people you lead feel they belong to the group or are merely assigned to it, and what would change if they did.
+Implication: the question is whether the people led feel they belong to the group or are merely assigned to it, and what would change if they did.
 
 ## Ranked values
 
@@ -63,7 +63,7 @@ The point of the ranking is to make values useful in decisions. A list of equal 
 
 Ridge treats the values as the framework within which people are free to act. Leaders who make the values clear and consistent can give their people more freedom, because the values guide the choices.
 
-Implication: if your organization's values conflict in practice, decide which comes first and say so, so people can act on them without waiting for instructions.
+Implication: if an organization's values conflict in practice, which comes first is decided and said, so people can act on them without waiting for instructions.
 
 ## Limits
 
