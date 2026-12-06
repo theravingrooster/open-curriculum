@@ -20,7 +20,7 @@ His framework is organized around four Darwinian modules. Survival covers food a
 
 Saad later became a prominent public commentator, and his book *The Parasitic Mind* (2020) turned to political and cultural criticism.
 
-Implication: when you try to explain a purchase, ask which of the four drives it serves.
+Implication: when explaining a purchase, which of the four drives it serves is the question.
 
 ## Survival and appetite
 
@@ -30,7 +30,7 @@ In Saad's framework, food marketing succeeds by appealing to these evolved prefe
 
 The mechanism is that preferences shaped by natural selection respond to the cues that once predicted survival, even when those cues now lead to harm.
 
-Implication: treat strong cravings for certain foods as ancient signals operating in the wrong environment, not as reliable guides to what your body needs.
+Implication: strong cravings for certain foods are ancient signals operating in the wrong environment, not reliable guides to what the body needs.
 
 ## Ferraris and display
 
@@ -50,7 +50,7 @@ The argument is that women's behavior shifts subtly with fertility, and men resp
 
 The mechanism, in this account, is that hormones tied to reproduction affect appearance, behavior and choices in ways that consumers and marketers rarely notice.
 
-Implication: be open to the possibility that some of your choices are influenced by biological states you do not perceive, while recognizing that much of this research is still contested.
+Implication: some choices may be influenced by biological states not perceived. Much of this research is still contested.
 
 ## Gifts and kin
 
@@ -60,7 +60,7 @@ In Saad's framework, gifts to relatives follow kin selection, investment in thos
 
 The mechanism is that giving, which seems a matter of sentiment, follows predictable patterns that reflect relatedness, mating interest and the expectation of return.
 
-Implication: look at your own gift-giving and ask what pattern it follows, and what it signals to the people who receive it.
+Implication: one's own gift-giving is examined for the pattern it follows and what it signals to the people who receive it.
 
 ## Fossils of the mind
 
