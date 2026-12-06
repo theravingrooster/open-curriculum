@@ -28,7 +28,7 @@ The pattern is that the new technology or market is often real, and the gains to
 
 The mechanism is that genuine novelty makes valuation hard. When the old measures do not seem to apply, investors abandon them, and price is set by enthusiasm.
 
-Implication: when you hear that a new technology or market has made old valuation rules obsolete, treat it as the most familiar signal in financial history.
+Implication: a claim that a new technology or market has made old valuation rules obsolete is the most familiar signal in financial history.
 
 ## The speculator as a type
 
