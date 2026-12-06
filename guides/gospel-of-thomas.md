@@ -30,7 +30,7 @@ The second describes the process. The seeker should keep seeking until finding; 
 
 The mechanism is that real understanding disrupts what a person thought they knew before it brings clarity, so the discomfort of seeking is a sign of progress rather than failure.
 
-Implication: when an idea unsettles you, keep going rather than retreating. The trouble may be the passage to understanding.
+Implication: when an idea unsettles, keep going rather than retreating. The trouble may be the passage to understanding.
 
 ## The kingdom within and without
 
@@ -42,7 +42,7 @@ In this view, the kingdom is not a future event or a distant place but a present
 
 The mechanism is that what people expect to find in the future or elsewhere distracts them from what is already before them.
 
-Implication: before looking for meaning in some future change, ask what you are failing to see in your present life.
+Implication: before looking for meaning in some future change, the question is what is being missed in the present.
 
 ## Know yourself
 
@@ -54,7 +54,7 @@ Self-knowledge here is not psychological introspection alone but the recognition
 
 The mechanism is that what is suppressed or never realized within a person does not disappear but becomes a source of destruction.
 
-Implication: identify what is in you that you have not brought forth, and consider what holding it back is costing you.
+Implication: what has not been brought forth, and what holding it back costs, is worth identifying.
 
 ## Everywhere present
 
@@ -64,7 +64,7 @@ The divine, in this view, is not confined to temples, rituals or sacred texts. I
 
 The mechanism is that treating the sacred as present everywhere removes the separation between spiritual life and everyday work.
 
-Implication: look for meaning in the ordinary tasks of your day, not only in moments set apart for it.
+Implication: meaning is as likely in the ordinary tasks of the day as in moments set apart for it.
 
 ## Passers-by
 
@@ -74,7 +74,7 @@ Saying 22 describes entering the kingdom as making the two into one: making the 
 
 The mechanism is that attachment to possessions and to the divisions of ordinary life keeps a person fragmented, and detachment allows a wholeness that is otherwise impossible.
 
-Implication: hold your possessions and roles lightly, as someone passing through, and notice which divisions within yourself keep you from being whole.
+Implication: possessions and roles are worth holding lightly. The divisions that prevent wholeness are worth noticing.
 
 ## Limits
 
