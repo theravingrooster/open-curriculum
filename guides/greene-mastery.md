@@ -20,7 +20,7 @@ His examples include Albert Einstein, who at five was fascinated by a compass wh
 
 The mechanism is motivation. The years of practice mastery requires are bearable only if the work engages a deep personal interest; people who choose careers for money or status run out of energy. Greene also describes paths back after a false start: the boxing trainer Freddie Roach letting go of a fighting career to find his strength in training, and Buckminster Fuller finding his way after business failure.
 
-Implication: look for the subjects that held your attention as a child without anyone requiring it, and choose work that connects to them.
+Implication: the subjects that held attention as a child without anyone requiring it are the ones to look for, and work that connects to them is the work to choose.
 
 ## The ideal apprenticeship
 
@@ -32,7 +32,7 @@ His model is Charles Darwin, unsure of his direction and under pressure from his
 
 The strategies Greene draws from other apprentices include valuing learning over money, from Benjamin Franklin's apprenticeship at his brother's print shop; reverting to a feeling of inferiority, from the linguist Daniel Everett; trusting the process; moving toward resistance and pain; and apprenticing yourself in failure, from Henry Ford, whose first two car companies failed.
 
-Implication: in the first years of any career, choose positions by what they will teach you, and accept slow, boring practice as the price of skill.
+Implication: in the first years of any career, positions are chosen by what they will teach, and slow, boring practice is the price of skill.
 
 ## The mentor dynamic
 
@@ -42,7 +42,7 @@ His central case is the chemist Humphry Davy and his assistant Michael Faraday. 
 
 The mechanism is that the relationship has a natural life span. The apprentice must absorb the mentor's knowledge, then transfigure it, adapting the mentor's ideas into something of their own, and eventually separate. Mentors often resist that separation. Greene recommends creating a back-and-forth dynamic in which the apprentice gives as well as receives, as Roach did with his trainer Eddie Futch.
 
-Implication: choose a mentor whose knowledge you need, learn everything you can and plan to outgrow them. Expect the separation to be difficult.
+Implication: a mentor is chosen for the knowledge needed. Everything possible is learned, and the plan is to outgrow them. The separation is expected to be difficult.
 
 ## Social intelligence
 
@@ -54,7 +54,7 @@ His strategies include speaking through your work, letting results rather than a
 
 The mechanism is that skill in a field is necessary but not sufficient. Work must be accepted by others to have any effect, and those others act from motives that have little to do with merit.
 
-Implication: expect envy and resistance in proportion to your success, and let your work make the argument for you.
+Implication: envy and resistance are expected in proportion to success. The work makes the argument.
 
 ## The creative-active
 
@@ -66,7 +66,7 @@ He also recommends allowing for serendipity: widening the field of search so tha
 
 The mechanism is that expertise brings habits of thought that eventually close off new possibilities. The creative master keeps the knowledge while loosening the habits.
 
-Implication: when you know a field well, deliberately question its accepted categories, and tolerate long periods without an answer instead of settling on the first solution.
+Implication: when a field is known well, its accepted categories are deliberately questioned, and long periods without an answer are tolerated instead of settling on the first solution.
 
 ## Fusing the intuitive with the rational
 
@@ -78,7 +78,7 @@ Greene's strategies include connecting to your environment, playing to your stre
 
 The mechanism is accumulation. Years of practice store thousands of patterns, and the master's intuition is the rapid recognition of those patterns, joined with rational analysis rather than opposed to it.
 
-Implication: treat intuition in your field as something earned through long experience, and trust it in proportion to how much experience stands behind it.
+Implication: intuition in a field is something earned through long experience, and it is trusted in proportion to how much experience stands behind it.
 
 ## Limits
 
