@@ -20,7 +20,7 @@ The principle shapes everything else in the book. Buffett and Charlie Munger thi
 
 The mechanism is alignment. Managers who think of themselves as partners act like owners, with their own money at stake, rather than as employees who benefit from growth for its own sake.
 
-Implication: as an investor, ask whether a company's managers treat shareholders as partners, in how they report, pay themselves and use the company's capital. As a manager, report to owners what you would want to know in their place.
+Implication: as an investor, the question is whether a company's managers treat shareholders as partners, in how they report, pay themselves and use the company's capital. As a manager, report to owners what one would want to know in their place.
 
 ## Mr. Market
 
@@ -30,7 +30,7 @@ The same reasoning drives Buffett's best-known line, from his 1986 letter: "we s
 
 The mechanism is that market prices reflect emotion as well as value. An investor who judges by value can use the emotion of others rather than share it.
 
-Implication: let the business, not the stock price, tell you how your investment is doing. Treat periods of widespread fear as times to look for bargains, and widespread enthusiasm as a reason for caution.
+Implication: the business, not the stock price, is the measure of how an investment is doing. Periods of widespread fear are times to look for bargains, and widespread enthusiasm is a reason for caution.
 
 ## Intrinsic value
 
@@ -60,7 +60,7 @@ For investors who cannot or will not evaluate businesses at all, he recommends t
 
 The mechanism is that losses come mainly from acting outside what one understands. Admitting the limits of one's knowledge, and choosing a method that does not depend on knowledge one lacks, avoids them.
 
-Implication: invest actively only in businesses you can evaluate. For everything else, or if you cannot evaluate businesses at all, own a low-cost index fund.
+Implication: active investment belongs only in businesses that can be evaluated. For everything else, or if businesses cannot be evaluated at all, a low-cost index fund is the path.
 
 ## Accounting and capital
 
