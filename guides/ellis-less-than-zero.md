@@ -21,7 +21,7 @@ Clay narrates in a flat present tense, recording parties, drives, drug deals and
 
 A billboard reading "Disappear Here" unsettles him, and the phrase recurs through the book. It names the danger the city poses: not violence or failure, but the dissolving of the self into a life of surfaces where no one is really present.
 
-Implication: comfort and constant activity can hide an absence of purpose. Ask whether the life you are living requires you to be present in it.
+Implication: comfort and constant activity can hide an absence of purpose. The question is whether the life being lived requires presence in it.
 
 ## Spectacle without feeling
 
