@@ -1,0 +1,28 @@
+## Thesis
+
+The ammonia molecule is a two-state system whose energy levels are split by tunneling; the transition between the split levels is the basis of the ammonia maser.
+
+## The main ideas
+
+- The nitrogen atom in ammonia can be on either side of the plane of the hydrogens.
+- Tunneling splits the degeneracy and produces two closely spaced levels.
+- An electric field shifts the levels (Stark effect).
+- A beam of molecules in the upper state can be separated and sent through a cavity.
+- Stimulated emission in the cavity produces coherent microwave radiation.
+
+## Tunneling and the maser
+
+Feynman models the ammonia molecule as a two-state system. The tunneling amplitude splits the levels by a small energy. An applied electric field shifts the two states differently, which allows a Stern-Gerlach-like separation of the upper state.
+
+Molecules in the upper state passing through a resonant cavity are stimulated to emit. The emitted radiation is coherent and monochromatic. The ammonia maser was the first maser and the precursor of the laser.
+
+Implication: a two-state system with a small splitting can be used as a source of coherent radiation if the upper state can be preferentially populated and then stimulated to decay.
+
+## Official text
+
+Read the full chapter at [Volume III, Chapter 9: The ammonia maser](https://www.feynmanlectures.caltech.edu/III_09.html).
+
+## Related
+
+- [[feynman-iii-08]] — previous chapter.
+- [[feynman-iii-10]] — next chapter.
