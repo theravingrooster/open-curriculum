@@ -1,0 +1,28 @@
+## Thesis
+
+The elastic deformation of a solid is described by the strain tensor; the stress and the strain are related by the elastic constants, and for small deformations the relation is linear.
+
+## The main ideas
+
+- The strain tensor measures the local stretching and shearing.
+- For small strains the stress is a linear function of the strain.
+- An isotropic material has two independent elastic constants.
+- Young's modulus, the shear modulus, and the bulk modulus are combinations of those constants.
+- The speed of sound in a solid is determined by the elastic constants and the density.
+
+## Strain and Hooke's law
+
+Feynman defines the strain tensor from the derivatives of the displacement field. He then writes the most general linear relation between stress and strain for an isotropic material. Two constants suffice. He relates them to the familiar moduli and calculates the speed of longitudinal and transverse waves.
+
+He notes that real materials are not perfectly elastic; beyond a certain stress they yield or fracture. The linear theory is the small-strain limit.
+
+Implication: the elastic response of an isotropic solid is fixed by two numbers. Once those numbers are known, the deformation under any small load can be calculated.
+
+## Official text
+
+Read the full chapter at [Volume II, Chapter 38: Elasticity](https://www.feynmanlectures.caltech.edu/II_38.html).
+
+## Related
+
+- [[feynman-ii-37]] — previous chapter.
+- [[feynman-ii-39]] — next chapter.
