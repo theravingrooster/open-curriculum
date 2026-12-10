@@ -1,0 +1,28 @@
+## Thesis
+
+Real fluids have viscosity; the viscous term in the Navier-Stokes equation produces drag, boundary layers, and turbulence.
+
+## The main ideas
+
+- Viscosity is the transport of momentum across streamlines.
+- The Reynolds number Re = ρvL/η measures the relative importance of inertia and viscosity.
+- At low Re the flow is laminar; at high Re it becomes turbulent.
+- The boundary layer is the thin region near a surface where viscosity matters.
+- The drag on a body at high Re is dominated by the pressure difference caused by separation.
+
+## Viscosity and turbulence
+
+Feynman adds the viscous term to Euler's equation and defines the Reynolds number. He describes the transition from laminar to turbulent flow and the role of the boundary layer. Separation of the boundary layer produces a wake and a large pressure drag.
+
+He notes that the ideal-fluid theory of the previous chapter fails completely for drag; viscosity, however small, changes the qualitative behavior at high Reynolds number.
+
+Implication: the drag on an object moving through a fluid cannot be calculated from ideal-fluid theory. Viscosity, even when small, controls the boundary layer and the wake.
+
+## Official text
+
+Read the full chapter at [Volume II, Chapter 41: The flow of wet water](https://www.feynmanlectures.caltech.edu/II_41.html).
+
+## Related
+
+- [[feynman-ii-40]] — previous chapter.
+- [[feynman-ii-42]] — next chapter.
