@@ -5,7 +5,7 @@
   if (!btn) return;
 
   var indexUrl = btn.getAttribute('data-search-index') || '';
-  var CONCEPTS = ['incentives', 'reflexivity', 'survivorship bias', 'entropy', 'natural selection'];
+  var CONCEPTS = ['incentives', 'leverage', 'survivorship bias', 'entropy', 'natural selection'];
   var MAX_RESULTS = 25;
   var SNIPPET_LEN = 135;
 
