@@ -536,21 +536,81 @@ ${schematicNode(feynmanTrack, {
         <div class="schematic-readout" data-schematic-readout data-default="HOVER A NODE // START WITH A LEVEL-1 BOOK">HOVER A NODE // START WITH A LEVEL-1 BOOK</div>
       </div>`;
 
-const spineWallBooks = shelvesByRank.flatMap((t) =>
-  booksInTrack(t.id)
-    .filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id)
-    .map((b) => ({
-      slug: b.slug,
-      title: b.title,
-      author: b.author,
-      callNo: b.callNo || '',
-      code: t.code,
-      href: isPublished(b) ? guideHref(b) : '/library',
-    })));
+const SPINE_CLOTH = ['#141413', '#1b1a18', '#17191c', '#1e1919', '#22201d', '#161b18'];
 
-if (spineWallBooks.length !== coreBooks.length) {
-  warnings.push(`spine wall: ${spineWallBooks.length} spines vs ${coreBooks.length} core books`);
+function hashStr(s) {
+  let h = 2166136261;
+  for (let i = 0; i < String(s).length; i++) {
+    h ^= String(s).charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
 }
+
+function spineShortTitle(title) {
+  let t = String(title)
+    .replace(/^The\s+/i, '')
+    .replace(/^A\s+/i, '')
+    .replace(/^An\s+/i, '')
+    .trim();
+  if (t.length <= 20) return t.toUpperCase();
+  const cut = t.slice(0, 20);
+  const last = cut.lastIndexOf(' ');
+  return `${(last > 8 ? cut.slice(0, last) : cut).trimEnd().toUpperCase()}`;
+}
+
+function spineBookMarkup(b, t) {
+  const h = hashStr(b.slug);
+  const height = 135 + (h % 56); // 135–190
+  const width = 22 + ((h >>> 8) % 17); // 22–38
+  const cloth = SPINE_CLOTH[h % SPINE_CLOTH.length];
+  const short = spineShortTitle(b.title);
+  const callNo = b.callNo || '—';
+  const href = isPublished(b) ? guideHref(b) : '/library';
+  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-call="${esc(callNo)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth}" title="${esc(b.title)} — ${esc(b.author)}">
+              <span class="arch-spine-title">${esc(short)}</span>
+              <span class="arch-spine-call">${esc(callNo)}</span>
+            </a>`;
+}
+
+const BOOKCASE_SHELVES = SCHEMATIC_ACTS.map((act, actIdx) => {
+  const shelfBooks = act.trackIds.flatMap((id) => {
+    const t = trackById.get(id);
+    if (!t) return [];
+    return booksInTrack(id)
+      .filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === id)
+      .map((b) => ({ b, t }));
+  });
+  const roman = ROMAN[actIdx] || String(actIdx + 1);
+  const label = act.kicker.replace(/^\d+\s+/, '');
+  return {
+    label: `SHELF ${roman} // ${label}`,
+    books: shelfBooks,
+  };
+});
+
+const spineWallBookCount = BOOKCASE_SHELVES.reduce((n, s) => n + s.books.length, 0);
+if (spineWallBookCount !== coreBooks.length) {
+  warnings.push(`spine wall: ${spineWallBookCount} spines vs ${coreBooks.length} core books`);
+}
+
+const architecturalBookshelf = `<div class="arch-bookcase" data-spine-wall>
+        <div class="arch-bookcase-frame">
+${BOOKCASE_SHELVES.map((shelf) => `          <div class="arch-shelf">
+            <div class="arch-shelf-rail">
+              <span class="arch-shelf-label">${esc(shelf.label)}</span>
+              <span class="arch-shelf-count">${shelf.books.length} VOLUMES</span>
+            </div>
+            <div class="arch-shelf-row" role="list">
+${shelf.books.map(({ b, t }) => spineBookMarkup(b, t)).join('\n')}
+            </div>
+            <div class="arch-shelf-plank" aria-hidden="true"></div>
+          </div>`).join('\n')}
+        </div>
+        <div class="arch-bookcase-readout" data-spine-readout aria-live="polite">
+          <span data-spine-readout-text data-default="HOVER A SPINE // ${spineWallBookCount} BOOKS">HOVER A SPINE // ${spineWallBookCount} BOOKS</span>
+        </div>
+      </div>`;
 
 // ---------- knowledge graph (build-time) ----------
 
@@ -830,7 +890,7 @@ const shownAuthors = (() => {
 })();
 const vars = {
   curriculum_schematic: curriculumSchematic,
-  spine_wall_json: JSON.stringify(spineWallBooks).replace(/</g, '\\u003c'),
+  architectural_bookshelf: architecturalBookshelf,
   track_count: String(bookTracks.length),
   book_count: String(coreBooks.length),
   guide_count: String(books.filter(isPublished).length),
@@ -893,7 +953,7 @@ pages.set('graph.html', layout({
     <div class="wrap">
       <p class="kicker">// KNOWLEDGE GRAPH</p>
       <h1>How the ideas connect.</h1>
-      <p class="lede">${esc(String(coreBooks.length))} books and ${esc(String(graphData.edgeCount))} direct cross-references across ${esc(String(bookTracks.length))} tracks—click any node to trace ideas across disciplines or open its guide.</p>
+      <p class="lede">${esc(String(coreBooks.length))} books · ${esc(String(graphData.edgeCount))} cross-refs · ${esc(String(bookTracks.length))} tracks</p>
     </div>
   </div>
 
@@ -905,7 +965,7 @@ ${graphFilterChips}
         </div>
         <div class="graph-tools">
           <label class="sr-only" for="graph-search">Search books</label>
-          <input id="graph-search" class="graph-search" type="search" placeholder="Search title, author, call no…" data-graph-search autocomplete="off" />
+          <input id="graph-search" class="graph-search" type="search" placeholder="Search…" data-graph-search autocomplete="off" />
           <button type="button" class="btn ghost graph-tool-btn" data-graph-zoom-in aria-label="Zoom in">+</button>
           <button type="button" class="btn ghost graph-tool-btn" data-graph-zoom-out aria-label="Zoom out">−</button>
           <button type="button" class="btn ghost graph-tool-btn" data-graph-reset>Reset</button>
