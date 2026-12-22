@@ -260,8 +260,7 @@
       ],
       "level": 4,
       "topics": [],
-      "status": "draft",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "deutsch-beginning-of-infinity",
@@ -273,8 +272,7 @@
       ],
       "level": 4,
       "topics": [],
-      "status": "draft",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "graham-intelligent-investor",
