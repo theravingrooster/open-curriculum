@@ -324,11 +324,8 @@ function guideDossierBar(b, minutes) {
   return `<div class="guide-dossier">
       <div class="guide-dossier-meta" aria-label="Catalog">
         <span class="guide-dossier-item"><span class="guide-dossier-key">CALL NO.</span> ${esc(call)}</span>
-        <span class="guide-dossier-sep" aria-hidden="true">·</span>
         <span class="guide-dossier-item">${esc(shelf)}</span>
-        <span class="guide-dossier-sep" aria-hidden="true">·</span>
         <span class="guide-dossier-item">${esc(level)}</span>
-        <span class="guide-dossier-sep" aria-hidden="true">·</span>
         <span class="guide-dossier-item">~${minutes} MIN READ</span>
       </div>
       ${readToggle(b.slug)}
@@ -385,7 +382,7 @@ function layout({
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,360..700;1,8..60,360..700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="${assetHref('styles.css', prefix)}" />${head}
 </head>
 <body>
@@ -415,20 +412,166 @@ ${body.trim()}
 
 const pages = new Map();
 
-const trackCards = `<div class="tracks home-tracks">
-${bookTracks.map((t) => {
-  // Volume overview pages live under Science; exclude them so card totals match the core books.
-  const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
-  const slugs = publishedSlugsInTrack(t.id).join(',');
-  return `        <a class="track" href="${trackHref(t)}" data-track-slugs="${slugs}">
-          <div class="n">${esc(t.shelfTitle)}</div>
-          <div class="track-call">${esc(t.shelfIndex)} // ${esc(t.code)}</div>
-          <h3>${esc(t.name)}</h3>
-          <p>${esc(t.description)}</p>
-          <span class="track-count">${count} book${count === 1 ? '' : 's'}</span>
-        </a>`;
+// Homepage 3-Act Curriculum Ledger: act order (not curriculum.json order).
+const LEDGER_THESES = {
+  universe: 'How physical reality works from atoms to cosmos, straight from the originators.',
+  mind: 'Why smart people fool themselves, and how to separate signal from story.',
+  body: 'Protocols tested against biology and self-experiment, not official food pyramids.',
+  market: 'How assets are priced, mispriced, and blown up from the investor\'s chair.',
+  firm: 'Building companies, products, and leverage outside the business-school playbook.',
+  state: 'How elites, war, and institutional capture actually operate behind the civics textbook.',
+  past: 'Wars, empires, and lives told from primary accounts before the myth calcifies.',
+  self: 'Philosophy and discipline that survive contact with work, risk, and time.',
+  imagination: 'Fiction that carries truths about power, freedom, and technology no argument can.',
+};
+
+const LEDGER_ACTS = [
+  {
+    kicker: 'PART I // REALITY & PERCEPTION',
+    trackIds: ['universe', 'mind', 'body'],
+  },
+  {
+    kicker: 'PART II // POWER, MARKETS & HISTORY',
+    trackIds: ['market', 'firm', 'state', 'past'],
+  },
+  {
+    kicker: 'PART III // JUDGMENT & MEANING',
+    trackIds: ['self', 'imagination'],
+  },
+];
+
+function flagshipBooks(trackId, n = 3) {
+  return booksInTrack(trackId)
+    .filter((b) => isPublished(b) && !VOLUME_OVERVIEW_SLUGS.has(b.slug))
+    .slice(0, n);
+}
+
+let ledgerShelf = 0;
+const curriculumLedger = `<div class="curriculum-ledger">
+${LEDGER_ACTS.map((act) => {
+  const rows = act.trackIds.map((id) => {
+    const t = trackById.get(id);
+    if (!t) { errors.push(`ledger: unknown track "${id}"`); return ''; }
+    ledgerShelf += 1;
+    const shelfNo = String(ledgerShelf).padStart(2, '0');
+    const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
+    const starters = flagshipBooks(t.id, 3);
+    const starterLinks = starters.map((b) =>
+      `<a class="ledger-starter" href="${guideHref(b)}">${esc(b.title)}</a>`).join('<span class="ledger-starter-sep" aria-hidden="true">/</span>');
+    const thesis = LEDGER_THESES[t.id] || t.description;
+    return `        <article class="ledger-row">
+          <div class="ledger-shelf">SHELF ${shelfNo}</div>
+          <div class="ledger-main">
+            <h3 class="ledger-title"><a href="${trackHref(t)}">${esc(t.name)}</a></h3>
+            <p class="ledger-thesis">${esc(thesis)}</p>
+            <div class="ledger-starters">${starterLinks}</div>
+          </div>
+          <a class="ledger-count" href="${trackHref(t)}">${count} BOOKS →</a>
+        </article>`;
+  }).filter(Boolean).join('\n');
+  return `      <div class="ledger-act">
+        <p class="ledger-act-kicker">${esc(act.kicker)}</p>
+${rows}
+      </div>`;
+}).join('\n')}
+    </div>`;
+
+const TENSION_CARDS = [
+  {
+    kicker: 'INTUITION // BIAS VS. EXPERTISE',
+    title: 'Kahneman vs. Klein',
+    body: 'Lab experiments show human intuition fails systematically; field studies of firefighters show experts recognize patterns under pressure faster than deliberation can.',
+    links: [
+      { slug: 'kahneman-thinking', label: 'Thinking, Fast and Slow' },
+      { slug: 'klein-sources-of-power', label: 'Sources of Power' },
+    ],
+  },
+  {
+    kicker: 'SCIENCE // CONFIRMATION VS. REFUTATION',
+    title: 'Popper vs. Induction',
+    body: 'Stacking confirming evidence proves nothing—only bold claims that risk falsification advance knowledge, even though Duhem–Quine shows no hypothesis is tested in isolation.',
+    links: [
+      { slug: 'popper-conjectures', label: 'Conjectures and Refutations' },
+    ],
+  },
+  {
+    kicker: 'POWER // CIVICS VS. REALITY',
+    title: 'Machiavelli vs. Institutional Piety',
+    body: 'Hold power by reading how people actually behave, not how textbooks say they ought to—though even Rousseau argued The Prince was secretly warning the public.',
+    links: [
+      { slug: 'machiavelli-prince', label: 'The Prince' },
+    ],
+  },
+  {
+    kicker: 'MARKETS // CORRUPTION VS. GROWTH',
+    title: 'Ang vs. Single-Score Indices',
+    body: 'Unbundling corruption shows elite "access money" acts like growth steroids while building systemic risk, overturning the consensus that all graft simply stalls economies.',
+    links: [
+      { slug: 'ang-chinas-gilded-age', label: "China's Gilded Age" },
+    ],
+  },
+];
+
+for (const card of TENSION_CARDS) {
+  for (const link of card.links) {
+    const b = bookBySlug.get(link.slug);
+    if (!b) errors.push(`tension card: unknown slug "${link.slug}"`);
+    else if (b.hidden) errors.push(`tension card: "${link.slug}" is hidden`);
+    else if (!isPublished(b)) errors.push(`tension card: "${link.slug}" is not published`);
+  }
+}
+
+const argumentsInTension = `<div class="tension-grid">
+${TENSION_CARDS.map((card) => {
+  const links = card.links.map((link) =>
+    `<a href="/readings/${esc(link.slug)}">${esc(link.label)}</a>`).join('');
+  return `        <article class="tension-card">
+          <p class="tension-kicker">${esc(card.kicker)}</p>
+          <h3 class="tension-title">${esc(card.title)}</h3>
+          <p class="tension-body">${esc(card.body)}</p>
+          <div class="tension-links">${links}</div>
+        </article>`;
 }).join('\n')}
       </div>`;
+
+const COUNTER_FACULTY = [
+  'Feynman', 'Taleb', 'Kahneman', 'Graham', 'Machiavelli', 'Popper',
+  'Schelling', 'Cialdini', 'Plutarch', 'Dostoevsky', 'Huxley', 'Ang',
+];
+
+for (const surname of COUNTER_FACULTY) {
+  const q = surname.toLowerCase();
+  const hit = books.some((b) => String(b.author).toLowerCase().includes(q));
+  if (!hit) errors.push(`counter-faculty: no visible book author matches "${surname}"`);
+}
+
+const counterFacultyIndex = `<ul class="faculty-index" aria-label="Counter-faculty index">
+${COUNTER_FACULTY.map((name) =>
+  `        <li><a href="/library?q=${encodeURIComponent(name)}">${esc(name.toUpperCase())}</a></li>`).join('\n')}
+      </ul>`;
+
+function libraryShelfBar() {
+  const spines = [
+    ...bookTracks.map((t) => {
+      const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
+      return { id: t.id, code: t.code, count };
+    }),
+    {
+      id: FEYNMAN_TRACK,
+      code: 'FEY',
+      count: feynmanChapters.length,
+    },
+  ];
+  return `<div class="shelf-bar" aria-label="Browse by shelf" data-shelf-bar>
+${spines.map((s, i) => {
+    const h = 72 + ((i * 17) % 36);
+    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px" aria-pressed="false">
+          <span class="shelf-spine-code">${esc(s.code)}</span>
+          <span class="shelf-spine-count">${s.count}</span>
+        </button>`;
+  }).join('\n')}
+      </div>`;
+}
 
 function splitAuthors(field) {
   const parts = field.replace(/\s*\(ed\.[^)]*\)/g, '').split(/,\s*|\s+and\s+|\s+with\s+|\s*&\s*/).map((p) => p.trim()).filter(Boolean);
@@ -540,21 +683,10 @@ const shownAuthors = (() => {
   }
   return mixed;
 })();
-const MARQUEE_COPIES = 3;
-const authorCarousel = `<div class="marquee" style="--marquee-duration: ${Math.round(shownAuthors.length * 4.5)}s; --marquee-copies: ${MARQUEE_COPIES}">
-        <div class="marquee-track">
-          <ul class="marquee-set" aria-label="Authors">
-${shownAuthors.map((a) => '            ' + authorItem(a, '', false)).join('\n')}
-          </ul>
-${Array.from({ length: MARQUEE_COPIES - 1 }, () => `          <ul class="marquee-set" aria-hidden="true">
-${shownAuthors.map((a) => '            ' + authorItem(a, '', true)).join('\n')}
-          </ul>`).join('\n')}
-        </div>
-      </div>`;
-
 const vars = {
-  author_carousel: authorCarousel,
-  track_cards: trackCards,
+  arguments_in_tension: argumentsInTension,
+  counter_faculty_index: counterFacultyIndex,
+  curriculum_ledger: curriculumLedger,
   track_count: String(bookTracks.length),
   book_count: String(coreBooks.length),
   guide_count: String(books.filter(isPublished).length),
@@ -570,7 +702,7 @@ const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.te
 
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — The establishment syllabus is broken`, active: 'home',
-    head: `\n  <script src="${assetHref('tracks.js')}" defer></script>\n  <script src="${assetHref('marquee.js')}" defer></script>`,
+    head: '',
     description: `Universities sell credentials for compliance. ${coreBooks.length} primary books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides—stripped to claims, evidence, and where every argument breaks.`,
     canonicalPath: '/' },
   { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
@@ -715,11 +847,12 @@ pages.set('library.html', layout({
   description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides. Published reading guides are linked; drafts are listed without a page yet.`,
   canonicalPath: '/library',
   body: `
-  <div class="hero">
+  <div class="hero library-hero">
     <div class="wrap">
       <p class="kicker">The library</p>
       <h1>Every book, by track.</h1>
       <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides.</p>
+      ${libraryShelfBar()}
       <div class="library-search">
         <label class="sr-only" for="library-search">Search books</label>
         <input id="library-search" type="search" placeholder="Search by title, author, track, or topic…" autocomplete="off" />
@@ -824,7 +957,7 @@ pages.set('credits.html', layout({
     <ul>
 ${credited.map((a) => `      <li><strong>${esc(a.name)}</strong> — portrait by ${esc(a.credit.creator)}, <a href="${a.credit.licenseUrl}" rel="license noopener">${esc(a.credit.license)}</a>, <a href="${a.credit.source}" rel="noopener">source</a>.</li>`).join('\n')}
       <li>The home page background is rendered with <a href="https://threejs.org/" rel="noopener">Three.js</a>, © Three.js Authors, <a href="https://github.com/mrdoob/three.js/blob/dev/LICENSE" rel="license noopener">MIT License</a>.</li>
-      <li>Type is Space Grotesk by Florian Karsten, IBM Plex Mono by IBM, and Source Serif 4 by Adobe, all under the <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
+      <li>Type is Archivo by Omnibus-Type, IBM Plex Sans / Serif / Mono by IBM, all under the <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
     </ul>
   </article>`,
 }));

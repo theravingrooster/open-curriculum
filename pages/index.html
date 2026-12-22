@@ -1,6 +1,11 @@
   <div class="hero hero-home">
     <div class="hero-kicker-bar">
-      <div class="wrap">{{book_count}} BOOKS · {{feynman_count}} FEYNMAN LECTURES · $0 TUITION · NO GATEKEEPERS</div>
+      <div class="wrap hero-kicker-items">
+        <span class="hero-kicker-item">{{book_count}} BOOKS</span>
+        <span class="hero-kicker-item">{{feynman_count}} FEYNMAN LECTURES</span>
+        <span class="hero-kicker-item">$0 TUITION</span>
+        <span class="hero-kicker-item">NO GATEKEEPERS</span>
+      </div>
     </div>
     <div class="wrap hero-copy">
       <h1>The establishment syllabus is broken.</h1>
@@ -10,14 +15,24 @@
         <a class="btn ghost" href="/mission">READ THE MANIFESTO</a>
       </div>
     </div>
-    <div class="hero-art" aria-hidden="true"><canvas></canvas></div>
-  </div>
-
-  <section class="home-instructors">
-    <div class="wrap">
-      {{author_carousel}}
+    <div class="hero-art" aria-hidden="true">
+      <canvas></canvas>
+      <svg class="hero-fallback" viewBox="0 0 400 460" xmlns="http://www.w3.org/2000/svg" focusable="false">
+        <rect width="400" height="460" fill="#060606"/>
+        <g fill="none" stroke-linejoin="miter" stroke-linecap="square">
+          <polygon points="200,28 352,140 352,320 200,432 48,320 48,140" stroke="#111" stroke-width="14"/>
+          <polygon points="200,28 352,140 352,320 200,432 48,320 48,140" stroke="#f4f4f2" stroke-width="1.5"/>
+          <polyline points="200,28 200,432" stroke="#f4f4f2" stroke-width="1"/>
+          <polyline points="48,140 352,140" stroke="#f4f4f2" stroke-width="1"/>
+          <polyline points="48,320 352,320" stroke="#f4f4f2" stroke-width="1"/>
+          <polyline points="48,140 200,230 352,140" stroke="#f4f4f2" stroke-width="1"/>
+          <polyline points="48,320 200,230 352,320" stroke="#f4f4f2" stroke-width="1"/>
+          <polyline points="200,28 352,320" stroke="#E63B2E" stroke-width="1.25"/>
+          <polyline points="200,28 48,320" stroke="#E63B2E" stroke-width="1.25"/>
+        </g>
+      </svg>
     </div>
-  </section>
+  </div>
 
   <section class="home-manifesto">
     <div class="wrap manifesto-strip">
@@ -43,9 +58,29 @@
     <div class="wrap">
       <div class="section-head">
         <p class="section-kicker">PRIMARY SOURCES // NO GATEKEEPERS</p>
-        <h2>9 Tracks</h2>
+        <h2>3-Act Curriculum Ledger</h2>
       </div>
-      {{track_cards}}
+      {{curriculum_ledger}}
+    </div>
+  </section>
+
+  <section class="home-tension-section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">// ARGUMENTS IN TENSION</p>
+        <h2>Where the canon collides</h2>
+      </div>
+      {{arguments_in_tension}}
+    </div>
+  </section>
+
+  <section class="home-faculty-section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">// COUNTER-FACULTY INDEX</p>
+        <h2>Originators in the catalog</h2>
+      </div>
+      {{counter_faculty_index}}
     </div>
   </section>
 
@@ -56,7 +91,12 @@
           <p class="science-band-kicker">FREE SCIENCE CURRICULUM // CALTECH EDITION</p>
           <h2>The Feynman Lectures on Physics</h2>
           <p>Three volumes and {{feynman_count}} chapter guides from Caltech’s free online edition—no tuition, no watered-down textbooks, four direct study routes.</p>
-          <p class="science-band-routes">Core · Mechanics · Electromagnetism · Quantum</p>
+          <p class="science-band-routes">
+            <span>Core</span>
+            <span>Mechanics</span>
+            <span>Electromagnetism</span>
+            <span>Quantum</span>
+          </p>
         </div>
         <div class="science-band-cta">
           <p class="science-band-meta">{{feynman_count}} chapter guides · 3 volumes</p>
@@ -87,7 +127,7 @@
 
   <script>
     // Load the 3D background after the page has rendered, and only on wide screens with a
-    // hardware-accelerated GPU. Software WebGL (no GPU, or GPU blocked) gets the still image.
+    // hardware-accelerated GPU. Software WebGL (no GPU, or GPU blocked) keeps the wireframe SVG.
     (function () {
       var art = document.querySelector('.hero-art');
       var wide = window.matchMedia('(min-width: 721px)');

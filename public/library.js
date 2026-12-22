@@ -1,18 +1,18 @@
 // Library track filter and search.
-// Chips filter by track id. Search matches title, author, track name, and topics
-// (accent-insensitive). Both can be active. Search state syncs to ?q= in the URL.
+// Chips and shelf spines filter by track id. Search matches title, author, track name, and topics
+// (accent-insensitive). Both can be active. Search state syncs to ?q= / ?track= in the URL.
 (function () {
   var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip[data-track]'));
+  var spines = Array.prototype.slice.call(document.querySelectorAll('.shelf-spine[data-track]'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.toc-track'));
   var search = document.getElementById('library-search');
   var filterBar = document.querySelector('[data-filter-bar]');
-  var chipRow = document.querySelector('.filter-chips');
   var filterToggle = document.querySelector('[data-filter-toggle]');
   var countEl = document.querySelector('[data-library-count]');
   var emptyEl = document.querySelector('[data-library-empty]');
   var emptyMsg = document.querySelector('[data-empty-message]');
   var resetBtn = document.querySelector('[data-library-reset]');
-  if (!chips.length && !search) return;
+  if (!chips.length && !search && !spines.length) return;
 
   var currentTrack = 'all';
   var filtersForcedOpen = false;
@@ -143,12 +143,24 @@
       b.classList.toggle('is-active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
+    spines.forEach(function (b) {
+      var on = b.getAttribute('data-track') === id;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
     apply();
     if (updateUrl) syncUrl();
   }
 
   chips.forEach(function (b) {
     b.addEventListener('click', function () { show(b.getAttribute('data-track'), true); });
+  });
+
+  spines.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-track');
+      show(currentTrack === id ? 'all' : id, true);
+    });
   });
 
   if (filterToggle) {
@@ -167,19 +179,21 @@
     });
   }
 
+  var params = new URLSearchParams(window.location.search || '');
+
   if (search) {
     search.addEventListener('input', function () {
       filtersForcedOpen = false;
       apply();
       syncUrl();
     });
-    var fromQ = (location.search.match(/[?&]q=([^&]*)/) || [])[1];
-    if (fromQ) search.value = decodeURIComponent(fromQ.replace(/\+/g, ' '));
+    var fromQ = params.get('q');
+    if (fromQ) search.value = fromQ;
   }
 
   // Former track ids, from before the tracks were renamed.
   var renamed = { judgment: 'mind', capital: 'market', power: 'state', character: 'self' };
-  var fromQuery = (location.search.match(/[?&]track=([a-z0-9-]+)/) || [])[1];
+  var fromQuery = params.get('track');
   var fromHash = location.hash.replace('#', '');
   var id = fromQuery || fromHash || 'all';
   show(renamed[id] || id, renamed[id] !== undefined);
