@@ -1,6 +1,6 @@
 ## Premise
 
-In three of Arthur Conan Doyle's novels, Sherlock Holmes, a consulting detective in London, solves two murders written off as the work of a mysterious avenger, a murder over a stolen Indian treasure and a death on Dartmoor blamed on a supernatural hound, all narrated by his friend Dr John Watson; together they show a method of thinking that trusts observation and reason over appearance, legend and fear, and the cost to the mind that lives only for problems.
+In three of Arthur Conan Doyle's novels, Sherlock Holmes, a consulting detective in London, solves two murders written off as the work of a mysterious avenger, a murder over a stolen Indian treasure and a death on Dartmoor blamed on a supernatural hound, all narrated by his friend Dr John Watson; together they show a method that trusts observation and reason over appearance, legend and fear, and the cost to a mind that lives only for problems.
 
 This guide discusses the whole plot of all three novels, including the endings.
 
@@ -12,7 +12,7 @@ This guide discusses the whole plot of all three novels, including the endings.
 - A mind built for problems suffers without them.
 - Wealth gained by crime corrupts everyone who touches it.
 - Apparently supernatural events have natural explanations, often human ones.
-- People and places are rarely what they first appear, and a good narrator, slower than the hero, lets the reader follow the reasoning.
+- People and places are rarely what they first appear, and a narrator slower than the hero lets the reasoning be followed.
 
 ## The science of deduction
 
@@ -22,41 +22,31 @@ Soon afterward Watson reads a magazine article claiming that a trained observer 
 
 *The Sign of Four*, published in 1890, opens with Holmes demonstrating his method on Watson again. Watson hands him a watch and challenges him to deduce something about its owner. From scratches, pawnbrokers' marks and the state of the keyhole, Holmes deduces that it belonged to Watson's elder brother, a man of careless habits who had good prospects, fell into poverty and drank. Holmes explains each inference.
 
-Later in that novel, Holmes states the principle most associated with him: when you have eliminated the impossible, whatever remains, however improbable, must be the truth.
-
-His method combines close observation, broad specialized knowledge and the willingness to follow evidence to unexpected conclusions.
-
-The mechanism is that most people see without observing. Attending deliberately to details that seem trivial supplies evidence others never notice.
-
-Implication: Holmes's conclusions rest on small specific details; each fact implies a narrow range of causes.
+Later in that novel, Holmes states the principle most associated with him: when you have eliminated the impossible, whatever remains, however improbable, must be the truth. Most people see without observing. Attending to details that seem trivial supplies evidence others never notice. Each fact implies a narrow range of causes.
 
 ## The brain attic
 
 Living with Holmes, Watson is puzzled by the gaps in his knowledge. Holmes knows chemistry deeply and the history of every crime of the century, but he does not know that the Earth goes round the Sun, and, once told, says he will do his best to forget it. Watson draws up a list headed "Sherlock Holmes—his limits," rating his knowledge of literature, philosophy and astronomy as nil.
 
-Holmes explains: "I consider that a man's brain originally is like a little empty attic," to be stocked only with furniture the owner will use. Every useless fact crowds out a useful one, and it is a mistake to think the room can expand without limit.
+Holmes explains: "I consider that a man's brain originally is like a little empty attic," to be stocked only with furniture the owner will use. Every useless fact crowds out a useful one, and it is a mistake to think the room can expand without limit. What a person chooses not to learn shapes their thinking as much as what they learn.
 
-The mechanism is that attention and memory are limited, so what a person chooses not to learn shapes their thinking as much as what they learn.
-
-Implication: Holmes's attic stores only tools the work needs; undifferentiated knowledge crowds out relevant detail.
+Holmes's attic stores only tools the work needs. A detective who spent his hours on astronomy would have less room for pawnbrokers' marks. Specialization buys depth by selling range.
 
 ## Rache
 
-The case begins at an empty house in Lauriston Gardens, off the Brixton Road, where an American, Enoch Drebber, lies dead without a wound. On the wall, written in blood, is the word "RACHE." The Scotland Yard detective Lestrade takes it for an unfinished "Rachel"; Holmes knows it is German for revenge. Drebber's secretary, Joseph Stangerson, is later found stabbed in his hotel, with the same word on the wall and a box holding two pills, one harmless, one poison.
+The case begins at an empty house in Lauriston Gardens, off the Brixton Road, where an American, Enoch Drebber, lies dead without a wound. On the wall, written in blood, is the word "RACHE." The Scotland Yard detective Lestrade takes it for an unfinished "Rachel"; Holmes knows it is German for revenge.
 
-Holmes has his band of street boys find the killer and snaps handcuffs on a cabman, Jefferson Hope, called up to Baker Street. The second half of the novel leaves London for Utah decades earlier, telling how Drebber and Stangerson's Mormon community forced the woman Hope loved, Lucy Ferrier, into marriage with Drebber, and how she died. Hope pursued both men for years, letting each choose a pill. He dies of an aneurysm before he can be tried, and the newspapers give the credit to the Scotland Yard men.
+Drebber's secretary, Joseph Stangerson, is later found stabbed in his hotel, with the same word on the wall and a box holding two pills, one harmless, one poison. Holmes has his band of street boys find the killer and snaps handcuffs on a cabman, Jefferson Hope, called up to Baker Street. The second half of the novel leaves London for Utah decades earlier, telling how Drebber and Stangerson's Mormon community forced the woman Hope loved, Lucy Ferrier, into marriage with Drebber, and how she died. Hope pursued both men for years, letting each choose a pill. He dies of an aneurysm before he can be tried, and the newspapers give the credit to the Scotland Yard men.
 
-Implication: a crime that looks senseless may follow a long and private logic, which only patient reasoning will uncover.
+A crime that looks senseless may follow a long and private logic. The London murders are the last act of a Utah story. Anyone who starts from the empty house without that history will invent a Rachel. Hope's death then lets the official story stand. Credit follows the institution, not the work.
 
 ## A mind that rebels at stagnation
 
-*The Sign of Four* opens with Holmes injecting himself with cocaine. When Watson protests, Holmes explains that his mind rebels at stagnation. Given a problem, he needs no artificial stimulant; without one, he cannot bear the dullness of existence.
+*The Sign of Four* opens with Holmes injecting himself with cocaine. When Watson protests, Holmes explains that his mind rebels at stagnation. Given a problem, he needs no artificial stimulant; without one, he cannot bear the dullness of existence. The drug is a substitute case.
 
 The case that follows rescues him from boredom. At its end, Watson announces that he is engaged to Mary Morstan, the client, and observes that he has gained a wife and others the credit, and asks what remains for Holmes. Holmes answers that for him there still remains the cocaine bottle.
 
-The mechanism is that a mind tuned for intense problem-solving finds ordinary life intolerable, and seeks stimulation wherever it can.
-
-Implication: Holmes's stimulant use tracks idle gaps between cases; empty time becomes the hazard.
+A mind tuned for intense problem-solving finds ordinary life intolerable, and seeks stimulation wherever it can. Holmes's stimulant use follows idle gaps between cases. A method that works only at full load will look for a chemical load when the work stops.
 
 ## The Agra treasure
 
@@ -64,11 +54,7 @@ Mary Morstan comes to Baker Street with a mystery. Her father, an army officer, 
 
 The trail leads to the Sholto brothers, whose father served with hers in India and came home with a great treasure. When the treasure is found, one brother is murdered in a locked room by a poisoned thorn. Holmes, aided by a tracking dog and a band of street boys, traces the killers: Jonathan Small, a one-legged former soldier, and his companion Tonga, an islander from the Andamans. After a chase down the Thames, Tonga is shot and Small captured. The treasure box is empty. Small has thrown the jewels into the river.
 
-Small tells the story behind it. During the Indian rebellion of 1857, he and three companions murdered a man posing as a merchant who was carrying a rajah's treasure, and took the jewels. The treasure brought betrayal and ruin to everyone who held it.
-
-The mechanism is that wealth taken by crime binds its holders in suspicion and betrayal, so it destroys them rather than enriching them.
-
-Implication: inherited guilt attaches to fortunes won by crime; the moral cost can exceed the cash.
+Small tells the story behind it. During the Indian rebellion of 1857, he and three companions murdered a man posing as a merchant who was carrying a rajah's treasure, and took the jewels. The treasure brought betrayal and ruin to everyone who held it. Wealth taken by crime binds its holders in suspicion and betrayal, so it destroys them rather than enriching them.
 
 ## The legend of the hound
 
@@ -76,23 +62,15 @@ Implication: inherited guilt attaches to fortunes won by crime; the moral cost c
 
 Holmes refuses the supernatural explanation. He assumes that a human agent is at work and that the legend is being used, perhaps deliberately, to frighten.
 
-He is right. The hound is real, a huge dog made to glow with phosphorus, and its master is the naturalist Jack Stapleton, a hidden heir to the Baskerville fortune, who means to kill the heirs standing between him and the estate.
-
-The mechanism is that a frightening legend provides cover for a crime, because people who believe in the supernatural stop looking for human causes.
-
-Implication: mystery narratives usually serve someone who profits from confusion; beneficiaries precede supernatural explanations.
+He is right. The hound is real, a huge dog made to glow with phosphorus, and its master is the naturalist Jack Stapleton, a hidden heir to the Baskerville fortune, who means to kill the heirs standing between him and the estate. A frightening legend provides cover for a crime, because people who believe in the supernatural stop looking for human causes. The first check is who inherits if the heirs die of fright.
 
 ## Appearances on the moor
 
 Holmes sends Watson to Dartmoor to protect the new heir, Sir Henry Baskerville, and report back. Watson finds a landscape of suspicious figures: the Baskervilles' butler Barrymore, signaling at night across the moor; an escaped convict hiding in the hills; and a stranger living in a stone hut.
 
-Each mystery has an innocent or surprising explanation. Barrymore is helping his wife's brother, the convict. The stranger in the hut is Holmes himself, secretly investigating while Watson draws attention. And the friendly Stapleton, who introduces a woman as his sister, has in fact been passing off his wife as his sister to use her in his scheme.
+Each mystery has an innocent or surprising explanation. Barrymore is helping his wife's brother, the convict. The stranger in the hut is Holmes himself, secretly investigating while Watson draws attention. And the friendly Stapleton, who introduces a woman as his sister, has in fact been passing off his wife as his sister to use her in his scheme. Barrymore looks guilty and is loyal. Stapleton looks helpful and is hunting heirs.
 
-The convict, wearing old clothes of Sir Henry's, is hunted by the hound in Sir Henry's place and falls to his death on the rocks. In the end, Holmes and Watson save Sir Henry from the hound, and Stapleton flees into the Grimpen Mire, a deadly bog, and is never seen again.
-
-The mechanism is that people who seem suspicious often have ordinary secrets, while the dangerous one is often the person who seems most helpful.
-
-Implication: pleasant manners conceal threat in Holmes's cases; oddity without danger and danger without oddity are distinct categories.
+The convict, wearing old clothes of Sir Henry's, is hunted by the hound in Sir Henry's place and falls to his death on the rocks. Holmes and Watson save Sir Henry from the hound, and Stapleton flees into the Grimpen Mire, a deadly bog, and is never seen again. The dangerous person is often the one who seems most useful.
 
 ## Watson
 
@@ -100,9 +78,7 @@ All three novels are narrated by Watson, apart from the Utah chapters of *A Stud
 
 In *The Hound of the Baskervilles*, Doyle gives Watson his largest role, sending him alone to the moor while Holmes stays hidden. His reports, and his mistakes, carry much of the novel.
 
-The mechanism is that a narrator who sees the evidence without grasping its meaning lets readers attempt the solution themselves, and makes Holmes's reasoning visible when it is revealed.
-
-Implication: Holmes presents evidence before conclusion so the chain is auditable; reversed order reads as assertion.
+A narrator who sees the evidence without grasping its meaning lets readers attempt the solution themselves, and makes Holmes's reasoning visible when it is revealed. Evidence before conclusion makes the chain auditable. Without Watson, Holmes's leaps would look like theater.
 
 ## Where it falls short
 
