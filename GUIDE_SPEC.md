@@ -11,12 +11,12 @@ Rank ideas by how much they change a decision, and how non-obvious they are. An 
 1. Title line. Title, author, year.
 2. Thesis. One sentence: the book's central claim, stated as a claim.
 3. The main ideas. 5–7 bullets, one or two sentences each, under 200 words in total. If someone read only this, they'd have the core.
-4. Ideas. 4–8 sections, as many as the book earns. Each gets a heading using the author's name for the idea where there is one. Each section:
+4. Ideas. 4–8 sections, as many as the book earns. Each gets a heading using the author's name for the idea where there is one. Each section weaves together, in ordinary prose:
    - The idea, in one or two exact sentences.
-   - The mechanism: why it holds, according to the author.
+   - Why it holds, according to the author.
    - The book's own evidence: the specific example, case, number, formula or framework the author uses.
-   - The implication: the concrete situation or decision it changes. One or two sentences.
-   100–250 words each.
+   - The concrete situation or decision it changes.
+   Do not label those pieces with stock phrases such as "The mechanism is..." or "Implication:". 100–250 words each.
 5. Limits. Where the argument breaks: what's been contested, what hasn't held up, where it doesn't generalize. Two or three points, stated as facts.
 6. Related. 2–3 other books from the curriculum data file that extend or challenge this one. Title, plus one clause on the connection. Link published guides; show drafts as plain text.
 
@@ -25,11 +25,7 @@ Books in a fiction track (The Imagination) use a different structure. Everything
 1. Title line. Title, author, year.
 2. Premise. One or two sentences: the setup, and what the book is really about. Then one line warning that the guide discusses the ending.
 3. The main ideas. 5–7 bullets, under 200 words in total: the ideas the story dramatizes.
-4. Ideas. 4–8 sections, one per idea. Each section:
-   - The idea, in one or two exact sentences.
-   - How the story carries it: the specific scene, character or turn of plot.
-   - The implication: what it changes in how the reader sees the world. One or two sentences.
-   100–250 words each.
+4. Ideas. 4–8 sections, one per idea. Each section weaves together the idea, how the story carries it (scene, character or turn of plot), and what it changes in how the reader sees the world. Do not label those pieces with stock phrases such as "Implication:". 100–250 words each.
 5. Where it falls short. Two or three points, stated as facts: dated assumptions, what history or science later showed, blind spots.
 6. Related. 2–3 books, fiction or nonfiction, as above.
 
@@ -44,8 +40,22 @@ Books in a fiction track (The Imagination) use a different structure. Everything
 - Never mention tracks, levels or the curriculum in guide text.
 - No emojis, no exclamation points, no bold inside body text.
 
+## Voice
+Write in plain-spoken first principles. State what is actually happening in everyday English instead of academic or textbook phrasing. Cut author biography and chapter-by-chapter narration ("Chapter 18 argues...", "The book begins by classifying...").
+
+Prefer incentive-first skepticism. Strip away credentials, labels and surface stories to examine who profits, who bears the cost, and what actually drives behavior.
+
+Use a direct analytical cadence. Mix short, punchy standalone claims with clear causal reasoning (*because / so / yet*) that walks through why something works or breaks. Weave mechanism, evidence and practical takeaway into each section as ordinary prose. Never use robotic template labels such as "The mechanism is that..." or "Implication: ...".
+
+Be blunt about failure modes. State openly where a correlation breaks, a model fails or a strategy blows up instead of hedging politely.
+
+Keep a practitioner lens. Tie every idea back to real decisions, incentives and concrete outcomes rather than abstract theory.
+
 Example of the target density (Fooled by Randomness):
-> Alternative histories. Judge a decision by the full range of outcomes it could have produced, not the one that occurred. Taleb's case: a $10 million game of Russian roulette. Most players walk away rich, and the result looks like skill. It was a one-in-six chance of death. Implication: a track record is evidence only in proportion to how many others took the same bet and failed. Ask about the losers you can't see before crediting the winner.
+> Alternative histories. Judge a decision by the full range of outcomes it could have produced, not the one that occurred. Taleb's case: a $10 million game of Russian roulette. Most players walk away rich, and the result looks like skill. It was a one-in-six chance of death. A track record is evidence only in proportion to how many others took the same bet and failed. Ask about the losers you can't see before crediting the winner.
+
+Example of the target voice (The Prince):
+> Most political writers describe ideal states that have never existed. Machiavelli ignores how people should behave and looks strictly at how they actually do. If you are surrounded by self-interested people and you act as if everyone follows the textbook rules, you don't look noble—you lose. Judge any strategy by what happens when people chase their own incentives, not by how clean it looks on paper.
 
 ## Accuracy
 Readers will rely on this guide instead of the book.
@@ -57,7 +67,7 @@ Readers will rely on this guide instead of the book.
 - For any book making health or medical claims, add one line under the thesis on how strong the evidence is (clinical consensus, mixed, or tradition/practice-based).
 
 ## Length
-1,200–2,000 words. Shorter if the book has fewer ideas worth keeping.
+1,200–1,800 words. Shorter if the book has fewer ideas worth keeping; never pad to hit the floor.
 
 ## Before committing
 - Cut any sentence that could appear in a guide to a different book, and any sentence that restates another.
