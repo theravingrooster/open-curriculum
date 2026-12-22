@@ -550,6 +550,8 @@ h2 {
   border: 1px solid var(--rule);
   background: #040404;
   overflow: hidden;
+  max-width: 100%;
+  min-width: 0;
 }
 .arch-bookcase-frame {
   display: flex;
@@ -611,6 +613,11 @@ h2 {
   border: 1px solid #3f3d3a;
   border-radius: 0;
   background: #272624;
+}
+.bookcase-shelf {
+  position: relative;
+  min-width: 0;
+  max-width: 100%;
 }
 .arch-shelf-row {
   display: flex;
@@ -690,7 +697,8 @@ h2 {
   white-space: nowrap;
 }
 .arch-spine:hover,
-.arch-spine:focus-visible {
+.arch-spine:focus-visible,
+.arch-spine.is-selected {
   transform: translateY(-12px);
   border-color: var(--accent);
   border-top-color: var(--accent);
@@ -702,6 +710,8 @@ h2 {
 .arch-bookcase-readout {
   display: flex;
   align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
   min-height: 36px;
   padding: 0.55rem 0.85rem;
   border-top: 1px solid var(--rule);
@@ -712,14 +722,26 @@ h2 {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
-  white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
 }
 .arch-bookcase-readout [data-spine-readout-text] {
+  min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
 }
+.arch-bookcase-open {
+  flex: 0 0 auto;
+  color: var(--ink);
+  text-decoration: none;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+.arch-bookcase-open:hover,
+.arch-bookcase-open:focus-visible {
+  color: var(--accent);
+}
+.arch-bookcase-open[hidden] { display: none; }
 
 /* Curriculum schematic map */
 .home-schematic-section {
@@ -765,7 +787,7 @@ h2 {
   gap: 0;
 }
 .schematic-tier-parallel .schematic-tier-nodes {
-  grid-template-columns: minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 .schematic-node {
   position: relative;
@@ -1604,6 +1626,21 @@ article.reading h1 {
   margin: 0 0 1.1rem;
 }
 .reading-meta .byline { margin: 0; }
+.kicker-with-track {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.track-swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border: 1px solid #3f3d3a;
+  border-radius: 0;
+  background: #272624;
+}
 .guide-dossier {
   display: flex;
   flex-wrap: wrap;
@@ -1611,6 +1648,7 @@ article.reading h1 {
   justify-content: space-between;
   gap: 0.75rem 1rem;
   border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--track-border, var(--rule-strong));
   border-radius: var(--radius);
   padding: 0.65rem 0.85rem;
   margin: 0 0 1.1rem;
@@ -2038,6 +2076,28 @@ footer.site a:hover {
     padding-right: 0.45rem;
     gap: 3px;
   }
+  .bookcase-shelf::before,
+  .bookcase-shelf::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    opacity: 0;
+    z-index: 3;
+    transition: opacity 120ms ease;
+  }
+  .bookcase-shelf::before {
+    left: 0;
+    background: linear-gradient(90deg, #040404 0%, rgba(4, 4, 4, 0) 100%);
+  }
+  .bookcase-shelf::after {
+    right: 0;
+    background: linear-gradient(270deg, #040404 0%, rgba(4, 4, 4, 0) 100%);
+  }
+  .bookcase-shelf.can-scroll-left::before { opacity: 1; }
+  .bookcase-shelf.can-scroll-right::after { opacity: 1; }
   .arch-spine {
     flex: 0 0 32px;
     width: 32px;
@@ -2047,6 +2107,29 @@ footer.site a:hover {
   .guide-dossier-item {
     padding: 0.25rem 0.55rem;
   }
+}
+@media (hover: none), (pointer: coarse) {
+  .bookcase-shelf::before,
+  .bookcase-shelf::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 28px;
+    pointer-events: none;
+    opacity: 0;
+    z-index: 3;
+  }
+  .bookcase-shelf::before {
+    left: 0;
+    background: linear-gradient(90deg, #040404 0%, rgba(4, 4, 4, 0) 100%);
+  }
+  .bookcase-shelf::after {
+    right: 0;
+    background: linear-gradient(270deg, #040404 0%, rgba(4, 4, 4, 0) 100%);
+  }
+  .bookcase-shelf.can-scroll-left::before { opacity: 1; }
+  .bookcase-shelf.can-scroll-right::after { opacity: 1; }
 }
 
 /* Library search */
@@ -2089,8 +2172,8 @@ footer.site a:hover {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
-  margin: 0.4rem 0 0;
-  max-width: 40rem;
+  margin: 0.4rem 0 1rem;
+  max-width: 100%;
 }
 .science-jump a {
   font-family: var(--mono);
@@ -2109,11 +2192,123 @@ footer.site a:hover {
   color: var(--ink);
   border-color: var(--rule-strong);
 }
+.science-hero .lede { max-width: 42rem; }
+.science-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 1.05rem 0 0;
+  border: 1px solid var(--rule);
+  max-width: 100%;
+}
+.science-tab {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: 0.72rem 0.7rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  text-decoration: none;
+  color: var(--ink-soft);
+  background: #0c0c0c;
+  border-radius: 0;
+  line-height: 1.35;
+}
+.science-tab + .science-tab { border-left: 1px solid var(--rule); }
+.science-tab:hover,
+.science-tab:focus-visible {
+  color: var(--ink);
+}
+.science-tab.is-active,
+.science-tab.is-active:hover,
+.science-tab.is-active:focus-visible {
+  background: #f4f4f2;
+  color: #060606;
+}
 .science-page {
   padding: 1.6rem 0 3.2rem;
-  max-width: 48rem;
+  max-width: 52rem;
 }
-.science-page > p { color: var(--ink-soft); }
+.science-page > p,
+.science-pillar > p { color: var(--ink-soft); }
+.science-pillar-kicker {
+  margin: 0 0 0.85rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.science-volume-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.7rem;
+  margin: 1.4rem 0 0.4rem;
+}
+.science-volume-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 0.9rem 0.95rem;
+  border: 1px solid var(--rule);
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  border-radius: 0;
+}
+.science-volume-card:hover,
+.science-volume-card:focus-visible {
+  border-color: var(--rule-strong);
+  background: var(--card-hover);
+}
+.science-volume-card-kicker {
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.science-volume-card-title {
+  font-family: var(--display);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.science-volume-card-meta {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+}
+.science-route-pills { margin: 1.2rem 0 0.4rem; }
+.biology-chapters a {
+  grid-template-columns: 3.2rem minmax(0, 1fr);
+  align-items: start;
+}
+.biology-chapters .chap-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  min-width: 0;
+}
+.biology-chapters .chap-takeaway {
+  font-family: var(--sans);
+  font-size: 0.86rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+  line-height: 1.45;
+}
+.biology-chapter.is-match .chap-title { color: var(--ink); }
+.biology-chapter.is-match a { box-shadow: inset 3px 0 0 var(--accent); padding-left: 0.45rem; }
+.science-attribution {
+  margin: 1.6rem 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
 .science-core {
   margin: 2rem 0 1.6rem;
   background: var(--card);
@@ -2223,6 +2418,17 @@ footer.site a:hover {
   .science-chapters .row {
     grid-template-columns: 3.4rem minmax(0, 1fr);
     gap: 0.6rem;
+  }
+  .science-tabs { grid-template-columns: 1fr; }
+  .science-tab + .science-tab { border-left: 0; border-top: 1px solid var(--rule); }
+  .science-tab { font-size: 0.62rem; letter-spacing: 0.04em; }
+  .science-volume-cards { grid-template-columns: 1fr; }
+  .science-route-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    max-width: 100%;
   }
 }
 

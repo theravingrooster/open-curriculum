@@ -1,0 +1,100 @@
+{
+  "book": {
+    "title": "Biology 2e",
+    "authors": "Mary Ann Clark, Matthew Douglas, and Jung Choi",
+    "publisher": "OpenStax",
+    "year": 2018,
+    "url": "https://openstax.org/details/books/biology-2e",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  },
+  "units": [
+    { "id": "unit-1", "number": 1, "roman": "1", "title": "The Chemistry of Life", "chapters": [1, 2, 3] },
+    { "id": "unit-2", "number": 2, "roman": "2", "title": "The Cell", "chapters": [4, 5, 6, 7, 8, 9, 10] },
+    { "id": "unit-3", "number": 3, "roman": "3", "title": "Genetics", "chapters": [11, 12, 13, 14, 15, 16, 17] },
+    { "id": "unit-4", "number": 4, "roman": "4", "title": "Evolutionary Processes", "chapters": [18, 19, 20] },
+    { "id": "unit-5", "number": 5, "roman": "5", "title": "Biological Diversity", "chapters": [21, 22, 23, 24, 25, 26, 27, 28, 29] },
+    { "id": "unit-6", "number": 6, "roman": "6", "title": "Plant Structure and Function", "chapters": [30, 31, 32] },
+    { "id": "unit-7", "number": 7, "roman": "7", "title": "Animal Structure and Function", "chapters": [33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43] },
+    { "id": "unit-8", "number": 8, "roman": "8", "title": "Ecology", "chapters": [44, 45, 46, 47] }
+  ],
+  "chapters": [
+    { "num": 1, "title": "The Study of Life", "unit": 1, "takeaway": "Biology is the study of life, and it starts with observation, experiment, and a willingness to be wrong.", "url": "https://openstax.org/books/biology-2e/pages/1-introduction" },
+    { "num": 2, "title": "The Chemical Foundation of Life", "unit": 1, "takeaway": "Life is chemistry: atoms, water, and carbon set the rules every cell has to obey.", "url": "https://openstax.org/books/biology-2e/pages/2-introduction" },
+    { "num": 3, "title": "Biological Macromolecules", "unit": 1, "takeaway": "Carbohydrates, lipids, proteins, and nucleic acids are the four molecular parts every organism is built from.", "url": "https://openstax.org/books/biology-2e/pages/3-introduction" },
+    { "num": 4, "title": "Cell Structure", "unit": 2, "takeaway": "Cells are the smallest units that are actually alive, and their internal structure is how the work gets done.", "url": "https://openstax.org/books/biology-2e/pages/4-introduction" },
+    { "num": 5, "title": "Structure and Function of Plasma Membranes", "unit": 2, "takeaway": "The plasma membrane is a selective gate: it decides what enters, what leaves, and how the cell meets the world.", "url": "https://openstax.org/books/biology-2e/pages/5-introduction" },
+    { "num": 6, "title": "Metabolism", "unit": 2, "takeaway": "Metabolism is the cell's energy bookkeeping, run by enzymes that make slow reactions happen on a living timescale.", "url": "https://openstax.org/books/biology-2e/pages/6-introduction" },
+    { "num": 7, "title": "Cellular Respiration", "unit": 2, "takeaway": "Cellular respiration strips energy from food and stores it as ATP the cell can spend.", "url": "https://openstax.org/books/biology-2e/pages/7-introduction" },
+    { "num": 8, "title": "Photosynthesis", "unit": 2, "takeaway": "Photosynthesis captures sunlight and turns it into sugar, which is where most of the biosphere's energy starts.", "url": "https://openstax.org/books/biology-2e/pages/8-introduction" },
+    { "num": 9, "title": "Cell Communication", "unit": 2, "takeaway": "Cells survive by receiving signals, passing them inward, and changing what they do next.", "url": "https://openstax.org/books/biology-2e/pages/9-introduction" },
+    { "num": 10, "title": "Cell Reproduction", "unit": 2, "takeaway": "Cell reproduction copies a cell's DNA and splits it in two, under controls that cancer learns to ignore.", "url": "https://openstax.org/books/biology-2e/pages/10-introduction" },
+    { "num": 11, "title": "Meiosis and Sexual Reproduction", "unit": 3, "takeaway": "Meiosis shuffles chromosomes so sexual reproduction produces offspring that are not copies of either parent.", "url": "https://openstax.org/books/biology-2e/pages/11-introduction" },
+    { "num": 12, "title": "Mendel's Experiments and Heredity", "unit": 3, "takeaway": "Mendel showed that traits are inherited as discrete units, and probability predicts how those units appear in offspring.", "url": "https://openstax.org/books/biology-2e/pages/12-introduction" },
+    { "num": 13, "title": "Modern Understandings of Inheritance", "unit": 3, "takeaway": "Chromosomes carry genes, and mistakes in chromosome number or structure produce inherited disorders.", "url": "https://openstax.org/books/biology-2e/pages/13-introduction" },
+    { "num": 14, "title": "DNA Structure and Function", "unit": 3, "takeaway": "DNA stores genetic information in a double helix that can be copied with high fidelity and repaired when damaged.", "url": "https://openstax.org/books/biology-2e/pages/14-introduction" },
+    { "num": 15, "title": "Genes and Proteins", "unit": 3, "takeaway": "Genes become proteins through transcription and translation, the path from code to a working molecule.", "url": "https://openstax.org/books/biology-2e/pages/15-introduction" },
+    { "num": 16, "title": "Gene Expression", "unit": 3, "takeaway": "Gene expression is regulated, so the same genome can build different cells and respond to changing conditions.", "url": "https://openstax.org/books/biology-2e/pages/16-introduction" },
+    { "num": 17, "title": "Biotechnology and Genomics", "unit": 3, "takeaway": "Biotechnology and genomics let us read, cut, and rewrite DNA, and the medical and ethical consequences follow immediately.", "url": "https://openstax.org/books/biology-2e/pages/17-introduction" },
+    { "num": 18, "title": "Evolution and the Origin of Species", "unit": 4, "takeaway": "Evolution is descent with modification, and new species form when populations stop exchanging genes.", "url": "https://openstax.org/books/biology-2e/pages/18-introduction" },
+    { "num": 19, "title": "The Evolution of Populations", "unit": 4, "takeaway": "Populations evolve when allele frequencies change, driven by selection, drift, mutation, and gene flow.", "url": "https://openstax.org/books/biology-2e/pages/19-introduction" },
+    { "num": 20, "title": "Phylogenies and the History of Life", "unit": 4, "takeaway": "Phylogenies map relatedness, which is how biologists reconstruct the history of life.", "url": "https://openstax.org/books/biology-2e/pages/20-introduction" },
+    { "num": 21, "title": "Viruses", "unit": 5, "takeaway": "Viruses are genetic parasites that hijack cells, and they sit at the edge of what counts as alive.", "url": "https://openstax.org/books/biology-2e/pages/21-introduction" },
+    { "num": 22, "title": "Prokaryotes: Bacteria and Archaea", "unit": 5, "takeaway": "Bacteria and archaea are the oldest and most numerous organisms, and they run much of the planet's chemistry.", "url": "https://openstax.org/books/biology-2e/pages/22-introduction" },
+    { "num": 23, "title": "Protists", "unit": 5, "takeaway": "Protists are the leftover category of eukaryotes that are not plants, animals, or fungi, and they are wildly diverse.", "url": "https://openstax.org/books/biology-2e/pages/23-introduction" },
+    { "num": 24, "title": "Fungi", "unit": 5, "takeaway": "Fungi digest food outside their bodies and live as decomposers, partners, and pathogens.", "url": "https://openstax.org/books/biology-2e/pages/24-introduction" },
+    { "num": 25, "title": "Seedless Plants", "unit": 5, "takeaway": "Seedless plants were the first to colonize land, using spores and a life cycle split between two generations.", "url": "https://openstax.org/books/biology-2e/pages/25-introduction" },
+    { "num": 26, "title": "Seed Plants", "unit": 5, "takeaway": "Seed plants solved dispersal and drought with seeds, pollen, and later flowers and fruit.", "url": "https://openstax.org/books/biology-2e/pages/26-introduction" },
+    { "num": 27, "title": "Introduction to Animal Diversity", "unit": 5, "takeaway": "Animals are multicellular heterotrophs whose body plans record how they move, feed, and sense.", "url": "https://openstax.org/books/biology-2e/pages/27-introduction" },
+    { "num": 28, "title": "Invertebrates", "unit": 5, "takeaway": "Invertebrates make up most animal species, from sponges to insects, and they dominate almost every habitat.", "url": "https://openstax.org/books/biology-2e/pages/28-introduction" },
+    { "num": 29, "title": "Vertebrates", "unit": 5, "takeaway": "Vertebrates share a backbone and an internal skeleton, from fishes through mammals.", "url": "https://openstax.org/books/biology-2e/pages/29-introduction" },
+    { "num": 30, "title": "Plant Form and Physiology", "unit": 6, "takeaway": "Plants are built for light, water, and transport, with roots, stems, and leaves doing specialized work.", "url": "https://openstax.org/books/biology-2e/pages/30-introduction" },
+    { "num": 31, "title": "Soil and Plant Nutrition", "unit": 6, "takeaway": "Plants pull water and minerals from soil, and soil itself is a living system they depend on.", "url": "https://openstax.org/books/biology-2e/pages/31-introduction" },
+    { "num": 32, "title": "Plant Reproduction", "unit": 6, "takeaway": "Plant reproduction uses flowers, pollinators, seeds, and fruit to put the next generation somewhere new.", "url": "https://openstax.org/books/biology-2e/pages/32-introduction" },
+    { "num": 33, "title": "The Animal Body: Basic Form and Function", "unit": 7, "takeaway": "Animal bodies are organized from tissues to organ systems, and homeostasis keeps the internal state within range.", "url": "https://openstax.org/books/biology-2e/pages/33-introduction" },
+    { "num": 34, "title": "Animal Nutrition and the Digestive System", "unit": 7, "takeaway": "Digestion breaks food into absorbable molecules, and nutrition is the constraint every animal lives under.", "url": "https://openstax.org/books/biology-2e/pages/34-introduction" },
+    { "num": 35, "title": "The Nervous System", "unit": 7, "takeaway": "The nervous system senses, integrates, and commands, using electrical signals and chemical synapses.", "url": "https://openstax.org/books/biology-2e/pages/35-introduction" },
+    { "num": 36, "title": "Sensory Systems", "unit": 7, "takeaway": "Sensory systems turn light, sound, chemicals, and pressure into neural signals the brain can use.", "url": "https://openstax.org/books/biology-2e/pages/36-introduction" },
+    { "num": 37, "title": "The Endocrine System", "unit": 7, "takeaway": "The endocrine system uses hormones to coordinate slower, body-wide responses, from metabolism to stress.", "url": "https://openstax.org/books/biology-2e/pages/37-introduction" },
+    { "num": 38, "title": "The Musculoskeletal System", "unit": 7, "takeaway": "Muscle and bone turn chemical energy into movement and give the body its frame.", "url": "https://openstax.org/books/biology-2e/pages/38-introduction" },
+    { "num": 39, "title": "The Respiratory System", "unit": 7, "takeaway": "The respiratory system moves oxygen in and carbon dioxide out across a thin, wet surface.", "url": "https://openstax.org/books/biology-2e/pages/39-introduction" },
+    { "num": 40, "title": "The Circulatory System", "unit": 7, "takeaway": "The circulatory system pumps blood to deliver oxygen, nutrients, and immune cells and to carry waste away.", "url": "https://openstax.org/books/biology-2e/pages/40-introduction" },
+    { "num": 41, "title": "Osmotic Regulation and Excretion", "unit": 7, "takeaway": "Kidneys and related organs hold water and salt in balance and dump nitrogen waste.", "url": "https://openstax.org/books/biology-2e/pages/41-introduction" },
+    { "num": 42, "title": "The Immune System", "unit": 7, "takeaway": "The immune system distinguishes self from threat and remembers pathogens it has already beaten.", "url": "https://openstax.org/books/biology-2e/pages/42-introduction" },
+    { "num": 43, "title": "Animal Reproduction and Development", "unit": 7, "takeaway": "Reproduction makes the next generation, and development turns one cell into a working body.", "url": "https://openstax.org/books/biology-2e/pages/43-introduction" },
+    { "num": 44, "title": "Ecology and the Biosphere", "unit": 8, "takeaway": "Ecology studies how organisms interact with each other and with climate, biomes, and the biosphere.", "url": "https://openstax.org/books/biology-2e/pages/44-introduction" },
+    { "num": 45, "title": "Population and Community Ecology", "unit": 8, "takeaway": "Populations grow, crash, and compete, and communities are the networks those populations form.", "url": "https://openstax.org/books/biology-2e/pages/45-introduction" },
+    { "num": 46, "title": "Ecosystems", "unit": 8, "takeaway": "Ecosystems move energy and recycle matter, and those flows set the limits of life in a place.", "url": "https://openstax.org/books/biology-2e/pages/46-introduction" },
+    { "num": 47, "title": "Conservation Biology and Biodiversity", "unit": 8, "takeaway": "Biodiversity is collapsing under human pressure, and conservation is the attempt to keep living systems intact.", "url": "https://openstax.org/books/biology-2e/pages/47-introduction" }
+  ],
+  "routes": [
+    {
+      "id": "core",
+      "name": "Core 14",
+      "kicker": "Start here",
+      "blurb": "Fourteen chapters that carry essential biology from chemistry and cells through genetics, evolution, and ecology. Read them in order.",
+      "chapters": [1, 2, 3, 4, 6, 7, 12, 14, 15, 18, 19, 33, 44, 47]
+    },
+    {
+      "id": "molecular",
+      "name": "Molecular & Genetics",
+      "kicker": "Route",
+      "blurb": "Macromolecules, membranes, metabolism, DNA, gene expression, and the tools that now rewrite genomes.",
+      "chapters": [3, 5, 6, 7, 8, 9, 10, 14, 15, 16, 17]
+    },
+    {
+      "id": "physiology",
+      "name": "Human Physiology & Medicine",
+      "kicker": "Route",
+      "blurb": "Animal form and function, then the organ systems that keep a human body alive: nutrition, nerves, hormones, muscle, breath, blood, salt, immunity, and reproduction.",
+      "chapters": [4, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
+    },
+    {
+      "id": "evolution",
+      "name": "Evolution & Ecology",
+      "kicker": "Route",
+      "blurb": "Natural selection, speciation, phylogeny, populations, communities, ecosystems, the biosphere, and conservation.",
+      "chapters": [12, 18, 19, 20, 44, 45, 46, 47]
+    }
+  ]
+}
