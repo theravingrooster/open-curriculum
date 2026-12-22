@@ -1274,14 +1274,14 @@ pages.set('science.html', layout({
       <h1>Free Science Curriculum</h1>
       <p class="lede">Two free pillars: the ${feynmanChapters.length} Feynman Lectures on Physics, and all ${biologyChapters.length} chapters of OpenStax Biology 2e. Read the source. Keep the claim.</p>
       <div class="science-tabs" data-science-tabs role="tablist" aria-label="Science pillars">
-        <a class="science-tab is-active" id="tab-physics" href="#physics" role="tab" aria-selected="true" aria-controls="physics" data-science-tab="physics">01 PHYSICS // FEYNMAN LECTURES (${feynmanChapters.length})</a>
-        <a class="science-tab" id="tab-biology" href="#biology" role="tab" aria-selected="false" aria-controls="biology" data-science-tab="biology" tabindex="-1">02 BIOLOGY // OPENSTAX BIOLOGY 2E (${biologyChapters.length})</a>
+        <a class="science-tab is-active" id="tab-physics" href="#physics" role="tab" aria-selected="true" aria-controls="panel-physics" data-science-tab="physics">01 PHYSICS // FEYNMAN LECTURES (${feynmanChapters.length})</a>
+        <a class="science-tab" id="tab-biology" href="#biology" role="tab" aria-selected="false" aria-controls="panel-biology" data-science-tab="biology" tabindex="-1">02 BIOLOGY // OPENSTAX BIOLOGY 2E (${biologyChapters.length})</a>
       </div>
     </div>
   </div>
 
   <div class="wrap science-page">
-    <div class="science-pillar" id="physics" role="tabpanel" aria-labelledby="tab-physics" data-science-pillar="physics">
+    <div class="science-pillar" id="panel-physics" role="tabpanel" aria-labelledby="tab-physics" data-science-pillar="physics">
       <p class="science-pillar-kicker">Richard P. Feynman, Robert B. Leighton &amp; Matthew Sands <span class="reading-progress-counter" data-track-slugs="${scienceReadingSlugs}"></span></p>
       ${scienceJump}
 
@@ -1309,7 +1309,7 @@ ${scienceVolumes}
     </section>
     </div>
 
-    <div class="science-pillar" id="biology" role="tabpanel" aria-labelledby="tab-biology" data-science-pillar="biology">
+    <div class="science-pillar" id="panel-biology" role="tabpanel" aria-labelledby="tab-biology" data-science-pillar="biology">
       <p class="science-pillar-kicker">${esc(bioBook.authors || 'Mary Ann Clark, Matthew Douglas, and Jung Choi')} · OpenStax Biology 2e</p>
       ${biologyJump}
 
