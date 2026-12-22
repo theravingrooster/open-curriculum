@@ -1,11 +1,11 @@
 ## Thesis
 
-The greatest obstacle to power is not circumstance but fear: people cannot control what happens to them, but they can control the attitude they meet it with, and those who overcome their fears gain a wider margin of control over their lives than the cautious ever have.
+The greatest obstacle to power is fear: people cannot control what happens to them, but they can control the attitude they meet it with, and those who overcome their fears gain a wider margin of control than the cautious ever have.
 
 ## The main ideas
 
-- Fear evolved as a response to real dangers. In modern, safer life it has spread into a general, anxious attitude that dominates most decisions.
-- People who rise from harsh conditions often turn the defensive need to overcome fear into boldness, urgency and an unconventional approach.
+- Fear evolved as a response to real dangers. In safer modern life it spread into a general anxious attitude that steers most decisions.
+- People who rise from harsh conditions often turn the need to overcome fear into boldness, urgency and an unconventional approach.
 - See reality as it is, especially when it is ugly. Wishful thinking is a form of fear.
 - Working for others means being owned by them. Aim for ownership in every arrangement.
 - Every setback contains an opportunity, and constant movement beats rigid plans.
@@ -14,67 +14,55 @@ The greatest obstacle to power is not circumstance but fear: people cannot contr
 
 ## The fearful attitude
 
-*The 50th Law* (2009) grew out of Robert Greene's months shadowing the rapper and businessman Curtis Jackson, known as 50 Cent, who had read Greene's *The 48 Laws of Power*. Greene concluded that the source of Jackson's power was his fearlessness, and he presents fearlessness as one law beyond the 48: knowing the rules of power means little if fear prevents acting on them.
+Greene spent months shadowing Curtis Jackson, the rapper and businessman known as 50 Cent, who had read *The 48 Laws of Power*. The 2009 book that came out of it argues that Jackson's power came from fearlessness. Greene calls fearlessness a 50th law. The first 48 are useless if fear stops you using them.
 
-Greene's account of fear is historical. It began as an emotion that kept humans alive in the face of tangible dangers, such as predators and enemies. As life became safer, fear did not shrink; it spread into a generalized anxiety about the future, and then into a fearful attitude that governs how most people work, love and plan. The result is a preference for the passive, safe path even when it leads nowhere.
+Fear started as a survival emotion aimed at tangible dangers, predators and enemies. Life got safer. Fear did not shrink. It spread into anxiety about the future, then into a fearful attitude that steers work, love and planning. Most people then pick the passive, safe path even when it leads nowhere.
 
-Against this he sets the fearless type: people who grew up amid danger and adversity and learned to convert the defensive need to overcome fear into an offensive attitude. They act with urgency, ignore convention and create their own models instead of following others'.
-
-Implication: caution is a choice to be justified, not a default. The question is which decisions are driven by a real danger and which by a general fear of change, conflict or failure.
+Greene's countertype grew up amid danger and learned to convert the need to overcome fear into an offensive stance: urgency, contempt for convention, and models of their own instead of borrowed ones. Caution has to be justified. Sort the decisions driven by a real danger from those driven by a general fear of change, conflict or failure.
 
 ## Intense realism
 
-Each chapter pairs a principle with the fear it overcomes, opening with an episode from Jackson's life on the streets of Southside Queens, where he dealt drugs as a teenager during the crack epidemic. The first fear is of the ugly truth.
+Each chapter pairs a principle with a fear, and opens on Jackson's life in Southside Queens, where he dealt drugs as a teenager during the crack epidemic. The first fear is of the ugly truth.
 
-Greene argues that people with power accept reality as it is, not as they wish it to be. The hustler on the street cannot afford illusions about who is dangerous or who is lying; misreading either can be fatal. Most people, protected from consequences, let their hopes and fears color what they see, and so make decisions on a picture of the world that does not exist.
+People with power, Greene argues, accept reality as it is. A hustler who misreads who is dangerous or who is lying can die. Most people are protected from those consequences, so they let hope and fear color the picture and then decide on a world that does not exist.
 
-His historical examples include Abraham Lincoln, whom Greene presents as a realist focused on what is rather than what he wished, and Malcolm X, whose realism Greene traces to his years on the street and in prison.
+Greene's historical realists include Abraham Lincoln, focused on what is rather than what he wished, and Malcolm X, whose realism Greene traces to the street and to prison.
 
-The mechanism is that every strategy rests on a reading of the situation. A realistic reading allows effective action; a hopeful one guarantees surprises.
-
-Implication: action fails when hope masquerades as knowledge; unwelcome facts about one's position carry the highest marginal value.
+Every strategy sits on a reading of the situation. A realistic reading allows effective action. A hopeful one guarantees surprises. The facts you least want to hear about your own position are the ones that pay the most.
 
 ## Ownership
 
-The second fear is of being alone and dependent on oneself. Greene's principle is self-reliance, and he puts it bluntly: "When you work for others, you are at their mercy. They own your work; they own you."
+The second fear is of standing alone. Greene's principle is self-reliance, stated without cushion: "When you work for others, you are at their mercy. They own your work; they own you."
 
-The goal, he argues, is ownership in every arrangement, which he describes in the language of the street as working the corner for yourself. A hustler who sells for someone else takes the risk while the supplier keeps the business; employment, contracts and deals that leave control with others work the same way.
+Aim for ownership in every arrangement. In street language, work the corner for yourself. A hustler who sells for someone else takes the risk while the supplier keeps the business. Jobs, contracts and deals that leave control with other people work the same way.
 
-The mechanism is that ownership ties reward to effort and gives control over the future, while dependence leaves a person exposed to decisions others make for their own reasons. The fear Greene identifies behind dependence is of standing alone: people accept being owned because it spares them the risk of relying on themselves.
-
-Implication: in any deal, the arrangement that gives a stake in what is built is worth looking for, even at the cost of a smaller immediate payment.
+Ownership ties reward to effort and gives you a say in the future. Dependence leaves you exposed to decisions other people make for their own reasons. People accept being owned because standing alone feels worse. In any deal, look for a stake in what is built, even if the first payment is smaller.
 
 ## Opportunism and momentum
 
-The third and fourth fears are of threatening events and of change. Greene argues that every negative situation contains an opportunity, and that turning it to advantage is a kind of mental alchemy, the idea behind the chapter title "Turn Shit into Sugar."
+The third and fourth fears are of threatening events and of change. Every negative situation contains an opportunity, Greene argues, and turning it is a kind of mental alchemy. The chapter title is "Turn Shit into Sugar."
 
-Jackson's own story supplies the case. In May 2000 he was shot nine times outside a house in Queens. Columbia Records dropped him and shelved his first album. Shut out of the industry, he turned to mixtapes, distributing his music directly on the streets. The campaign built a local following and drew the attention of Eminem, who signed him with Dr. Dre; his first major album, in 2003, made him a star.
+In May 2000 Jackson was shot nine times outside a house in Queens. Columbia Records dropped him and shelved his first album. Shut out, he put music on mixtapes and sold it on the streets. The campaign built a local following and reached Eminem, who signed him with Dr. Dre. The 2003 album made him a star.
 
-The principle of momentum, "Keep Moving," holds that a fixed plan breaks under chaos. Greene argues for moving with events, changing shape as circumstances change, rather than trying to control every detail.
+Momentum, under the heading "Keep Moving," holds that a fixed plan breaks under chaos. Move with events. Change shape as circumstances change. Do not try to control every detail. The mixtape campaign worked because Jackson kept moving after the industry closed its door.
 
-The mechanism is that setbacks remove options people were clinging to and force them to look for new ones. Those who keep moving find them; those who freeze wait for conditions that do not return.
-
-Implication: setbacks open paths that comfort blocked; speed matters before the window closes.
+Setbacks strip away options people were clinging to and force a search for new ones. People who keep moving find them. People who freeze wait for conditions that do not return. Speed matters before the window closes.
 
 ## Aggression and authority
 
-The fifth fear is of confrontation. Greene argues that life involves constant conflict, whether open or hidden, and that the fearful respond by trying to please everyone and avoid it. The fearless learn when and how to be bad: to be aggressive in defense of their interests, at the right moment and in the right measure, rather than letting others take advantage of their reluctance.
+The fifth fear is of confrontation. Life involves constant conflict, open or hidden. The fearful try to please everyone and dodge it. The fearless learn when and how to be bad: aggressive in defense of their interests, at the right moment and in the right measure, instead of letting reluctance become an invitation.
 
-The sixth fear is of responsibility. Greene's principle, "Lead from the Front," is that leaders set the tone of a group by their own conduct. A leader who works harder than anyone, takes risks first and shares the group's hardships earns an authority that commands cannot create.
+The sixth fear is of responsibility. "Lead from the Front" means a leader sets the tone by conduct. Work harder than anyone, take risks first, share the hardships, and authority appears that commands cannot manufacture.
 
-The mechanism common to both is that people respond to what others do, not to what they say. A person known to avoid conflict invites encroachment; a leader seen to avoid hardship invites resentment.
-
-Implication: the interests to be defended are decided in advance and defended openly. A leader demonstrates the standard expected.
+People copy what others do, not what they say. A person known to avoid conflict invites encroachment. A leader seen to avoid hardship invites resentment. Decide in advance which interests you will defend, and defend them in the open.
 
 ## Connection, mastery and self-belief
 
-The seventh fear is of people who are different. Greene argues for starting from the audience's changing needs rather than from one's own idea, and his strategies include crushing all distance between yourself and your audience, opening informal channels of information and reconnecting with your base.
+The seventh fear is of people who are different. Start from the audience's changing needs, not from your own idea. Crush the distance between yourself and the audience. Open informal channels. Reconnect with your base.
 
-The eighth is of boredom. Fools, Greene argues, want things fast and easy; mastery requires a long apprenticeship and tolerance for the drudgery of practice. Jackson's example is boxing, through which he learned patience. The ninth fear is of failure: Greene argues for pushing past self-imposed limits, and quotes Frederick Douglass on the freedom that came when he no longer feared death.
+The eighth fear is of boredom. Fools want things fast and easy. Mastery needs a long apprenticeship and a stomach for dull practice. Jackson learned patience through boxing. The ninth fear is of failure. Push past self-imposed limits. Greene quotes Frederick Douglass on the freedom that came when he no longer feared death.
 
-The last chapter turns to death itself. Greene argues that awareness of mortality, instead of being suppressed, should give life urgency, so that time is not wasted on what does not matter.
-
-Implication: mastery needs long dull practice; finite time makes delay costly.
+The last chapter is about death itself. Awareness of mortality, Greene argues, should give life urgency so time is not wasted on what does not matter. Mastery needs long dull practice. Finite time makes delay costly. Fear of death, left unexamined, becomes fear of living at full stretch.
 
 ## Limits
 
