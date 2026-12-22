@@ -1,25 +1,32 @@
 ## Thesis
 
-Evaporation, chemical equilibrium, and thermal conductivity follow from molecular motion.
+Kinetic theory explains evaporation, pumping, and transport by tracking how molecular collisions and mean free paths set fluxes of mass and energy across interfaces and along pressure gradients.
 
 ## The main ideas
 
-- Evaporation, chemical equilibrium, and thermal conductivity follow from molecular motion.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- Evaporation occurs when fast molecules escape the attractive region near a liquid surface.
+- Cooling accompanies evaporation because the escaping molecules take above-average kinetic energy.
+- A vacuum pump’s speed depends on molecules entering the aperture and the mean free path inside the pump.
+- Viscous flow and molecular flow are different limits depending on whether collisions dominate over container size.
+- The same collision model behind PV = NkT also estimates diffusion and thermal conduction in gases.
 
-## The argument
+## Applications of kinetic theory
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman walks through everyday devices: wet objects dry when surface molecules gain enough energy to leave, lowering the average energy left behind. He contrasts viscous and effusion regimes in pumping and notes when treating gas as continuous fluid fails because λ is comparable to pipe diameter.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+The mechanism throughout is counting collisions and momentum transfer with the same hard-sphere picture used for pressure, now applied to fluxes through holes and along gradients.
+
+He contrasts mean free paths at low pressure with continuum viscosity so the reader sees when a gas obeys the Navier-Stokes picture and when molecular beaming dominates pump throughput.
+
+Oil diffusion pumps and simple effusion through a small hole are worked as flux problems where the kinetic collision picture fixes how many molecules per second cross an aperture at a given temperature.
+
+Implication: diagnose vacuum systems and drying rates by estimating mean free path and whether flow is collision-dominated or ballistic.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 42: Applications of kinetic theory](https://www.feynmanlectures.caltech.edu/I_42.html).
+Read the full chapter at [Volume I, Chapter 42: Applications of kinetic theory](https://www.feynmanlectures.caltech.edu/I_42.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-41]] — previous chapter.
-- [[feynman-i-43]] — next chapter.
+- [[feynman-i-39]] — pressure and temperature from wall collisions.
+- [[feynman-i-43]] — diffusion when concentration gradients drive net molecular flux.
