@@ -29,6 +29,7 @@ const hashedAssets = Object.fromEntries([
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
   ['science.js', 'public/science.js'],
+  ['search.js', 'public/search.js'],
 ].map(([key, srcRel]) => {
   const content = readBuf(srcRel);
   return [key, { srcRel, content, name: hashedBasename(key, content) }];
@@ -486,6 +487,13 @@ function layout({
       <a class="brand" href="/"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
       <nav>
 ${nav}
+        <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`${prefix}${searchIndexName}`)}">
+          <span class="nav-search-copy"><span class="nav-search-label">SEARCH</span> <kbd class="nav-search-kbd">⌘K</kbd></span>
+          <svg class="nav-search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+            <circle cx="6.5" cy="6.5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.4" />
+            <path d="M9.85 9.85 L13.4 13.4" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="square" />
+          </svg>
+        </button>
       </nav>
     </div>
   </header>
@@ -499,6 +507,7 @@ ${body.trim()}
       ${footerHtml(footer)}
     </div>
   </footer>
+  <script src="${assetHref('search.js', prefix)}" defer></script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
@@ -1013,6 +1022,87 @@ const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
   if (!(k in vars)) { errors.push(`unknown placeholder ${m}`); return m; }
   return vars[k];
 });
+
+function stripGuideForSearch(src) {
+  return String(src)
+    .replace(/\r/g, '')
+    .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '$2')
+    .replace(/\[\[([a-z0-9-]+)\]\]/g, (_, slug) => (bookBySlug.get(slug)?.title || slug.replace(/-/g, ' ')))
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/^#{1,6}\s+/gm, '')
+    .replace(/^\s*[-*]\s+/gm, '')
+    .replace(/`+/g, '')
+    .replace(/[*#_>`]/g, '')
+    .replace(/\[|\]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function searchIndexItem({ kind, title, author, track, fill, border, href, text }) {
+  return { kind, title, author, track, fill, border, href, text };
+}
+
+const searchIndexItems = [];
+for (const b of coreBooks.filter(isPublished)) {
+  const track = trackById.get(b.tracks[0]);
+  const cloth = SPINE_CLOTH_BY_TRACK[b.tracks[0]] || { fill: '#272624', border: '#3f3d3a' };
+  searchIndexItems.push(searchIndexItem({
+    kind: 'BOOK',
+    title: b.title,
+    author: b.author,
+    track: track ? track.name : '',
+    fill: cloth.fill,
+    border: cloth.border,
+    href: guideHref(b),
+    text: b.hasGuide ? stripGuideForSearch(read(b.guidePath)) : '',
+  }));
+}
+const physicsBooks = [
+  ...books.filter((b) => VOLUME_OVERVIEW_SLUGS.has(b.slug) && isPublished(b)),
+  ...feynmanChapters.filter(isPublished),
+];
+for (const b of physicsBooks) {
+  searchIndexItems.push(searchIndexItem({
+    kind: 'PHYSICS',
+    title: b.title,
+    author: 'Richard P. Feynman',
+    track: 'Physics',
+    fill: '#1f2f4d',
+    border: '#385385',
+    href: guideHref(b),
+    text: b.hasGuide ? stripGuideForSearch(read(b.guidePath)) : '',
+  }));
+}
+const biologyUnitByNumber = new Map(biologyUnits.map((u) => [u.number, u]));
+for (const ch of biologyChapters) {
+  const unit = biologyUnitByNumber.get(ch.unit);
+  const unitName = unit ? unit.title : `Unit ${ch.unit}`;
+  searchIndexItems.push(searchIndexItem({
+    kind: 'BIOLOGY',
+    title: ch.title,
+    author: 'OpenStax Biology 2e',
+    track: unitName,
+    fill: '#1f3627',
+    border: '#365e44',
+    href: '/science#biology',
+    text: `${ch.title} ${unitName} ${ch.takeaway}`.replace(/\s+/g, ' ').trim(),
+  }));
+}
+const searchKindCounts = searchIndexItems.reduce((acc, item) => {
+  acc[item.kind] = (acc[item.kind] || 0) + 1;
+  return acc;
+}, {});
+if (searchIndexItems.length !== 265) errors.push(`search index: expected 265 items, found ${searchIndexItems.length}`);
+if ((searchKindCounts.BOOK || 0) !== 100) errors.push(`search index: expected 100 BOOK items, found ${searchKindCounts.BOOK || 0}`);
+if ((searchKindCounts.PHYSICS || 0) !== 118) errors.push(`search index: expected 118 PHYSICS items, found ${searchKindCounts.PHYSICS || 0}`);
+if ((searchKindCounts.BIOLOGY || 0) !== 47) errors.push(`search index: expected 47 BIOLOGY items, found ${searchKindCounts.BIOLOGY || 0}`);
+for (const item of searchIndexItems) {
+  if (!item.text) errors.push(`search index: empty text for ${item.kind} "${item.title}"`);
+  if (/\[\[|#|\*|`/.test(item.text)) errors.push(`search index: leftover markdown in "${item.title}"`);
+}
+
+const searchIndexJson = Buffer.from(JSON.stringify(searchIndexItems));
+const searchIndexName = `search-index.${contentHash(searchIndexJson)}.json`;
 
 const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.test(b.slug)).map((b) => b.slug).join(',');
 
@@ -1664,9 +1754,11 @@ for (const [key, asset] of Object.entries(hashedAssets)) {
   fs.writeFileSync(path.join(OUT, asset.name), asset.content);
 }
 
+fs.writeFileSync(path.join(OUT, searchIndexName), searchIndexJson);
+
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'science.js',
+  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'science.js', 'search.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
   if (hashedPublic.has(name)) continue;
