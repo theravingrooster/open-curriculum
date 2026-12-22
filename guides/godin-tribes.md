@@ -1,72 +1,68 @@
 ## Thesis
 
-The internet has made it easy for anyone to gather and connect people around a shared idea, so the scarce resource is no longer access or permission but leadership: the willingness of individuals to challenge the status quo and lead a group, a tribe, toward change.
+The internet made it cheap for anyone to gather people around a shared idea, so access and permission are no longer what is scarce; what is scarce is someone willing to challenge the status quo, take the criticism that comes with it and lead a group, a tribe, toward change.
 
 ## The main ideas
 
-- A tribe is a group of people connected to one another, connected to a leader and connected to an idea.
-- The internet ended the dominance of mass marketing and makes forming and connecting tribes easy.
+- A tribe is a group of people connected to one another, to a leader and to an idea.
+- Mass marketing once drowned tribes out. The internet ended that dominance and made them easy to form.
 - Management handles resources to get known work done. Leadership creates change.
-- Organizations built like factories produce sheepwalkers: obedient people who follow orders out of fear.
-- Heretics who challenge the accepted way are the people who lead tribes.
-- Fear of criticism, not lack of skill or permission, is what keeps most people from leading.
-- Small movements grow by publishing a manifesto, connecting followers to the leader and to one another, and making progress visible.
+- Organizations built like factories turn out sheepwalkers: obedient people who follow orders out of fear.
+- Tribes are led by heretics, the people who challenge the accepted way of doing things.
+- Most people who could lead don't, and the reason is fear of criticism, not a lack of skill or permission.
+- Small movements grow when the leader publishes a manifesto, connects followers to the leader and to one another, and makes progress visible.
 
 ## Tribes
 
-Seth Godin, a marketer and writer, defines a tribe as "a group of people connected to one another, connected to a leader, and connected to an idea." For a group to become a tribe, it needs only a shared interest and a way to communicate.
+A crowd is not a tribe. Godin defines a tribe as "a group of people connected to one another, connected to a leader, and connected to an idea." The entry requirements are low: a shared interest and a way to communicate.
 
-Tribes are ancient, Godin argues, but for most of the twentieth century they were overshadowed by mass marketing and large organizations, which addressed people as an undifferentiated audience. The internet changed that. It lets people with a shared interest find one another and communicate cheaply, wherever they are.
+Tribes are ancient, he argues, but for most of the twentieth century they were overshadowed by mass marketing and large organizations, which addressed people as one undifferentiated audience. The internet changed the cost. People who share an interest can now find one another and talk cheaply, wherever they are, so a group no longer needs a large organization behind it to exist.
 
-His examples range widely: Joel Spolsky, whose job board drew a tribe of top programmers; the Grateful Dead, whose fans became a community; Gary Vaynerchuk, a wine expert with a devoted following; and the rock climber Chris Sharma, who led a tribe of climbers. The book, published in 2008, is a collection of brief essay-like sections rather than a sustained argument.
+His examples have little in common except that structure. Joel Spolsky's job board drew a tribe of top programmers. The fans of the Grateful Dead became a community. Gary Vaynerchuk, a wine expert, has a devoted following. The rock climber Chris Sharma led a tribe of climbers. Software, music, wine and climbing are different businesses with different customers, yet in each one people who already cared about something gathered around a person who gave them a center.
 
-Implication: in any field, the people who care about the same thing can now be found and connected cheaply. The question is whether anyone will lead them.
+The caring came first. Whatever your field, the people who care about the same thing can now be found and connected at little cost, so a missing audience is a weak excuse. What is usually missing is the person willing to lead it.
 
 ## Leadership, not management
 
-Godin draws a sharp line between management and leadership. Management is the work of handling resources to get a known job done. Leadership is about creating change. A manager uses the authority an organization gives him; a leader uses passion and ideas to bring people with him.
+Godin draws a hard line between two jobs that often share a title. Management is handling resources to get a known job done. Leadership is creating change. A manager relies on the authority an organization hands him. A leader has to bring people along with passion and ideas, because nobody is obliged to follow.
 
-He describes most organizations as factories, built to produce predictable output through employees who follow instructions. A factory has employees; a tribe has followers. The factory model still dominates, he argues, even though the most valuable work now involves change rather than repetition.
+He describes most organizations as factories, whether or not they make anything physical. They are built to produce predictable output through employees who follow instructions. That design pays off when the work repeats, since variation is a cost and obedience keeps it down. It fails when the job is to make something new, because no instruction exists yet to follow. Godin argues that the factory model still dominates even though the most valuable work now involves change rather than repetition.
 
-The mechanism is that change cannot be ordered. People join a change because they believe in it, which requires a leader with a vision, not a manager with authority.
-
-Implication: new work in Godin's frame starts by recruiting believers, not by waiting for permission.
+A factory has employees; a tribe has followers. The difference is why they show up. You can order someone to complete a task, but you cannot order them to believe in a change, and change stalls when the people carrying it out are only complying. So a vision does work that a title cannot. If you are trying to build something new inside a company, start by recruiting the people who already want it to happen. Waiting for authority to be granted means waiting on the people whose job is to keep things as they are.
 
 ## Sheepwalking
 
-Godin's name for the result of factory organizations is sheepwalking: people going through the motions, obedient and afraid to fail, following orders without asking whether their compliance does any good. Organizations produce it deliberately, he argues, by hiring obedient people, giving them dull work and keeping them compliant through fear.
+Obedience is something organizations manufacture. Godin's name for the product is sheepwalking: people going through the motions, compliant and afraid to fail, following orders without asking whether their compliance does any good. He argues that companies produce it deliberately. They hire obedient people, give them dull work and use fear to keep them in line. The company gets predictability. It pays with the judgment of everyone who has learned to stop using theirs.
 
-Against the sheepwalker he sets the heretic, the person who challenges the accepted way of doing things and steps out in front of a tribe. Godin presents heretics as more engaged and happier than those who conform. The book ends by celebrating them.
+Against the sheepwalker he sets the heretic, the person who challenges the accepted way of doing things and steps out in front of a tribe. Godin presents heretics as more engaged and happier than people who conform, and the book ends by celebrating them.
 
-He distinguishes faith from religion. Faith is belief in an idea; religion is the set of rules and practices that grows up around it, in companies as well as churches. Religion can protect faith, but it can also block change. Heretics challenge the religion while keeping the faith.
-
-Implication: tribal rules persist past their purpose; obsolete rules deserve challenge in Godin's lens.
+A heretic is not someone who believes in nothing. Godin separates faith from religion. Faith is belief in an idea. Religion is the set of rules and practices that grows up around the idea, in companies as well as in churches. Religion can protect faith, but it can also block change, because the rules carry on after the reason for them has gone. Heretics challenge the religion and keep the faith. The distinction gives you a way to argue for change at work without attacking what your colleagues care about. Name the purpose a rule was written to serve, show that the rule no longer serves it, and challenge the rule on those grounds.
 
 ## Fear of criticism
 
-What stops people from leading, Godin argues, is not lack of ability or permission but fear: fear of criticism and of looking foolish. Leaders make people uncomfortable, because change threatens the status quo, so anyone who leads will be criticized. People also become defensive when their practices are questioned, because they confuse their religion with their faith.
+Most people who could lead already have the ability, and nobody is stopping them. Godin argues that what holds them back is fear: of being criticized, and of looking foolish.
 
-His advice is to seek forgiveness rather than permission, acting first and accepting the risk of being wrong.
+The fear is accurate about one thing. Criticism will come. Change threatens the status quo, and leaders make people uncomfortable, so anyone who leads will be criticized. People also turn defensive when their practices are questioned, because they confuse their religion with their faith. Challenge the procedure and they hear an attack on the belief behind it.
 
-The mechanism is that most people would rather avoid criticism than create change, so leadership opportunities go unclaimed by those who could take them.
+The costs fall unevenly. Speak up and the criticism lands on you, personally and soon. Stay quiet and the change simply doesn't happen, which nobody will blame you for. Given that choice, most people avoid the criticism, so openings to lead go unclaimed by the very people who could take them.
 
-Implication: criticism is a sign that something that matters is being attempted. The decision is whether the change is worth it, not whether it will be popular.
+Godin's advice is to seek forgiveness rather than permission: act first, and accept the risk of being wrong. Asking permission invites someone comfortable with the current arrangement to say no. If you are being criticized, that is often a sign you are attempting something that matters. It does not prove you are right. Decide whether the change is worth the criticism, since waiting until it will be popular means waiting until somebody else has led it.
 
 ## Micromovements
 
-Godin's practical advice concerns micromovements, small movements of ten or a thousand people who care about a musician, a product or a cause. He suggests five things a leader should do: publish a manifesto that is free and easy to spread; make it easy for followers to connect with the leader; make it easy for followers to connect with one another; recognize that money is not the point of the movement; and show progress publicly, giving followers ways to contribute.
+You do not need a mass audience. Godin's practical advice concerns micromovements, groups of ten or a thousand people who care about a musician, a product or a cause.
 
-He adds principles for keeping movements alive, among them transparency, a purpose larger than the leader, and defining the movement clearly against the status quo.
+He gives the leader five jobs. Publish a manifesto that is free and easy to spread. Make it easy for followers to connect with you. Make it easy for followers to connect with one another. Recognize that money is not the point of the movement. Show progress publicly, and give followers ways to contribute to it. He adds principles for keeping a movement alive, among them transparency, a purpose larger than the leader, and a clear definition of the movement against the status quo.
 
-The mechanism is that a movement's strength lies in the connections among its members, not only in their connection to the leader. When followers can talk to one another, the tribe sustains itself.
+Each job removes a reason to drift away. A free manifesto travels because passing it on costs nothing. Visible progress tells people their effort is going somewhere. Putting money first would tell followers that they are customers, and customers leave when the deal gets worse.
 
-Implication: building a following requires as much investment in connecting the followers to one another as in reaching them directly.
+The third job is the one leaders tend to skip, because it moves attention away from them. If every connection runs through the leader, the group can only be as active as the leader is. When followers can talk to one another, the tribe sustains itself, and its strength lies in those links. An audience that only listens to you is a mailing list. If you are building a following, spend as much effort introducing followers to one another as you spend reaching them yourself.
 
 ## Limits
 
-- It argues by anecdote. *Publishers Weekly* found it short on pages but long on repetition, with its useful points buried beneath esoteric case studies, and the book presents little evidence on how tribes actually form or succeed.
-- Its advice carries risk. The same review warned that the counsel to seek forgiveness rather than permission should be used with caution, since it can damage careers in cautious organizations.
-- Connection does not guarantee engagement. Research on online communities finds that most members stay passive while a small minority produces most of the activity, which complicates the idea that connecting people readily produces an engaged tribe.
+- It argues by anecdote. The book, published in 2008, is a collection of brief, essay-like sections rather than a sustained argument, and it presents little evidence on how tribes actually form or succeed. *Publishers Weekly* found it short on pages but long on repetition, with its useful points buried beneath esoteric case studies.
+- The advice carries a risk that the reader bears. The same review warned that the counsel to seek forgiveness rather than permission should be used with caution, since it can damage careers in cautious organizations.
+- Connecting people does not mean they will do anything. Research on online communities finds that most members stay passive while a small minority produces most of the activity, which complicates the idea that connecting people readily produces an engaged tribe.
 
 ## Related
 
