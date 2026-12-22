@@ -1,25 +1,28 @@
 ## Thesis
 
-The refractive index arises from the response of electrons in the material to the driving field.
+The refractive index n > 1 arises because bound charges in a material scatter delayed wavelets that add out of phase with the incident wave in the forward direction, slowing the net progression of the wavefront.
 
 ## The main ideas
 
-- The refractive index arises from the response of electrons in the material to the driving field.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- A plane wave in vacuum has speed c; in matter the effective speed is c/n because the field at each atom is incident plus scattered waves.
+- Each oscillator driven at frequency ω radiates with amplitude proportional to the polarizability and lags the driving field slightly.
+- The superposed forward-scattered field shifts the phase of the transmitted wave, equivalent to a reduced phase velocity ω/k = c/n.
+- n(ω) varies with frequency (dispersion); that is why prisms separate colors and why blue and red refract differently.
+- Absorption appears when scattered wavelets are not in phase; resonance at ω₀ produces strong absorption and rapid change in n.
 
-## The argument
+## The origin of the refractive index
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman models an atom as a driven charge oscillator and computes the field it reradiates. Summing over a slab of such sources, he shows that the macroscopic wave picks up an extra phase per unit depth proportional to Nα, the number density times polarizability. The phase advance per length is (ω/c)(n − 1), linking microscopic scattering to Snell's law.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+Near a resonance ω₀ the phase shift changes rapidly, so n(ω) varies across the spectrum (dispersion), foreshadowing blue sky and sunset colors through frequency-dependent scattering.
+
+Implication: when n differs from unity or varies with ω, look for resonant bound charges whose delayed reradiation adds coherently in the direction of propagation.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 31: The origin of the refractive index](https://www.feynmanlectures.caltech.edu/I_31.html).
+Read the full chapter at [Volume I, Chapter 31: The origin of the refractive index](https://www.feynmanlectures.caltech.edu/I_31.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-30]] — previous chapter.
-- [[feynman-i-32]] — next chapter.
+- [[feynman-i-30]] — diffraction of the same waves scattered by many centers.
+- [[feynman-i-32]] — radiation damping when the oscillating charge loses energy to its own field.

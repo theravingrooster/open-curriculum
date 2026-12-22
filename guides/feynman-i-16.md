@@ -1,25 +1,28 @@
 ## Thesis
 
-Energy and momentum form a four-vector; mass is a form of energy.
+The relativistic definitions of energy and momentum are forced by requiring that momentum and total energy form a four-vector whose invariant length is the rest energy mc².
 
 ## The main ideas
 
-- Energy and momentum form a four-vector; mass is a form of energy.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- Momentum is p = mv/√(1 − v²/c²), not mv, so that relativistic momentum is conserved in all frames.
+- The kinetic energy is K = mc²/(√(1 − v²/c²)) − mc²; at low speeds this reduces to ½mv².
+- Total energy is E = mc²/√(1 − v²/c²), which includes the famous rest energy mc² at v = 0.
+- E and the three components of p combine into (E, px, py, pz), a four-vector like space-time coordinates.
+- When mass is converted to energy, as in nuclear reactions, the masses of the products are less than the reactants by Δm = ΔE/c².
 
-## The argument
+## Relativistic energy and momentum
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman motivates the relativistic formulas by asking what definition of momentum makes conservation hold in collisions viewed from different frames. The classical p = mv fails because the transformation of velocity is nonlinear. The corrected momentum, with the Lorentz factor γ = 1/√(1 − v²/c²), does transform correctly together with energy.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+He obtains the energy relation by integrating work on a particle whose inertial mass grows with speed, giving E = γmc² and rest energy mc² at v = 0. The four-vector (E, p) has invariant (ΔE)² − (cΔp)² in every inertial frame.
+
+Implication: any reaction threshold or binding energy must be computed with relativistic energy and momentum; using ½mv² and mv misses mass-energy conversion and mispredicts particle collisions.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 16: Relativistic energy and momentum](https://www.feynmanlectures.caltech.edu/I_16.html).
+Read the full chapter at [Volume I, Chapter 16: Relativistic energy and momentum](https://www.feynmanlectures.caltech.edu/I_16.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-15]] — previous chapter.
-- [[feynman-i-17]] — next chapter.
+- [[feynman-i-15]] — special relativity postulates and Lorentz transformations.
+- [[feynman-i-17]] — space-time geometry and the invariant interval.

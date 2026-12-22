@@ -1,25 +1,28 @@
 ## Thesis
 
-Complex numbers and other algebraic tools simplify the description of oscillations and waves.
+Representing oscillatory motion by Ae^(iωt) and solving linear equations with complex algebra separates the time dependence e^(iωt) from the amplitude problem.
 
 ## The main ideas
 
-- Complex numbers and other algebraic tools simplify the description of oscillations and waves.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- The real displacement is the real part of x = x̃ e^(iωt), where x̃ is a complex amplitude.
+- Differentiation multiplies by iω; the harmonic oscillator equation becomes (k/m − ω²)x̃ = 0 for steady sinusoidal motion.
+- Linear differential equations with constant coefficients have exponential or sinusoidal solutions found by substituting e^(iωt).
+- Impedance of a driven LCR circuit obeys the same algebra as a damped mechanical oscillator.
+- Vector addition of complex amplitudes encodes phase: two voltages in quadrature combine with a 90° phase shift.
 
-## The argument
+## Algebra
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman reviews complex arithmetic as engineering necessity, not abstraction. He solves the driven oscillator by assuming x = x̃ e^(iωt), replacing d/dt with iω, and obtaining x̃ = F̃/(m(ω₀² − ω²)). The pole at ω = ω₀ foreshadows resonance.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+He parallels mechanical and electrical systems: mass, damping, and spring map to inductance, resistance, and capacitance. Adding two currents with different phases is adding complex numbers. He stresses that only the real part has physical meaning at the end, but the complex method avoids trigonometric identities throughout.
+
+Implication: for any linear system with sinusoidal drive, guess a solution proportional to e^(iωt), solve an algebraic equation for the complex amplitude, then read magnitude and phase from x̃.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 22: Algebra](https://www.feynmanlectures.caltech.edu/I_22.html).
+Read the full chapter at [Volume I, Chapter 22: Algebra](https://www.feynmanlectures.caltech.edu/I_22.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-21]] — previous chapter.
-- [[feynman-i-23]] — next chapter.
+- [[feynman-i-21]] — undamped harmonic motion that the complex method generalizes.
+- [[feynman-i-23]] — resonance when the drive frequency approaches ω₀.
