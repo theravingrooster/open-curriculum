@@ -582,7 +582,14 @@ function start() {
   };
   size();
   hero.render();
-  container.classList.add('hero-art--ready');
+  // Paint the first frame at opacity 0, then fade the canvas in (CSS 220ms) so there is
+  // never a flash of the SVG wireframe or an empty/half-drawn WebGL buffer.
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      container.classList.remove('hero-art--static');
+      container.classList.add('hero-art--ready');
+    });
+  });
 
   // Export hook for scripts/hero-media.mjs (renders a square still for assets/hero-static.webp).
   if (params.has('hero-export')) {
