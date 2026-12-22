@@ -1,13 +1,13 @@
 ## Thesis
 
-Social epidemics, from crime and fraud to drug addiction and suicide, are shaped by forces that can be identified and deliberately managed: a small number of people who spread them, the proportions of different groups within a community, and the shared cultural stories that hang over a place and time, and these levers are already being pulled, often without public knowledge.
+Social epidemics, from crime and fraud to drug addiction and suicide, are shaped by forces that can be identified and managed: a small number of people who spread them, the proportions of different groups inside a community, and the shared cultural stories that hang over a place and time. Those levers are already being pulled, often without public knowledge.
 
 ## The main ideas
 
 - Epidemics of behavior are driven by a very small number of superspreaders.
 - An overstory, the shared narrative of a place and time, shapes what people do beneath it.
-- The proportions of different groups within a community change how its members behave, and there may be a threshold, around one-third, at which they shift.
-- Institutions engage in social engineering, deliberately controlling proportions to manage contagion.
+- The mix of groups inside a community changes how its members behave, and there may be a threshold, around one-third, at which they shift.
+- Institutions practice social engineering, deliberately controlling proportions to manage contagion.
 - The same tools that spread harm can be used to stop it, and a change in a culture's story can open a new path.
 - Some of what Gladwell argued in *The Tipping Point* needs revisiting, and the stakes of these ideas are higher than he once thought.
 
@@ -15,11 +15,11 @@ Social epidemics, from crime and fraud to drug addiction and suicide, are shaped
 
 Malcolm Gladwell's *The Tipping Point* (2000) argued that ideas and behaviors spread like epidemics, and that small changes could tip them into widespread adoption. Its examples included the fall in New York's crime rate in the 1990s, which he linked to the broken-windows theory of policing.
 
-*Revenge of the Tipping Point*, published in 2024, returns to these ideas a quarter of a century later. Its focus is the darker side of social epidemics, and its subtitle names its three main concepts: overstories, superspreaders and social engineering.
+*Revenge of the Tipping Point*, published in 2024, returns to these ideas a quarter of a century later. The focus is the darker side of social epidemics, and the subtitle names the three main concepts: overstories, superspreaders and social engineering.
 
 Gladwell has since disowned part of the earlier book. He has said he was too taken with the broken-windows idea and overstated its importance, and he has apologized for his role in promoting a policing approach that led to stop-and-frisk tactics. After a 2013 court ruling, New York's stops fell from hundreds of thousands a year to tens of thousands without the rise in crime that defenders had predicted.
 
-Implication: ideas that have been promoted deserve revisiting when new evidence arrives, especially those that shaped public policy.
+Ideas that have been promoted deserve revisiting when new evidence arrives, especially those that shaped public policy. A theory that helped justify hundreds of thousands of stops is a cost paid by the people who were stopped.
 
 ## Superspreaders
 
@@ -27,9 +27,9 @@ The new book's version of what Gladwell earlier called the law of the few is the
 
 His examples include a 2020 conference held by the biotechnology company Biogen at the Marriott Long Wharf hotel in Boston, which became an early superspreader event of the COVID-19 pandemic, and the opioid epidemic. Purdue Pharma, which made OxyContin, directed its sales efforts at a small number of physicians who wrote a very large share of prescriptions, effectively using superspreaders to spread the drug.
 
-The mechanism is that contagion, whether of a virus or a behavior, is concentrated, so the few who spread it most matter far more than the many who spread it little.
+Contagion, whether of a virus or a behavior, is concentrated, so the few who spread it most matter far more than the many who spread it little. Interventions on those nodes outperform scattershot effort. Purdue did not need every doctor. It needed the doctors who already wrote the most prescriptions, because those doctors were the distribution network.
 
-Implication: epidemics concentrate in few drivers; interventions on those nodes outperform scattershot effort.
+The same concentration explains why a single conference can seed a city. Most attendees spread little. A few spread a great deal. Public health that treats every person as an equal source of risk will spend effort where the spread is thin and miss the nodes where it is thick.
 
 ## Overstories
 
@@ -39,7 +39,9 @@ He uses it to explain why epidemics take hold in some places and not others. Mia
 
 He also finds overstories that changed for the better. The 1978 television miniseries *Holocaust*, in his account, shifted America's overstory and opened far wider public discussion of the genocide.
 
-Implication: local stories explain unusually common behaviors better than individual pathology alone.
+Local stories explain unusually common behaviors better than individual pathology alone. A city does not produce a fraud epidemic only because it happens to contain more dishonest people. It produces one when the local story makes the fraud look ordinary, low-risk, or even expected. Purdue's map of triplicate states shows the same point from the other side: a paperwork rule changed the local cost of prescribing, and the company's sales effort followed the cheaper path.
+
+An overstory is hard to see from inside it, because it feels like common sense. That is why Gladwell treats it as a lever. Change the story of what is normal, and the behavior that depended on that story can lose its cover.
 
 ## The magic third
 
@@ -47,9 +49,9 @@ Gladwell's most debated idea concerns group proportions. Drawing on the sociolog
 
 He also applies proportions to contagion. In a community he calls Poplar Grove, a pseudonym drawn from the research of the sociologists Anna Mueller and Seth Abrutyn, a cluster of teenage suicides spread among students living under intense pressure to succeed.
 
-The mechanism is that the composition of a group, not only the qualities of its individuals, shapes how its members act and what spreads among them.
+The composition of a group, not only the qualities of its individuals, shapes how its members act and what spreads among them. Changing the mix changes the outcome. A token is watched as a representative of a category. Once the minority is large enough, the watching eases and the person can act as a person.
 
-Implication: group composition drives collective behavior; changing the mix changes the outcome.
+Poplar Grove is Gladwell's darker use of the same idea. Under intense pressure to succeed, a cluster of deaths can spread because the local mix and the local story make suicide a conceivable response. The individuals matter. The proportions and the pressure around them matter too.
 
 ## Social engineering
 
@@ -57,9 +59,9 @@ Gladwell's third concept is social engineering: institutions deliberately managi
 
 Gladwell argues that by recruiting athletes for niche sports, played in his account mostly by students from wealthier families, Harvard engineers the class composition of its student body while appearing to admit on merit. Its women's rugby team becomes, in his telling, a tool for managing who gets in.
 
-The mechanism is that institutions that control who joins a group can shape its culture, and they often do so quietly.
+Institutions that control who joins a group can shape its culture, and they often do so quietly. Merit categories shape who enters and therefore how the group behaves. A sport that looks like a side activity can be an admissions channel. The public story is talent and fairness. The private result is a class mix the institution prefers.
 
-Implication: merit categories shape who enters and therefore how the group behaves.
+Gladwell's point is not that every institution admits this. It is that proportions are already being managed, often without a public account of the goal. Once that is true, the argument over contagion is also an argument over who gets to set the mix.
 
 ## Limits
 
