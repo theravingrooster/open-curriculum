@@ -17,19 +17,13 @@ Jung Chang, author of the family memoir *Wild Swans*, and her husband, the histo
 
 Its opening sentence states the thesis: Mao, who for decades held absolute power over a quarter of the world's population, was responsible for well over 70 million deaths in peacetime, more than any other twentieth-century leader. The rest of the book is organized to show that this outcome followed from his character and choices, not from circumstance or the excesses of subordinates.
 
-The authors present the figure as the cumulative toll of famine, purges, labor camps and political campaigns. It is not broken down into a verifiable count; critics regard it as an estimate whose basis is not fully explained.
-
-Implication: a ruler's death toll includes famine and purges enabled by policy, not only executions the ruler personally ordered.
+The authors present the figure as the cumulative toll of famine, purges, labor camps and political campaigns. It is not broken down into a verifiable count; critics regard it as an estimate whose basis is not fully explained. A death toll that counts only hand-signed executions misses the real ledger. Famine and purges enabled by policy belong on it too.
 
 ## A character formed early
 
 Chang and Halliday trace Mao's outlook to his twenties. In the winter of 1917 and 1918, aged 24, he wrote extensive notes in the margins of a Chinese translation of the German philosopher Friedrich Paulsen's *A System of Ethics*. The authors quote from these notes to show a young man who rejected obligations to others: in their rendering, people like him had a duty only to themselves and none to other people.
 
-They present these notes as the key to his conduct for the rest of his life: indifference to suffering, delight in upheaval, and the treatment of everyone, including his wives, children and closest comrades, as instruments of his own ambition.
-
-The mechanism, as they argue it, is that the revolution did not corrupt Mao. He used the revolution, recognizing it as the route to unchecked power.
-
-Implication: early, private statements of values can predict how a person will behave once constraints are removed.
+They present these notes as the key to his conduct for the rest of his life: indifference to suffering, delight in upheaval, and the treatment of everyone, including his wives, children and closest comrades, as instruments of his own ambition. On this reading the revolution did not corrupt Mao. He used the revolution, recognizing it as the route to unchecked power. Early, private statements of values matter because they predict what happens once the constraints come off. Watch what someone writes when nobody yet has the power to punish them for it.
 
 ## The Long March revised
 
@@ -37,11 +31,7 @@ The Long March of 1934 and 1935, the Red Army's retreat across China to the nort
 
 They claim that Chiang Kai-shek, the Nationalist leader, allowed the Red Army to escape, as part of a bargain with Stalin to recover his son, Chiang Ching-kuo, who was being held in the Soviet Union. They argue that Mao's leadership during the march was marked by scheming against rivals that cost his own forces dearly.
 
-Their most specific challenge concerns the Battle of Luding Bridge, celebrated as the heroic crossing of a chain bridge under enemy fire. The authors assert that there was no battle at the bridge, relying on the testimony of a local witness interviewed about sixty years later and on circumstantial evidence about casualties and timing.
-
-The mechanism, in their account, is propaganda: the Party built its legitimacy on a heroic origin story, and the story was shaped to serve Mao.
-
-Implication: founding myths serve the storyteller in power; controlled narrative is evidence of political interest, not neutral history.
+Their most specific challenge concerns the Battle of Luding Bridge, celebrated as the heroic crossing of a chain bridge under enemy fire. The authors assert that there was no battle at the bridge, relying on the testimony of a local witness interviewed about sixty years later and on circumstantial evidence about casualties and timing. Founding myths serve the storyteller in power. A controlled narrative is evidence of political interest, not neutral history. Ask who benefits from the version that became sacred.
 
 ## Stalin and the war with Japan
 
@@ -49,11 +39,7 @@ The authors argue that Mao's rise depended throughout on the Soviet Union, which
 
 One of their most contested claims concerns the outbreak of full-scale war with Japan in 1937. They argue that Zhang Zhizhong, the Nationalist general commanding the Shanghai–Nanjing garrison, was a long-term Communist agent whom Stalin activated in August 1937 to provoke fighting in Shanghai and draw Chiang into a war with Japan, relieving Japanese pressure on the Soviet Union.
 
-They also argue that Mao preferred to let the Nationalists bear the burden of fighting Japan, preserving his own forces for the civil war that followed.
-
-The mechanism, in their account, is that Mao and the Communist Party served Soviet strategic interests in exchange for the support that made their victory possible.
-
-Implication: foreign money and direction often animate 'domestic' civil wars.
+They also argue that Mao preferred to let the Nationalists bear the burden of fighting Japan, preserving his own forces for the civil war that followed. In their account, Mao and the Communist Party served Soviet strategic interests in exchange for the support that made their victory possible. Domestic civil wars often have foreign money and foreign direction inside them. Follow the backer, not only the local slogans.
 
 ## The famine and the superpower program
 
@@ -61,9 +47,7 @@ The authors' account of the Great Leap Forward, Mao's campaign from 1958 to indu
 
 Their central argument is that the famine was not merely the result of mistaken policy. Mao's government exported large quantities of food to the Soviet Union and elsewhere to pay for military technology, including the atomic bomb, while people in the countryside starved. Had the food not been exported, the authors argue, very likely no one would have died of hunger.
 
-They use as a chapter heading a remark Mao made at a party meeting in Wuchang in November 1958: that with so many projects under way, half of China might well have to die. Critics have argued that in context the remark warned against overwork rather than accepting mass death.
-
-Implication: crisis spending and exports reveal government aims clearer than rhetoric.
+They use as a chapter heading a remark Mao made at a party meeting in Wuchang in November 1958: that with so many projects under way, half of China might well have to die. Critics have argued that in context the remark warned against overwork rather than accepting mass death. Rhetoric is cheap. Crisis spending and exports reveal government aims more clearly. When grain leaves a hungry country to buy weapons, the priority is not the people who grow the grain.
 
 ## Limits
 

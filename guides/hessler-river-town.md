@@ -17,9 +17,7 @@ Peter Hessler arrived in Fuling, a city of about 200,000 people on the Yangtze R
 
 The book follows his gradual change of position. At first he is an object of curiosity and suspicion who cannot speak to anyone outside the college. He studies Chinese with two tutors, Teacher Liao and Teacher Kong, and as his Mandarin improves the town opens to him. He takes a Chinese name, Ho Wei, and finds that the name comes with a persona: friendly, a little unsophisticated, someone people can talk to.
 
-The mechanism is that language is not only a means of communication but a means of belonging. Speaking Chinese let him enter conversations, friendships and arguments that were closed to him as a foreigner who needed an interpreter.
-
-Implication: place knowledge requires fluent enough language to err in it and a stay long enough for performance to drop; Hessler's method depends on both.
+Language is not only a means of communication. It is a means of belonging. Speaking Chinese let him enter conversations, friendships and arguments that were closed to him as a foreigner who needed an interpreter. Place knowledge requires fluent enough language to err in it, and a stay long enough for performance to drop. Hessler's method depends on both. Without them you get the official tour and the tourist caricature, not the town.
 
 ## Shakespeare with Chinese characteristics
 
@@ -27,9 +25,7 @@ Hessler's students were training to become English teachers. Teaching them Weste
 
 Yet the students' responses were also inventive and personal. Asked to write about Shakespeare's eighteenth sonnet, they described the beloved in the conventions of classical Chinese poetry, with fingers like scallions. When they staged a version of *Don Quixote*, the hero became Lei Feng, the model soldier of Communist propaganda, and offered his squire the island of Taiwan.
 
-The mechanism is that people absorb the frameworks they are taught and then use them creatively, combining official language with their own humor and culture.
-
-Implication: official vocabulary understates private belief; behavior with words reveals the gap.
+People absorb the frameworks they are taught and then use them creatively, combining official language with their own humor and culture. Official vocabulary understates private belief. Behavior with words—jokes, substitutions, local poetic habits—reveals the gap. Treat classroom slogans as the only evidence and you will misread what students actually think.
 
 ## History in the classroom
 
@@ -37,9 +33,7 @@ Implication: official vocabulary understates private belief; behavior with words
 
 The handover set off what amounted to Hessler's personal Opium War. One of his tutors, a committed nationalist, held him to account for Britain's and the West's role in the nineteenth-century wars that had forced China to cede Hong Kong, and they argued about history as if it were a current grievance.
 
-The mechanism is that national humiliation, taught as the core of modern Chinese history, was felt as a personal injury, and a Westerner became its representative whether he wished to or not.
-
-Implication: in another country, history is present and personal, and one is held responsible for the record of the country one comes from.
+National humiliation, taught as the core of modern Chinese history, was felt as a personal injury, and a Westerner became its representative whether he wished to or not. In another country, history is present and personal. You are held responsible for the record of the country you come from. Expect that, and do not confuse your distance from past events with other people's distance from them.
 
 ## Being watched
 
@@ -47,29 +41,19 @@ Life in Fuling, for a foreigner, meant constant attention. People called out wai
 
 The book records how this changed. As Hessler spoke more Chinese, became known in the town and returned day after day to the same streets, shops and restaurants, the hostility and spectacle gave way to familiarity and, with some people, friendship.
 
-The mechanism is that much of the hostility was a response to strangeness rather than to the person. Familiarity, repeated contact and the ability to answer back in the local language reduced it.
-
-Implication: Hessler's Fuling hostility eases with sustained presence, not argument.
+Much of the hostility was a response to strangeness rather than to the person. Familiarity, repeated contact and the ability to answer back in the local language reduced it. Argument does not dissolve that kind of suspicion. Sustained presence does. Keep showing up until you stop being a spectacle, then the town starts treating you as someone who lives there.
 
 ## The marks of the revolution
 
 Fuling's people carried their history with them. Across from the college gate, the Huang family ran a noodle restaurant where Hessler ate often; Huang's grandfather, a landlord, had been executed in the land reform after the Communist victory. The town's Catholic church, founded in the nineteenth century, had a priest, Father Li. When Hessler's father, who spoke no Chinese, visited, he and Father Li, who spoke no English, found that they could share parts of the Latin Mass.
 
-These lives show a country in transition: families that had survived political campaigns now running small businesses, and religious institutions surviving as the state relaxed its control.
-
-The mechanism is that the revolution's violence did not disappear when the policies changed; it remained in family memories, but people adapted and moved on with remarkable pragmatism.
-
-Implication: post-upheaval populations carry private historical weight under practical surfaces.
+These lives show a country in transition: families that had survived political campaigns now running small businesses, and religious institutions surviving as the state relaxed its control. The revolution's violence did not disappear when the policies changed. It remained in family memories, yet people adapted and moved on with remarkable pragmatism. Post-upheaval populations carry private historical weight under practical surfaces. Do not mistake a noodle shop's calm for an empty past.
 
 ## The river and the dam
 
 The Yangtze dominates the book. Downstream, the Three Gorges Dam was under construction, and its reservoir would flood part of Fuling and force more than a million people along the river to move. Among the sites to be submerged was White Crane Ridge, a rock in the river whose carved inscriptions recorded low water levels going back more than a thousand years.
 
-For Hessler, the dam stood for the scale and confidence of a state that could remake geography and move entire towns in the name of development, and for the indifference with which local history and individual lives were treated in the process.
-
-The mechanism is that a state focused on growth and national strength treats the losses of particular places as acceptable costs.
-
-Implication: development projects destroy communities and histories as well as creating infrastructure.
+For Hessler, the dam stood for the scale and confidence of a state that could remake geography and move entire towns in the name of development, and for the indifference with which local history and individual lives were treated in the process. A state focused on growth and national strength treats the losses of particular places as acceptable costs. Development projects destroy communities and histories as well as creating infrastructure. Score both sides of the ledger, not only the megawatts.
 
 ## Limits
 
