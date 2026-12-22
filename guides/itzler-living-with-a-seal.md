@@ -15,55 +15,47 @@ Most people live far inside their real limits, held there by comfort and routine
 
 Jesse Itzler had done well by any ordinary measure. A former rapper, he co-founded Marquis Jet, a company selling time on private jets, which was sold to NetJets, and was a partner in Zico coconut water, later sold to Coca-Cola. He was married to Sara Blakely, the founder of Spanx.
 
-But he felt he was living on autopilot. At a 100-mile race in San Diego, which he ran as part of a relay team, he noticed a large man running the whole distance alone, finishing despite obvious pain. The man was a Navy SEAL. Afterward, Itzler invited him to live with his family for a month and train him.
+He still felt he was living on autopilot. Routines can become a rut: wake up, work, dinner, repeat. At a 100-mile race in San Diego, which he ran as part of a relay team, he noticed a large man running the whole distance alone, finishing despite obvious pain. The man was a Navy SEAL. Itzler's team had a tent, masseuses and food. The SEAL had a folding chair, a bottle of water and a bag of crackers. Around mile 70, Itzler later said, the SEAL had broken the small bones in both feet and had kidney damage, and he finished anyway.
 
-The SEAL moved into Itzler's apartment in Manhattan in 2010, alongside Itzler, Sara and their infant son. Itzler kept a diary of each day, and the book, published in 2015, follows it day by day.
+Afterward Itzler flew out, sat with him, and invited him to live with the family for a month and train him. The SEAL's condition: do what I say, no matter what. He moved into Itzler's Manhattan apartment in 2010, with Itzler, Sara and their infant son. Itzler kept a daily diary. The 2015 book, *Living with a SEAL: 31 Days Training with the Toughest Man on the Planet*, follows it day by day.
 
-Implication: a comfortable life can quietly stop stretching. People who live by different standards are worth finding and spending time near.
+A comfortable life can quietly stop stretching. People who live by different standards make the gap visible.
 
 ## If it doesn't suck
 
-The SEAL's mantra, as Itzler records it, was "If it doesn't suck, we don't do it." Training was not designed to be pleasant or efficient. It was designed to be hard.
+The SEAL's mantra, as Itzler records it, was "If it doesn't suck, we don't do it." Training was not designed to be pleasant or efficient. It was designed to be hard. The SEAL's own claim, later repeated in interviews, is that the only way to gain mental toughness is to do things you are not happy doing. Stay inside what already feels satisfying and you stay where you are.
 
-From the start the SEAL set extreme tasks, including, early on, a session of 100 pull-ups. The days were filled with runs through a New York winter and other ordeals chosen for their difficulty. The SEAL did not explain or negotiate. He told Itzler what to do and expected it done.
+From the start the SEAL set extreme tasks. On the first day he asked how many pull-ups Itzler could do. Itzler managed about eight, then six, then three or four, and said he was done. The SEAL told him they were not leaving until he did 100 more. Itzler did them one at a time. The days that followed were filled with runs through a New York winter and other ordeals chosen for their difficulty. The SEAL did not explain or negotiate. He told Itzler what to do and expected it done.
 
-Itzler's diary records his disbelief, exhaustion and resentment, and his gradual discovery that he could do what was asked.
-
-The mechanism is that discomfort experienced voluntarily and repeatedly becomes familiar, so that the next challenge seems less daunting.
-
-Implication: something hard done regularly trains tolerance for difficulty, independent of any immediate goal.
+Itzler's diary records his disbelief, exhaustion and resentment, and his gradual discovery that he could do what was asked. Discomfort experienced voluntarily and repeatedly becomes familiar, so the next challenge seems less daunting. Something hard done regularly trains tolerance for difficulty, independent of any immediate goal.
 
 ## The 40 percent rule
 
-The best-known idea from the book is what has become known as the 40 percent rule. The SEAL taught Itzler that when your mind tells you that you are completely exhausted and cannot go on, you are only about 40 percent done. The remaining capacity is there, but the mind stops you long before the body would.
+The best-known idea from the book is what has become known as the 40 percent rule. The SEAL taught Itzler that when your mind tells you that you are completely exhausted and cannot go on, you are only about 40 percent done. The remaining capacity is there, but the mind stops you long before the body would. Another line Itzler records from him is "control your mind, son."
 
-The rule is a heuristic, not a measurement. Its point is that the feeling of being finished is a signal sent early, to protect you, and that it can be questioned.
+The rule is a heuristic, not a measurement. Its point is that the feeling of being finished is a signal sent early, to protect you, and that it can be questioned. The brain signals exhaustion well before the body reaches its true limits, and most people obey the signal without testing it.
 
-The mechanism is that the brain signals exhaustion well before the body reaches its true limits, and most people obey the signal without testing it.
-
-Implication: the feeling of having nothing left is information rather than fact. The question is whether a little more is possible.
+The first-day pull-ups were the demonstration. Itzler believed he had nothing left after a handful of reps. He then did a hundred more. The feeling of having nothing left is information rather than fact. The useful question is whether a little more is possible, and the only way to find out is to try after the mind has already voted no.
 
 ## Appreciation for difficulty
 
-What Itzler took from the month, he said afterward, was an appreciation for difficulty. The SEAL drew more satisfaction from a challenge the harder it was, and Itzler came to see that mindset as the real lesson, more than any fitness gains.
+What Itzler took from the month, he said afterward, was an appreciation for difficulty. The SEAL drew more satisfaction from a challenge the harder it was, and Itzler came to see that mindset as the real lesson, more than any fitness gains. He later described finding a reserve tank he had not known he had.
 
-Itzler, who had prided himself on his busy, productive life, also noticed how differently the SEAL used his time, with a discipline that left little room for the distractions of an ordinary day.
+Itzler, who had prided himself on his busy, productive life, also noticed how differently the SEAL used his time, with a discipline that left little room for the distractions of an ordinary day. The contrast was the point of the live-in setup. A visitor for an hour can be admired and then forgotten. A man in the apartment for 31 days makes the difference in standards impossible to ignore.
 
-He has since built much of his public life around the idea, organizing endurance events and promoting the habit of doing one hard thing regularly.
+Itzler has since built much of his public life around the idea, organizing endurance events and promoting the habit of doing one hard thing regularly. He has said he tries to sign up each year for one event he does not think he can complete, or that he knows will be miserable, because those events build grit.
 
-The mechanism is that people who seek out difficulty rather than avoiding it stop treating obstacles as reasons to stop.
-
-Implication: chosen difficulty reframes unavoidable hardship in Itzler's arc with the SEAL.
+People who seek out difficulty rather than avoiding it stop treating obstacles as reasons to stop. Chosen difficulty reframes unavoidable hardship. The month did not make Itzler a SEAL. It changed the baseline he used to judge whether a day had been hard.
 
 ## The SEAL
 
-In the book, the SEAL is never named. He was later identified as David Goggins, who served in the Air Force before completing SEAL training, became an ultramarathon runner, and later wrote his own memoir, *Can't Hurt Me*.
+In the book, the SEAL is never named. He was later identified as David Goggins, who served in the Air Force before completing SEAL training, became an ultramarathon runner, and later wrote his own memoir, *Can't Hurt Me*. Itzler has said Goggins lost 100 pounds in 60 days to try out for the SEALs.
 
-Itzler presents him as a figure of almost mythic toughness: intense, uncompromising, often baffling to a man used to comfort, and occasionally funny in his total refusal to bend. Much of the book's humor comes from the clash between the SEAL's discipline and Itzler's soft, privileged life.
+Itzler presents him as a figure of almost mythic toughness: intense, uncompromising, often baffling to a man used to comfort, and occasionally funny in his total refusal to bend. Much of the book's humor comes from the clash between the SEAL's discipline and Itzler's soft, privileged life. The SEAL thought Itzler was crazy for inviting a stranger to move in. He stayed because he became convinced Itzler wanted to push himself.
 
-The mechanism is that a person who has pushed through extreme hardship can serve as living proof that limits are further away than they seem.
+A person who has pushed through extreme hardship can serve as living proof that limits are further away than they seem. Extreme performers demonstrate upper bounds. They are not a default training plan for everyone else. The useful transfer is the refusal of the first quit signal, not a copy of Goggins's volume.
 
-Implication: extreme performers demonstrate upper bounds, not default training plans.
+The live-in month also shows the cost of that refusal. Itzler had money, a spouse, a child and a career that could absorb a month of disruption. The SEAL's methods assume someone is watching and will not accept the excuse. Most readers will have to supply that enforcement themselves, or find a cheaper version of it.
 
 ## Limits
 

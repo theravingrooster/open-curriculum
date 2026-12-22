@@ -1,90 +1,72 @@
 ## Thesis
 
-Excellence in any competitive discipline comes less from talent than from a learnable process: treating ability as something built through effort, mastering a few fundamentals in great depth until they become intuition, accepting losses as investment, and training the capacity to perform calmly under pressure.
+Excellence in a competitive craft is a learnable process: treat ability as something built by effort, drive a few fundamentals so deep they run without thought, take losses as tuition, and train a calm that still works when the room is loud.
 
 ## The main ideas
 
-- Learners who see ability as fixed become brittle when things get hard. Those who see it as built through effort rise to difficulty.
-- Technique is learned consciously, then internalized until it works without thought: numbers to leave numbers.
-- Resilient focus, the soft zone, bends with disruption instead of breaking. The best performers turn disruption to advantage.
-- Defeats usually come from a chain of errors after the first one, driven by the failure to accept a changed situation.
-- Progress requires investment in loss: accepting repeated defeat while learning instead of protecting the ego.
-- Depth beats breadth. Mastering one technique in miniature teaches more than learning many superficially.
-- The calm of peak performance can be trained and triggered by a compressed routine.
+- People who treat ability as fixed crack when the work gets hard. People who treat it as built by effort stay in the fight.
+- Technique starts as conscious rules, then sinks in until it runs without counting. Waitzkin calls this numbers to leave numbers.
+- Hard-zone focus needs silence and snaps when the world interrupts. Soft-zone focus bends with disruption and can use it.
+- A first mistake rarely kills a game. The chain of errors after it does, because the player refuses the new position.
+- New skill is bought with repeated defeat. Protecting the ego by avoiding stronger opponents stops the purchase.
+- Depth on one technique teaches the principles behind many. Breadth without internalization teaches none.
+- Peak calm can be conditioned by a routine, then compressed until a short trigger produces the same state.
 
 ## Two approaches to learning
 
-Josh Waitzkin was a chess prodigy, the subject of his father's book *Searching for Bobby Fischer* and its 1993 film, and a U.S. Junior Chess Champion. He later left chess for the martial art Tai Chi Chuan and won world titles in its competitive form, Push Hands. The book draws a single theory of learning from both careers.
+Josh Waitzkin was a chess prodigy, the subject of his father's book *Searching for Bobby Fischer* and its 1993 film, and a U.S. Junior Chess Champion. He later left chess for Tai Chi Chuan and won world titles in its competitive form, Push Hands. The book draws one theory of learning from both careers.
 
-Its foundation is a distinction he takes from the psychologist Carol Dweck. Entity theorists believe ability is fixed: they succeed because they are smart at something. Incremental theorists believe ability grows with effort: they succeed because they worked hard at it. When material becomes difficult, incremental learners rise to the challenge, while entity learners lose confidence and give up, because failure seems to reveal a fixed limit.
+The foundation is a split he takes from the psychologist Carol Dweck. Entity theorists believe ability is fixed: they succeed because they are smart at something. Incremental theorists believe ability grows with effort: they succeed because they worked. When the material gets hard, incremental learners rise. Entity learners lose confidence and quit, because failure looks like proof of a ceiling.
 
-Waitzkin traces this to how children are praised and taught. A child praised for being a natural learns to avoid situations where that label could be disproved; a child who learns that skill comes from effort welcomes difficult problems. In his words, believing that success depends on ingrained ability rather than resilience and hard work leaves a person "brittle in the face of adversity."
-
-Implication: effort and process are praised rather than talent, in oneself and in anyone taught. Difficulty is treated as the sign of learning rather than the limit of ability.
+Waitzkin traces this to praise. A child praised as a natural starts avoiding situations that could disprove the label. A child who learns that skill comes from effort welcomes hard problems. In his words, believing that success depends on ingrained ability rather than resilience and hard work leaves a person "brittle in the face of adversity." Praise the process, in yourself and in anyone you teach. Treat difficulty as the sign that learning is happening.
 
 ## Numbers to leave numbers
 
-Waitzkin describes expertise as the conversion of explicit knowledge into intuition. A chess beginner learns the point values of the pieces, a knight or bishop worth three pawns, a rook five and a queen nine, and counts them before every exchange. A strong player no longer counts: the values have been absorbed into a feel for the position, which also accounts for factors the numbers ignore.
+A chess beginner learns the point values of the pieces, a knight or bishop worth three pawns, a rook five and a queen nine, and counts them before every exchange. A strong player no longer counts. The values have been absorbed into a feel for the position, which also covers factors the numbers ignore.
 
-He calls the process numbers to leave numbers, or form to leave form. Technical information is studied and practised consciously until it becomes what he calls natural intelligence, operating without deliberate thought. Only then is the mind free to attend to what the rules do not cover.
+Waitzkin calls the process numbers to leave numbers, or form to leave form. Technical information is studied and practised consciously until it becomes what he calls natural intelligence, operating without deliberate thought. Only then is the mind free for what the rules do not cover.
 
-The mechanism is that conscious attention is limited. A player still calculating basic values has no attention left for the deeper features of the position; once the basics run unconsciously, attention moves up a level.
-
-Implication: Waitzkin's progression requires thoughtless fundamentals before feel; explicit structure precedes intuition.
+Conscious attention is scarce. A player still calculating basic values has nothing left for the deeper features of the position. Once the basics run on their own, attention moves up a level. Waitzkin's progression requires fundamentals that no longer need thought. Explicit structure comes first. Feel comes after.
 
 ## The soft zone
 
-Waitzkin distinguishes two kinds of concentration. The hard zone depends on the world cooperating: it requires silence and calm, and it snaps when something disrupts it. The soft zone is a resilient, flexible focus that absorbs disruptions without breaking, like a blade of grass that bends in a storm while a dry twig snaps.
+Waitzkin splits concentration into two kinds. The hard zone depends on the world cooperating: it needs silence and calm, and it snaps when something disrupts it. The soft zone is a flexible focus that absorbs disruption without breaking, like a blade of grass that bends in a storm while a dry twig snaps.
 
-His example is a tournament in his youth in which a song stuck in his head ruined his concentration. Rather than seeking perfect silence, he trained with loud music playing until he could think to the rhythm of the song. He describes playing on, absorbed, through an earthquake that shook a tournament hall.
+As a boy he had a tournament wrecked by a song stuck in his head. Instead of hunting for perfect silence, he trained with loud music until he could think to the rhythm of the song. He later played on, absorbed, through an earthquake that shook a tournament hall.
 
-He describes a progression in three steps: learning to flow with whatever happens, then learning to use whatever happens to one's advantage, and finally becoming self-sufficient enough to create one's own challenges rather than depend on outside ones. He applied it when he broke his hand before a national Push Hands championship: instead of withdrawing, he trained his other side intensively, and when the injured hand healed, his weaker side had become far stronger.
-
-Implication: Waitzkin trains under competitive noise; setbacks become data because ideal conditions never arrive.
+He describes three steps: learn to flow with whatever happens, then learn to use whatever happens, then become self-sufficient enough to create your own challenges instead of waiting for outside ones. When he broke his hand before a national Push Hands championship, he did not withdraw. He trained the other side hard. When the injured hand healed, the weaker side had become far stronger. Ideal conditions never arrive. Train under the noise you will actually face, and treat a setback as material.
 
 ## The downward spiral
 
-Waitzkin observes that in chess, a first mistake is rarely fatal. Games are lost through the chain of errors that follows it: the second, third and fourth mistakes.
+In chess a first mistake is rarely fatal. Games are lost through the chain that follows: the second, third and fourth mistakes.
 
-The mechanism is emotional. A player who has just made an error often clings to the sense that he still holds an advantage. He rejects lines that are now merely equal and pushes, with hollow confidence, for more than the position offers, compounding the damage.
+The driver is emotional. A player who has just erred often clings to the sense that he still holds an advantage. He rejects lines that are now merely equal and pushes, with hollow confidence, for more than the position offers. The damage compounds.
 
-The remedy is to recognize the moment the situation has changed and to reassess it from scratch, accepting the new reality instead of playing for the position one used to have.
-
-Implication: after any mistake, stop and reassess the situation as it now is. The second error, made while reacting to the first, is the one that does the most harm.
+The remedy is to notice that the situation has changed and reassess it from scratch, accepting the new reality instead of playing for the position you used to have. After any mistake, stop and look at the board as it now is. The second error, made while reacting to the first, does the most harm.
 
 ## Investment in loss
 
-After the success of *Searching for Bobby Fischer*, Waitzkin found that fame had turned chess into a performance for others, and he lost his love of the game. He turned to Tai Chi, studying under the teacher William C.C. Chen in New York and starting again as a beginner.
+After *Searching for Bobby Fischer*, fame turned chess into a performance for other people, and Waitzkin lost his love of the game. He turned to Tai Chi, studying under William C.C. Chen in New York and starting again as a beginner.
 
-Chen's term for the attitude Waitzkin needed was investment in loss: giving oneself up to the learning process, accepting being thrown and beaten repeatedly in Push Hands while retraining the instinct to meet force with force. The aim of the Tai Chi classics is to yield and redirect, so that a small force deflects a large one; learning it requires losing to stronger opponents for a long time.
+Chen's name for the attitude Waitzkin needed was investment in loss: give yourself up to the learning, accept being thrown and beaten in Push Hands, and retrain the instinct to meet force with force. The Tai Chi classics aim at yielding and redirecting, so a small force deflects a large one. Learning that requires losing to stronger opponents for a long time.
 
-Waitzkin describes months of being slammed by a much larger training partner. He stopped flinching, began to sense attacks earlier and eventually dominated the partner.
-
-The mechanism is that protecting the ego, by avoiding stronger opponents or relying on strengths one already has, prevents the losses through which new skills are learned.
-
-Implication: training partners and problems that will win are sought. Progress is judged by what is learned from each loss, not by the record.
+Waitzkin spent months being slammed by a much larger training partner. He stopped flinching, began to sense attacks earlier, and eventually dominated the partner. Avoiding stronger opponents, or leaning only on strengths you already have, protects the ego and blocks the losses through which new skills are learned. Seek partners and problems that will beat you. Judge progress by what each loss taught, not by the record.
 
 ## Making smaller circles
 
-Waitzkin's method for mastering a technique is to make smaller circles. A movement is practised large and slow until its essential principle is felt, then compressed step by step, keeping its power while making it smaller and faster, until it is nearly invisible to an opponent.
+Waitzkin's method for mastering a technique is to make smaller circles. Practise a movement large and slow until its essential principle is felt, then compress it step by step, keeping the power while making it smaller and faster, until an opponent can barely see it.
 
-The principle is depth over breadth. In his phrase, depth beats breadth any day of the week: it is better to plunge into the detailed mystery of the micro in order to understand what makes the macro tick. One technique learned deeply teaches the principles behind many; many learned superficially teach none.
+The principle is depth over breadth. In his phrase, depth beats breadth any day of the week: plunge into the detailed mystery of the micro to understand what makes the macro tick. One technique learned deeply teaches the principles behind many. Many learned superficially teach none.
 
-The same idea governs his account of how expertise speeds up perception, which he calls slowing down time. Through chunking, the mind's ability to assimilate many pieces of information into a single file accessed as one, an expert perceives more in a moment with less conscious effort. What looks to observers like mystical intuition, such as a Tai Chi master seeming to read an opponent's mind, is refined perception of small cues built through this kind of layered practice.
-
-Implication: depth on fewer principles beats breadth without internalization in deliberate practice.
+The same idea explains how expertise speeds up perception, which he calls slowing down time. Through chunking, the mind's habit of packing many pieces of information into a single file, an expert takes in more in a moment with less conscious effort. What looks like mystical intuition, a Tai Chi master seeming to read an opponent's mind, is refined perception of small cues built by this layered practice.
 
 ## Building your trigger
 
-Waitzkin's final technique is a method for reaching a state of calm focus on demand. His example is Dennis, a business executive who froze in high-pressure meetings but was entirely at ease when playing catch with his son.
+Waitzkin's last technique is a way to reach calm focus on demand. His example is Dennis, a business executive who froze in high-pressure meetings but was entirely at ease playing catch with his son.
 
-Dennis built a routine to precede the game of catch: a light snack, a period of meditation, stretching and a few minutes of music by Bob Dylan, each step lasting about ten to fifteen minutes. After he practised it daily for about a month, the routine itself began to induce the calm he felt during catch. He then ran it before important meetings, and the state transferred.
+Dennis built a routine before the game of catch: a light snack, meditation, stretching and a few minutes of music by Bob Dylan, each step lasting about ten to fifteen minutes. After practising it daily for about a month, the routine itself began to induce the calm he felt during catch. He then ran it before important meetings, and the state transferred.
 
-Waitzkin then compresses the routine in the manner of smaller circles, shortening each step until a brief trigger, eventually little more than a thought, produces the same state.
-
-The mechanism is conditioning: a routine reliably paired with a mental state comes to produce that state, and once established, the routine can be shortened.
-
-Implication: the activity in which focus and calm are highest is identified. A fixed routine is built around it, then shortened until it can be used before any high-pressure event.
+Waitzkin then compresses the routine the way he compresses a Tai Chi circle, shortening each step until a brief trigger, eventually little more than a thought, produces the same state. A routine reliably paired with a mental state comes to produce that state, and once it is established the routine can be shortened. Find the activity in which focus and calm are already highest. Build a fixed routine around it, then shorten it until it can be used before any high-pressure event.
 
 ## Limits
 

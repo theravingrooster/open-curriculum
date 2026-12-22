@@ -1,84 +1,70 @@
 ## Thesis
 
-Mastery is not the product of innate genius but of a process anyone can follow: discovering one's inborn inclinations, submitting to a long apprenticeship, absorbing a mentor's knowledge, learning to read people, and accumulating experience until expert knowledge becomes intuition that sees further than others can.
+Mastery is a process anyone can follow: find the inclination that was already there in childhood, submit to a long apprenticeship, take what a mentor can give, learn to read people, and pile up experience until expert knowledge becomes intuition that sees further than others can.
 
 ## The main ideas
 
 - Each person has a primal inclination, visible in childhood, that points toward a Life's Task. Finding it is the first step.
-- After formal education comes an apprenticeship whose goal is the transformation of the mind, not money or status.
+- After formal education comes an apprenticeship whose goal is a changed mind, not money or status.
 - Apprenticeship has three stages: deep observation, skills acquisition and experimentation.
-- A mentor compresses years of learning, but the apprentice must eventually transform the mentor's ideas and move beyond them.
-- Many talented people fail through naivety about others. Social intelligence is a separate skill to be learned.
-- Creativity needs the open, childlike mind kept alive inside expert knowledge, and tolerance of uncertainty.
-- Mastery is intuition built from long experience, fusing the rational with the intuitive.
+- A mentor compresses years of learning. The apprentice still has to transform the mentor's ideas and then leave.
+- Many talented people fail because they are naive about others. Social intelligence is a separate skill.
+- Creativity needs the open, childlike mind kept alive inside expert knowledge, plus a tolerance for uncertainty.
+- Mastery is intuition built from long experience, joined to rational analysis rather than set against it.
 
 ## The Life's Task
 
-Robert Greene opens with Leonardo da Vinci, born outside marriage and barred from university, who spent his childhood drawing and was apprenticed to the painter Andrea del Verrocchio. The pattern, Greene argues, recurs in every master: an early, intense attraction to a particular field, which he calls a primal inclination, that points toward a person's Life's Task.
+Leonardo da Vinci was born outside marriage, barred from university, and spent his childhood drawing until he was apprenticed to Andrea del Verrocchio. Greene treats that opening as a template. Every master, he argues, shows an early, intense pull toward one field. He calls it a primal inclination, and he says it points toward a Life's Task.
 
-His examples include Albert Einstein, who at five was fascinated by a compass whose needle moved under an invisible force, and the neuroscientist V.S. Ramachandran, whose childhood interest in anomalies among seashells led him to anomalous neurological disorders. Ramachandran illustrates a second strategy, occupying the perfect niche: a field narrow enough that one can dominate it.
+Einstein at five could not stop thinking about a compass needle moving under an invisible force. V.S. Ramachandran as a child studied anomalies among seashells and later studied anomalous neurological disorders. Ramachandran also illustrates a second move: occupy the perfect niche, a field narrow enough that one person can dominate it.
 
-The mechanism is motivation. The years of practice mastery requires are bearable only if the work engages a deep personal interest; people who choose careers for money or status run out of energy. Greene also describes paths back after a false start: the boxing trainer Freddie Roach letting go of a fighting career to find his strength in training, and Buckminster Fuller finding his way after business failure.
-
-Implication: childhood obsession without external reward marks the life's work in Greene's mastery path.
+Mastery takes years of practice. Those years are bearable only when the work hooks a deep personal interest. Careers chosen for money or status run out of fuel. Greene also maps returns after a false start. Freddie Roach dropped a fighting career and found his strength as a trainer. Buckminster Fuller found his way after business failure. A childhood obsession that needed no prize is Greene's marker for the work that will last.
 
 ## The ideal apprenticeship
 
-After formal education, Greene argues, comes the most important phase of life: a second, practical education he calls the apprenticeship. Its goal is not money, position or credentials, but the transformation of the mind and character.
+School ends. Greene says the most important phase of life then begins: a second, practical education he calls the apprenticeship. Money, position and credentials are not the goal. A changed mind and character are.
 
-It has three steps. First, deep observation, the passive mode: watching how the field actually works, its rules and power relations, without trying to impress. Second, skills acquisition, the practice mode: tedious, repetitive training of basic skills until they become automatic. Third, experimentation, the active mode: taking on more responsibility and testing one's own ideas.
+The phase has three steps. Deep observation comes first, the passive mode: watch how the field actually works, including its rules and power relations, and do not try to impress anyone. Skills acquisition comes second, the practice mode: drill basic skills until they run automatically, however tedious the drill. Experimentation comes third, the active mode: take more responsibility and test your own ideas.
 
-His model is Charles Darwin, unsure of his direction and under pressure from his father, who joined the voyage of HMS *Beagle* as an unpaid naturalist on the recommendation of his Cambridge professor John Stevens Henslow. Five years of collecting and observation, often seasick, transformed him into a scientist.
+Charles Darwin did not know his direction and was under pressure from his father. On the recommendation of his Cambridge professor John Stevens Henslow, he joined HMS *Beagle* as an unpaid naturalist. Five years of collecting and observation, often while seasick, made him a scientist.
 
-The strategies Greene draws from other apprentices include valuing learning over money, from Benjamin Franklin's apprenticeship at his brother's print shop; reverting to a feeling of inferiority, from the linguist Daniel Everett; trusting the process; moving toward resistance and pain; and apprenticing yourself in failure, from Henry Ford, whose first two car companies failed.
-
-Implication: apprenticeship phase trades exciting roles for learning and repetition.
+Greene pulls further rules from other apprentices. Benjamin Franklin, working in his brother's print shop, valued learning over money. The linguist Daniel Everett reverted to a feeling of inferiority. Trust the process. Move toward resistance and pain. Henry Ford apprenticed himself in failure: his first two car companies collapsed. The apprenticeship trades exciting roles for repetition.
 
 ## The mentor dynamic
 
-A mentor, Greene argues, can compress years of learning into a few, passing on knowledge and judgment that cannot be found in books. The relationship is intense and emotional, and it should be chosen deliberately, according to the apprentice's needs and inclinations, as Frank Lloyd Wright chose the architect Louis Sullivan.
+A mentor can compress years of learning, Greene argues, by handing over knowledge and judgment that books do not hold. The bond is intense and emotional. Choose it on purpose, fitted to what you still lack, as Frank Lloyd Wright chose Louis Sullivan.
 
-His central case is the chemist Humphry Davy and his assistant Michael Faraday. Davy took Faraday on and taught him, but when Faraday's discoveries began to rival his own, Davy grew envious and tried to obstruct his work.
+The working case is Humphry Davy and Michael Faraday. Davy hired Faraday and taught him. When Faraday's discoveries began to rival Davy's, Davy grew envious and tried to obstruct the work.
 
-The mechanism is that the relationship has a natural life span. The apprentice must absorb the mentor's knowledge, then transfigure it, adapting the mentor's ideas into something of their own, and eventually separate. Mentors often resist that separation. Greene recommends creating a back-and-forth dynamic in which the apprentice gives as well as receives, as Roach did with his trainer Eddie Futch.
-
-Implication: a mentor is chosen for the knowledge needed. Everything possible is learned, and the plan is to outgrow them. The separation is expected to be difficult.
+Every such relationship has a life span. Absorb the mentor's knowledge, then transfigure it into something of your own, then leave. Mentors often fight the leaving. Greene wants a back-and-forth in which the apprentice gives as well as takes, as Freddie Roach did with Eddie Futch. Pick the mentor for the knowledge you need. Learn everything. Plan to outgrow them. Expect the split to hurt.
 
 ## Social intelligence
 
-Greene argues that many brilliant people fail because they are naive about others. His example is the young Franklin, promised money by Pennsylvania's governor, William Keith, to open his own print shop, and sent to London to buy equipment; the money never came. Another is Ignaz Semmelweis, who found that hand-washing cut deaths among new mothers but failed to win over the colleagues who had to accept it.
+Brilliant people fail, Greene argues, when they are naive about others. Pennsylvania's governor, William Keith, promised the young Franklin money to open a print shop and sent him to London for equipment. The money never arrived. Ignaz Semmelweis showed that hand-washing cut deaths among new mothers and still could not persuade the colleagues who had to adopt it.
 
-Greene's remedy is to see people as they are, not as one wishes them to be. He lists seven deadly realities of human nature that the intelligent must expect: envy, conformism, rigidity, self-obsessiveness, laziness, flightiness and passive aggression.
+See people as they are, not as you wish them to be. Greene lists seven deadly realities: envy, conformism, rigidity, self-obsessiveness, laziness, flightiness and passive aggression.
 
-His strategies include speaking through your work, letting results rather than argument persuade; crafting an appropriate persona; seeing yourself as others see you; and suffering fools gladly, accepting the foolish as part of life rather than wasting energy fighting them.
+Speak through the work, so results persuade where argument fails. Craft a persona that fits the room. See yourself as others see you. Suffer fools gladly, because fighting every fool wastes the energy mastery needs.
 
-The mechanism is that skill in a field is necessary but not sufficient. Work must be accepted by others to have any effect, and those others act from motives that have little to do with merit.
-
-Implication: envy and resistance are expected in proportion to success. The work makes the argument.
+Skill is necessary and not enough. Work has to be accepted by other people before it has any effect, and those people act from motives that have little to do with merit. Envy and resistance rise with success. Let the work make the argument.
 
 ## The creative-active
 
-Greene distinguishes three kinds of mind. The Original Mind is the child's, open, curious and receptive. The Conventional Mind is the adult's, governed by habit and familiar categories. The Dimensional Mind joins the expert's deep knowledge of a field with the openness of the Original Mind.
+Greene names three minds. The Original Mind is the child's: open, curious, receptive. The Conventional Mind is the adult's: habit and familiar categories. The Dimensional Mind keeps the expert's deep knowledge and the child's openness.
 
-His case is Wolfgang Amadeus Mozart, who stayed in Vienna against the wishes of his father, Leopold, and went on to write his most original music. Greene's example of tolerating uncertainty is Einstein, who spent about ten years thinking about what a person riding alongside a beam of light would see before arriving at special relativity. Greene borrows the poet John Keats's term negative capability, the ability to remain in uncertainty and doubt without reaching irritably after answers.
+Mozart stayed in Vienna against Leopold's wishes and wrote his most original music there. Einstein spent about ten years on the picture of a person riding beside a beam of light before special relativity arrived. Greene borrows John Keats's term negative capability: remain in uncertainty and doubt without reaching irritably after answers.
 
-He also recommends allowing for serendipity: widening the field of search so that chance connections can occur, instead of narrowing too early to a single solution.
-
-The mechanism is that expertise brings habits of thought that eventually close off new possibilities. The creative master keeps the knowledge while loosening the habits.
-
-Implication: mastery phase needs tolerated uncertainty and challenged categories, not quick closure.
+Widen the search so chance connections can happen. Narrowing too early to one solution kills them. Expertise builds habits of thought that later close off new possibilities. The creative master keeps the knowledge and loosens the habits. Quick closure is the enemy of this stage.
 
 ## Fusing the intuitive with the rational
 
-Greene's final stage is mastery itself: a form of intelligence in which long experience has been internalized so deeply that the master grasps situations as wholes, intuitively, and sees more than others can.
+The last stage is mastery itself. Long experience is internalized so deeply that the master grasps a situation as a whole and sees more than others can.
 
-His case is Marcel Proust, whose years of apparently aimless social life and false starts turned out to be the preparation for *In Search of Lost Time*. He also points to Jane Goodall, who came to understand chimpanzees through long immersion in their world, and to the general Erwin Rommel's feel for a battlefield.
+Proust's years of apparently aimless social life and false starts turned out to be the preparation for *In Search of Lost Time*. Jane Goodall understood chimpanzees by living inside their world for a long time. Erwin Rommel had a feel for a battlefield that analysis alone does not explain.
 
-Greene's strategies include connecting to your environment, playing to your strengths, transforming yourself through practice to develop a fingertip feel for the work, internalizing the details, widening your vision and synthesizing all forms of knowledge.
+Greene's strategies: connect to your environment, play to your strengths, practise until you have a fingertip feel for the work, internalize the details, widen your vision, and synthesize all forms of knowledge.
 
-The mechanism is accumulation. Years of practice store thousands of patterns, and the master's intuition is the rapid recognition of those patterns, joined with rational analysis rather than opposed to it.
-
-Implication: intuition in a field is something earned through long experience, and it is trusted in proportion to how much experience stands behind it.
+Years of practice store thousands of patterns. Intuition is the rapid recognition of those patterns, joined to rational analysis. Trust it in proportion to the experience standing behind it. Without that experience, the feeling of mastery is only a feeling.
 
 ## Limits
 

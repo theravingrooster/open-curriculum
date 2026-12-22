@@ -1,102 +1,86 @@
 ## Thesis
 
-People are driven by a small set of emotional forces, among them self-love, envy, conformity, aggression and the fear of death, that operate below awareness and repeat across history, and a person who learns to recognize those forces in others and in themselves can stay calm and act strategically instead of being ruled by them.
+People are driven by a small set of emotional forces, among them self-love, envy, conformity, aggression and the fear of death, that operate below awareness and repeat across history. A person who learns to recognize those forces in others and in themselves can stay calm and act strategically instead of being ruled by them.
 
 ## The main ideas
 
-- Emotion distorts reasoning constantly. The task is not to suppress it but to notice it and give the rational self time to act.
-- Everyone is self-absorbed to some degree. Turning that attention outward, toward empathy, is the basis of reading and persuading people.
-- Character shows in patterns of behavior repeated over time, not in what people say or present.
-- Everyone has a dark side of envy, grandiosity and aggression; denying it lets it act unseen.
-- People want what is scarce and elusive, and they see the present moment more clearly than its consequences.
-- Purpose comes from a person's deepest inclinations; without it, people drift and follow the group.
+- Emotion distorts reasoning constantly. Notice it and give the rational self time to act.
+- Everyone is self-absorbed to some degree. Turning that attention outward is how you read and persuade people.
+- Character shows in patterns repeated over time, not in what people say or present.
+- Everyone has a dark side of envy, grandiosity and aggression. Denying it lets it act unseen.
+- People want what is scarce, and they see the present more clearly than its consequences.
+- Purpose comes from deep inclinations. Without it, people drift and follow the group.
 - Groups, generations and mortality shape individuals more than they recognize.
 
 ## Irrationality
 
-Greene's first law is that people are irrational far more often than they believe: emotions shape their thinking before they know it. His model is Pericles of Athens, who cultivated what Greene calls an "inner Athena," a habit of calm, practical judgment named for the goddess of wisdom. Pericles pursued a patient, defensive strategy in the war with Sparta. After he died of the plague, the Athenians abandoned his restraint and launched the disastrous expedition to Sicily.
+Greene's first law: people are irrational far more often than they believe, because emotion shapes thinking before they notice. Pericles of Athens cultivated what Greene calls an "inner Athena," calm practical judgment named for the goddess of wisdom. He ran a patient, defensive strategy against Sparta. After plague killed him, Athens dropped the restraint and launched the disastrous expedition to Sicily.
 
-Greene names six biases through which emotion distorts thinking: confirmation, conviction, appearance, group, blame and superiority bias, the last being the belief that one is free of the others. He adds inflaming factors that raise the emotional temperature: childhood trigger points, sudden gains or losses, provocation by charismatic figures, and the effect of crowds.
+Six biases carry the distortion: confirmation, conviction, appearance, group, blame, and superiority bias, the belief that you are free of the others. Inflaming factors raise the heat: childhood trigger points, sudden gains or losses, charismatic provocation, and crowds.
 
-The mechanism is that emotion arrives first and reasoning is recruited afterward to justify it. Because the process feels like thinking, people rarely notice it. The rational self is not a fixed trait but a capacity built by noticing one's own emotional reactions and delaying action until they subside.
-
-Implication: emotion and post-win certainty distort consequential calls; absent-emotion judgment is the counterfactual standard.
+Emotion arrives first. Reasoning is hired afterward to justify it. The process feels like thinking, so people miss it. Rationality is a capacity: notice your own reactions and delay action until they subside. Before a consequential call, wait for the heat to drop. Treat post-win certainty as a warning.
 
 ## Narcissism and defensiveness
 
-Everyone needs to feel admired, and Greene places people on a narcissistic spectrum. Deep narcissists are trapped in their need for attention; Joseph Stalin, in Greene's account, was charming on the way up and ruthless and paranoid once in power. Healthy narcissists draw on self-regard but can turn their attention outward. Greene's example is Ernest Shackleton, whose crew was stranded in the Antarctic ice in late 1915. Greene presents him as a healthy narcissist who turned his attention to his men's moods and needs.
+Everyone needs to feel admired. Greene puts people on a narcissistic spectrum. Deep narcissists are trapped in the need for attention. Stalin, in his account, was charming on the way up and ruthless and paranoid once in power. Healthy narcissists keep self-regard and can still turn attention outward. Shackleton's crew was stranded in Antarctic ice in late 1915. Greene presents him as a healthy narcissist who watched his men's moods and needs.
 
-The law of defensiveness follows. People resist being persuaded because it threatens their self-opinion. Greene's case is Lyndon Johnson as a senator in the late 1940s and early 1950s. He won over Richard Russell by sharing his conservative values and his love of baseball. He won over Hubert Humphrey by talking about Franklin Roosevelt and progressive causes. In each case he confirmed the man's view of himself before asking for anything. Greene's strategies for softening resistance begin with deep listening.
+Defensiveness follows. People resist persuasion because it threatens their self-opinion. As a senator in the late 1940s and early 1950s, Lyndon Johnson won Richard Russell by sharing conservative values and a love of baseball, and won Hubert Humphrey by talking Franklin Roosevelt and progressive causes. He confirmed each man's self-image before asking for anything. Softening resistance starts with deep listening.
 
-The mechanism is that self-love is a constant, so it can be turned into a tool. Attention directed at another person's feelings becomes empathy, and empathy shows what will persuade them.
-
-Implication: agreements travel along self-image; attacks on identity harden resistance.
+Self-love is constant, so it can be used. Attention aimed at another person's feelings becomes empathy, and empathy shows what will persuade them. Agreements travel along self-image. Attacks on identity harden resistance.
 
 ## Reading people
 
-People wear masks, and Greene argues that the truth leaks through nonverbal signals. His model reader is Milton Erickson. Paralyzed by polio as a youth, Erickson spent his recovery observing the people around him, learning to read the gap between what they said and what their faces and bodies showed. He later became a psychiatrist and hypnotist known for that skill.
+People wear masks. The truth leaks through nonverbal signals. Milton Erickson, paralyzed by polio as a youth, spent his recovery watching the gap between what people said and what their faces and bodies showed. He later became a psychiatrist and hypnotist known for that skill.
 
-The law of compulsive behavior adds time. Character is revealed by patterns repeated across years, especially under stress, not by a single impression. Greene's case is Howard Hughes, whose ventures repeatedly failed because of the same compulsion to control every detail. Each failure was blamed on circumstances, while the pattern behind them stayed constant.
+Compulsive behavior adds time. Character shows in patterns repeated across years, especially under stress, not in one impression. Howard Hughes's ventures kept failing from the same compulsion to control every detail. Each failure was blamed on circumstances. The pattern stayed constant.
 
-Greene catalogues toxic types whose patterns warn of trouble, among them the hyperperfectionist and the relentless rebel.
+Greene catalogues toxic types, among them the hyperperfectionist and the relentless rebel.
 
-The mechanism is that people can manage their words but not their habits. Under pressure, the habitual response reappears, and a person's history is the best predictor of it.
-
-Implication: repeated conduct under stress predicts partners better than presentation.
+Words can be managed. Habits cannot, for long. Under pressure the habitual response returns, and history predicts it. Repeated conduct under stress beats presentation when you are choosing partners.
 
 ## Desire and shortsightedness
 
-People want what they cannot easily have. Greene's case for the law of covetousness is Coco Chanel, who cultivated mystery around herself and her work, withholding enough to keep people wanting more. Desire grows with distance and fades with familiarity, so a person or product that is always available loses its pull.
+People want what they cannot easily have. Coco Chanel cultivated mystery around herself and her work and withheld enough to keep people wanting more. Desire grows with distance and fades with familiarity. What is always available loses its pull.
 
-The law of shortsightedness holds that people see what is immediately in front of them and discount what follows. Greene's case is the South Sea Company in 1720. Its share price rose in a speculative frenzy promoted by its director John Blunt, then collapsed. Isaac Newton sold his shares at a profit. He then watched the price keep climbing, bought back in near the top, and lost heavily when the bubble burst.
-
-The mechanism is that immediate signals, such as rising prices, the success of others or the fear of missing out, are vivid. Longer-term consequences are abstract, and the mind weights the vivid. Newton's intelligence did not protect him.
-
-Implication: urgency and herd profit are distortion cues; mystery and scarcity sustain interest in Greene's account.
+Shortsightedness: people see what is in front of them and discount what follows. In 1720 the South Sea Company's shares rose in a frenzy promoted by its director John Blunt, then collapsed. Isaac Newton sold at a profit, watched the price keep climbing, bought back near the top, and lost heavily. Rising prices, other people's wins, and the fear of missing out are vivid. Later consequences are abstract, and the mind weights the vivid. Newton's intelligence did not save him. Treat urgency and herd profit as distortion cues.
 
 ## The dark side
 
-Greene argues that everyone has a shadow, a term he takes from Carl Jung for the traits people deny in themselves. Repressed, those traits do not disappear. They emerge in moments of stress. Greene's case is Richard Nixon, whose hidden resentments and need for control produced the Watergate scandal. Nixon's own taping system recorded the evidence that brought him down.
+Everyone has a shadow, Jung's term for traits people deny in themselves. Repressed, those traits return under stress. Nixon's hidden resentments and need for control produced Watergate. His own taping system recorded the evidence that brought him down.
 
-Envy is the most hidden of these traits, and Greene notes that it occurs most commonly and painfully among friends. His case is Mary Shelley, betrayed by a close friend who envied her. He identifies five envier types: the leveler, the entitled slacker, the status fiend, the attacher and the insecure master.
+Envy is the most hidden of these traits, and Greene notes it hurts most among friends. Mary Shelley was betrayed by a close friend who envied her. Five envier types: the leveler, the entitled slacker, the status fiend, the attacher and the insecure master.
 
-Grandiosity is the belief that one's success is entirely one's own work. Michael Eisner became chief executive of Disney in 1984 and succeeded early with Frank Wells as his partner. He then came to see the success as his alone and fired Jeffrey Katzenberg. Katzenberg went on to found DreamWorks with Steven Spielberg and David Geffen.
+Grandiosity is the belief that success was entirely your own work. Michael Eisner became Disney's chief executive in 1984 and succeeded early with Frank Wells. He then treated the success as his alone and fired Jeffrey Katzenberg, who founded DreamWorks with Steven Spielberg and David Geffen.
 
-The mechanism is that denial removes the possibility of control. Traits a person admits can be watched and channeled; traits they deny act without supervision.
-
-Implication: one's own envy, resentment and grandiosity are forces to be managed. After a success, what luck and other people contributed is listed before larger risks are taken.
+Denial removes control. Admitted traits can be watched. Denied traits act unsupervised. After a success, list what luck and other people contributed before taking larger risks.
 
 ## Attitude, gender and purpose
 
-Greene argues that attitude shapes circumstances more than circumstances shape attitude. His case is Anton Chekhov, who grew up with a harsh and aggressive father. Chekhov changed his response, coming to understand his father instead of resenting him.
+Attitude shapes circumstances more than circumstances shape attitude. Chekhov grew up with a harsh, aggressive father and changed his response: he came to understand the man instead of resenting him.
 
-The law of gender rigidity holds that people suppress the traits their culture codes as belonging to the other sex, and are diminished by it. Greene's model is Caterina Sforza, the Renaissance ruler of Forlì and Imola. She combined what her era considered masculine boldness with feminine traits, and that combination made her effective.
+Gender rigidity: people suppress traits their culture codes as belonging to the other sex, and shrink. Caterina Sforza, Renaissance ruler of Forlì and Imola, combined what her era called masculine boldness with feminine traits, and the mix made her effective.
 
-The law of aimlessness holds that people without a purpose drift and fill the gap with distractions or the opinions of a group. Purpose, in Greene's account, comes from a person's primal inclinations, the interests and tendencies present from early life. Martin Luther King Jr., his case, struggled with inner conflict until his inclinations and his work aligned into a sense of calling.
+Aimlessness: without a purpose, people drift and fill the gap with distractions or a group's opinions. Purpose, Greene says, comes from primal inclinations present from early life. Martin Luther King Jr. struggled with inner conflict until inclination and work aligned into a calling.
 
-The mechanism common to all three is that a person's outer life follows inner orientation. A defensive attitude, a suppressed side of the personality or an absent purpose each narrows what a person can do.
-
-Implication: enduring inclinations outlast circumstance tweaks; work design must fit temperament.
+Outer life follows inner orientation. A defensive attitude, a suppressed side, or an absent purpose each narrows what a person can do. Inclinations outlast tweaks to circumstance. Work has to fit temperament.
 
 ## Groups and leaders
 
-Individuals change in groups. Greene's case for the law of conformity is Gao Yuan, who as a schoolboy lived through Mao's Cultural Revolution. He watched his middle school descend into factional violence. Groups pull members toward shared emotions and simplified enemies, and dissent becomes dangerous.
+Individuals change in groups. Gao Yuan, a schoolboy in Mao's Cultural Revolution, watched his middle school descend into factional violence. Groups pull members toward shared emotions and simplified enemies. Dissent becomes dangerous.
 
-The law of fickleness holds that people both want to follow leaders and resent them, so authority is always fragile. People worship the king and want to kill him. Greene's model is Elizabeth I, who held authority through what he calls its twin pillars, vision and empathy: a clear sense of direction, combined with close attention to the needs of those she led.
+Fickleness: people want to follow leaders and resent them, so authority is always fragile. They worship the king and want to kill him. Elizabeth I held power through twin pillars, vision and empathy: a clear direction, plus close attention to the needs of those she led.
 
-The law of aggression holds that hostility often hides behind a friendly front. John D. Rockefeller, in Greene's account a sophisticated aggressor, rose from bookkeeper in Cleveland to the head of Standard Oil, maneuvering partners such as Maurice Clark out of his way. Greene traces the drive to a childhood of poverty and an unreliable father.
+Aggression often hides behind a friendly front. Rockefeller rose from Cleveland bookkeeper to head of Standard Oil, maneuvering partners such as Maurice Clark out of the way. Greene traces the drive to childhood poverty and an unreliable father.
 
-Implication: in a group, when opinions start to match everyone else's, judgment is kept independent. A leader shows both direction and attention to followers' needs. Aggression behind cooperative surfaces is worth watching for.
+When a group's opinions start to match, keep your judgment independent. A leader shows direction and attention. Watch for aggression under cooperative surfaces.
 
 ## Generations and mortality
 
-The law of generational myopia holds that each generation is shaped by the spirit of its time, the zeitgeist, and reacts against the one before it. People rarely see this in themselves. Greene's case is the French Revolution, read through Georges Danton, who rode the revolutionary spirit, set against Louis XVI, who failed to understand the new generation's mood and was executed in 1793.
+Each generation is shaped by the spirit of its time, the zeitgeist, and reacts against the one before. People rarely see this in themselves. Greene reads the French Revolution through Georges Danton, who rode the revolutionary spirit, against Louis XVI, who missed the new generation's mood and was executed in 1793.
 
-The last law is death denial. People avoid thinking about their mortality, and the avoidance makes their lives smaller. Greene's case is Flannery O'Connor, diagnosed with lupus at 27. Greene presents her awareness of an early death as what sharpened her focus on her work.
+The last law is death denial. Avoiding mortality makes lives smaller. Flannery O'Connor was diagnosed with lupus at 27. Greene presents her awareness of an early death as what sharpened her focus on the work.
 
-The mechanism Greene draws from both is perspective. Seeing oneself as a product of one's generation loosens its hold. Seeing one's life as finite gives each choice urgency and makes petty concerns fall away.
-
-Implication: the assumptions a generation takes for granted are identified and tested against the generation after. Awareness of mortality decides what is worth time.
+Seeing yourself as a product of your generation loosens its hold. Seeing life as finite gives each choice urgency. Test your generation's assumptions against the next one. Mortality decides what is worth time.
 
 ## Limits
 
