@@ -83,4 +83,4 @@ Implication: multitasking is rapid switching with measurable cost, not parallel 
 
 - [[kahneman-thinking]] — System 2's laziness under load complements Hallowell's picture of reactive scanning when working memory is full.
 - [[wilson-strangers-redirect]] — research on how little introspective access people have to the causes of their distraction and mood.
-- [[waitzkin-art-of-learning]] — deliberate practice as a way to rebuild depth after a schedule fragment by interruption.
+- [[waitzkin-art-of-learning]] — deliberate practice as a way to rebuild depth after a schedule fragmented by interruption.
