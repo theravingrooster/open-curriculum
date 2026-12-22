@@ -1,6 +1,6 @@
 # The Open Curriculum
 
-A static site for a free “real knowledge” library — tracks, topics, and guides that distill each book to the ideas that matter. Modeled on the shape of a curriculum, not a catalog. Organized in five tracks: The Mind, The Market, The Body, The State, and The Self.
+A static site for a free “real knowledge” library — tracks, topics, and guides that distill each book to the ideas that matter. Modeled on the shape of a curriculum, not a catalog. Organized in nine tracks: Thinking & Reality, Body & Medicine, Self & Craft, Investing, Trading & Crises, Companies & Founders, Power & Institutions, History & Culture, and Literature.
 
 Live target: Vercel, linked to this repo.
 

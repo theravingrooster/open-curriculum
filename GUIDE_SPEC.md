@@ -21,7 +21,7 @@ Rank ideas by how much they change a decision, and how non-obvious they are. An 
 6. Related. 2–3 other books from the curriculum data file that extend or challenge this one. Title, plus one clause on the connection. Link published guides; show drafts as plain text.
 
 ## Fiction guides
-Books in a fiction track (The Imagination) use a different structure. Everything else in this spec applies, except that the ideas belong to the story, not to an argument.
+Books in a fiction track (Literature) use a different structure. Everything else in this spec applies, except that the ideas belong to the story, not to an argument.
 1. Title line. Title, author, year.
 2. Premise. One or two sentences: the setup, and what the book is really about. Then one line warning that the guide discusses the ending.
 3. The main ideas. 5–7 bullets, under 200 words in total: the ideas the story dramatizes.

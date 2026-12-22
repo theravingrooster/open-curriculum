@@ -1,57 +1,57 @@
 {
   "tracks": [
     {
-      "id": "mind",
-      "name": "The Mind",
-      "description": "How to think under uncertainty: mental models, bias, and the difference between a story and a forecast.",
+      "id": "thinking",
+      "name": "Thinking & Reality",
+      "description": "How knowledge, probability, physics, and judgment actually work—and how they break.",
       "order": 1
     },
     {
-      "id": "market",
-      "name": "The Market",
-      "description": "Investing and speculation: how assets are valued, priced, and mispriced, from the investor's chair.",
+      "id": "body",
+      "name": "Body & Medicine",
+      "description": "How human biology, medicine, diet, and attention hold up under real evidence.",
       "order": 2
     },
     {
-      "id": "firm",
-      "name": "The Firm",
-      "description": "Building and running companies: products, customers, teams, and capital, from the founder's and operator's chair.",
+      "id": "self",
+      "name": "Self & Craft",
+      "description": "Skill acquisition, social dynamics, discipline, and how to direct your own life.",
       "order": 3
     },
     {
-      "id": "body",
-      "name": "The Body",
-      "description": "Medicine, diet, the gut, fasting, cold and breath: the protocols people use on themselves.",
+      "id": "investing",
+      "name": "Investing",
+      "description": "Valuing businesses, reading incentives, and compounding capital over decades.",
       "order": 4
     },
     {
-      "id": "state",
-      "name": "The State",
-      "description": "States, elites, war, capture, and the stories institutions tell after they have already decided.",
+      "id": "trading",
+      "name": "Trading & Crises",
+      "description": "Speculation, derivatives, tail risk, and what happens when leverage meets crowd psychology.",
       "order": 5
     },
     {
-      "id": "past",
-      "name": "The Past",
-      "description": "What actually happened: wars, empires, and lives, and why they went the way they did.",
+      "id": "companies",
+      "name": "Companies & Founders",
+      "description": "How firms get built, scaled, captured, and run by the people at the top.",
       "order": 6
     },
     {
-      "id": "self",
-      "name": "The Self",
-      "description": "How to live: philosophy that survives contact with work, family, risk, and time.",
+      "id": "power",
+      "name": "Power & Institutions",
+      "description": "Strategy, statecraft, persuasion, and how institutions protect themselves.",
       "order": 7
     },
     {
-      "id": "universe",
-      "name": "The Universe",
-      "description": "Physics and the natural world: how nature actually works, from atoms to galaxies, explained by the scientists who worked it out.",
+      "id": "history",
+      "name": "History & Culture",
+      "description": "Lives, regimes, and close-up reporting on how people behave inside real systems.",
       "order": 8
     },
     {
-      "id": "imagination",
-      "name": "The Imagination",
-      "description": "Novels and science fiction that carry ideas no argument can: power, freedom, technology, and the human condition.",
+      "id": "literature",
+      "name": "Literature",
+      "description": "Fiction and fables that strip away polite excuses about status, guilt, and human nature.",
       "guide": "fiction",
       "order": 9
     },
@@ -96,7 +96,7 @@
       "author": "Nassim Nicholas Taleb",
       "year": 2001,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 1,
       "topics": [],
@@ -108,7 +108,7 @@
       "author": "Daniel Kahneman",
       "year": 2011,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 2,
       "topics": [],
@@ -120,7 +120,7 @@
       "author": "Charlie Munger (ed. Peter D. Kaufman)",
       "year": 2005,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [
@@ -134,7 +134,7 @@
       "author": "Shane Parrish, Rhiannon Beaubien and Rosie Leizrowice",
       "year": "2019–2024",
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 2,
       "topics": [],
@@ -146,8 +146,7 @@
       "author": "Robert B. Cialdini",
       "year": 1984,
       "tracks": [
-        "mind",
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [
@@ -161,7 +160,7 @@
       "author": "Robert Greene",
       "year": 2018,
       "tracks": [
-        "mind"
+        "self"
       ],
       "level": 3,
       "topics": [],
@@ -173,7 +172,7 @@
       "author": "Robert N. Proctor and Londa Schiebinger",
       "year": 2008,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 3,
       "topics": [],
@@ -185,7 +184,7 @@
       "author": "Gary Klein",
       "year": 1998,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 3,
       "topics": [],
@@ -197,7 +196,7 @@
       "author": "Daniel Kahneman, Olivier Sibony, Cass R. Sunstein",
       "year": 2021,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 3,
       "topics": [],
@@ -209,7 +208,7 @@
       "author": "Timothy D. Wilson",
       "year": "2002–2011",
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 3,
       "topics": [],
@@ -221,7 +220,7 @@
       "author": "Nassim Nicholas Taleb",
       "year": "2007–2018",
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 4,
       "topics": [],
@@ -233,7 +232,7 @@
       "author": "Thomas C. Schelling",
       "year": 1960,
       "tracks": [
-        "mind"
+        "power"
       ],
       "level": 4,
       "topics": [],
@@ -245,7 +244,7 @@
       "author": "Karl Popper",
       "year": 1963,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 4,
       "topics": [],
@@ -257,7 +256,7 @@
       "author": "Thomas S. Kuhn",
       "year": 1962,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 4,
       "topics": [],
@@ -270,7 +269,7 @@
       "author": "David Deutsch",
       "year": 2011,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 4,
       "topics": [],
@@ -283,7 +282,7 @@
       "author": "Benjamin Graham",
       "year": 1949,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 1,
       "topics": [
@@ -297,7 +296,7 @@
       "author": "Benjamin Graham and Spencer B. Meredith",
       "year": 1937,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [],
@@ -309,7 +308,7 @@
       "author": "Peter Lynch",
       "year": 1989,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [
@@ -323,7 +322,7 @@
       "author": "Philip A. Fisher",
       "year": 1958,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [
@@ -337,7 +336,7 @@
       "author": "Warren Buffett (ed. Lawrence A. Cunningham)",
       "year": 1997,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [],
@@ -349,7 +348,7 @@
       "author": "Ben Horowitz",
       "year": 2014,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [
@@ -363,7 +362,7 @@
       "author": "Peter Thiel with Blake Masters",
       "year": 2014,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [
@@ -389,7 +388,7 @@
       "author": "Joel Greenblatt",
       "year": 1997,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 3,
       "topics": [
@@ -403,7 +402,7 @@
       "author": "Edwin Lefèvre",
       "year": 1923,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 3,
       "topics": [
@@ -417,7 +416,7 @@
       "author": "Jack D. Schwager",
       "year": "1989–2026",
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 3,
       "topics": [
@@ -431,7 +430,7 @@
       "author": "Mark Douglas",
       "year": 2000,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 2,
       "topics": [
@@ -445,7 +444,7 @@
       "author": "Edward Chancellor",
       "year": 1999,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 3,
       "topics": [],
@@ -457,7 +456,7 @@
       "author": "Mark Spitznagel",
       "year": "2013–2021",
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 4,
       "topics": [],
@@ -529,7 +528,7 @@
       "author": "Niccolò Machiavelli",
       "year": 1532,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [
@@ -543,7 +542,7 @@
       "author": "Robert Greene",
       "year": 1998,
       "tracks": [
-        "self"
+        "power"
       ],
       "level": 2,
       "topics": [
@@ -557,7 +556,7 @@
       "author": "David O. Sacks and Peter Thiel",
       "year": 1995,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -595,7 +594,7 @@
       "author": "Robert Greene",
       "year": 2006,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 3,
       "topics": [
@@ -609,7 +608,7 @@
       "author": "Andrew G. Huff",
       "year": 2022,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -645,7 +644,7 @@
       "author": "Eric Ries",
       "year": 2011,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 1,
       "topics": [
@@ -659,7 +658,7 @@
       "author": "Aldous Huxley",
       "year": 1932,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 1,
       "topics": [],
@@ -671,7 +670,7 @@
       "author": "Plutarch",
       "year": "c. 100 CE",
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 2,
       "topics": [],
@@ -683,7 +682,7 @@
       "author": "Jung Chang and Jon Halliday",
       "year": 2005,
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 2,
       "topics": [],
@@ -695,7 +694,7 @@
       "author": "Gao Yuan",
       "year": 1987,
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 1,
       "topics": [],
@@ -707,7 +706,7 @@
       "author": "Peter Hessler",
       "year": 2001,
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 1,
       "topics": [],
@@ -719,7 +718,7 @@
       "author": "Harrison Roth",
       "year": 1994,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 3,
       "topics": [
@@ -733,7 +732,7 @@
       "author": "Fyodor Dostoevsky",
       "year": 1866,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 2,
       "topics": [],
@@ -745,7 +744,7 @@
       "author": "Bret Easton Ellis",
       "year": 1985,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 2,
       "topics": [],
@@ -757,7 +756,7 @@
       "author": "Bret Easton Ellis",
       "year": 1991,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 3,
       "topics": [],
@@ -795,7 +794,7 @@
       "author": "Roger Lowenstein",
       "year": 2000,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 2,
       "topics": [
@@ -809,7 +808,7 @@
       "author": "Michael Lewis",
       "year": 2010,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 1,
       "topics": [
@@ -823,7 +822,7 @@
       "author": "Christopher W. Mayer",
       "year": 2015,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [
@@ -837,7 +836,7 @@
       "author": "Mohnish Pabrai",
       "year": 2007,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 2,
       "topics": [
@@ -851,7 +850,7 @@
       "author": "Thomas J. Stanley and William D. Danko",
       "year": 1996,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 1,
       "topics": [
@@ -865,7 +864,7 @@
       "author": "John Cassidy",
       "year": 2002,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 2,
       "topics": [
@@ -879,7 +878,7 @@
       "author": "Jim Paul and Brendan Moynihan",
       "year": 1994,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 2,
       "topics": [
@@ -893,7 +892,7 @@
       "author": "Gary Stevenson",
       "year": 2024,
       "tracks": [
-        "market"
+        "trading"
       ],
       "level": 1,
       "topics": [
@@ -907,7 +906,7 @@
       "author": "Alexander Hurst",
       "year": 2026,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 1,
       "topics": [
@@ -921,7 +920,7 @@
       "author": "David Einhorn",
       "year": 2008,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 3,
       "topics": [
@@ -935,7 +934,7 @@
       "author": "Frank S. David, Seth Robey and Andrew Matthews",
       "year": 2017,
       "tracks": [
-        "market"
+        "investing"
       ],
       "level": 3,
       "topics": [
@@ -949,7 +948,7 @@
       "author": "Ray Dalio",
       "year": 2017,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [
@@ -963,7 +962,7 @@
       "author": "Seth Godin",
       "year": 2008,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 1,
       "topics": [
@@ -977,7 +976,7 @@
       "author": "Karen Hao",
       "year": 2025,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [],
@@ -989,7 +988,7 @@
       "author": "Sarah Wynn-Williams",
       "year": 2025,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 1,
       "topics": [],
@@ -1001,7 +1000,7 @@
       "author": "Garry Ridge",
       "year": 2025,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 1,
       "topics": [
@@ -1015,7 +1014,7 @@
       "author": "Mike Wilson",
       "year": 1997,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [],
@@ -1027,7 +1026,7 @@
       "author": "Billy Gallagher",
       "year": 2018,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 1,
       "topics": [],
@@ -1039,7 +1038,7 @@
       "author": "Malcolm Gladwell",
       "year": 2024,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 1,
       "topics": [],
@@ -1051,7 +1050,7 @@
       "author": "Stephen Hawking",
       "year": 1988,
       "tracks": [
-        "universe"
+        "thinking"
       ],
       "level": 1,
       "topics": [],
@@ -1063,7 +1062,7 @@
       "author": "Gottfried Wilhelm Leibniz",
       "year": 1714,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 4,
       "topics": [],
@@ -1075,7 +1074,7 @@
       "author": "Gad Saad",
       "year": 2011,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 2,
       "topics": [],
@@ -1087,7 +1086,7 @@
       "author": "Robert B. Laughlin",
       "year": 2008,
       "tracks": [
-        "mind"
+        "thinking"
       ],
       "level": 2,
       "topics": [],
@@ -1135,7 +1134,7 @@
       "author": "Sun Tzu",
       "year": "c. 5th century BCE",
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 1,
       "topics": [
@@ -1149,7 +1148,7 @@
       "author": "Brunello Rosa with Casey Larsen",
       "year": 2024,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -1161,7 +1160,7 @@
       "author": "Theo Baker",
       "year": 2026,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -1173,7 +1172,7 @@
       "author": "Yuen Yuen Ang",
       "year": 2020,
       "tracks": [
-        "state"
+        "power"
       ],
       "level": 3,
       "topics": [],
@@ -1185,7 +1184,7 @@
       "author": "Robert N. Proctor",
       "year": 1999,
       "tracks": [
-        "past"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -1197,7 +1196,7 @@
       "author": "Robert N. Proctor",
       "year": 1988,
       "tracks": [
-        "past"
+        "power"
       ],
       "level": 2,
       "topics": [],
@@ -1209,7 +1208,7 @@
       "author": "Gay Talese",
       "year": 1980,
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 2,
       "topics": [],
@@ -1221,7 +1220,7 @@
       "author": "Gay Talese",
       "year": 1971,
       "tracks": [
-        "past"
+        "history"
       ],
       "level": 2,
       "topics": [],
@@ -1271,7 +1270,7 @@
       "author": "Richard P. Feynman, Robert B. Leighton and Matthew Sands",
       "year": 1963,
       "tracks": [
-        "universe"
+        "feynman"
       ],
       "level": 2,
       "topics": [],
@@ -1283,7 +1282,7 @@
       "author": "Richard P. Feynman, Robert B. Leighton and Matthew Sands",
       "year": 1964,
       "tracks": [
-        "universe"
+        "feynman"
       ],
       "level": 3,
       "topics": [],
@@ -1295,7 +1294,7 @@
       "author": "Richard P. Feynman, Robert B. Leighton and Matthew Sands",
       "year": 1965,
       "tracks": [
-        "universe"
+        "feynman"
       ],
       "level": 3,
       "topics": [],
@@ -1307,7 +1306,7 @@
       "author": "Robert Louis Stevenson",
       "year": 1886,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 1,
       "topics": [],
@@ -1319,7 +1318,7 @@
       "author": "Albert Camus",
       "year": 1942,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 2,
       "topics": [],
@@ -1331,7 +1330,7 @@
       "author": "Aleister Crowley",
       "year": 1922,
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 3,
       "topics": [],
@@ -1343,7 +1342,7 @@
       "author": "Aesop",
       "year": "c. 6th century BCE",
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 1,
       "topics": [],
@@ -1355,7 +1354,7 @@
       "author": "Arthur Conan Doyle",
       "year": "1887, 1890, 1902",
       "tracks": [
-        "imagination"
+        "literature"
       ],
       "level": 1,
       "topics": [],
@@ -2747,7 +2746,7 @@
       "author": "Robert B. Laughlin",
       "year": 2005,
       "tracks": [
-        "universe"
+        "thinking"
       ],
       "level": 2,
       "topics": [],
@@ -2759,7 +2758,7 @@
       "author": "Edward M. Hallowell",
       "year": 2006,
       "tracks": [
-        "mind"
+        "body"
       ],
       "level": 2,
       "topics": [],
@@ -2771,7 +2770,7 @@
       "author": "William Luther Pierce (as Andrew Macdonald)",
       "year": 1978,
       "tracks": [
-        "past"
+        "literature"
       ],
       "level": 3,
       "topics": [],
@@ -2795,7 +2794,7 @@
       "author": "Walter Isaacson",
       "year": 2023,
       "tracks": [
-        "firm"
+        "companies"
       ],
       "level": 2,
       "topics": [

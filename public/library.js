@@ -192,7 +192,18 @@
   }
 
   // Former track ids, from before the tracks were renamed.
-  var renamed = { judgment: 'mind', capital: 'market', power: 'state', character: 'self' };
+  var renamed = {
+    judgment: 'thinking',
+    mind: 'thinking',
+    universe: 'thinking',
+    capital: 'investing',
+    market: 'investing',
+    firm: 'companies',
+    state: 'power',
+    past: 'history',
+    imagination: 'literature',
+    character: 'self'
+  };
   var fromQuery = params.get('track');
   var fromHash = location.hash.replace('#', '');
   var id = fromQuery || fromHash || 'all';
