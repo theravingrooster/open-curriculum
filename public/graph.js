@@ -86,20 +86,24 @@
   }
 
   function fitView() {
+    // Fit + center on the actual node bounding box (not labels / empty canvas chrome).
     var xs = nodes.map(function (n) { return n.x; });
     var ys = nodes.map(function (n) { return n.y; });
     var minX = Math.min.apply(null, xs);
     var maxX = Math.max.apply(null, xs);
     var minY = Math.min.apply(null, ys);
     var maxY = Math.max.apply(null, ys);
-    var pad = 48;
+    var pad = cssW < 520 ? 28 : 48;
     var bw = Math.max(1, maxX - minX);
     var bh = Math.max(1, maxY - minY);
     var sx = (cssW - pad * 2) / bw;
     var sy = (cssH - pad * 2) / bh;
-    view.scale = Math.min(sx, sy, 1.35);
-    view.x = (cssW - (minX + maxX) * view.scale) / 2;
-    view.y = (cssH - (minY + maxY) * view.scale) / 2;
+    var maxScale = cssW < 520 ? 2.4 : 1.35;
+    view.scale = Math.min(sx, sy, maxScale);
+    var midX = (minX + maxX) / 2;
+    var midY = (minY + maxY) / 2;
+    view.x = cssW / 2 - midX * view.scale;
+    view.y = cssH / 2 - midY * view.scale;
     view._fitted = true;
   }
 

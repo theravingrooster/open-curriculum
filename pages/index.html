@@ -6,24 +6,21 @@
         <span class="hero-kicker-item">$0 TUITION</span>
       </div>
     </div>
-    <div class="wrap hero-funnel">
-      <div class="hero-copy">
-        <h1>The establishment syllabus is broken.</h1>
-        <p class="tagline">{{book_count}} primary books and {{feynman_count}} Feynman Lectures—free, self-directed, zero fluff.</p>
-        <div class="actions">
-          <a class="btn" href="/library">OPEN THE LIBRARY →</a>
-          <a class="btn ghost" href="/graph">EXPLORE THE GRAPH</a>
-        </div>
-      </div>
-      <div class="spine-wall" data-spine-wall>
-        <canvas class="spine-wall-canvas" aria-hidden="true"></canvas>
-        <div class="spine-wall-readout" data-spine-readout aria-live="polite">
-          <span data-spine-readout-text>SWEEP A SPINE // {{book_count}} BOOKS</span>
-        </div>
-        <script type="application/json" id="spine-wall-data">{{spine_wall_json}}</script>
+    <div class="wrap hero-copy">
+      <h1>The establishment syllabus is broken.</h1>
+      <p class="tagline">{{book_count}} primary books and {{feynman_count}} Feynman Lectures—free, self-directed, zero fluff.</p>
+      <div class="actions">
+        <a class="btn" href="/library">OPEN THE LIBRARY →</a>
+        <a class="btn ghost" href="/graph">EXPLORE THE GRAPH</a>
       </div>
     </div>
   </div>
+
+  <section class="home-bookshelf-section" aria-label="Architectural bookshelf">
+    <div class="wrap">
+      {{architectural_bookshelf}}
+    </div>
+  </section>
 
   <section class="home-schematic-section" aria-label="Curriculum schematic">
     <div class="wrap">
