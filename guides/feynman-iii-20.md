@@ -16,6 +16,8 @@ Feynman defines the expectation value and shows that it is real for a Hermitian 
 
 The chapter unifies the earlier discussions of amplitudes, matrices, and wave functions under the single language of operators.
 
+For position and momentum the commutator [x, p_x] = iℏ implies Δx Δp_x ≥ ℏ/2 for any normalized state. Ehrenfest’s theorem links d⟨x⟩/dt to ⟨p⟩/m and d⟨p⟩/dt to −⟨dV/dx⟩, reproducing Newton’s equations as averages even when a single trajectory is undefined.
+
 Implication: the question of whether two quantities can be known at the same time is the question of whether their operators commute. The uncertainty principle is the quantitative form of that statement.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 20: Operators](https://www.feynman
 
 ## Related
 
-- [[feynman-iii-19]] — previous chapter.
-- [[feynman-iii-21]] — next chapter.
+- [[feynman-iii-16]] — wave functions as the states on which operators act.
+- [[feynman-iii-17]] — symmetries expressed as operators commuting with H.

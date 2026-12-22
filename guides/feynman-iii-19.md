@@ -16,6 +16,8 @@ Feynman solves the Coulomb problem sufficiently to identify the quantum numbers 
 
 The periodic table is thereby reduced to the quantum mechanics of a single electron in a central potential plus the exclusion principle. Residual interactions split the degeneracies and produce the detailed chemical behavior.
 
+The n = 1 shell holds two electrons with opposite spins; each higher n adds states with larger l up to n − 1. Alkali metals have a single outer s electron; halogens lack one electron in an outer p shell. Core electrons screen the nuclear charge so outer levels follow an effective hydrogenic ordering.
+
 Implication: the structure of the periodic table is a consequence of the quantum mechanics of the Coulomb problem and the exclusion principle. Chemistry begins where that approximation ends.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 19: The hydrogen atom and the peri
 
 ## Related
 
-- [[feynman-iii-18]] — previous chapter.
-- [[feynman-iii-20]] — next chapter.
+- [[feynman-iii-04]] — fermion antisymmetry that forces successive shell filling.
+- [[feynman-iii-15]] — average potentials that improve on pure Coulomb levels for many-electron atoms.

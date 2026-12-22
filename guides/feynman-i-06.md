@@ -1,16 +1,21 @@
 ## Thesis
 
-Probability is the language for describing incomplete knowledge of a system.
+When many independent random events contribute to an outcome, averages become predictable even though individual trials stay irregular, and that shift from chaos in detail to law in bulk underlies statistical mechanics.
 
 ## The main ideas
 
-- Probability is assigned to events according to the information available.
-- The rules of probability follow from the requirement that the assignments be consistent.
-- The chapter introduces the basic rules used later for quantum mechanics and statistical mechanics.
+- A single coin toss or molecular collision is unpredictable; repeated trials expose stable frequencies.
+- The probability of mutually exclusive outcomes adds; independent joint outcomes multiply, defining consistent assignments of chance.
+- Fluctuations shrink relative to the mean as the number of trials grows, so large assemblies show sharp average behavior.
+- Physical noise, such as small irregular forces on a grain of pollen, averages out over many molecules while still jiggling the visible particle.
+- Weather and gambling illustrate the same logic: local unpredictability does not forbid reliable statistics over many events.
+- Fair dice and symmetric coins justify equal prior chances before any outcome is observed.
 
-## Probability
+## Chance and averaging
 
-Feynman derives the rules of probability from the requirement that the assignments remain consistent when information is added. The mechanism is that the probability of A or B is the sum when the events are mutually exclusive, and the probability of A and B is the product when the events are independent. The implication is that these rules apply to any situation in which knowledge is incomplete.
+Feynman introduces probability as the language for partial information, not as a force that steers individual atoms. He imagines counting hits in bins and watching the distribution narrow around the expected fraction as N increases. Large deviations from the mean become rare in the same proportion, which is why a thermometer reading is steady while a single molecule's speed is not. That pattern is what later allows heat, pressure, and diffusion to be computed from molecular chaos.
+
+Implication: separate what must be true of one microscopic event from what a measurement over Avogadro-scale counts will show; thermodynamics lives in the second category.
 
 ## Official text
 
@@ -18,6 +23,5 @@ Read the full chapter at [Volume I, Chapter 6: Probability](https://www.feynmanl
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-05]] — previous chapter.
-- [[feynman-i-07]] — next chapter.
+- [[feynman-i-37]] — quantum interference where probability amplitudes, not classical chances, add.
+- [[feynman-i-01]] — random thermal motion of atoms as the micro origin of macroscopic pressure and heat.

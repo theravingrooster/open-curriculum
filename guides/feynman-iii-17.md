@@ -16,6 +16,8 @@ Feynman shows that if the Hamiltonian commutes with the translation operator, th
 
 The chapter also discusses parity and other discrete symmetries, and the conditions under which they are conserved.
 
+If H commutes with the translation operator, momentum eigenstates are stationary and ⟨p⟩ is constant for any state. Rotational symmetry yields the same statement for angular momentum components. Discrete parity flips x → −x; when V(x) = V(−x), parity eigenstates have definite even or odd character and do not mix unless an external perturbation breaks reflection symmetry and allows parity-changing transitions.
+
 Implication: a conservation law is the consequence of a symmetry. If the symmetry is broken, the conservation law fails.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 17: Symmetry and conservation laws
 
 ## Related
 
-- [[feynman-iii-16]] — previous chapter.
-- [[feynman-iii-18]] — next chapter.
+- [[feynman-iii-18]] — quantized generators whose eigenvalues are the conserved quantities here.
+- [[feynman-ii-19]] — classical action symmetries paralleling quantum commutator arguments.

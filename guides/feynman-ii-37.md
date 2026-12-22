@@ -16,6 +16,8 @@ Feynman introduces H so that the macroscopic equations look like the vacuum equa
 
 For permanent magnets he notes that H and B point in opposite directions inside the material. The energy product BH is the figure of merit for a permanent-magnet material.
 
+The susceptibility χ links M to H in the linear regime, while a demagnetizing field from surface poles often opposes M in finite samples. Toroid and long-rod geometries minimize demagnetizing effects and are the usual starting points for calculating inductance and field inside soft magnetic cores.
+
 Implication: inside magnetic material B and H are different vectors. Calculations that ignore the distinction give the wrong field.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 37: Magnetic materials](https://www
 
 ## Related
 
-- [[feynman-ii-36]] — previous chapter.
-- [[feynman-ii-38]] — next chapter.
+- [[feynman-ii-36]] — microscopic exchange that produces the large M entering B = μ₀(H + M).
+- [[feynman-ii-13]] — magnetostatic boundary problems that parallel electrostatic Gauss-law calculations.

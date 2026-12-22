@@ -16,6 +16,8 @@ Feynman derives the rotation matrices for spin one-half. The appearance of half-
 
 He notes that the same algebra appears for any system with two states that transform into each other under some symmetry. The spin-one-half matrices are therefore more general than their name suggests.
 
+Neutron interferometers recombine beams that have traveled different paths through a magnetic field; a 360° spin rotation flips the sign of the amplitude and can extinguish the outgoing intensity, while a 720° rotation restores it. Pauli matrices summarize the algebra of these transformations for spin one-half.
+
 Implication: the state of a spin-one-half particle changes sign under a 360° rotation. The sign is observable in interference experiments that compare rotated and unrotated paths.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 6: Spin one-half](https://www.feyn
 
 ## Related
 
-- [[feynman-iii-05]] — previous chapter.
-- [[feynman-iii-07]] — next chapter.
+- [[feynman-iii-05]] — spin-one rotations as the 3×3 counterpart to these 2×2 matrices.
+- [[feynman-iii-10]] — same two-level Hamiltonian reused for spins in magnetic fields.

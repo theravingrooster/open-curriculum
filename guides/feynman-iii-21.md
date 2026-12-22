@@ -16,6 +16,8 @@ Feynman substitutes the polar form of the wave function into the Schrödinger eq
 
 The approximation breaks down where the amplitude varies rapidly, which is precisely where interference or reflection occurs.
 
+Near a classical turning point the vanishing of ρ makes the ℏ² curvature term in S comparable to the kinetic contribution, so the Hamilton–Jacobi picture fails exactly where quantum reflection sets in. Away from caustics and barriers, particle trajectories coincide with curves perpendicular to surfaces of constant S, matching the stationary-phase story of earlier chapters.
+
 Implication: classical mechanics is the short-wavelength limit of the Schrödinger equation. The phase of the wave function is the classical action.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 21: The Schrödinger equation in a
 
 ## Related
 
-- [[feynman-iii-20]] — previous chapter.
-- [[feynman-ii-19]] — the classical principle of least action.
+- [[feynman-iii-02]] — stationary-phase amplitudes that motivate taking S/ℏ as the classical limit.
+- [[feynman-ii-19]] — classical least action that reappears as the leading term in S.

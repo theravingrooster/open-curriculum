@@ -1,16 +1,23 @@
 ## Thesis
 
-Force equals the rate of change of momentum; the second law plus a force law determines the motion.
+Newton’s second law equates net force to the rate of change of momentum; for fixed mass this is F = ma, with mass measuring inertia and force naming an interaction between objects.
 
 ## The main ideas
 
-- Newton’s second law relates force to the rate of change of momentum.
-- Combined with a force law, it determines the trajectory.
-- The chapter works several examples of the law in action.
+- The first law singles out inertial frames: with no net force, velocity stays constant.
+- The second law is F = dp/dt; for constant mass, F = ma links force, mass, and acceleration.
+- Mass measures inertia: a larger mass needs a larger force for the same acceleration.
+- The third law: the force A exerts on B equals minus the force B exerts on A.
+- A force law must be specified; the second law then fixes the motion from initial position and velocity.
+- Weight is gravitational force; it is proportional to mass at rest on Earth but is not mass itself.
 
 ## Newton’s laws
 
-Feynman states the second law and shows how it is used with a given force to find the motion. The mechanism is that the force determines the acceleration, and the acceleration determines the change in velocity and position. The implication is that the future motion is fixed once the initial conditions and the forces are known.
+Feynman treats the laws as a program: list all forces on each body, set their sum equal to ma, and integrate. Force always comes from another object or field. Mass is only the coefficient that converts net force into acceleration.
+
+He uses cases where acceleration is constant or where perpendicular components decouple. The same mass appears in F = ma and in p = mv.
+
+Implication: any trajectory prediction needs an explicit force law and a full inventory of interactions; omitting a contact, spring, or field force corrupts the motion even when the algebra is right.
 
 ## Official text
 
@@ -18,6 +25,6 @@ Read the full chapter at [Volume I, Chapter 9: Newton’s laws of dynamics](http
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-08]] — previous chapter.
-- [[feynman-i-10]] — next chapter.
+- [[feynman-i-10]] — conservation of momentum from the third law.
+- [[feynman-i-12]] — common force laws paired with F = ma.
+- [[feynman-i-08]] — motion before dynamics is stated in terms of force.

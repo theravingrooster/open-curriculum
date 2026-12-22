@@ -16,6 +16,8 @@ Feynman shows that the rate at which the field does work on charges equals the d
 
 He discusses the classic example of a charged magnet and the hidden momentum that resolves the apparent paradox.
 
+Radiation pressure illustrates the same bookkeeping: an absorbed wave delivers momentum S/c per unit energy. A parallel-plate capacitor with crossed E and B in the gap can hold static field momentum even when no charge is moving, because ∫ (E × B) dV over the fields is nonzero.
+
 Implication: energy and momentum are not carried only by particles. The electromagnetic field itself carries both, and the accounting is incomplete if the field contribution is omitted.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 27: Field energy and field momentum
 
 ## Related
 
-- [[feynman-ii-26]] — previous chapter.
-- [[feynman-ii-28]] — next chapter.
+- [[feynman-ii-26]] — field invariants that constrain how E and B can carry momentum together.
+- [[feynman-ii-28]] — localized field momentum of a guided or radiated wave packet.

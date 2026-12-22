@@ -16,6 +16,8 @@ Feynman emphasizes that the alignment in a ferromagnet is not produced by the ma
 
 Domains appear because a uniformly magnetized sample has a large external field energy. By dividing into domains the sample reduces that energy. The motion of domain walls under an applied field accounts for the steep part of the magnetization curve.
 
+Above the Curie temperature thermal agitation destroys the long-range alignment and susceptibility follows a Curie-Weiss law with an effective Weiss field representing cooperative coupling. Hysteresis loops record the lag of M behind H as walls pin on defects and require larger fields to reverse.
+
 Implication: the spontaneous magnetization of a ferromagnet is a quantum effect. Classical magnetic interactions are too weak to produce it.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 36: Ferromagnetism](https://www.fey
 
 ## Related
 
-- [[feynman-ii-35]] — previous chapter.
-- [[feynman-ii-37]] — next chapter.
+- [[feynman-iii-04]] — exchange antisymmetry underlying the spin alignment that classical dipole forces cannot explain.
+- [[feynman-ii-37]] — macroscopic B and H fields used to describe ferromagnetic samples with domains.

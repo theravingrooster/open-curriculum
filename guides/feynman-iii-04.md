@@ -16,6 +16,8 @@ Feynman considers two identical particles scattering into two detectors. Because
 
 The exclusion principle is the special case in which the two particles would occupy the same state. The antisymmetry forces the amplitude to be zero.
 
+Bosons pile into the same quantum state, which is the statistical basis of laser coherence and of liquid-helium superfluidity at low temperature. Fermions antisymmetrize the total wave function including spin, so two electrons with the same spatial state must have opposite spins before they can coexist in an atom.
+
 Implication: the symmetry or antisymmetry under exchange is an intrinsic property of the particle. It determines whether multiple particles can occupy the same state.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 4: Identical particles](https://ww
 
 ## Related
 
-- [[feynman-iii-03]] — previous chapter.
-- [[feynman-iii-05]] — next chapter.
+- [[feynman-iii-19]] — periodic table filling forced by fermion antisymmetry in many-electron atoms.
+- [[feynman-ii-36]] — ferromagnetic order as a cooperative spin alignment unlike antisymmetric electrons.

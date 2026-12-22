@@ -16,6 +16,8 @@ Feynman identifies the amplitude to be at a position with the wave function and 
 
 For a free particle the solutions are e^{i(kx−ωt)} with ω = ℏk²/2m. Wave packets can be formed by superposition; they move at the group velocity and spread with time.
 
+In a square-well potential the wave function and its derivative must match at the walls, which quantizes k and therefore energy. A probability current can be defined so that continuity equation ∂ρ/∂t + ∂j/∂x = 0 holds, preserving normalization when the potential is real.
+
 Implication: the wave function contains all the information about a particle's position probability. Its time evolution is fixed by the Schrödinger equation once the potential is given.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 16: The dependence of amplitudes o
 
 ## Related
 
-- [[feynman-iii-15]] — previous chapter.
-- [[feynman-iii-17]] — next chapter.
+- [[feynman-iii-20]] — operator form of momentum −iℏ d/dx introduced with the wave function.
+- [[feynman-iii-21]] — classical Hamilton–Jacobi limit of the same Schrödinger dynamics.
