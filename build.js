@@ -25,8 +25,6 @@ const hashedAssets = Object.fromEntries([
   ['styles.css', 'public/styles.css'],
   ['progress.js', 'public/progress.js'],
   ['library.js', 'public/library.js'],
-  ['marquee.js', 'public/marquee.js'],
-  ['tracks.js', 'public/tracks.js'],
   ['spine-wall.js', 'public/spine-wall.js'],
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
@@ -519,33 +517,37 @@ function shortTrackName(t) {
   return t.name.replace(/^The\s+/i, '');
 }
 
-// Used only as a thesis fallback when a guide has no Thesis/Premise paragraph yet.
-const LEDGER_FALLBACK = {
-  thinking: 'How knowledge, probability, physics, and judgment actually work—and how they break.',
-  body: 'How human biology, medicine, diet, and attention hold up under real evidence.',
-  self: 'Skill acquisition, social dynamics, discipline, and how to direct your own life.',
-  investing: 'Valuing businesses, reading incentives, and compounding capital over decades.',
-  trading: 'Speculation, derivatives, tail risk, and what happens when leverage meets crowd psychology.',
-  companies: 'How firms get built, scaled, captured, and run by the people at the top.',
-  power: 'Strategy, statecraft, persuasion, and how institutions protect themselves.',
-  history: 'Lives, regimes, and close-up reporting on how people behave inside real systems.',
-  literature: 'Fiction and fables that strip away polite excuses about status, guilt, and human nature.',
-};
+function bookOwnBlurb(b) {
+  const own = b.blurb || b.description || b.thesis;
+  if (own) return truncateDescription(String(own), 140);
+  return guideThesisExcerpt(b);
+}
 
 function guideThesisExcerpt(b) {
-  if (!b.hasGuide) return truncateDescription(LEDGER_FALLBACK[b.tracks[0]] || b.title, 140);
+  if (!b.hasGuide) return truncateDescription(b.title, 140);
   const src = read(b.guidePath);
   const tracksOf = b.tracks.map((id) => trackById.get(id)).filter(Boolean);
   const fiction = tracksOf.some((t) => t.guide === 'fiction');
   const leadHeading = fiction ? 'Premise' : 'Thesis';
   const blocks = src.replace(/\r/g, '').trim().split(/\n\s*\n/);
-  for (const block of blocks) {
-    if (block.startsWith(`## ${leadHeading}`)) {
-      const lines = block.split('\n').slice(1).filter((l) => l.trim() && !l.startsWith('- '));
-      if (lines.length) return truncateDescription(stripMdHeading(lines.join(' ')), 140);
+  for (let i = 0; i < blocks.length; i++) {
+    const block = blocks[i];
+    if (!block.startsWith(`## ${leadHeading}`)) continue;
+    const lines = block.split('\n').slice(1).filter((l) => l.trim() && !l.startsWith('- '));
+    if (lines.length) return truncateDescription(stripMdHeading(lines.join(' ')), 140);
+    // Guides keep the heading and the thesis paragraph in separate blocks.
+    for (let j = i + 1; j < blocks.length; j++) {
+      if (blocks[j].startsWith('## ') || blocks[j].startsWith('- ')) break;
+      const text = stripMdHeading(blocks[j].replace(/\n/g, ' '));
+      if (text) return truncateDescription(text, 140);
     }
   }
-  return truncateDescription(LEDGER_FALLBACK[b.tracks[0]] || b.title, 140);
+  for (const block of blocks) {
+    if (block.startsWith('## ') || block.startsWith('- ')) continue;
+    const text = stripMdHeading(block.replace(/\n/g, ' '));
+    if (text) return truncateDescription(text, 140);
+  }
+  return truncateDescription(b.title, 140);
 }
 
 function schematicNode(t, { start = false, href, starterTitle, countLabel, name } = {}) {
@@ -823,7 +825,8 @@ for (const t of shelvesByRank) {
       fill: cloth.fill,
       border: cloth.border,
       href: isPublished(b) ? guideHref(b) : '/library',
-      thesis: guideThesisExcerpt(b),
+      blurb: bookOwnBlurb(b),
+      thesis: bookOwnBlurb(b),
       x: Math.round(p.x * 10) / 10,
       y: Math.round(p.y * 10) / 10,
     });
@@ -842,6 +845,7 @@ graphNodes.push({
   fill: '#1f2f4d',
   border: '#385385',
   href: '/science',
+  blurb: 'Chapter-by-chapter guides to the complete Feynman Lectures on Physics—Caltech’s free edition.',
   thesis: 'Chapter-by-chapter guides to the complete Feynman Lectures on Physics—Caltech’s free edition.',
   hub: true,
   x: feyCenter.x,
@@ -1090,7 +1094,7 @@ ${graphFilterChips}
           <canvas class="graph-canvas" data-graph-canvas role="img" aria-label="Interactive knowledge graph of curriculum books"></canvas>
         </div>
         <aside class="graph-dossier" data-graph-dossier aria-live="polite" aria-hidden="true">
-          <p class="graph-dossier-empty">Click a node to open its dossier.</p>
+          <p class="graph-dossier-empty">Tap or click a node to open its dossier.</p>
         </aside>
       </div>
       <script type="application/json" id="graph-data">${JSON.stringify(graphData).replace(/</g, '\\u003c')}</script>
@@ -1336,14 +1340,14 @@ pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
   head: `\n  <script src="${assetHref('library.js')}" defer></script>` + PROGRESS_SCRIPT,
-  description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides. Published reading guides are linked; drafts are listed without a page yet.`,
+  description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Physics + ${biologyChapters.length} Biology science chapters. Published reading guides are linked; drafts are listed without a page yet.`,
   canonicalPath: '/library',
   body: `
   <div class="hero library-hero">
     <div class="wrap">
       <p class="kicker">The library</p>
       <h1>Every book, by track.</h1>
-      <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides.</p>
+      <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Physics + ${biologyChapters.length} Biology science chapters.</p>
       ${libraryShelfBar()}
       <div class="library-search">
         <label class="sr-only" for="library-search">Search books</label>
@@ -1406,6 +1410,7 @@ bookTracks.forEach((t, i) => {
   const list = booksInTrack(t.id);
   const trackSlugs = publishedSlugsInTrack(t.id).join(',');
   const levels = [...new Set(list.map((b) => b.level))];
+  const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
   pages.set(`tracks/${t.id}.html`, layout({
     title: `${t.label} — ${t.name} — ${SITE}`,
     prefix: '../',
@@ -1416,7 +1421,7 @@ bookTracks.forEach((t, i) => {
     body: `
   <div class="hero">
     <div class="wrap">
-      <p class="kicker">${esc(t.shelfTitle)}</p>
+      <p class="kicker track-kicker" style="--track-fill:${cloth.fill};--track-border:${cloth.border}"><span class="track-kicker-swatch" aria-hidden="true"></span>${esc(t.shelfTitle)}</p>
       <h1>${esc(t.name)} <span class="reading-progress-counter" data-track-slugs="${trackSlugs}"></span></h1>
       <p class="lede">${esc(t.description)}</p>
     </div>
@@ -1452,6 +1457,7 @@ pages.set('credits.html', layout({
     <ul>
 ${credited.map((a) => `      <li><strong>${esc(a.name)}</strong> — portrait by ${esc(a.credit.creator)}, <a href="${a.credit.licenseUrl}" rel="license noopener">${esc(a.credit.license)}</a>, <a href="${a.credit.source}" rel="noopener">source</a>.</li>`).join('\n')}
       <li>Type is Archivo by Omnibus-Type, IBM Plex Sans / Serif / Mono by IBM, all under the <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
+      <li><cite>The Feynman Lectures on Physics</cite> by Richard P. Feynman, Robert B. Leighton, and Matthew Sands — California Institute of Technology, freely readable online at <a href="https://www.feynmanlectures.caltech.edu/" rel="noopener">https://www.feynmanlectures.caltech.edu/</a>.</li>
       <li>OpenStax <cite>Biology 2e</cite> by Mary Ann Clark, Matthew Douglas, and Jung Choi is linked from the <a href="/science#biology">Science</a> curriculum. Access for free at <a href="https://openstax.org/details/books/biology-2e" rel="noopener">openstax.org</a>. Textbook content is licensed <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license noopener">CC BY-NC-SA 4.0</a>.</li>
     </ul>
   </article>`,
@@ -1659,7 +1665,7 @@ for (const [key, asset] of Object.entries(hashedAssets)) {
 }
 
 const hashedPublic = new Set([
-  'styles.css', 'progress.js', 'library.js', 'marquee.js', 'tracks.js',
+  'styles.css', 'progress.js', 'library.js',
   'spine-wall.js', 'curriculum-map.js', 'graph.js', 'science.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
