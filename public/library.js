@@ -206,6 +206,7 @@
   };
   var fromQuery = params.get('track');
   var fromHash = location.hash.replace('#', '');
+  if (fromHash === 'reading-paths') fromHash = '';
   var id = fromQuery || fromHash || 'all';
   show(renamed[id] || id, renamed[id] !== undefined);
 })();

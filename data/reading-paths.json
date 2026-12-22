@@ -1,0 +1,89 @@
+{
+  "paths": [
+    {
+      "slug": "foundations",
+      "number": "01",
+      "title": "Foundations: Start Here",
+      "goal": "A ten-book cross-track sequence covering randomness, judgment, capital allocation, monopolies, power, and deliberate skill.",
+      "steps": [
+        { "slug": "taleb-fooled", "bridge": "Start by separating luck from skill so you stop trusting clean stories built on noisy outcomes." },
+        { "slug": "kahneman-thinking", "bridge": "Once you see randomness in the world, look at how fast intuition misfires inside your own head." },
+        { "slug": "klein-sources-of-power", "bridge": "Read this straight against Kahneman: it shows where real-world expert intuition beats checklists." },
+        { "slug": "popper-conjectures", "bridge": "With both sides of judgment on the table, learn the discipline of testing claims by trying to break them." },
+        { "slug": "graham-intelligent-investor", "bridge": "Apply that skepticism to money: separate a business's price from its value and insist on a margin of safety." },
+        { "slug": "munger-almanack", "bridge": "Expand Graham's discipline across fields by combining mental models instead of staying inside one specialty." },
+        { "slug": "thiel-zero-to-one", "bridge": "Shift from buying existing businesses to building new ones: see why competition erodes profit and monopolies create it." },
+        { "slug": "machiavelli-prince", "bridge": "Drop the polite fiction about institutions and look at how power is actually won and kept." },
+        { "slug": "cialdini-influence", "bridge": "Zoom from statecraft down to everyday persuasion: spot the six levers people pull to move you." },
+        { "slug": "waitzkin-art-of-learning", "bridge": "Close the loop by turning ideas into repeatable skill under real pressure." }
+      ]
+    },
+    {
+      "slug": "markets",
+      "number": "02",
+      "title": "How Markets & Firms Actually Work",
+      "goal": "From reading financial statements to business moats, forced selling, leverage wipeouts, and founder execution.",
+      "steps": [
+        { "slug": "graham-financial-statements", "bridge": "Learn to read an income statement and balance sheet before you listen to any management pitch." },
+        { "slug": "essays-of-warren-buffett", "bridge": "Use those numbers to judge business quality, capital allocation, and owner earnings from an owner's seat." },
+        { "slug": "fisher-common-stocks", "bridge": "Go beyond the filings with scuttlebutt research: customers, competitors, and suppliers know what the financials hide." },
+        { "slug": "greenblatt-genius", "bridge": "Look where institutional mandates and forced selling leave mispriced equities hiding in plain sight." },
+        { "slug": "einhorn-fooling-some", "bridge": "See the dark mirror of value investing: what happens when accounting masks rot and the market refuses to care." },
+        { "slug": "lefevre-reminiscences", "bridge": "Switch from fundamental value to price action and crowd psychology, where even right ideas lose money on bad timing." },
+        { "slug": "lowenstein-when-genius-failed", "bridge": "Watch how leverage turns a genuine mathematical edge into a systemic wipeout when liquidity vanishes." },
+        { "slug": "lewis-big-short", "bridge": "Follow the incentive chain inside banks and rating agencies that built the 2008 crash in broad daylight." },
+        { "slug": "horowitz-hard-thing", "bridge": "Step inside the operator's chair to see what running a real company feels like after the plan breaks." },
+        { "slug": "isaacson-elon-musk", "bridge": "Finish at the extreme edge of founder control: first-principles manufacturing, vertical integration, and high risk tolerance." }
+      ]
+    },
+    {
+      "slug": "power",
+      "number": "03",
+      "title": "Power, Incentives & Institutions",
+      "goal": "Statecraft, credible commitments, manufactured doubt, and what happens when institutional checks disappear.",
+      "steps": [
+        { "slug": "sun-tzu-art-of-war", "bridge": "Start with the logic of winning before the fight through terrain, cost control, and deception." },
+        { "slug": "machiavelli-prince", "bridge": "Move from battlefield strategy to political survival, where outcomes matter more than stated intentions." },
+        { "slug": "schelling-strategy-of-conflict", "bridge": "Formalize the game: see how credible commitments, brinkmanship, and deterrence shape every standoff." },
+        { "slug": "greene-48-laws", "bridge": "Bring those same incentives inside courts, firms, and hierarchies where status games run under polite language." },
+        { "slug": "ang-chinas-gilded-age", "bridge": "Test institutional theory against modern China and see why different kinds of corruption produce very different economic outcomes." },
+        { "slug": "proctor-agnotology", "bridge": "Watch how well-funded industries manufacture doubt to stall regulation long after the facts are settled." },
+        { "slug": "sacks-thiel-diversity-myth", "bridge": "See how universities enforce ideological orthodoxy while presenting it as neutral administration." },
+        { "slug": "chang-halliday-mao", "bridge": "Examine the end state of absolute power when every internal check on a ruler is dismantled." },
+        { "slug": "plutarch-lives", "bridge": "Step back to antiquity to compare how ambition, restraint, and character play out across real political careers." }
+      ]
+    },
+    {
+      "slug": "thinking",
+      "number": "04",
+      "title": "Clear Thinking & Evidence",
+      "goal": "Separating signal from noise across probability, physics, funded research, and clinical medicine.",
+      "steps": [
+        { "slug": "taleb-fooled", "bridge": "Start with survivorship bias and randomness so you stop mistaking lucky runs for proof." },
+        { "slug": "kahneman-thinking", "bridge": "Map the systematic biases that make fast human judgment overconfident." },
+        { "slug": "noise", "bridge": "Add the missing half of error: even without bias, two experts reading the same file give wildly different answers." },
+        { "slug": "popper-conjectures", "bridge": "Use falsification as your filter: a theory that can explain every outcome explains nothing." },
+        { "slug": "laughlin-different-universe", "bridge": "Check the limits of reductionism by seeing how emergent physical laws govern real systems from the top down." },
+        { "slug": "proctor-agnotology", "bridge": "Learn to audit the funding and incentives behind published research before trusting a consensus." },
+        { "slug": "gawande-better-complications", "bridge": "Bring evidence into the clinic: see why medicine fails under complexity and why simple checklists beat heroics." },
+        { "slug": "mukherjee-emperor-of-all-maladies", "bridge": "Trace a century of cancer research to see how real scientific progress actually moves and why it stalls." }
+      ]
+    },
+    {
+      "slug": "human-nature",
+      "number": "05",
+      "title": "Human Nature & Self-Mastery",
+      "goal": "Fiction, status games, and building real discipline under pressure.",
+      "steps": [
+        { "slug": "aesop-fables", "bridge": "Start with compressed moral sketches of vanity, envy, and self-deception that still hold up." },
+        { "slug": "dostoevsky-crime-and-punishment", "bridge": "Watch a clever young man talk himself into murder with arithmetic and break under his own conscience." },
+        { "slug": "huxley-brave-new-world", "bridge": "Contrast guilt with comfort: see how a society keeps people compliant by giving them every distraction they want." },
+        { "slug": "greene-human-nature", "bridge": "Turn those literary patterns into a field guide for reading motives, envy, and defensiveness in real people." },
+        { "slug": "carnegie-how-to-win-friends", "bridge": "Apply that read of human nature constructively: win cooperation by speaking to what the other person actually wants." },
+        { "slug": "waitzkin-art-of-learning", "bridge": "Shift inward from reading others to training yourself through deliberate practice and composure under stress." },
+        { "slug": "jorgenson-naval", "bridge": "Tie skill and judgment to long-term leverage, autonomy, and choosing games worth compounding." },
+        { "slug": "itzler-living-with-a-seal", "bridge": "End with a concrete stress test of comfort: see how much reserve capacity sits behind the point where you normally quit." }
+      ]
+    }
+  ]
+}

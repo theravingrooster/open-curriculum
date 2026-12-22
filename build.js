@@ -42,6 +42,7 @@ function assetHref(key, prefix = '') {
 const data = JSON.parse(read('data/curriculum.json'));
 const scienceRoutes = JSON.parse(read('data/science-routes.json'));
 const biologyRoutes = JSON.parse(read('data/biology-routes.json'));
+const readingPathsData = JSON.parse(read('data/reading-paths.json'));
 const errors = [];
 const warnings = [];
 
@@ -173,6 +174,41 @@ for (const route of biologyRoutes.routes || []) {
     if (list) list.push(route.id);
   }
 }
+
+const readingPaths = Array.isArray(readingPathsData.paths) ? readingPathsData.paths : [];
+if (readingPaths.length !== 5) errors.push(`data/reading-paths.json: expected 5 paths, found ${readingPaths.length}`);
+const pathBySlug = new Map();
+const expectedPathCounts = { foundations: 10, markets: 10, power: 9, thinking: 8, 'human-nature': 8 };
+let pathStepTotal = 0;
+readingPaths.forEach((p, i) => {
+  for (const k of ['slug', 'number', 'title', 'goal']) {
+    if (!p[k]) errors.push(`data/reading-paths.json: path ${p.slug || i}: missing ${k}`);
+  }
+  if (p.slug && !/^[a-z0-9-]+$/.test(p.slug)) errors.push(`data/reading-paths.json: path ${p.slug}: slug must be lowercase letters, digits and hyphens`);
+  if (p.slug && pathBySlug.has(p.slug)) errors.push(`data/reading-paths.json: duplicate path slug ${p.slug}`);
+  if (p.slug) pathBySlug.set(p.slug, p);
+  const steps = Array.isArray(p.steps) ? p.steps : [];
+  const expectedCount = expectedPathCounts[p.slug];
+  if (expectedCount && steps.length !== expectedCount) {
+    errors.push(`data/reading-paths.json: ${p.slug}: expected ${expectedCount} steps, found ${steps.length}`);
+  }
+  pathStepTotal += steps.length;
+  const seen = new Set();
+  steps.forEach((step, si) => {
+    if (!step || !step.slug) {
+      errors.push(`data/reading-paths.json: ${p.slug}: step ${si + 1} missing slug`);
+      return;
+    }
+    if (!step.bridge) errors.push(`data/reading-paths.json: ${p.slug}: step ${step.slug} missing bridge`);
+    if (seen.has(step.slug)) errors.push(`data/reading-paths.json: ${p.slug}: duplicate step "${step.slug}"`);
+    seen.add(step.slug);
+    const b = bookBySlug.get(step.slug);
+    if (!b) errors.push(`data/reading-paths.json: ${p.slug}: unknown book "${step.slug}"`);
+    else if (b.hidden) errors.push(`data/reading-paths.json: ${p.slug}: "${step.slug}" is hidden`);
+    else if (!isPublished(b)) errors.push(`data/reading-paths.json: ${p.slug}: "${step.slug}" is not published`);
+  });
+});
+if (pathStepTotal !== 45) errors.push(`data/reading-paths.json: expected 45 steps, found ${pathStepTotal}`);
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const TRACK_CODES = {
@@ -1104,6 +1140,17 @@ for (const item of searchIndexItems) {
 const searchIndexJson = Buffer.from(JSON.stringify(searchIndexItems));
 const searchIndexName = `search-index.${contentHash(searchIndexJson)}.json`;
 
+const pathsManifest = {
+  paths: readingPaths.map((p) => ({
+    slug: p.slug,
+    number: p.number,
+    title: p.title,
+    steps: (p.steps || []).map((s) => s.slug),
+  })),
+};
+const pathsManifestJson = Buffer.from(JSON.stringify(pathsManifest));
+const pathsManifestName = `paths-data.${contentHash(pathsManifestJson)}.json`;
+
 const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.test(b.slug)).map((b) => b.slug).join(',');
 
 const HOME_SCRIPTS = `
@@ -1446,6 +1493,25 @@ pages.set('library.html', layout({
     </div>
   </div>
 
+  <section class="library-paths" id="reading-paths">
+    <div class="wrap">
+      <p class="kicker">READING PATHS</p>
+      <div class="library-path-grid">
+${readingPaths.map((p) => {
+    const slugs = (p.steps || []).map((s) => s.slug).join(',');
+    const n = (p.steps || []).length;
+    return `        <a class="path-card" href="/paths/${esc(p.slug)}" data-path-slugs="${esc(slugs)}">
+          <span class="path-card-kicker">PATH ${esc(p.number)}</span>
+          <span class="path-card-title">${esc(p.title)}</span>
+          <span class="path-card-meta">${n} BOOKS</span>
+          <span class="path-card-goal">${esc(p.goal)}</span>
+          <span class="path-card-progress" data-path-progress>0 / ${n} READ</span>
+        </a>`;
+  }).join('\n')}
+      </div>
+    </div>
+  </section>
+
   <section class="library-filter">
     <div class="wrap">
       <div class="filter-bar" data-filter-bar>
@@ -1491,6 +1557,74 @@ ${[...feynmanTrackBooks.filter((b) => VOLUME_OVERVIEW_SLUGS.has(b.slug)), ...fey
     </div>
   </section>`,
 }));
+
+// ---------- reading path pages ----------
+
+function pathStepPad(n) {
+  return String(n).padStart(2, '0');
+}
+
+function pathGuideHref(bookSlug, pathSlug) {
+  return `/readings/${bookSlug}?path=${encodeURIComponent(pathSlug)}`;
+}
+
+readingPaths.forEach((p) => {
+  const steps = p.steps || [];
+  const slugs = steps.map((s) => s.slug);
+  const first = steps[0];
+  const firstBook = first ? bookBySlug.get(first.slug) : null;
+  const startHref = firstBook ? pathGuideHref(firstBook.slug, p.slug) : `/paths/${p.slug}`;
+  pages.set(`paths/${p.slug}.html`, layout({
+    title: `${p.title} — ${SITE}`,
+    prefix: '../',
+    active: 'library',
+    head: PROGRESS_SCRIPT_NESTED,
+    description: p.goal,
+    canonicalPath: `/paths/${p.slug}`,
+    body: `
+  <div class="hero path-hero" data-path-page data-path-slug="${esc(p.slug)}" data-path-slugs="${esc(slugs.join(','))}">
+    <div class="wrap">
+      <p class="kicker">READING PATH // ${esc(p.number)}</p>
+      <h1>${esc(p.title)}</h1>
+      <p class="lede">${esc(p.goal)}</p>
+      <div class="path-progress">
+        <p class="path-progress-count" data-path-progress>0 / ${steps.length} READ</p>
+        <div class="path-progress-bar" data-path-bar role="progressbar" aria-valuemin="0" aria-valuemax="${steps.length}" aria-valuenow="0" aria-label="Path progress">
+          <span data-path-bar-fill></span>
+        </div>
+      </div>
+      <p class="path-cta-row">
+        <a class="btn path-cta" data-path-cta href="${esc(startHref)}">START STEP 01 →</a>
+      </p>
+    </div>
+  </div>
+
+  <section class="path-sequence">
+    <div class="wrap">
+      <ol class="path-steps">
+${steps.map((step, i) => {
+    const b = bookBySlug.get(step.slug);
+    if (!b) return '';
+    const track = trackById.get(b.tracks[0]);
+    const cloth = trackCloth(b.tracks[0]);
+    const trackName = track ? shortTrackName(track) : '';
+    const n = pathStepPad(i + 1);
+    return `        <li class="path-step">
+          <button type="button" class="read-toggle path-read-check" data-reading-slug="${esc(b.slug)}" data-book-title="${esc(b.title)}" aria-pressed="false" aria-label="Mark ${esc(b.title)} read"></button>
+          <span class="path-step-num">${n}</span>
+          <div class="path-step-body">
+            <p class="path-step-track">${trackSwatchHtml(cloth)}<span>${esc(trackName)}</span></p>
+            <a class="path-step-title" href="${esc(pathGuideHref(b.slug, p.slug))}" data-reading-slug="${esc(b.slug)}">${esc(b.title)} — ${esc(b.author)}</a>
+            <p class="path-bridge">${esc(step.bridge)}</p>
+          </div>
+        </li>`;
+  }).join('\n')}
+      </ol>
+    </div>
+  </section>`,
+    footer: `<a href="/library#reading-paths">← Reading paths</a>`,
+  }));
+});
 
 // ---------- track pages (book tracks only; Feynman redirects to /science) ----------
 
@@ -1712,6 +1846,7 @@ ${guideBody}
     </div>
     ${readToggle(b.slug)}
 ${guideNavHtml(prev, next)}
+    <nav class="path-strip" data-path-strip data-reading-slug="${esc(b.slug)}" data-paths-src="/${pathsManifestName}" hidden aria-label="Reading path"></nav>
   </article>`,
   }));
 });
@@ -1755,6 +1890,7 @@ for (const [key, asset] of Object.entries(hashedAssets)) {
 }
 
 fs.writeFileSync(path.join(OUT, searchIndexName), searchIndexJson);
+fs.writeFileSync(path.join(OUT, pathsManifestName), pathsManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
@@ -1793,6 +1929,7 @@ const sitemapPaths = [
   '/mission',
   '/credits',
   ...bookTracks.map((t) => `/tracks/${t.id}`),
+  ...readingPaths.map((p) => `/paths/${p.slug}`),
   ...books.filter(isPublished).map((b) => `/readings/${b.slug}`),
 ];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

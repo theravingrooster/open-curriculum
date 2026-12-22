@@ -72,7 +72,10 @@ button:focus-visible,
 .filter-chip:focus-visible,
 input:focus-visible,
 summary:focus-visible,
-.read-toggle:focus-visible {
+.read-toggle:focus-visible,
+.path-read-check:focus-visible,
+.path-card:focus-visible,
+.path-strip-btn:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -1279,6 +1282,241 @@ ul.credits .title { font-weight: 600; }
 /* Library filter: compact horizontal chip bar. */
 .library-filter { padding: 1.1rem 0 0.2rem; }
 .library-list { padding-top: 1rem; }
+
+.home-path-link {
+  margin: 0.85rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.home-path-link a {
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.home-path-link a:hover,
+.home-path-link a:focus-visible {
+  color: var(--ink);
+}
+
+.library-paths {
+  padding: 1.35rem 0 0.2rem;
+  scroll-margin-top: 84px;
+}
+.library-path-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.path-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 0.95rem 1rem 1rem;
+  background: #0e0e0e;
+  border: 1px solid #1f1f1f;
+  border-radius: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.path-card:hover,
+.path-card:focus-visible {
+  border-color: #2c2c2c;
+  background: #121212;
+}
+.path-card-kicker,
+.path-card-meta,
+.path-card-progress {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.path-card-title {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.path-card-goal {
+  font-family: var(--sans);
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.path-card-progress { color: var(--ink); }
+
+.path-hero .path-progress { margin: 0 0 1.15rem; max-width: 28rem; }
+.path-progress-count {
+  margin: 0 0 0.45rem;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.path-progress-bar {
+  height: 2px;
+  background: #1f1f1f;
+  border-radius: 0;
+  overflow: hidden;
+}
+.path-progress-bar span {
+  display: block;
+  height: 2px;
+  width: 0;
+  background: #E63B2E;
+}
+.path-cta-row { margin: 0; }
+
+.path-sequence { padding: 0.4rem 0 2.4rem; }
+.path-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.15rem;
+  border-left: 1px solid #1f1f1f;
+}
+.path-step {
+  display: grid;
+  grid-template-columns: 16px auto minmax(0, 1fr);
+  gap: 0.55rem 0.75rem;
+  align-items: start;
+  padding: 1.05rem 0 1.15rem;
+  min-width: 0;
+}
+.path-step + .path-step { border-top: 1px solid #1f1f1f; }
+.path-read-check.read-toggle {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin: 0.2rem 0 0;
+  padding: 0;
+  border: 1px solid #1f1f1f;
+  border-radius: 0;
+  background: #0e0e0e;
+  color: transparent;
+  font-size: 0;
+  line-height: 0;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+.path-read-check.read-toggle:hover { border-color: var(--ink); color: transparent; background: #0e0e0e; }
+.path-read-check.read-toggle.is-read {
+  border-color: #E63B2E;
+  background: #E63B2E;
+  color: transparent;
+}
+.path-step-num {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  padding-top: 0.15rem;
+  font-variant-numeric: tabular-nums;
+}
+.path-step-body { min-width: 0; }
+.path-step-track {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.64rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.path-step-title {
+  display: inline;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.path-step-title:hover { color: var(--ink); text-decoration: underline; }
+.path-step-title.is-read { color: var(--ink-soft); }
+.path-bridge {
+  margin: 0.4rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.path-strip {
+  margin: 2rem 0 0;
+  padding: 1.05rem 0 0;
+  border-top: 1px solid #1f1f1f;
+}
+.path-strip-label {
+  display: inline-block;
+  margin: 0 0 0.75rem;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-decoration: none;
+}
+.path-strip-label:hover { color: var(--ink); }
+.path-strip-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+.path-strip-btn {
+  font-size: 0.68rem;
+  padding: 0.55rem 0.75rem;
+}
+.path-strip-toggle { margin: 0; }
+
+@media (max-width: 720px) {
+  .library-path-grid { grid-template-columns: 1fr; }
+  .path-step {
+    grid-template-columns: 16px minmax(0, 1fr);
+    gap: 0.45rem 0.65rem;
+  }
+  .path-step-num { grid-column: 2; }
+  .path-step-body { grid-column: 2; }
+  .path-strip-actions { flex-direction: column; align-items: stretch; }
+  .path-strip-btn,
+  .path-strip-toggle { width: 100%; text-align: center; }
+}
+
+@media (max-width: 390px) {
+  .library-paths,
+  .path-sequence,
+  .path-hero,
+  .path-strip {
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  .path-card { padding: 0.85rem 0.8rem 0.9rem; }
+  .path-card-title { font-size: 1.02rem; }
+  .path-steps { padding-left: 0.75rem; }
+  .path-step-title { font-size: 0.98rem; }
+  .path-cta { width: 100%; text-align: center; }
+}
 .filter-bar {
   display: flex;
   flex-wrap: wrap;
@@ -2981,6 +3219,13 @@ footer.site a:hover {
   }
   .footer-nav {
     font-size: 0.6rem;
+  }
+  .path-card-kicker,
+  .path-card-meta,
+  .path-card-progress,
+  .path-progress-count,
+  .path-strip-label {
+    letter-spacing: 0.06em;
   }
 }
 
