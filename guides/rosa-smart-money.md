@@ -17,7 +17,7 @@ Brunello Rosa runs research at Rosa & Roubini Associates, the London economics-a
 
 *Smart Money* came out from Bloomsbury in 2024 under two subtitles—*How Digital Currencies Will Win the New Cold War, and Why the West Needs to Act Now* and *How Digital Currencies Will Shape the New World Order*. The *Financial Times* put it among 2024's best economics books.
 
-The book does not start with gadgets. It starts with power. The Washington Consensus era—when American-led globalization looked unbeatable—is over. China rising means a bipolar fight over trade, resources, technology and money. Strip the "innovation" branding off payments and you are left with three questions: who settles, who can freeze, who can be shut out. Treat a payment network like a pipe and you miss that pipes come with valves. Payment rails are leverage. They are not neutral plumbing.
+The book does not start with gadgets. It starts with power. The Washington Consensus era—when American-led globalization looked unbeatable—is over. China rising means a bipolar fight over trade, resources, technology and money. Strip the "innovation" branding off payments and you are left with three questions: who settles, who can freeze, who can be shut out. Treat a payment network like a pipe and you miss that pipes come with valves. Payment rails are leverage. They are not neutral plumbing. Whoever writes the defaults collects influence from every trade that later has to use them.
 
 ## The new era of money
 
@@ -25,7 +25,7 @@ Most money today is a bank deposit. A central bank digital currency (CBDC) is di
 
 Digital payments spreading, plus private digital money including cryptocurrencies, are pushing central banks to issue their own. Rosa's technical description is dry: a CBDC is a change on the liability side of a central bank's balance sheet. Accounting language hides political force. The politics are not dry. Dozens of central banks have studied or piloted these systems. Among major economies, China has gone furthest with the digital yuan, or e-CNY.
 
-Whoever owns payment infrastructure owns influence over what runs through it. Design choices are power choices. New rails give the operator surveillance and veto. That is why states fight over them—not because bankers love novelty, but because the operator can see, slow or stop the flow. A currency sold as a domestic convenience can still decide who holds the switch for cross-border settlement.
+Whoever owns payment infrastructure owns influence over what runs through it. Design choices are power choices. New rails give the operator surveillance and veto. That is why states fight over them—not because bankers love novelty, but because the operator can see, slow or stop the flow. A currency sold as a domestic convenience can still decide who holds the switch for cross-border settlement. China going furthest with e-CNY is not a product launch. It is a bid to own the next settlement default.
 
 ## Smart money
 
@@ -37,13 +37,13 @@ That leash can make policy sharper. Stimulus can be targeted. Aid can be forced 
 
 The real fight is the dollar. Since World War II it has been the world's main currency for trade, reserves and finance. That status is US power—including the power to sanction by cutting countries off the dollar system.
 
-Western coverage of the digital yuan mostly covered Chinese surveillance. Rosa and Larsen say that misses the point. The bigger play is helping the developing world settle trade without the dollar, especially where China already dominates trade and investment. Sanctions bite only while other countries still need the dollar. Alternatives shrink that need. Once counterparties can clear on another rail, the threat of exclusion loses teeth—and the issuer of the old rail discovers leverage was rented, not owned. Non-dollar settlement channels are the leading edge of reserve-currency erosion. Watch the rails, not the speeches.
+Western coverage of the digital yuan mostly covered Chinese surveillance. Rosa and Larsen say that misses the point. The bigger play is helping the developing world settle trade without the dollar, especially where China already dominates trade and investment. Sanctions bite only while other countries still need the dollar. Alternatives shrink that need. Once counterparties can clear on another rail, the threat of exclusion loses teeth—and the issuer of the old rail discovers leverage was rented, not owned. Non-dollar settlement channels are the leading edge of reserve-currency erosion. Watch the rails, not the speeches. Dollar sanctions only work while the rest of the world still needs dollar pipes. Give them another pipe and the threat shrinks.
 
 ## What the West should do
 
 Embrace CBDCs or reject them—both paths have huge consequences. Inaction is still a choice; it just cedes ground. The authors want a deliberate Western strategy for digital money instead of leaving the field to China's alternative.
 
-Tech standards tend to go to whoever builds and deploys first. Adopters get dependent. Infrastructure contests are path-dependent: late movers inherit someone else's rails and rules. Waiting for perfect consensus is how you inherit someone else's settlement system. Debating purity while a rival ships working rails is a losing trade. The question is not only whether Western elites like CBDCs in theory. It is whether someone else writes the defaults while the debate stalls. Strategy means deciding what to build, what to forbid, and what to leave to private rails before those defaults harden. Delay is a policy too—just one that other people design for you.
+Tech standards tend to go to whoever builds and deploys first. Adopters get dependent. Infrastructure contests are path-dependent: late movers inherit someone else's rails and rules. Waiting for perfect consensus is how you inherit someone else's settlement system. Debating purity while a rival ships working rails is a losing trade. The live issue is whether Western elites like CBDCs in theory, and whether someone else writes the defaults while the debate stalls. Strategy means deciding what to build, what to forbid, and what to leave to private rails before those defaults harden. Delay is a policy too—just one that other people design for you.
 
 ## Limits
 

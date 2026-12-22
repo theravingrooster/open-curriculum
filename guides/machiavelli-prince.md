@@ -46,7 +46,7 @@ Auxiliaries—another power's army on loan—are worse. If they lose, you are fi
 
 ## Feared rather than loved
 
-Love or fear? Both would be nice. When you cannot have both, fear is safer.
+Better to be both loved and feared. When you cannot have both, fear is safer.
 
 People, taken as they are, tend to be ungrateful, fickle, false and greedy for gain. They pile on while you are useful and peel off when danger arrives. Love is a bond they break when it suits them. Fear is backed by punishment, and punishment does not forget. Hatred, though, is the real killer. Stay off their property and their women. People forget a father's death faster than the loss of an inheritance. Ordinary people mostly want not to be crushed; elites often want to do the crushing—so found your power on the people. The best fortress is not being hated. You can be strict. You cannot afford to be hated. Do not take what people treat as theirs.
 
@@ -58,7 +58,7 @@ You do not need to be merciful, faithful, honest, humane or religious. You need 
 
 ## Fortune
 
-How much of life does luck run? Machiavelli's guess: about half, maybe a little more than half—leaving the rest to us. Luck is a flood river: when it rises it wrecks the plain. In calm weather you can dig dikes and channels so the next flood does less damage. Fortune hits hardest where nobody built defenses.
+Machiavelli guesses luck runs about half of human affairs, maybe a little more, leaving the rest to us. Luck is a flood river: when it rises it wrecks the plain. In calm weather you can dig dikes and channels so the next flood does less damage. Fortune hits hardest where nobody built defenses. The book ends with an exhortation to the Medici to free Italy from foreign armies—politics as a job of force and timing, not sermons.
 
 A method that works in one climate fails when the climate changes, and people rarely change methods. Machiavelli prefers boldness to caution; modern readers often dislike the image he uses for that preference, but the point is adapting when conditions shift. Build the dikes before the crisis, when it is cheap. Change tactics when the world changes.
 

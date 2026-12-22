@@ -15,7 +15,7 @@ Daily life is conflict by quieter means, and the rules great commanders learned�
 
 Greene builds the book as 33 strategies in five parts. Each one comes with historical cases pulled from military classics—Sun Tzu, Clausewitz, Napoleon's campaigns. His premise: conflict is already in offices, politics and relationships. Most people meet it with emotion, wishful thinking and improvisation—and then act surprised when they lose.
 
-Strategy is the alternative habit: see the situation clearly, think several moves ahead, know your aims and resources, act from calculation instead of reflex. War examples matter because bad strategy there is expensive and the lessons are sharp. Each strategy also gets a reversal—when it fails or when the opposite move fits—so the book is a toolkit, not a religion. If a move has no named failure mode, it is ideology, not strategy. Recurring conflicts behave like campaigns with aims and logistics. They are not moods you wait out.
+Strategy is the alternative habit: see the situation clearly, think several moves ahead, know your aims and resources, act from calculation instead of reflex. War examples matter because bad strategy there is expensive and the lessons are sharp. Each strategy also gets a reversal—when it fails or when the opposite move fits—so the book is a toolkit, not a religion. If a move has no named failure mode, it is ideology, not strategy. Recurring conflicts behave like campaigns with aims and logistics. They are not moods you wait out. People who treat every fight as a feeling lose to people who treat it as a sequence of moves.
 
 ## Self-directed war
 
@@ -23,13 +23,13 @@ Part one is the war inside. Four moves: declare war on your enemies (polarity); 
 
 Polarity says clarity comes from naming opponents—knowing what you are against sharpens what you are for. Greene's case is Margaret Thatcher framing the 1979 election as a crusade against socialism and branding her own party's moderates "wets." The reversal notes she eventually made too many enemies. The second strategy warns against dragging yesterday's winning methods into a new fight. The third demands emotional control under pressure. The fourth is no retreat: Hernán Cortés burning his ships after landing in Mexico so his men had only forward.
 
-Most strategic failures start in the head—fuzzy goals, loyalty to old methods, panic, no urgency. Fix the mind first or every clever move later is still aimed at the wrong target. Unclear aims and escape hatches weaken a campaign before anyone makes contact.
+Most strategic failures start in the head—fuzzy goals, loyalty to old methods, panic, no urgency. Fix the mind first or every clever move later is still aimed at the wrong target. Unclear aims and escape hatches weaken a campaign before anyone makes contact. Cortés did not win by optimism. He cut the retreat so the only remaining strategy was advance.
 
 ## Organizational war
 
 Part two is groups: avoid groupthink (command-and-control); segment forces (controlled chaos); turn the fight into a crusade (morale).
 
-A group needs one clear chain of command. Committees and consensus manufacture compromise and delay. Command does not mean micromanaging every detail. Controlled chaos splits the organization into units that can move on their own inside a shared purpose—Napoleon's corps under marshals given a mission and left to execute, faster than rigidly commanded enemies. Morale comes from a cause bigger than the individual and from leaders who share the hardship. Speed comes from decentralized execution; coherence comes from unified direction and shared purpose. Committees feel fair and move late. Unified command with decentralized means beats committee goals every time.
+A group needs one clear chain of command. Committees and consensus manufacture compromise and delay. Command does not mean micromanaging every detail. Controlled chaos splits the organization into units that can move on their own inside a shared purpose—Napoleon's corps under marshals given a mission and left to execute, faster than rigidly commanded enemies. Morale comes from a cause bigger than the individual and from leaders who share the hardship. Speed comes from decentralized execution; coherence comes from unified direction and shared purpose. Committees feel fair and move late. Unified command with decentralized means beats committee goals every time. Speed is not a personality trait. It is what happens when marshals get a mission and do not wait for a second meeting.
 
 ## Defensive war
 
