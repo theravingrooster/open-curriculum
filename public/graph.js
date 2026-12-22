@@ -45,6 +45,9 @@
   var pulseT = 0;
   var dragging = false;
   var lastPtr = null;
+  var pointerDownPos = null;
+  var moved = false;
+  var activePointerType = 'mouse';
   var raf = 0;
 
   function matchesFilter(n) {
@@ -119,7 +122,7 @@
     };
   }
 
-  function hitTest(wx, wy) {
+  function hitTest(wx, wy, isTouch) {
     var best = null;
     var bestD = Infinity;
     for (var i = 0; i < nodes.length; i++) {
@@ -128,7 +131,7 @@
       var dx = n.x - wx;
       var dy = n.y - wy;
       var d = Math.sqrt(dx * dx + dy * dy);
-      var r = (n.hub ? 10 : 5.5) + 4 / view.scale;
+      var r = Math.max(n.hub ? 10 : 5.5, (isTouch ? 24 : 12) / view.scale);
       if (d <= r && d < bestD) { best = n; bestD = d; }
     }
     return best;
@@ -145,10 +148,36 @@
     return locked || hover;
   }
 
+  function closeDossier() {
+    locked = null;
+    hover = null;
+    renderDossier(null);
+    if (reduceMotion) draw();
+  }
+
+  function revealDossier() {
+    if (!dossier) return;
+    if (window.innerWidth <= 900) {
+      dossier.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+  }
+
+  function selectNode(hit, reveal) {
+    locked = hit;
+    hover = hit;
+    renderDossier(hit);
+    if (reveal) revealDossier();
+    if (reduceMotion) draw();
+  }
+
+  function bookBlurb(n) {
+    return n.blurb || n.thesis || n.description || '';
+  }
+
   function renderDossier(n) {
     if (!dossier) return;
     if (!n) {
-      dossier.innerHTML = '<p class="graph-dossier-empty">Click a node to open its dossier.</p>';
+      dossier.innerHTML = '<p class="graph-dossier-empty">Tap or click a node to open its dossier.</p>';
       dossier.setAttribute('aria-hidden', 'true');
       dossier.classList.remove('is-open');
       return;
@@ -163,28 +192,38 @@
       return '<button type="button" class="graph-conn" data-goto="' + escapeAttr(c.id) + '">' +
         escapeHtml(c.title) + '</button>';
     }).join('');
-    var thesis = n.thesis ? '<p class="graph-dossier-thesis">' + escapeHtml(n.thesis) + '</p>' : '';
+    var blurb = bookBlurb(n);
+    var thesis = blurb ? '<p class="graph-dossier-thesis">' + escapeHtml(blurb) + '</p>' : '';
     var open = n.href
       ? '<a class="btn graph-open" href="' + escapeAttr(n.href) + '">OPEN GUIDE →</a>'
       : '';
+    var fill = n.fill || '#272624';
+    var border = n.border || '#3f3d3a';
     dossier.innerHTML =
-      '<div class="graph-dossier-meta">' +
-        '<span class="graph-dossier-key">CALL NO.</span> ' + escapeHtml(n.callNo || '—') +
+      '<div class="graph-dossier-head">' +
+        '<div class="graph-dossier-meta">' +
+          '<span class="graph-dossier-key">CALL NO.</span> ' + escapeHtml(n.callNo || '—') +
+        '</div>' +
+        '<button type="button" class="graph-dossier-close" aria-label="Close dossier">×</button>' +
       '</div>' +
       '<h2 class="graph-dossier-title">' + escapeHtml(n.title) + '</h2>' +
       '<p class="graph-dossier-author">' + escapeHtml(n.author || '') + '</p>' +
-      '<p class="graph-dossier-shelf">' + escapeHtml(n.shelf || '') + '</p>' +
+      '<p class="graph-dossier-shelf">' +
+        '<span class="graph-dossier-swatch" style="background:' + escapeAttr(fill) + ';border-color:' + escapeAttr(border) + '" aria-hidden="true"></span>' +
+        escapeHtml(n.shelf || '') +
+      '</p>' +
       thesis +
-      (links ? '<div class="graph-dossier-conns"><span class="graph-dossier-key">CONNECTED</span>' + links + '</div>' : '') +
-      open;
+      open +
+      (links ? '<div class="graph-dossier-conns"><span class="graph-dossier-key">CONNECTED</span>' + links + '</div>' : '');
+
+    var closeBtn = dossier.querySelector('.graph-dossier-close');
+    if (closeBtn) closeBtn.addEventListener('click', closeDossier);
 
     Array.prototype.forEach.call(dossier.querySelectorAll('[data-goto]'), function (btn) {
       btn.addEventListener('click', function () {
         var target = nodeById[btn.getAttribute('data-goto')];
         if (!target) return;
-        locked = target;
-        hover = target;
-        renderDossier(target);
+        selectNode(target, true);
       });
     });
   }
@@ -299,14 +338,9 @@
 
   function onPointerDown(e) {
     var w = worldFromEvent(e);
-    var hit = hitTest(w.x, w.y);
-    if (hit) {
-      locked = hit;
-      hover = hit;
-      renderDossier(hit);
-      if (reduceMotion) draw();
-      return;
-    }
+    activePointerType = e.pointerType || 'mouse';
+    pointerDownPos = { x: w.cx, y: w.cy };
+    moved = false;
     dragging = true;
     lastPtr = { x: w.cx, y: w.cy };
     canvas.setPointerCapture && canvas.setPointerCapture(e.pointerId);
@@ -315,24 +349,50 @@
   function onPointerMove(e) {
     var w = worldFromEvent(e);
     if (dragging && lastPtr) {
-      view.x += w.cx - lastPtr.x;
-      view.y += w.cy - lastPtr.y;
+      var dx = w.cx - lastPtr.x;
+      var dy = w.cy - lastPtr.y;
       lastPtr = { x: w.cx, y: w.cy };
-      if (reduceMotion) draw();
+      if (pointerDownPos && Math.hypot(w.cx - pointerDownPos.x, w.cy - pointerDownPos.y) > 6) {
+        moved = true;
+      }
+      if (moved) {
+        view.x += dx;
+        view.y += dy;
+        canvas.style.cursor = 'grabbing';
+        if (reduceMotion) draw();
+      }
       return;
     }
-    var hit = hitTest(w.x, w.y);
+    if (e.pointerType === 'touch') return;
+    var hit = hitTest(w.x, w.y, false);
     if (hit !== hover) {
       hover = hit;
       if (!locked) renderDossier(hit);
-      canvas.style.cursor = hit ? 'pointer' : (dragging ? 'grabbing' : 'grab');
+      canvas.style.cursor = hit ? 'pointer' : 'grab';
       if (reduceMotion) draw();
     }
   }
 
-  function onPointerUp() {
+  function onPointerUp(e) {
+    var isTouch = (e && e.pointerType === 'touch') || activePointerType === 'touch';
+    if (!moved && e) {
+      var w = worldFromEvent(e);
+      var hit = hitTest(w.x, w.y, isTouch);
+      if (hit) selectNode(hit, true);
+      else closeDossier();
+    }
     dragging = false;
     lastPtr = null;
+    pointerDownPos = null;
+    moved = false;
+    canvas.style.cursor = hover ? 'pointer' : 'grab';
+  }
+
+  function onPointerCancel() {
+    dragging = false;
+    lastPtr = null;
+    pointerDownPos = null;
+    moved = false;
     canvas.style.cursor = hover ? 'pointer' : 'grab';
   }
 
@@ -351,7 +411,7 @@
   canvas.addEventListener('pointerdown', onPointerDown);
   canvas.addEventListener('pointermove', onPointerMove);
   canvas.addEventListener('pointerup', onPointerUp);
-  canvas.addEventListener('pointercancel', onPointerUp);
+  canvas.addEventListener('pointercancel', onPointerCancel);
   canvas.addEventListener('pointerleave', function () {
     if (!dragging) {
       hover = null;

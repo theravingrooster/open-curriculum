@@ -31,10 +31,16 @@ body {
   font-family: var(--sans);
   line-height: 1.65;
   min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   overflow-x: clip;
   /* Light text on a dark background renders heavier with subpixel smoothing. */
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+}
+
+main {
+  flex: 1;
 }
 
 a { color: var(--ink); text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -192,6 +198,19 @@ nav a.active { color: var(--accent); }
   text-transform: uppercase;
   color: var(--ink-soft);
   margin: 0 0 0.85rem;
+}
+.track-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.track-kicker-swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  background: var(--track-fill);
+  border: 1px solid var(--track-border);
 }
 
 .manifesto-page-kicker { color: var(--accent); }
@@ -404,13 +423,9 @@ h2 {
   width: max-content;
   animation: marquee var(--marquee-duration, 300s) linear infinite;
 }
-/* Without JavaScript, keyboard focus pauses the strip here. With it, public/marquee.js eases
-   it to a stop instead: pausing in CSS on top of the script's rate change resets the strip's
-   position in Chrome, which made a clicked portrait jump sideways. */
+/* Without JavaScript, keyboard focus pauses the strip here. */
 .marquee:not(.js-marquee):focus-within .marquee-track { animation-play-state: paused; }
-/* Pointer hover slows the strip to a stop smoothly (public/marquee.js) and only over an
-   author, not the empty room above the portraits. Without JavaScript, hovering an author
-   pauses it outright. */
+/* Without JavaScript, hovering an author pauses the strip outright. */
 .marquee:not(.js-marquee) .marquee-track:has(.author:hover) { animation-play-state: paused; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(calc(-100% / var(--marquee-copies, 2))); } }
 .marquee-set {
@@ -947,7 +962,6 @@ ul.credits .title { font-weight: 600; }
   display: block;
   box-shadow: none;
   position: relative;
-  /* --px / --py: the small cursor drift set by public/tracks.js */
   transform: translate3d(var(--px, 0px), var(--py, 0px), 0);
   transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), background-color 0.25s ease, border-color 0.25s ease;
   will-change: transform;
@@ -2533,6 +2547,34 @@ footer.site a:hover {
   text-transform: uppercase;
   color: var(--ink-soft);
 }
+.graph-dossier-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin: 0 0 0.65rem;
+}
+.graph-dossier-close {
+  appearance: none;
+  flex: 0 0 auto;
+  min-width: 32px;
+  min-height: 32px;
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans);
+  font-size: 1.15rem;
+  line-height: 1;
+  color: var(--ink-soft);
+  background: transparent;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+.graph-dossier-close:hover,
+.graph-dossier-close:focus-visible {
+  color: var(--ink);
+  border-color: var(--ink);
+}
 .graph-dossier-meta,
 .graph-dossier-shelf {
   font-family: var(--mono);
@@ -2541,6 +2583,22 @@ footer.site a:hover {
   text-transform: uppercase;
   color: var(--ink-soft);
   margin: 0 0 0.65rem;
+}
+.graph-dossier-head .graph-dossier-meta {
+  margin: 0;
+}
+.graph-dossier-shelf {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+.graph-dossier-swatch {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex: 0 0 auto;
+  border: 1px solid #3f3d3a;
+  background: #272624;
 }
 .graph-dossier-key {
   color: var(--accent);
@@ -2589,6 +2647,7 @@ footer.site a:hover {
 .graph-open {
   width: 100%;
   text-align: center;
+  margin: 0 0 1.1rem;
 }
 
 @media (max-width: 900px) {
@@ -2597,6 +2656,7 @@ footer.site a:hover {
   }
   .graph-layout {
     grid-template-columns: 1fr;
+    height: auto;
     min-height: 0;
   }
   .graph-stage {
@@ -2607,14 +2667,14 @@ footer.site a:hover {
     border-bottom: 1px solid var(--rule);
   }
   .graph-dossier {
+    position: static;
+    height: auto;
+    min-height: 0;
     max-height: none;
   }
   .graph-dossier.is-open {
-    position: sticky;
-    bottom: 0;
-    z-index: 5;
+    position: static;
     border-top: 1px solid var(--rule);
-    box-shadow: 0 -12px 24px rgba(0, 0, 0, 0.45);
   }
   .graph-search {
     width: 7.5rem;
