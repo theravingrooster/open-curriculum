@@ -1,55 +1,67 @@
 ## Thesis
 
-The Bonanno crime family of the 1960s was less a mythic criminal empire than a father-son relationship under pressure, and the codes of Sicilian honor that held it together also produced its internal war and its decline.
+The Bonanno crime family of the 1960s was less a mythic criminal empire than a father-son relationship under pressure, and the Sicilian codes of honor that held it together also produced its internal war and its decline.
 
 ## The main ideas
 
-- The Banana War of 1964–69 was triggered by Joseph Bonanno's decision to elevate his son Bill, not by outside attack.
-- Bill Bonanno's life looked ordinary on the surface: University of Arizona, ROTC, American habits. The inheritance made it impossible.
-- Sicilian codes of honor and filial obligation clashed with American assimilation. The next generation largely left the life.
-- Talese treats the family as a social unit whose domestic scenes and private rituals matter as much as its violence.
-- The Mafia, in Talese's closing argument, was not uniquely Italian. It was one more immigrant gang that would be followed by others.
-- The book is a family saga in which loyalty and betrayal are the same story.
+- The Banana War of 1964–69 started because Joseph Bonanno elevated his son Bill, not because outsiders attacked.
+- Bill's life looked ordinary on the surface: University of Arizona, ROTC, American habits. The inheritance made ordinary life impossible.
+- Sicilian honor and filial duty clashed with American assimilation. The next generation largely left the life.
+- Talese treats the family as a social unit. Domestic scenes and private rituals matter as much as violence.
+- In Talese's closing argument the Mafia was not uniquely Italian. It was one immigrant gang among others, and others would follow.
+- Loyalty and betrayal are the same story told from opposite chairs.
 
 ## The kidnapping and the Banana War
 
-In October 1964 Joseph "Joe Bananas" Bonanno was taken from a street in New York. He disappeared for eighteen months. His return ignited a power struggle inside the family that lasted until 1969 and included an armed ambush in Brooklyn in which his son Bill was nearly killed. Talese's account begins with the kidnapping and follows the war that followed.
+In October 1964 Joseph "Joe Bananas" Bonanno was taken from a New York street. He vanished for eighteen months. His return set off a power struggle inside the family that lasted until 1969, including an armed ambush in Brooklyn in which Bill was nearly killed. Talese starts with the kidnapping and follows the war that came after.
 
-The engine is succession. Joseph Bonanno had made his son consigliere. That decision was read by other factions as a claim on the future, and the claim was contested. The war was not primarily a fight against the other four New York families. It was a fight over who would inherit the Bonanno organization. Elevating a son inside a closed organization is a political act. It can start a war even when the son has done nothing yet. The succession signal is the offense; the résumé of the heir is secondary. Eighteen months of Joseph Bonanno's disappearance, then a return that restarted the fight, made the succession crisis impossible to paper over. The Brooklyn ambush that nearly killed Bill was one measure of how far factions would go to reject the father's claim.
+Succession is the engine. Joseph had made his son consigliere. Other factions read that appointment as a claim on the future, and they contested the claim. The war was not mainly a fight against the other four New York families. It was a fight over who would inherit the Bonanno organization.
+
+Elevating a son inside a closed organization is a political act. It can start a war even if the son has done nothing yet. The succession signal is the offense. The heir's résumé is secondary. Eighteen months of disappearance, then a return that restarted the fight, made the crisis impossible to paper over. The Brooklyn ambush was one measure of how far factions would go to reject the father's claim. A missing boss creates a vacuum. A returning boss who still means to hand the future to his son fills that vacuum with a fight.
 
 ## Honor as obligation
 
-The title is the biblical command. Talese treats it as the practical rule that governed Bill Bonanno's choices. Sicilian tradition from Castellammare del Golfo placed kinship above civic law. Loyalty to the father was not optional. It was the condition of belonging.
+The title quotes the biblical command, and Talese treats that command as the working rule behind Bill Bonanno's choices. In the Sicilian tradition of Castellammare del Golfo, kinship outranked civic law. Loyalty to the father was the price of belonging, not a preference.
 
-Bill's American education and ordinary habits did not cancel the obligation. They made it harder to meet. He was expected to act as heir while living in a country that offered other paths. The stress of that double life is the book's central portrait. An inherited code can demand actions that the person who inherited it no longer believes in. The demand does not disappear because the belief has changed. Belief is private. Obligation is enforced by the people who still live inside the code. Castellammare del Golfo's kinship rule did not ask whether Bill preferred Arizona to Brooklyn. It asked whether he would stand with his father when the claim was contested.
+American education and ordinary habits did not cancel the obligation. They made it harder to meet. Bill was expected to act as heir while living in a country that offered other paths. The stress of that double life is the book's central portrait. An inherited code can demand acts the heir no longer believes in. The demand survives the change in belief.
+
+Belief is private. Obligation is enforced by people who still live inside the code. The kinship rule from Castellammare del Golfo did not ask whether Bill preferred Arizona to Brooklyn. It asked whether he would stand with his father when the claim was contested. A son who has tasted another life still pays the old price if he stays. Honor, in this telling, is not a feeling. It is a bill that comes due when the father is under threat.
 
 ## The ordinary surface
 
-Bill Bonanno's public life looked, for stretches, like anyone else's: University of Arizona, ROTC, American habits and manners that did not advertise a crime family. Talese uses that surface deliberately. The point is not that Bill was ordinary. It is that the inheritance made ordinary life impossible once the father's claim on him was activated.
+For stretches, Bill Bonanno's public life looked like anyone else's: University of Arizona, ROTC, American habits and manners that did not advertise a crime family. Talese uses that surface on purpose. Bill was not ordinary. The inheritance made ordinary life impossible once the father's claim on him was activated.
 
-Domestic scenes and private rituals matter in this telling as much as shootings and sit-downs. Talese treats the family as a social unit—meals, marriages, fathers and sons—because those are the channels through which loyalty is taught and tested. A portrait that only counts bodies and rackets misses how the organization reproduces itself. It reproduces through kinship first. Violence is how contests inside that kinship get settled when the succession signal is refused.
+Domestic scenes and private rituals matter here as much as shootings and sit-downs. Talese treats the family as a social unit, meals, marriages, fathers and sons, because those are the channels through which loyalty is taught and tested. A portrait that only counts bodies and rackets misses how the organization reproduces itself. It reproduces through kinship first. Violence is how contests inside that kinship get settled when the succession signal is refused.
+
+The ordinary surface is also camouflage. ROTC and a university campus let a son of the family move through American institutions while the older code still owned his nights. Once the war started, the camouflage failed. Closed organizations recruit through family because family can demand loyalty a wage cannot buy. That is also why a family war is hard to contain. The combatants share kitchens, names and memories.
 
 ## Assimilation and the end of the line
 
-Talese traces the family from Sicilian villages to New York and then watches the next generation leave. Bill's siblings and children pursued education, marriages outside Italian-Catholic circles, and ordinary careers. The dynasty, in Talese's telling, was already disintegrating while the war was still being fought.
+Talese traces the family from Sicilian villages to New York, then watches the next generation leave. Bill's siblings and children pursued education, marriages outside Italian-Catholic circles, and ordinary careers. In Talese's telling the dynasty was already disintegrating while the war was still being fought.
 
-The closing argument is comparative. Italian organized crime was not a permanent ethnic feature. It was the form that one wave of immigrants took, as Irish gangs had been before and as other groups would be after. The conditions that produced it were changing. A criminal organization that depends on the closed loyalty of an immigrant generation loses that loyalty as the generation's children assimilate. The war can still kill people. It cannot restore the demographic conditions that made the organization dense in the first place. Education, out-marriage and ordinary careers were already thinning the next generation while the Banana War was still being fought. Talese's comparative closing point follows from that thinning: Irish gangs came before; other groups would come after. The ethnic label was temporary packaging for a recurring immigrant-underworld pattern.
+The closing argument is comparative. Italian organized crime was not a permanent ethnic feature. It was the form one wave of immigrants took, as Irish gangs had been before and as other groups would be after. The conditions that produced it were changing. A criminal organization that depends on the closed loyalty of an immigrant generation loses that loyalty as the children assimilate.
+
+War can still kill people. It cannot restore the demographic conditions that made the organization dense. Education, out-marriage and ordinary careers were already thinning the next generation during the Banana War. Talese's comparative point follows from that thinning. Irish gangs came first. Other groups would come after. The ethnic label was temporary packaging for a recurring immigrant-underworld pattern. A code that works only while children still fear exile from the family loses force once those children can leave and live.
 
 ## Loyalty and betrayal as one story
 
-Talese's family saga treats loyalty and betrayal as the same plot seen from opposite chairs. Elevating Bill was loyalty from the father's side and betrayal from the factions that had expected a different succession. Standing with the father was honor from Bill's side and, to rivals, proof that the family had become a private dynasty. Leaving the life for schooling or marriage outside the circle was assimilation to American observers and desertion to those still bound by the code.
+Talese's family saga treats loyalty and betrayal as one plot seen from opposite chairs. Elevating Bill was loyalty from the father's side and betrayal from factions that had expected a different succession. Standing with the father was honor from Bill's side and, to rivals, proof that the family had become a private dynasty. Leaving the life for school or a marriage outside the circle was assimilation to American observers and desertion to those still bound by the code.
 
-Closed organizations run on that ambiguity. Every promotion creates losers who experience the promotion as theft. Every exit creates absences that the remaining members experience as weakness. The Banana War is the extreme case: a father-son loyalty that held, and an organization that tore itself apart because that loyalty looked to others like a claim on the future they refused to accept.
+Closed organizations run on that ambiguity. Every promotion creates losers who experience the promotion as theft. Every exit creates absences that remaining members experience as weakness. The Banana War is the extreme case: father-son loyalty held, and the organization tore itself apart because that loyalty looked to others like a claim on a future they refused to accept.
+
+The same act can be fidelity or treason depending on who is counting. That is why honor codes go unstable inside a succession fight. Each side can accuse the other of breaking the code while both claim to keep it. Talese stays close to the Bonannos, so the reader sees the war as a family story. The factions who lost the succession saw it as a theft of the organization.
 
 ## Access and what it buys
 
-The book's detail comes from extensive access to Bill Bonanno and other family members. Talese lived with them for periods and traveled to Sicily. That access produced scenes and private texture outsiders could not get. It also produced a portrait the subjects could shape. Immersion buys specificity. It does not buy neutrality. Read the domestic intimacy as evidence of proximity, and keep separate how far proximity softens the account of who started what and why.
+The detail comes from extensive access to Bill Bonanno and other family members. Talese lived with them for periods and traveled to Sicily. Access produced scenes and private texture outsiders could not get. It also produced a portrait the subjects could shape. Immersion buys specificity. It does not buy neutrality.
+
+Read the domestic intimacy as evidence of proximity, and keep separate how far proximity softens the account of who started what and why. A reporter who eats with the family hears the family's version of honor first. The rivals who nearly killed Bill in Brooklyn do not get equal time in a book built from the son's side of the table. Access is the book's strength and its bias. Both come from the same door.
 
 ## Limits
 
-- The book depends on extensive access to Bill Bonanno and other family members. Talese lived with them for periods and traveled to Sicily. The access produced detail that outsiders could not get. It also produced a portrait that the subjects could shape.
-- The comparison of the Mafia to earlier and later immigrant gangs is an argument, not a demonstration. Talese states it. He does not show the parallel in equal detail.
-- The book is a family narrative. Readers looking for a systematic account of the Commission, the other four families, or the economics of the organization will not find it here.
+- Access is the foundation and the risk. Talese lived with Bill Bonanno and other family members for periods and traveled to Sicily. Outsiders could not have gathered that detail. The subjects could also shape the portrait.
+- Talese argues that the Mafia matches earlier and later immigrant gangs. He states the parallel. He does not document it in equal detail.
+- This is a family narrative. A systematic account of the Commission, the other four families, or the economics of the organization is not here.
 
 ## Related
 
