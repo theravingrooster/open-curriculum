@@ -14,7 +14,7 @@ The relativistic definitions of energy and momentum are forced by requiring that
 
 Feynman motivates the relativistic formulas by asking what definition of momentum makes conservation hold in collisions viewed from different frames. The classical p = mv fails because the transformation of velocity is nonlinear. The corrected momentum, with the Lorentz factor γ = 1/√(1 − v²/c²), does transform correctly together with energy.
 
-He obtains the energy relation by integrating work on a particle whose inertial mass grows with speed, giving E = γmc² and rest energy mc² at v = 0. The four-vector (E, p) has invariant (ΔE)² − (cΔp)² in every inertial frame.
+He obtains the energy relation by integrating work on a particle whose inertial mass grows with speed, giving E = γmc² and rest energy mc² at v = 0. For a single particle the four-vector (E, pc) has invariant E² − (pc)² = (mc²)² in every inertial frame.
 
 Implication: any reaction threshold or binding energy must be computed with relativistic energy and momentum; using ½mv² and mv misses mass-energy conversion and mispredicts particle collisions.
 
