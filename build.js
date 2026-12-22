@@ -536,7 +536,23 @@ ${schematicNode(feynmanTrack, {
         <div class="schematic-readout" data-schematic-readout data-default="HOVER A NODE // START WITH A LEVEL-1 BOOK">HOVER A NODE // START WITH A LEVEL-1 BOOK</div>
       </div>`;
 
-const SPINE_CLOTH = ['#141413', '#1b1a18', '#17191c', '#1e1919', '#22201d', '#161b18'];
+// Track-keyed archival book-cloth fills + matching spine borders.
+// IDs match data/curriculum.json (no "the-" prefix; no "world" track).
+const SPINE_CLOTH_BY_TRACK = {
+  universe: { fill: '#1f2f4d', border: '#385385' }, // cobalt
+  mind: { fill: '#1d363b', border: '#325c64' }, // slate teal
+  body: { fill: '#1f3627', border: '#365e44' }, // forest moss
+  market: { fill: '#2b3620', border: '#4b5e38' }, // burnished olive
+  firm: { fill: '#3f301c', border: '#6b5230' }, // warm ochre
+  state: { fill: '#422024', border: '#70363d' }, // oxblood
+  past: { fill: '#3d2820', border: '#694538' }, // terracotta umber
+  self: { fill: '#32223b', border: '#563b66' }, // aubergine
+  imagination: { fill: '#252642', border: '#404270' }, // steel indigo
+};
+
+for (const id of SHELF_ORDER) {
+  if (!SPINE_CLOTH_BY_TRACK[id]) errors.push(`spine cloth: missing track color for "${id}"`);
+}
 
 function hashStr(s) {
   let h = 2166136261;
@@ -553,24 +569,33 @@ function spineShortTitle(title) {
     .replace(/^A\s+/i, '')
     .replace(/^An\s+/i, '')
     .trim();
-  if (t.length <= 20) return t.toUpperCase();
-  const cut = t.slice(0, 20);
+  if (t.length <= 28) return t.toUpperCase();
+  const cut = t.slice(0, 28);
   const last = cut.lastIndexOf(' ');
-  return `${(last > 8 ? cut.slice(0, last) : cut).trimEnd().toUpperCase()}`;
+  return `${(last > 10 ? cut.slice(0, last) : cut).trimEnd().toUpperCase()}`;
 }
 
 function spineBookMarkup(b, t) {
   const h = hashStr(b.slug);
   const height = 135 + (h % 56); // 135–190
   const width = 22 + ((h >>> 8) % 17); // 22–38
-  const cloth = SPINE_CLOTH[h % SPINE_CLOTH.length];
+  const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
   const short = spineShortTitle(b.title);
-  const callNo = b.callNo || '—';
+  const trackName = String(t.name).toUpperCase();
   const href = isPublished(b) ? guideHref(b) : '/library';
-  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-call="${esc(callNo)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth}" title="${esc(b.title)} — ${esc(b.author)}">
+  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-track="${esc(trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth.fill};--spine-border:${cloth.border}" title="${esc(b.title)} — ${esc(b.author)}">
               <span class="arch-spine-title">${esc(short)}</span>
-              <span class="arch-spine-call">${esc(callNo)}</span>
             </a>`;
+}
+
+function shelfLegendMarkup(trackIds) {
+  return trackIds.map((id) => {
+    const t = trackById.get(id);
+    const cloth = SPINE_CLOTH_BY_TRACK[id];
+    if (!t || !cloth) return '';
+    const label = shortTrackName(t).toUpperCase();
+    return `<span class="arch-shelf-legend-item"><span class="arch-shelf-swatch" style="background:${cloth.fill};border-color:${cloth.border}" aria-hidden="true"></span>${esc(label)}</span>`;
+  }).filter(Boolean).join('<span class="arch-shelf-legend-sep" aria-hidden="true">·</span>');
 }
 
 const BOOKCASE_SHELVES = SCHEMATIC_ACTS.map((act, actIdx) => {
@@ -585,6 +610,7 @@ const BOOKCASE_SHELVES = SCHEMATIC_ACTS.map((act, actIdx) => {
   const label = act.kicker.replace(/^\d+\s+/, '');
   return {
     label: `SHELF ${roman} // ${label}`,
+    trackIds: act.trackIds,
     books: shelfBooks,
   };
 });
@@ -598,8 +624,11 @@ const architecturalBookshelf = `<div class="arch-bookcase" data-spine-wall>
         <div class="arch-bookcase-frame">
 ${BOOKCASE_SHELVES.map((shelf) => `          <div class="arch-shelf">
             <div class="arch-shelf-rail">
-              <span class="arch-shelf-label">${esc(shelf.label)}</span>
-              <span class="arch-shelf-count">${shelf.books.length} VOLUMES</span>
+              <div class="arch-shelf-rail-top">
+                <span class="arch-shelf-label">${esc(shelf.label)}</span>
+                <span class="arch-shelf-count">${shelf.books.length} VOLUMES</span>
+              </div>
+              <div class="arch-shelf-legend" aria-label="Track colors">${shelfLegendMarkup(shelf.trackIds)}</div>
             </div>
             <div class="arch-shelf-row" role="list">
 ${shelf.books.map(({ b, t }) => spineBookMarkup(b, t)).join('\n')}

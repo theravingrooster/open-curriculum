@@ -1,4 +1,4 @@
-// Architectural bookshelf — hover/focus updates the call-number readout.
+// Architectural bookshelf — hover/focus updates the track readout.
 (function () {
   var root = document.querySelector('[data-spine-wall]');
   if (!root) return;
@@ -10,10 +10,10 @@
     ('HOVER A SPINE // ' + books.length + ' BOOKS');
 
   function show(book) {
-    var callNo = book.getAttribute('data-call') || '—';
+    var track = book.getAttribute('data-track') || '—';
     var title = book.getAttribute('data-title') || '';
     var author = book.getAttribute('data-author') || '';
-    readout.textContent = callNo + ' // ' + title + ' — ' + author;
+    readout.textContent = track + ' // ' + title + ' — ' + author;
   }
 
   function clear() {
