@@ -1,23 +1,23 @@
 ## Thesis
 
-When internal forces are equal and opposite, total momentum changes only under external forces; the center of mass moves as if all mass were there and only external forces acted.
+Internal forces come in equal and opposite pairs, so total momentum changes only when outside forces act. The center of mass then moves as if all the mass sat there and only those outside forces acted.
 
 ## The main ideas
 
-- Summing F = dp/dt for each particle, internal forces cancel in pairs, so p_total changes only from externals.
-- An isolated system has constant total momentum.
+- Add F = dp/dt for every particle. Internal forces cancel in pairs, so p_total changes only from externals.
+- An isolated system keeps constant total momentum.
 - The center of mass R = (Σ m_i r_i)/(Σ m_i) obeys M R¨ = F_external.
-- In a rocket, backward exhaust momentum pairs with forward gain of the remaining mass.
-- Elastic collisions exchange kinetic energy; inelastic ones can stick while momentum still conserves if the system is isolated.
-- Oblique collisions use conserved momentum components together with an energy condition.
+- A rocket gains forward momentum because exhaust carries equal momentum backward.
+- Elastic collisions can trade kinetic energy. Inelastic ones can stick. Momentum still holds if the system is isolated.
+- An oblique collision uses conserved momentum components plus an energy condition.
 
 ## Conservation of momentum
 
-Feynman derives conservation from the third law and applies it to rockets: gas shot backward pushes the ship forward with equal and opposite momentum per unit time. The center of mass of rocket plus exhaust moves smoothly under external forces alone.
+The third law is what makes the sum work. Each internal push has a partner of equal size and opposite direction, so those pairs drop out of p_total. What remains is the external force. Isolate the system and total momentum stays put.
 
-For collisions he writes momentum before and after contact; violent contact forces do not appear in the total balance because they are third-law pairs between the bodies.
+The center of mass is the mass-weighted average position, R = (Σ m_i r_i)/(Σ m_i). It obeys M R¨ = F_external, so its path ignores the internal shoving. A rocket is the clean case. Gas shot backward pushes the ship forward with equal and opposite momentum per unit time. The center of mass of rocket plus exhaust still moves smoothly under external forces alone.
 
-Implication: externals drive center-of-mass motion; internal motion about the center decouples in rockets and collisions when p_total is conserved.
+Collisions hide the same cancellation. Contact forces can be violent, yet they are third-law pairs between the bodies, so they never enter the total balance. Write momentum before and after contact. The messy forces during the hit never need to be known. Externals drive the center-of-mass motion. Internal motion about that center decouples in rockets and collisions when p_total is conserved.
 
 ## Official text
 

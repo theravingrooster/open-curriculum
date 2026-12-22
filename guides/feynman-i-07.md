@@ -1,20 +1,20 @@
 ## Thesis
 
-Every mass attracts every other mass with a central force proportional to the product of masses and inversely proportional to the square of the separation, and that one law accounts for falling bodies, planetary orbits, and tides once G is measured.
+Every mass pulls every other mass along the line between them, with a force set by the product of the masses and by the inverse square of the separation. Once G is measured, that one law covers falling bodies, planetary orbits, and tides.
 
 ## The main ideas
 
-- Newton's gravitation combines with inertia to yield elliptical orbits with the sun at one focus and equal areas swept in equal times.
-- The gravitational constant G is exceedingly small in laboratory units; ordinary tables do not leap together because electrical forces dominate at short range.
-- Cavendish's torsion balance compared the twist produced by tiny masses to the torque from known weights, fixing G by experiment.
-- Gravitational mass and inertial mass match for all bodies tested, so everything falls with the same acceleration in a given field.
-- The law is approximate: Mercury's perihelion advance and strong-field lensing require general relativity, but Newtonian gravity suffices for most engineering and astronomy.
+- Newton's gravity plus inertia gives ellipses with the sun at one focus, and equal areas swept in equal times.
+- G is tiny in lab units. Tables do not leap together because electrical forces dominate at short range.
+- Cavendish's torsion balance weighed the twist from tiny masses against the torque from known weights, and so fixed G.
+- Gravitational mass and inertial mass match in every test, so every body falls with the same acceleration in a given field.
+- The law is approximate. Mercury's perihelion advance and strong-field lensing need general relativity. Newtonian gravity still covers most engineering and astronomy.
 
 ## Gravitation
 
-Feynman states the inverse-square law and walks through how it encodes Kepler's phenomenology. He emphasizes universality: the mass in F equals ma is the same number that appears in the gravitation formula, so composition does not change free-fall acceleration. Measuring G connects laboratory apparatus to the mass of the Earth and to orbital motion.
+The pull points along the line joining the masses, so it is central. Inertia plus that central inverse-square pull is what produces Kepler's ellipses. Cavendish needed a torsion balance because G is so small that ordinary objects never show the pull: electrical forces dominate at short range. The lab twist then fixes Earth's mass and the orbits.
 
-Implication: for a satellite or projectile problem, write Newton's law with the measured G and masses before introducing unrelated empirical corrections.
+Free fall is the same for every composition because the mass in F = ma is the same number that appears in the gravitation formula. Mercury's perihelion and strong-field lensing are where the inverse-square picture fails. For a satellite or projectile, start from Newton's law with measured G and the masses, before adding unrelated empirical corrections.
 
 ## Official text
 

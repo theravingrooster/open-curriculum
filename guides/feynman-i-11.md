@@ -1,23 +1,23 @@
 ## Thesis
 
-Displacement, velocity, acceleration, and force are vectors: they add by the parallelogram rule, decompose into components, and yield scalar and vector products used for work and rotation.
+Displacement, velocity, acceleration, and force are vectors. They add by the parallelogram rule, split into components, and form the scalar and vector products used for work and rotation.
 
 ## The main ideas
 
-- A vector has magnitude and direction; a scalar multiple changes length and reverses direction if negative.
-- Vector addition is tip to tail and commutative.
-- Components along perpendicular unit vectors reconstruct the vector; rotating axes rotates components, not the vector itself.
-- The dot product A·B = |A||B|cos θ is a scalar; F·Δr is work for constant F along Δr.
-- The cross product A×B is perpendicular to both with magnitude |A||B|sin θ; it enters torque and magnetic forces.
-- Time derivatives of vectors differentiate each component in a fixed frame.
+- A vector carries size and direction. Multiplying by a scalar changes the length, and a negative scalar flips the direction.
+- Adding vectors is tip to tail, and the order does not matter.
+- Perpendicular unit vectors rebuild the vector from components. Turn the axes and the components change, yet the vector itself does not.
+- A·B = |A||B|cos θ is a scalar. For constant F along Δr, F·Δr is the work.
+- A×B stands perpendicular to both, with size |A||B|sin θ, and it enters torque and magnetic forces.
+- In a fixed frame, a vector's time derivative is the derivative of each component.
 
 ## Vectors
 
-Feynman builds algebra so mechanics is coordinate-independent. He adds vectors graphically and writes i, j, k components for calculation. The dot product gives the component of one vector along another and enters F·dr for work. The cross product gives a vector perpendicular to a plane, as in r×p for angular momentum and in forces that depend on v×B.
+The algebra exists so mechanics does not depend on a chosen set of axes. Graphical addition is tip to tail. Calculation uses i, j, k components. Rotate the axes and those numbers change, because the components belong to the axes, yet the arrow itself stays put.
 
-Differentiating vectors in a fixed frame differentiates each component; this is how v and a are obtained from r(t).
+The dot product picks out the part of one vector that lies along another. That is why work uses F·dr: only the force along the displacement counts. The cross product builds a vector perpendicular to a plane. Angular momentum is r×p. Magnetic forces depend on v×B. Symmetric axes zero some components, which is why a well-chosen frame shortens the algebra.
 
-Implication: symmetric axes zero components; dot products carry energy, cross products carry moments and rotations.
+Differentiating a vector in a fixed frame differentiates each component. That is how v and a come from r(t). Dot products carry energy. Cross products carry moments and rotations.
 
 ## Official text
 

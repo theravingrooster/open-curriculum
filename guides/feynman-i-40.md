@@ -1,26 +1,24 @@
 ## Thesis
 
-The probability of a macroscopic state is proportional to its number of microscopic arrangements; equilibrium favors maximum entropy S = k_B ln Ω, and the Boltzmann factor e^{-E/kT} weights energies at temperature T.
+A macroscopic state is as likely as the count of microscopic arrangements that realize it. Equilibrium sits where entropy S = k_B ln Ω is largest, and at temperature T the factor e^{-E/kT} decides how often each energy appears.
 
 ## The main ideas
 
-- A macroscopic condition (pressure, volume) corresponds to vastly many microstates Ω.
-- Equal a priori probability among microstates makes high-Ω configurations overwhelmingly likely.
-- Entropy S = k_B ln Ω measures accessible disorder; equilibrium maximizes S at fixed energy.
-- At temperature T, the relative probability of energy E is proportional to e^{-E/kT}.
-- Temperature measures how sharply energy is penalized in the Boltzmann factor.
+- Pressure and volume name a coarse condition. Vastly many microstates Ω can produce the same reading.
+- If every microstate is equally likely, the configurations with the largest Ω swamp the rest.
+- Entropy S = k_B ln Ω turns that count into a quantity that adds when independent pieces are joined. At fixed energy, equilibrium is the maximum of S.
+- Contact with a bath at temperature T weights energy E by e^{-E/kT}.
+- Raising T weakens that penalty, so high-energy arrangements become less rare.
 
 ## Statistical equilibrium
 
-Feynman uses simple models, such as a row of spinning dipoles in a field, to count states and watch the system wander into the most numerous configurations. The logarithm of Ω defines entropy so that additive entropy matches multiplicative phase-space volume.
+Feynman counts arrangements in toy models, including a row of spinning dipoles in a field. The system wanders, and it spends almost all its time in the configurations that can be made in the most ways, because those ways outnumber the rest. The logarithm lets entropy add when two independent pieces are joined, while arrangement counts multiply.
 
-He connects the counting rule to heat: when two systems contact, energy flows until the combined Ω is as large as constraints allow. The exponential weight in energy appears when open systems exchange heat with a reservoir at temperature T.
+Put two systems in contact and energy flows until the combined Ω is as large as the constraints allow. That flow is heat. An open system trading heat with a reservoir at temperature T picks up the exponential weight: relative probability of energy E is proportional to e^{-E/kT}. Hotter T makes the penalty on extra energy milder.
 
-Magnetization curves and spin alignment in a model chain illustrate how macroscopic ordering competes with thermal agitation as temperature drops, previewing phase transitions without leaving the counting viewpoint.
+A model chain of spins shows the fight. Magnetization curves and spin alignment change as temperature drops, because ordering then beats thermal agitation. The same counting already previews a phase transition.
 
-When energy is added slowly, the most probable distribution of excitations is the one that maximizes Ω at fixed total energy, which is the statistical content of the second law stated earlier as entropy increase.
-
-Implication: spontaneous macroscopic change moves toward dominant microstate counts; relative state populations scale as e^{-E/kT} at fixed temperature.
+Add energy slowly and the most probable spread of excitations maximizes Ω at fixed total energy. That is the statistical content of the second law, already stated as entropy increase. Spontaneous change runs toward the arrangements with the most microstates. At fixed T, populations scale as e^{-E/kT}.
 
 ## Official text
 
@@ -28,5 +26,5 @@ Read the full chapter at [Volume I, Chapter 40: The principles of statistical me
 
 ## Related
 
-- [[feynman-i-39]] — kinetic pressure and temperature before counting microstates.
-- [[feynman-i-44]] — thermodynamic entropy and the laws built on statistical weight.
+- [[feynman-i-39]] — kinetic pressure and temperature, before the count of microstates.
+- [[feynman-i-44]] — thermodynamic entropy and the laws built on that statistical weight.

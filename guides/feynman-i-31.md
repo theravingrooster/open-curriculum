@@ -1,22 +1,20 @@
 ## Thesis
 
-The refractive index n > 1 arises because bound charges in a material scatter delayed wavelets that add out of phase with the incident wave in the forward direction, slowing the net progression of the wavefront.
+Matter has n > 1 because bound charges scatter delayed wavelets. Those wavelets add out of phase with the incident wave in the forward direction, so the wavefront advances more slowly.
 
 ## The main ideas
 
-- A plane wave in vacuum has speed c; in matter the effective speed is c/n because the field at each atom is incident plus scattered waves.
-- Each oscillator driven at frequency ω radiates with amplitude proportional to the polarizability and lags the driving field slightly.
-- The superposed forward-scattered field shifts the phase of the transmitted wave, equivalent to a reduced phase velocity ω/k = c/n.
-- n(ω) varies with frequency (dispersion); that is why prisms separate colors and why blue and red refract differently.
-- Absorption appears when scattered wavelets are not in phase; resonance at ω₀ produces strong absorption and rapid change in n.
+- In vacuum a plane wave runs at c. In matter the effective speed is c/n, because the field at each atom is the incident wave plus the scattered waves.
+- An oscillator driven at frequency ω reradiates with amplitude set by the polarizability, and it lags the driving field a little.
+- Forward scatter shifts the phase of the transmitted wave. That shift is the same as a phase velocity ω/k = c/n.
+- n(ω) changes with frequency. Dispersion is why a prism splits colors and why blue and red bend by different amounts.
+- Absorption appears when the scattered wavelets are out of phase. Resonance at ω₀ brings strong absorption and a rapid change in n.
 
 ## The origin of the refractive index
 
-Feynman models an atom as a driven charge oscillator and computes the field it reradiates. Summing over a slab of such sources, he shows that the macroscopic wave picks up an extra phase per unit depth proportional to Nα, the number density times polarizability. The phase advance per length is (ω/c)(n − 1), linking microscopic scattering to Snell's law.
+The atom is treated as a driven charge oscillator. The incident field shakes the bound charge, the charge reradiates, and the forward-scattered wavelet arrives a little late. A slab of such sources adds an extra phase per unit depth proportional to Nα, number density times polarizability. The phase advance per length is (ω/c)(n − 1). That microscopic delay is what Snell’s law records as a bend at the surface.
 
-Near a resonance ω₀ the phase shift changes rapidly, so n(ω) varies across the spectrum (dispersion), foreshadowing blue sky and sunset colors through frequency-dependent scattering.
-
-Implication: dispersion and n(ω)≠1 imply resonant bound charges whose delayed reradiation adds coherently along propagation.
+Near ω₀ the lag changes fast, so n(ω) varies across the spectrum. Blue, closer to the usual ultraviolet resonances, has the higher index and bends more in a prism. The same frequency-dependent scatter is what colors the sky and the sunset. A measured n other than 1, and an n that changes with color, both point to resonant bound charges whose delayed reradiation adds in step along the path.
 
 ## Official text
 
@@ -24,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 31: The origin of the refractive ind
 
 ## Related
 
-- [[feynman-i-30]] — diffraction of the same waves scattered by many centers.
-- [[feynman-i-32]] — radiation damping when the oscillating charge loses energy to its own field.
+- [[feynman-i-30]] — diffraction of the same waves after many centers scatter them.
+- [[feynman-i-32]] — radiation damping, when the oscillating charge loses energy to its own field.

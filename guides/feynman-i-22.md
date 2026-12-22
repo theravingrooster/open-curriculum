@@ -1,22 +1,22 @@
 ## Thesis
 
-Representing oscillatory motion by Ae^(iωt) and solving linear equations with complex algebra separates the time dependence e^(iωt) from the amplitude problem.
+Write the oscillation as Ae^(iωt) and a linear equation becomes algebra: the factor e^(iωt) carries the time dependence, and the complex amplitude carries the rest.
 
 ## The main ideas
 
-- The real displacement is the real part of x = x̃ e^(iωt), where x̃ is a complex amplitude.
-- Differentiation multiplies by iω; the harmonic oscillator equation becomes (k/m − ω²)x̃ = 0 for steady sinusoidal motion.
-- Linear differential equations with constant coefficients have exponential or sinusoidal solutions found by substituting e^(iωt).
-- Impedance of a driven LCR circuit obeys the same algebra as a damped mechanical oscillator.
-- Vector addition of complex amplitudes encodes phase: two voltages in quadrature combine with a 90° phase shift.
+- Physical displacement is the real part of x = x̃ e^(iωt). The symbol x̃ is a complex amplitude.
+- Each derivative multiplies by iω, so steady sinusoidal motion turns the oscillator equation into (k/m − ω²)x̃ = 0.
+- A linear equation with constant coefficients yields exponential or sinusoidal solutions once e^(iωt) is substituted.
+- A driven LCR circuit has an impedance that follows the same algebra as a damped mechanical oscillator.
+- Adding complex amplitudes adds phases. Two voltages in quadrature combine with a 90° shift.
 
 ## Algebra
 
-Feynman reviews complex arithmetic as engineering necessity, not abstraction. He solves the driven oscillator by assuming x = x̃ e^(iωt), replacing d/dt with iω, and obtaining x̃ = F̃/(m(ω₀² − ω²)). The pole at ω = ω₀ foreshadows resonance.
+Sine and cosine identities make driven oscillations messy. Feynman writes the motion as a complex exponential and keeps only the real part at the end. The complex amplitude holds both size and phase, so one number replaces a pair of trigonometric coefficients.
 
-He parallels mechanical and electrical systems: mass, damping, and spring map to inductance, resistance, and capacitance. Adding two currents with different phases is adding complex numbers. He stresses that only the real part has physical meaning at the end, but the complex method avoids trigonometric identities throughout.
+Differentiating e^(iωt) multiplies by iω, so a linear equation with constant coefficients becomes algebra. For a driven oscillator that algebra gives x̃ = F̃/(m(ω₀² − ω²)). The denominator vanishes at ω = ω₀, which is the first sign of resonance.
 
-Implication: for any linear system with sinusoidal drive, guess a solution proportional to e^(iωt), solve an algebraic equation for the complex amplitude, then read magnitude and phase from x̃.
+Mass, damping, and spring map onto inductance, resistance, and capacitance, so a driven LCR circuit obeys the same algebra. Adding two currents with different phases is adding complex numbers. Guess a solution proportional to e^(iωt), solve for the amplitude, then read magnitude and phase.
 
 ## Official text
 
@@ -24,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 22: Algebra](https://www.feynmanlect
 
 ## Related
 
-- [[feynman-i-21]] — undamped harmonic motion that the complex method generalizes.
-- [[feynman-i-23]] — resonance when the drive frequency approaches ω₀.
+- [[feynman-i-21]] — the undamped harmonic motion that this complex method generalizes.
+- [[feynman-i-23]] — the resonance that appears when the drive frequency approaches ω₀.

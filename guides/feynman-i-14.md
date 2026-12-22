@@ -1,23 +1,23 @@
 ## Thesis
 
-For conservative forces, equipotential surfaces are perpendicular to F, the curl of F vanishes, and E = K + U stays constant when no non-conservative forces do work.
+A conservative force comes from a scalar U, so the force stands perpendicular to surfaces of constant U, and K + U stays put unless a non-conservative force does work.
 
 ## The main ideas
 
-- Equipotentials join points of equal U; near Earth they are horizontal planes.
-- F points down the steepest drop in U and is normal to equipotentials.
-- In three dimensions F = −(∂U/∂x, ∂U/∂y, ∂U/∂z); K can change while a particle crosses equipotentials.
-- For inverse-square gravity, spheres about the source are equipotentials with U ∝ −1/r.
-- Friction does negative work on closed loops and converts K into heat.
-- When only conservative external forces act, K + U is constant for the system.
+- Surfaces of equal U are the equipotentials. Near Earth they lie nearly flat.
+- The force runs downhill on U and meets those sheets at right angles.
+- Each force component is minus a partial derivative of U. K can still change on a path that crosses the sheets.
+- Inverse-square gravity makes spheres around the source into equipotentials, with U falling as −1/r.
+- Friction returns a negative line integral on a closed loop and turns K into heat.
+- With only conservative external forces, K + U does not change.
 
 ## Work and potential energy (conclusion)
 
-Feynman sketches equipotential maps, links them to acceleration direction, and states ∇×F = 0 as the test for a scalar potential in a simply connected region. He applies E = K + U to pendulums and planetary speeds at perihelion and aphelion when only gravity acts.
+A step along constant U does no work, so F has to stand at right angles to that surface. That is why F = −∇U, and why field lines cross the contours of U at right angles. Feynman uses ∇×F = 0 as the test that a scalar U exists in a simply connected region. Work then depends only on the endpoints.
 
-Non-conservative friction makes ∫ F·dr around a loop negative, showing where the potential picture fails. The differential relation F = −∇U ties the field lines of force to the contours of U.
+A pendulum and a planet can be scored from E = K + U without integrating the path. When only gravity acts, perihelion and aphelion speeds follow. Constant E caps the speed at each height and marks the turning points, because the particle cannot climb past the height where K would go negative.
 
-Implication: equipotentials and constant E bound speeds and turning points without integrating the full path.
+Inverse-square gravity puts the source at the center of the spherical sheets, with U ∝ −1/r. Friction breaks the picture. On a closed loop ∫ F·dr is negative, because friction fights the motion, and the lost K shows up as heat. The potential shortcut works only while every force that does work comes from a U.
 
 ## Official text
 
@@ -25,6 +25,6 @@ Read the full chapter at [Volume I, Chapter 14: Work and potential energy (concl
 
 ## Related
 
-- [[feynman-i-13]] — line integrals and the work-energy theorem.
-- [[feynman-i-07]] — planetary motion fixed by energy.
-- [[feynman-i-15]] — high speeds revise space and time.
+- [[feynman-i-13]] — the line integral of force, and the work-energy theorem that feeds U.
+- [[feynman-i-07]] — orbits whose speeds are fixed once the energy is known.
+- [[feynman-i-15]] — the low-speed energy bookkeeping fails when speeds approach c.

@@ -1,21 +1,23 @@
 ## Thesis
 
-When many independent random events contribute to an outcome, averages become predictable even though individual trials stay irregular, and that shift from chaos in detail to law in bulk underlies statistical mechanics.
+One random event stays irregular. Many independent events make the average predictable, and that shift from chaos in the details to law in the bulk is what statistical mechanics uses.
 
 ## The main ideas
 
-- A single coin toss or molecular collision is unpredictable; repeated trials expose stable frequencies.
-- The probability of mutually exclusive outcomes adds; independent joint outcomes multiply, defining consistent assignments of chance.
-- Fluctuations shrink relative to the mean as the number of trials grows, so large assemblies show sharp average behavior.
-- Physical noise, such as small irregular forces on a grain of pollen, averages out over many molecules while still jiggling the visible particle.
-- Weather and gambling illustrate the same logic: local unpredictability does not forbid reliable statistics over many events.
-- Fair dice and symmetric coins justify equal prior chances before any outcome is observed.
+- One coin toss or one molecular collision cannot be forecast. A long run of trials shows a stable frequency.
+- Exclusive outcomes add. Independent joint outcomes multiply. Those two rules keep chance assignments consistent.
+- As the number of trials grows, fluctuations shrink relative to the mean, so a large assembly looks sharp.
+- A pollen grain still jiggles under irregular molecular hits, yet those hits average out over many molecules.
+- Weather and gambling show the same split: a single event can stay wild while the statistics over many events stay reliable.
+- Fair dice and symmetric coins get equal prior chances before any face is seen.
 
 ## Chance and averaging
 
-Feynman introduces probability as the language for partial information, not as a force that steers individual atoms. He imagines counting hits in bins and watching the distribution narrow around the expected fraction as N increases. Large deviations from the mean become rare in the same proportion, which is why a thermometer reading is steady while a single molecule's speed is not. That pattern is what later allows heat, pressure, and diffusion to be computed from molecular chaos.
+Probability here is a language for partial information, not a force that steers one atom. Feynman counts hits in bins. As N grows, the distribution narrows around the expected fraction, and large deviations from the mean become rare in the same proportion. That is why a thermometer reading is steady while a single molecule's speed is not.
 
-Implication: single-particle truth and Avogadro-scale measurements answer different questions; thermodynamics belongs to the aggregate.
+The pollen grain is the visible case. Small irregular forces from many molecules still jiggle the grain, yet the average force washes out. Weather and a gambling table follow the same logic. Local unpredictability does not forbid reliable statistics over many events. Fair dice and symmetric coins justify equal prior chances only because the faces are symmetric before the throw.
+
+Heat, pressure, and diffusion can then be computed from molecular chaos. A single-particle fact and an Avogadro-scale measurement answer different questions. Thermodynamics belongs to the aggregate.
 
 ## Official text
 

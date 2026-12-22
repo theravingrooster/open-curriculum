@@ -1,24 +1,20 @@
 ## Thesis
 
-Interference in the double-slit experiment cannot be produced by particles that follow definite paths through one slit or the other; electrons behave like probability waves whose amplitudes add when both paths are open and indistinguishable.
+The double-slit fringes cannot be made by particles that take one slit or the other as a definite path. Electrons behave as probability waves: amplitudes add when both paths are open and indistinguishable.
 
 ## The main ideas
 
-- Bullets through two holes give arrival rate P₁₂ = P₁ + P₂ with no cross term.
-- Water waves through two slits produce bands where crests meet crests and crests meet troughs.
-- Electrons arrive as localized clicks yet build the same band pattern as waves when fired one at a time.
+- Bullets through two holes give an arrival rate P₁₂ = P₁ + P₂, with no cross term.
+- Water waves through two slits make bands where crests meet crests and crests meet troughs.
+- Electrons arrive as localized clicks, yet fired one at a time they build the same band pattern as waves.
 - Any device that records which slit an electron used destroys the interference pattern.
-- The correct rule is not “particle or wave” but amplitude addition for indistinguishable alternatives.
+- The working rule is amplitude addition for indistinguishable alternatives, not a choice between particle and wave.
 
 ## The double slit
 
-Feynman runs three thought experiments in order. First, bullets: each shot is independent, so the probability at the detector is the sum of probabilities from each hole. Second, water waves: the surface height adds, so intensity shows oscillation between constructive and destructive combination. Third, electrons: each arrives at a point like a bullet, but over many trials the probability distribution matches wave interference.
+The three trials share one geometry and split on the counting rule. A bullet that hits the detector came through one hole, so covering a hole simply removes that hole’s counts. A water wave has a height at the detector, heights add, and the square of the sum oscillates. An electron arrives as one click, yet the click rate versus position follows the water-wave curve, including places that go quiet when both holes are open and light up when one hole is covered.
 
-He stresses that closing one hole removes the oscillatory terms; opening both while measuring the path restores the bullet-like sum. The mechanism is that quantum mechanics assigns a complex amplitude to each alternative and adds them before squaring; distinguishing the alternative removes the addition.
-
-He repeats the comparison until the listener admits that neither classical particles nor classical waves alone survive contact with the electron data.
-
-Implication: two-slit fringes require indistinguishable paths; which-path information destroys interference because it changes the available alternatives.
+A lamp behind the wall, bright enough to flash at the hole the electron used, restores the bullet-like sum. The flash is a jolt, and the jolt smears the phase that the two paths needed to share. Quantum mechanics assigns a complex amplitude to each alternative and adds the amplitudes before squaring. Distinguishing the alternative removes that addition. Two-slit fringes need indistinguishable paths. Which-path information destroys the interference because it changes which alternatives are available.
 
 ## Official text
 
@@ -26,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 37: Quantum behavior](https://www.fe
 
 ## Related
 
-- [[feynman-i-38]] — probability amplitudes and the uncertainty principle beyond the interference demonstration.
-- [[feynman-iii-01]] — the same double-slit mystery developed as the starting point of Volume III.
+- [[feynman-i-38]] — probability amplitudes and the uncertainty principle, past the interference demonstration.
+- [[feynman-iii-01]] — the same double-slit mystery, taken as the starting point of Volume III.

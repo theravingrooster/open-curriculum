@@ -1,22 +1,22 @@
 ## Thesis
 
-The relativistic definitions of energy and momentum are forced by requiring that momentum and total energy form a four-vector whose invariant length is the rest energy mc².
+Momentum and total energy have to transform as one four-vector whose invariant length is the rest energy mc², and that demand fixes the relativistic formulas.
 
 ## The main ideas
 
-- Momentum is p = mv/√(1 − v²/c²), not mv, so that relativistic momentum is conserved in all frames.
-- The kinetic energy is K = mc²/(√(1 − v²/c²)) − mc²; at low speeds this reduces to ½mv².
-- Total energy is E = mc²/√(1 − v²/c²), which includes the famous rest energy mc² at v = 0.
-- E and the three components of p combine into (E, px, py, pz), a four-vector like space-time coordinates.
-- When mass is converted to energy, as in nuclear reactions, the masses of the products are less than the reactants by Δm = ΔE/c².
+- Conserved momentum is p = mv/√(1 − v²/c²). The old mv fails once frames are compared.
+- Kinetic energy is K = mc²/(√(1 − v²/c²)) − mc², and it falls back to ½mv² at low speed.
+- Total energy is E = mc²/√(1 − v²/c²). At rest that is the rest energy mc².
+- Energy and the three momentum components travel together as (E, px, py, pz).
+- In a nuclear reaction the products weigh less than the reactants by Δm = ΔE/c² when mass has become energy.
 
 ## Relativistic energy and momentum
 
-Feynman motivates the relativistic formulas by asking what definition of momentum makes conservation hold in collisions viewed from different frames. The classical p = mv fails because the transformation of velocity is nonlinear. The corrected momentum, with the Lorentz factor γ = 1/√(1 − v²/c²), does transform correctly together with energy.
+A collision has to look conserved from every inertial frame. Classical p = mv fails that test, because the velocity transformation is nonlinear. Feynman keeps conservation as the test and replaces mv with a momentum that carries the Lorentz factor γ = 1/√(1 − v²/c²). The same collision then stays balanced after a change of frame.
 
-He obtains the energy relation by integrating work on a particle whose inertial mass grows with speed, giving E = γmc² and rest energy mc² at v = 0. For a single particle the four-vector (E, pc) has invariant E² − (pc)² = (mc²)² in every inertial frame.
+He gets the energy by integrating work on a particle whose inertial mass grows with speed. The integral is E = γmc², so a particle at rest still carries mc². Kinetic energy is what sits above that floor, and it falls back to ½mv² only when v is small. For one particle the combination (E, pc) keeps the length E² − (pc)² = (mc²)² in every inertial frame.
 
-Implication: any reaction threshold or binding energy must be computed with relativistic energy and momentum; using ½mv² and mv misses mass-energy conversion and mispredicts particle collisions.
+A nuclear reaction spends that rest energy. The products weigh less by Δm = ΔE/c². A threshold or a binding energy computed with ½mv² and mv misses the conversion and mispredicts the collision.
 
 ## Official text
 
@@ -24,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 16: Relativistic energy and momentum
 
 ## Related
 
-- [[feynman-i-15]] — special relativity postulates and Lorentz transformations.
-- [[feynman-i-17]] — space-time geometry and the invariant interval.
+- [[feynman-i-15]] — the two postulates and the Lorentz transformation behind these formulas.
+- [[feynman-i-17]] — space-time geometry, where the invariant interval matches this four-vector length.
