@@ -548,7 +548,7 @@ h2 {
 }
 .arch-bookcase {
   border: 1px solid var(--rule);
-  background: #0a0a09;
+  background: #040404;
   overflow: hidden;
 }
 .arch-bookcase-frame {
@@ -595,10 +595,9 @@ h2 {
 .arch-shelf-plank {
   height: 10px;
   margin: 0;
+  border-top: 1px solid #4a4a44;
   border-bottom: 4px solid #262624;
-  background:
-    linear-gradient(180deg, rgba(255, 255, 255, 0.035), transparent 55%),
-    #141413;
+  background: #363632;
   box-shadow:
     0 4px 0 #0c0c0b,
     0 8px 14px rgba(0, 0, 0, 0.45);
@@ -613,10 +612,18 @@ h2 {
   align-items: center;
   justify-content: space-between;
   padding: 0.55rem 0.12rem 0.45rem;
-  background: var(--spine-cloth, #17191c);
-  border: 1px solid #2a2926;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.07) 0%,
+      transparent 16%,
+      transparent 84%,
+      rgba(0, 0, 0, 0.22) 100%
+    ),
+    var(--spine-cloth, #222933);
+  border: 1px solid var(--spine-border, #384352);
   border-radius: 0;
-  color: #c8c6c0;
+  color: #ecece7;
   text-decoration: none;
   overflow: hidden;
   transform: translateY(0);
@@ -629,7 +636,7 @@ h2 {
   left: 3px;
   right: 3px;
   height: 1px;
-  background: rgba(244, 244, 242, 0.12);
+  background: rgba(255, 255, 255, 0.14);
   pointer-events: none;
 }
 .arch-spine::before { top: 4px; }
@@ -642,6 +649,7 @@ h2 {
   font-weight: 500;
   letter-spacing: 0.06em;
   line-height: 1.05;
+  color: #ecece7;
   max-height: calc(100% - 1.6rem);
   overflow: hidden;
   text-overflow: ellipsis;
@@ -653,22 +661,23 @@ h2 {
   font-family: var(--mono);
   font-size: 0.48rem;
   letter-spacing: 0.04em;
-  color: #7a7872;
-  opacity: 0.9;
+  color: #a8a8a0;
+  white-space: nowrap;
+  opacity: 1;
 }
 .arch-spine:hover,
 .arch-spine:focus-visible {
-  transform: translateY(-10px);
+  transform: translateY(-12px);
   border-color: var(--accent);
   border-top-color: var(--accent);
   border-left-color: var(--accent);
   box-shadow: 0 0 0 1px rgba(230, 59, 46, 0.25);
-  color: var(--ink);
+  color: #ecece7;
   z-index: 2;
 }
 .arch-spine:hover .arch-spine-call,
 .arch-spine:focus-visible .arch-spine-call {
-  color: #b0aea8;
+  color: #c4c4bc;
 }
 .arch-bookcase-readout {
   display: flex;

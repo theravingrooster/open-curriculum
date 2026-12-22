@@ -536,7 +536,15 @@ ${schematicNode(feynmanTrack, {
         <div class="schematic-readout" data-schematic-readout data-default="HOVER A NODE // START WITH A LEVEL-1 BOOK">HOVER A NODE // START WITH A LEVEL-1 BOOK</div>
       </div>`;
 
-const SPINE_CLOTH = ['#141413', '#1b1a18', '#17191c', '#1e1919', '#22201d', '#161b18'];
+// Archival book-cloth fills + matching spine borders (cycled across volumes).
+const SPINE_CLOTH = [
+  { fill: '#222933', border: '#384352' }, // slate navy
+  { fill: '#1f2b24', border: '#35483d' }, // deep forest
+  { fill: '#332022', border: '#4d3235' }, // oxblood
+  { fill: '#2f281d', border: '#493e2e' }, // umber / ochre
+  { fill: '#272624', border: '#3f3d3a' }, // warm charcoal
+  { fill: '#232433', border: '#3a3c52' }, // steel indigo
+];
 
 function hashStr(s) {
   let h = 2166136261;
@@ -567,7 +575,7 @@ function spineBookMarkup(b, t) {
   const short = spineShortTitle(b.title);
   const callNo = b.callNo || '—';
   const href = isPublished(b) ? guideHref(b) : '/library';
-  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-call="${esc(callNo)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth}" title="${esc(b.title)} — ${esc(b.author)}">
+  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-call="${esc(callNo)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth.fill};--spine-border:${cloth.border}" title="${esc(b.title)} — ${esc(b.author)}">
               <span class="arch-spine-title">${esc(short)}</span>
               <span class="arch-spine-call">${esc(callNo)}</span>
             </a>`;
