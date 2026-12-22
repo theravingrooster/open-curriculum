@@ -16,6 +16,8 @@ Feynman connects the interference pattern to the de Broglie wavelength. He then 
 
 The argument shows how classical mechanics emerges from the quantum rules in the appropriate limit.
 
+For a free particle the phase is proportional to ∫ √(2mT) ds, so stationary phase picks the straight line at constant speed. Electron diffraction from a crystal is the direct measurement of λ = h/p at the energies used in the experiment, confirming that matter shares the wave bookkeeping of light.
+
 Implication: the classical trajectory is the path of stationary phase. All other paths cancel by interference when the action is large compared with ℏ.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 2: The relation of wave and partic
 
 ## Related
 
-- [[feynman-iii-01]] — previous chapter.
-- [[feynman-iii-03]] — next chapter.
+- [[feynman-iii-01]] — double-slit mystery that the de Broglie phase rule is meant to explain.
+- [[feynman-iii-21]] — Hamilton–Jacobi equation recovered when the action phase varies slowly.

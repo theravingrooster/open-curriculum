@@ -16,6 +16,8 @@ Feynman states the rule for the time dependence of an energy eigenstate and then
 
 The chapter sets up the machinery used in all later time-dependent problems.
 
+If |ψ⟩ = a|1⟩ + b|2⟩ with energies E₁ and E₂, the probability |a|² oscillates at frequency ω = (E₂ − E₁)/ℏ while |b|² oscillates oppositely so total probability stays unity. That beat frequency is the Bohr wavelength of atomic spectroscopy expressed in time rather than in space.
+
 Implication: the time dependence of any quantum state is fixed once its decomposition into energy eigenstates is known. Relative phases produce observable oscillations.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 7: The dependence of amplitudes on
 
 ## Related
 
-- [[feynman-iii-06]] — previous chapter.
-- [[feynman-iii-08]] — next chapter.
+- [[feynman-iii-08]] — Hamiltonian matrix that supplies the energies entering e^{−iEt/ℏ}.
+- [[feynman-iii-09]] — ammonia inversion as a measured microwave transition between split levels.

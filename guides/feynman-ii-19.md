@@ -16,6 +16,8 @@ Feynman writes the Lagrangian that includes the coupling to the scalar and vecto
 
 He notes that the same action principle works in relativity once the proper Lagrangian is chosen. The non-relativistic form is the low-velocity limit.
 
+The fields themselves can be varied too. With the Lagrangian density built from F_μν, stationarity of the action reproduces Maxwell’s equations and the Lorentz force emerges from the particle term. Hamilton’s equations follow when momenta are taken in the usual way.
+
 Implication: the equations of motion for a charged particle in an electromagnetic field can be obtained from a single scalar function, the Lagrangian, by requiring that the action be stationary.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 19: Principle of least action](http
 
 ## Related
 
-- [[feynman-ii-18]] — previous chapter.
-- [[feynman-ii-20]] — next chapter.
+- [[feynman-ii-18]] — Maxwell’s equations that the field action reproduces when varied.
+- [[feynman-ii-25]] — four-vector notation for the same Lagrangian and field tensor.

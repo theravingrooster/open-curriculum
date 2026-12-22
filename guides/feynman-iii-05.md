@@ -16,6 +16,8 @@ Feynman constructs the amplitudes for a spin-one particle by considering how a v
 
 The connection with polarized light is noted: the polarization states of a photon transform in the same way.
 
+A rotation about the z-axis multiplies the m = +1 and m = −1 states by e^{±iφ} while leaving m = 0 unchanged, matching how a vector component rotates. Sequential rotations multiply the corresponding matrices, so composition laws for physical turns are built into the amplitude tables rather than added afterward.
+
 Implication: the quantum states of a spin-one particle are completely determined by the requirement that they transform correctly under rotations. No additional dynamical assumptions are needed.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 5: Spin one](https://www.feynmanle
 
 ## Related
 
-- [[feynman-iii-04]] — previous chapter.
-- [[feynman-iii-06]] — next chapter.
+- [[feynman-iii-06]] — spin one-half and the 2×2 rotation matrices with half angles.
+- [[feynman-iii-18]] — general angular-momentum algebra underlying the spin-one multiplet.

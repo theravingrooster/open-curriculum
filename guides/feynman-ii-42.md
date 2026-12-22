@@ -16,6 +16,8 @@ Feynman introduces the metric as the object that gives the interval between near
 
 Particles with no non-gravitational forces follow geodesics—the straightest possible paths in the curved geometry. Light rays also follow null geodesics, which produces the bending of light by the sun.
 
+In the weak-field limit the metric component g₀₀ ≈ −(1 + 2Φ/c²) ties clocks in a gravitational potential Φ to gravitational redshift. Mercury’s perihelion advance appears because the orbit is not quite closed in curved space. Feynman stresses that these effects are testable and are not adjustable epicycles on Newtonian gravity.
+
 Implication: gravity is not a force in the ordinary sense. It is the curvature of spacetime, and free particles move on the straightest paths available in that curved geometry.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 42: Curved space](https://www.feynm
 
 ## Related
 
-- [[feynman-ii-41]] — previous chapter.
-- [[feynman-iii-01]] — first chapter of Volume III.
+- [[feynman-ii-25]] — four-dimensional tensors introduced for electromagnetism before curved spacetime metrics.
+- [[feynman-iii-01]] — quantum behavior that replaces classical mechanics on the next volume’s opening page.

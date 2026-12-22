@@ -16,6 +16,8 @@ Feynman derives the dispersion relation for a rectangular waveguide. The wave nu
 
 He also discusses the field patterns of the TE and TM modes and the practical advantages of waveguides over coaxial cables at high frequencies.
 
+For the dominant TE₁₀ mode in a rectangular guide, the electric field has a single half-wave across the narrow dimension and no variation along propagation at cutoff. Above cutoff the guide wavelength λ_g exceeds the free-space wavelength, which is why phase velocity appears superluminal while energy still moves at group velocity below c.
+
 Implication: a waveguide acts as a high-pass filter. Signals below the cutoff frequency do not propagate; signals above it travel with a group velocity less than c.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 24: Waveguides](https://www.feynman
 
 ## Related
 
-- [[feynman-ii-23]] — previous chapter.
-- [[feynman-ii-25]] — next chapter.
+- [[feynman-ii-23]] — cavity modes as standing-wave counterparts to propagating guide modes.
+- [[feynman-ii-25]] — covariant Maxwell equations underlying the waveguide boundary conditions.

@@ -16,6 +16,8 @@ Feynman writes the general equation for the time derivative of the amplitude vec
 
 He works a two-state example and shows how an off-diagonal element produces oscillations between the two states.
 
+For states |1⟩ and |2⟩ with H₁₂ = H₂₁ = A and equal diagonal energies, the amplitudes beat at angular frequency 2A/ℏ. That Rabi frequency is the same quantity that governs resonant transitions driven by an oscillating external field. For larger systems one diagonalizes H once; stationary states then evolve independently with phases e^{−iE_n t/ℏ} and mixed states show beats at every energy difference present in the superposition.
+
 Implication: all the dynamics of a quantum system are contained in the Hamiltonian matrix. Finding its eigenvalues and eigenvectors solves the time-evolution problem.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 8: The Hamiltonian matrix](https:/
 
 ## Related
 
-- [[feynman-iii-07]] — previous chapter.
-- [[feynman-iii-09]] — next chapter.
+- [[feynman-iii-07]] — phase factors e^{−iEt/ℏ} applied once H is specified as a matrix.
+- [[feynman-iii-10]] — ammonia and spin examples solved with the same 2×2 Hamiltonian pattern.

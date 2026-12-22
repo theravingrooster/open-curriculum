@@ -14,7 +14,9 @@ The electric and magnetic fields mix under a Lorentz transformation; what is a p
 
 Feynman derives the transformation rules by applying a Lorentz boost to the field tensor. A charge at rest produces only an electric field. In a frame where the charge is moving, the same field configuration contains a magnetic part. The magnetic field of a moving charge is therefore not an independent entity; it is the electric field seen from a different frame.
 
-He checks that the Lorentz force transforms correctly, so that the acceleration of a charge is consistent between frames.
+He checks that the Lorentz force transforms correctly between frames.
+
+The invariants E² − c²B² and E·B classify configurations: a null field has E ∥ B with E = cB; a pure E or B in one frame has E·B = 0. A uniform B seen from a frame moving across it becomes a combination of B and an induced E, giving the motional emf of a moving conductor in relativity.
 
 Implication: electric and magnetic fields are not separate physical objects. They are different components of a single tensor, and a change of frame mixes them.
 
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 26: Lorentz transformations of the 
 
 ## Related
 
-- [[feynman-ii-25]] — previous chapter.
-- [[feynman-ii-27]] — next chapter.
+- [[feynman-ii-25]] — F_μν notation used to derive the transformation rules.
+- [[feynman-ii-27]] — field energy and momentum tensors built from the same E and B components.

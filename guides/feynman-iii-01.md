@@ -16,6 +16,8 @@ Feynman presents the double-slit experiment as the essential mystery. Electrons 
 
 He emphasizes that the same pattern is observed with light, with atoms, and with molecules. The rules are universal.
 
+Bullets through two holes would add arrival probabilities; electrons add amplitudes first, then square the sum. Turning up the gun intensity does not wash out fringes, which rules out accidental cooperation between electrons. A light flash that marks which slit was used destroys the pattern because the alternatives become distinguishable and the exchange term in |φ₁ + φ₂|² vanishes.
+
 Implication: the interference pattern is not a property of the detector or of the slits. It is a property of the alternatives available to the particle. When the alternatives are distinguishable, the interference disappears.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 1: Quantum behavior](https://www.f
 
 ## Related
 
-- [[feynman-iii-02]] — next chapter.
-- [[feynman-i-37]] — earlier discussion of interference in Volume I.
+- [[feynman-iii-02]] — de Broglie wavelengths and action phases behind the double-slit amplitudes.
+- [[feynman-i-37]] — classical wave interference patterns that electrons nonetheless violate statistically.

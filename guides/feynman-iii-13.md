@@ -16,6 +16,8 @@ Feynman writes the amplitude equations for an electron that can hop from atom to
 
 Near the top of a band the curvature is negative, so the effective mass is negative. An electron near the top of a band accelerates in the opposite direction from a free electron.
 
+Hopping amplitudes between neighboring sites produce a cosine dispersion in the tight-binding limit; gap edges appear when counterpropagating waves interfere destructively. Metals fill bands partly, insulators leave a gap with the Fermi level below it, and semiconductors carry a small gap that thermal carriers can bridge at room temperature.
+
 Implication: the periodic potential of a crystal replaces the free-particle parabola with a band structure. The effective mass can be positive or negative depending on where in the band the electron sits.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 13: Propagation in a crystal latti
 
 ## Related
 
-- [[feynman-iii-12]] — previous chapter.
-- [[feynman-iii-14]] — next chapter.
+- [[feynman-ii-30]] — crystal lattices and reciprocal vectors labeling the gaps here.
+- [[feynman-iii-15]] — independent-electron potentials that generate realistic band shapes beyond the toy hopping model.
