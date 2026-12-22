@@ -1,6 +1,6 @@
 ## Thesis
 
-The electromagnetic field carries energy and momentum; the energy density is (ε₀/2)(E² + c²B²) and the momentum density is (1/c²) times the Poynting vector.
+The electromagnetic field carries energy and momentum. The energy density is (ε₀/2)(E² + c²B²) and the momentum density is (1/c²) times the Poynting vector.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ The electromagnetic field carries energy and momentum; the energy density is (ε
 
 ## Field momentum
 
-Feynman shows that the rate at which the field does work on charges equals the decrease in field energy plus the divergence of the Poynting vector. The same accounting works for momentum. The surprising consequence is that a static arrangement of electric and magnetic fields can contain net momentum, even though nothing is moving.
+The rate at which the field does work on charges equals the decrease in field energy plus the divergence of the Poynting vector. The same accounting works for momentum. Energy density is (ε₀/2)(E² + c²B²). Momentum density is S/c², with S = ε₀ c² E × B. Conservation of energy and momentum for particles plus fields holds locally. Omit the field contribution and the books do not balance.
 
-He discusses the classic example of a charged magnet and the hidden momentum that resolves the apparent paradox.
+A static arrangement of electric and magnetic fields can contain net momentum, even though nothing is moving. A parallel-plate capacitor with crossed E and B in the gap can hold static field momentum when ∫ (E × B) dV over the fields is nonzero. The classic charged-magnet example looks paradoxical until the hidden momentum is counted. Radiation pressure is the same bookkeeping: an absorbed wave delivers momentum S/c per unit energy.
 
-Radiation pressure illustrates the same bookkeeping: an absorbed wave delivers momentum S/c per unit energy. A parallel-plate capacitor with crossed E and B in the gap can hold static field momentum even when no charge is moving, because ∫ (E × B) dV over the fields is nonzero.
-
-Implication: energy and momentum are not carried only by particles. The electromagnetic field itself carries both, and the accounting is incomplete if the field contribution is omitted.
+Energy and momentum are not carried only by particles. The electromagnetic field itself carries both, and the accounting is incomplete if the field contribution is omitted. Include S and S/c² whenever charges and fields exchange force or energy.
 
 ## Official text
 

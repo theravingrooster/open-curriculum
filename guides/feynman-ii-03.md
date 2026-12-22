@@ -1,24 +1,24 @@
 ## Thesis
 
-Gauss’s theorem relates the flux of a vector field through a closed surface to the volume integral of its divergence; Stokes’s theorem relates circulation around a loop to the flux of curl through the spanning surface.
+Gauss’s theorem relates the flux of a vector field through a closed surface to the volume integral of its divergence. Stokes’s theorem relates circulation around a loop to the flux of curl through the spanning surface.
 
 ## The main ideas
 
 - ∫_S F·dA = ∫_V (∇·F) dV connects boundary flux to interior sources for any smooth F and closed S.
 - ∮_C F·dl = ∫_Σ (∇×F)·dA connects loop circulation to curl through any surface Σ bounded by C.
 - The theorems justify converting differential Maxwell equations to integral forms used in symmetric problems.
-- Choosing convenient Gaussian or Amperian surfaces is an application of Gauss’s law pattern.
-- Irrotational fields (curl zero) allow a single-valued potential when the domain is simply connected.
+- Choosing convenient Gaussian or Amperian surfaces is an application of the Gauss’s-law pattern.
+- Irrotational fields, with curl zero, allow a single-valued potential when the domain is simply connected.
 
 ## Vector integral calculus
 
-Feynman derives the integral theorems by subdividing volume or area into small cells and summing cancellations on interior faces. He works examples such as the electric field of a point charge, where spherical symmetry makes the flux integral trivial.
+Cut a volume into small cells and add the outward flux through every face. Interior faces cancel in pairs, because the flux leaving one cell enters the next. What survives is the flux through the outer surface, and in the small-cell limit that leftover is the volume integral of the divergence. The same cancellation on a tiled surface leaves circulation around the rim equal to the flux of curl through the surface.
 
-The mechanism is that divergence and curl are precisely the volume and area limits that survive when interior contributions cancel in the sum. Faraday’s law in integral form and Ampère’s law with displacement current follow directly.
+Divergence and curl are precisely the volume and area limits that survive that cancellation. Faraday’s law in integral form and Ampère’s law with displacement current follow at once from the differential statements.
 
-He warns that the theorems assume smooth fields and simply connected regions when asserting a single-valued potential, conditions that matter once currents thread a loop or charges sit on surfaces.
+The electric field of a point charge is the working example. Spherical symmetry makes the flux integral trivial, and Gauss’s theorem then recovers the inverse-square field. The theorems assume smooth fields. A single-valued potential also needs a simply connected region. Those conditions fail once currents thread a loop or charges sit on surfaces.
 
-Implication: symmetric Gauss and Ampère surfaces reduce fields to a single flux or circulation integral.
+A symmetric Gauss or Ampère surface reduces a field calculation to one flux or circulation integral. Without that symmetry the integral form still holds, yet it no longer solves for the field by itself.
 
 ## Official text
 

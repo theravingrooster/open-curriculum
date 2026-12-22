@@ -1,6 +1,6 @@
 ## Thesis
 
-Operators represent physical quantities; the expectation value of an operator is the average of the corresponding measurement, and the commutator of two operators determines whether they can be measured simultaneously.
+Operators represent physical quantities. The expectation value of an operator is the average of the corresponding measurement, and the commutator of two operators determines whether they can be measured simultaneously.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ Operators represent physical quantities; the expectation value of an operator is
 
 ## Operators and commutators
 
-Feynman defines the expectation value and shows that it is real for a Hermitian operator. He then derives the condition for two quantities to be simultaneously measurable and obtains the uncertainty relation from the commutator. The same commutator appears in the equation for the time derivative of an expectation value.
+Every observable corresponds to a Hermitian operator. The expectation value is ⟨ψ|A|ψ⟩, and it is real for a Hermitian operator. Two operators can be measured simultaneously only if they commute. The uncertainty principle follows from the commutator. For position and momentum the commutator [x, p_x] = iℏ implies Δx Δp_x ≥ ℏ/2 for any normalized state.
 
-The chapter unifies the earlier discussions of amplitudes, matrices, and wave functions under the single language of operators.
+The same commutator appears in the equation for the time derivative of an expectation value. Ehrenfest’s theorem links d⟨x⟩/dt to ⟨p⟩/m and d⟨p⟩/dt to −⟨dV/dx⟩, reproducing Newton’s equations as averages even when a single trajectory is undefined. The operator language unifies the earlier discussions of amplitudes, matrices, and wave functions.
 
-For position and momentum the commutator [x, p_x] = iℏ implies Δx Δp_x ≥ ℏ/2 for any normalized state. Ehrenfest’s theorem links d⟨x⟩/dt to ⟨p⟩/m and d⟨p⟩/dt to −⟨dV/dx⟩, reproducing Newton’s equations as averages even when a single trajectory is undefined.
-
-Implication: the question of whether two quantities can be known at the same time is the question of whether their operators commute. The uncertainty principle is the quantitative form of that statement.
+Whether two quantities can be known at the same time is whether their operators commute. The uncertainty principle is the quantitative form of that statement. If the commutator vanishes, simultaneous sharp values are possible. If it does not, the product of the spreads has a floor.
 
 ## Official text
 

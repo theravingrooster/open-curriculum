@@ -1,6 +1,6 @@
 ## Thesis
 
-Angular momentum in quantum mechanics is quantized; the component along any axis is an integer or half-integer multiple of ℏ, and the total angular momentum has a definite magnitude.
+Angular momentum in quantum mechanics is quantized. The component along any axis is an integer or half-integer multiple of ℏ, and the total angular momentum has a definite magnitude.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ Angular momentum in quantum mechanics is quantized; the component along any axis
 
 ## Quantization
 
-Feynman derives the possible values of m and j from the commutation relations of the angular-momentum operators. The raising and lowering operators change m by one unit and annihilate the states at the top and bottom of the multiplet. The requirement that the chain terminate forces j to be an integer or half-integer.
+The possible values of m and j follow from the commutation relations of the angular-momentum operators. The eigenvalues of J_z are mℏ with m = −j, −j+1, …, j. The magnitude satisfies J² = j(j+1)ℏ². Raising and lowering operators change m by one unit and annihilate the states at the top and bottom of the multiplet. The requirement that the chain terminate forces j to be an integer or half-integer.
 
-The result is model-independent. Any system whose states transform under rotations must have angular momenta of this form.
+The result is model-independent. Any system whose states transform under rotations must have angular momenta of this form. Orbital angular momentum restricts l to integers because the wave function must be single-valued on a loop. Spin one-half fits the same ladder with j = ½, which is why only two states appear. Addition of angular momenta couples multiplets with coupling coefficients fixed entirely by the algebra. The same algebra applies to orbital angular momentum, spin, and total angular momentum.
 
-Orbital angular momentum restricts l to integers because the wave function must be single-valued on a loop. Spin one-half fits the same ladder with j = ½, which is why only two states appear. Addition of angular momenta couples multiplets with coupling coefficients fixed entirely by the algebra.
-
-Implication: the possible values of angular momentum are fixed by the rotation group. No additional dynamical assumptions are required.
+The possible values of angular momentum are fixed by the rotation group. No additional dynamical assumptions are required. Dynamics can split the levels. It cannot invent other allowed values of j and m.
 
 ## Official text
 

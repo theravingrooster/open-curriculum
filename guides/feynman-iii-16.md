@@ -1,6 +1,6 @@
 ## Thesis
 
-The amplitude for a particle to be found at a given position is a wave function; the time evolution of that wave function is governed by the Schrödinger equation.
+The amplitude for a particle to be found at a given position is a wave function. The time evolution of that wave function is governed by the Schrödinger equation.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ The amplitude for a particle to be found at a given position is a wave function;
 
 ## Wave function and Schrödinger equation
 
-Feynman identifies the amplitude to be at a position with the wave function and writes the operator for momentum. The Schrödinger equation then follows from the general time-evolution rule once the Hamiltonian is expressed in terms of position and momentum.
+The wave function ψ(x) is the amplitude to be at x. The momentum operator is −iℏ d/dx. The Schrödinger equation, iℏ ∂ψ/∂t = Hψ, follows from the general time-evolution rule once the Hamiltonian is expressed in terms of position and momentum. For a free particle the solutions are plane waves e^{i(kx−ωt)} with ω = ℏk²/2m. Wave packets can be formed by superposition. They move at the group velocity and spread with time.
 
-For a free particle the solutions are e^{i(kx−ωt)} with ω = ℏk²/2m. Wave packets can be formed by superposition; they move at the group velocity and spread with time.
+In a square-well potential the wave function and its derivative must match at the walls, which quantizes k and therefore energy. The probability density is |ψ|². A probability current can be defined so that the continuity equation ∂ρ/∂t + ∂j/∂x = 0 holds, preserving normalization when the potential is real.
 
-In a square-well potential the wave function and its derivative must match at the walls, which quantizes k and therefore energy. A probability current can be defined so that continuity equation ∂ρ/∂t + ∂j/∂x = 0 holds, preserving normalization when the potential is real.
-
-Implication: the wave function contains all the information about a particle's position probability. Its time evolution is fixed by the Schrödinger equation once the potential is given.
+The wave function contains all the information about a particle’s position probability. Its time evolution is fixed by the Schrödinger equation once the potential is given. Position amplitudes, momentum as a derivative, and unitary time evolution are one package.
 
 ## Official text
 

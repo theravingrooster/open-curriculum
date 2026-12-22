@@ -1,22 +1,22 @@
 ## Thesis
 
-The motion of a charged particle in combined electric and magnetic fields is governed by the Lorentz force; in a uniform magnetic field the trajectory is a helix.
+The motion of a charged particle in combined electric and magnetic fields is governed by the Lorentz force. In a uniform magnetic field the trajectory is a helix.
 
 ## The main ideas
 
 - The force is q(E + v × B).
-- In a pure magnetic field the speed is constant and the motion is circular (or helical if there is a velocity component along B).
+- In a pure magnetic field the speed is constant and the motion is circular, or helical if there is a velocity component along B.
 - The cyclotron frequency is qB/m, independent of speed in the non-relativistic limit.
 - Crossed E and B fields produce a drift velocity E/B perpendicular to both.
 - Relativistic effects modify the cyclotron frequency at high speeds.
 
 ## Helical motion and drifts
 
-Feynman solves the equation of motion for a uniform B field. The component of velocity parallel to B is constant; the perpendicular component rotates at the cyclotron frequency. The path is therefore a helix.
+The Lorentz force is q(E + v × B). In a pure magnetic field the magnetic force is perpendicular to velocity, so the speed is constant. The component of velocity parallel to B stays constant. The perpendicular component rotates at the cyclotron frequency qB/m. The path is therefore a helix whose axis lies along B. In the non-relativistic limit that frequency is independent of speed. Relativistic effects modify it at high speeds, because the inertia grows with energy.
 
-When a uniform E field is added perpendicular to B, the center of the helix drifts at velocity E × B / B². The drift is independent of the charge and of the mass. The same drift appears in the motion of guiding centers in inhomogeneous fields.
+When a uniform E field is added perpendicular to B, the center of the helix drifts at velocity E × B / B². The drift is independent of the charge and of the mass. Positive and negative charges drift the same way. The same drift appears in the motion of guiding centers in inhomogeneous fields.
 
-Implication: in a uniform magnetic field a charged particle moves in a helix whose axis is along the field. An added electric field causes the entire helix to drift at right angles to both fields.
+In a uniform magnetic field a charged particle moves in a helix whose axis is along the field. An added electric field causes the entire helix to drift at right angles to both fields. Use the guiding-center picture when the cyclotron radius is small compared with the scale on which the fields vary.
 
 ## Official text
 

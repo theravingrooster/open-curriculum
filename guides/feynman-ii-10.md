@@ -1,6 +1,6 @@
 ## Thesis
 
-A dielectric reduces the electric field inside it because the molecules become polarized and produce a field that opposes the applied field; the macroscopic description uses the dielectric constant κ.
+A dielectric reduces the electric field inside it because the molecules become polarized and produce a field that opposes the applied field. The macroscopic description uses the dielectric constant κ.
 
 ## The main ideas
 
@@ -8,15 +8,15 @@ A dielectric reduces the electric field inside it because the molecules become p
 - The polarization P is the dipole moment per unit volume.
 - For linear dielectrics P = ε₀χE, and the dielectric constant is κ = 1 + χ.
 - The field inside a dielectric-filled capacitor is reduced by the factor κ.
-- The energy density becomes (κϵ₀/2)E².
+- The energy density becomes (κε₀/2)E².
 
 ## Polarization and bound charge
 
-Feynman treats a dielectric as a collection of molecules that acquire induced dipole moments. In the bulk the positive and negative ends of neighboring dipoles cancel; only the surface layers fail to cancel, producing a bound surface charge. That bound charge produces a field opposite to the applied field, so the net field inside is smaller.
+A dielectric is a collection of molecules that acquire induced dipole moments in an applied field. In the bulk, the positive and negative ends of neighboring dipoles cancel. Only the surface layers fail to cancel, producing a bound surface charge σ_b = P·n. That bound charge produces a field opposite to the applied field, so the net field inside is smaller. P is the dipole moment per unit volume.
 
-For linear materials the reduction is summarized by a single number, κ. The capacitance of a parallel-plate capacitor filled with dielectric rises by κ; the energy stored for a given charge falls by the same factor.
+For linear materials P = ε₀χE, and the reduction is summarized by a single number, κ = 1 + χ. The field inside a dielectric-filled capacitor is reduced by κ. The capacitance of a parallel-plate capacitor filled with dielectric rises by κ. The energy stored for a given free charge falls by the same factor. The energy density becomes (κε₀/2)E².
 
-Implication: dielectric constant κ scales down field and scales up capacitance for fixed free charge.
+The dielectric constant κ scales down the field and scales up the capacitance for fixed free charge. That single number is enough for linear materials. It is not enough once the response ceases to be linear, or once the local field on a molecule differs from the macroscopic average.
 
 ## Official text
 

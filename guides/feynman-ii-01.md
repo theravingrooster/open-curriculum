@@ -1,26 +1,24 @@
 ## Thesis
 
-Electric and magnetic phenomena are unified fields obeying Maxwell’s equations; the electrical force between atomic-scale charges vastly exceeds gravitational attraction, and changing fields propagate as electromagnetic waves at speed c.
+Electric and magnetic phenomena are one field theory governed by Maxwell’s equations. The electrical force between atomic charges dwarfs gravity, and changing fields travel as electromagnetic waves at speed c.
 
 ## The main ideas
 
-- Coulomb’s law F ∝ q₁q₂/r² resembles gravity but is enormously stronger for protons and electrons.
-- The field E(x,t) and B(x,t) replace action at a distance with local laws at each point in space.
-- Gauss’s law, absence of magnetic monopoles, Faraday induction, and Ampère’s law with displacement current form the Maxwell set.
+- Coulomb’s law F ∝ q₁q₂/r² looks like gravity, yet for protons and electrons it is enormously stronger.
+- The fields E(x,t) and B(x,t) replace action at a distance with local laws at each point in space.
+- Gauss’s law, the absence of magnetic monopoles, Faraday induction, and Ampère’s law with displacement current form the Maxwell set.
 - A disturbance in E and B can travel as a wave with speed c = 1/√(μ₀ε₀).
 - Light, radio, and X-rays are the same electromagnetic phenomenon at different frequencies.
 
 ## Electromagnetism
 
-Feynman opens Volume II by contrasting the tiny gravitational pull between two dust particles with the dominant electrical forces that hold matter rigid. He previews the four Maxwell equations and the idea that accelerating charges radiate.
+Two dust particles barely pull on each other by gravity. Give those same particles even a tiny leftover charge and the electrical force takes over. Ordinary matter holds its shape because the electrical forces between atoms are huge, while bulk objects stay nearly neutral on average.
 
-The mechanism unifying electricity and magnetism is that changing B creates circulating E (Faraday) and changing E creates circulating B (Maxwell’s addition to Ampère). Together they permit self-sustaining transverse waves in vacuum.
+Electricity and magnetism are one subject. A changing B produces a circulating E, which is Faraday’s law. A changing E produces a circulating B, which is Maxwell’s addition to Ampère. Those two couplings let E and B sustain each other in empty space. The disturbance travels as a transverse wave at c = 1/√(μ₀ε₀). Light, radio, and X-rays are that same wave at different frequencies.
 
-He compares the enormous ratio of electrical to gravitational force with the everyday weakness of gravity, explaining why ordinary matter is electrically neutral on average yet chemically rigid.
+The four Maxwell equations are Gauss’s law, the statement that magnetic monopoles do not exist, Faraday induction, and Ampère’s law with displacement current. Accelerating charges radiate. Static cling and lightning show that a small leftover charge already produces forces large enough to move everyday objects. Complete neutralization is not required.
 
-Static cling and lightning are reminders that small charge imbalances, not complete neutralization failure, already produce forces large enough to move everyday objects.
-
-Implication: small-body forces default to electrical; acceleration of charges produces radiation.
+On the scale of atoms and dust, forces default to electrical. Charges that accelerate produce radiation. Gravity matters for planets. It does not hold a table together.
 
 ## Official text
 

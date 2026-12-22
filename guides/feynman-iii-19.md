@@ -12,13 +12,11 @@ The energy levels of hydrogen and the structure of the periodic table follow fro
 
 ## Hydrogen and the table
 
-Feynman solves the Coulomb problem sufficiently to identify the quantum numbers and the degeneracy. He then fills the levels with electrons according to the exclusion principle. The noble gases correspond to filled shells; the alkali metals have one electron outside a filled shell.
+The bound states of hydrogen are labeled by n, l, and m. In the pure Coulomb problem the energy depends only on n. The exclusion principle then forces electrons into successive shells. The n = 1 shell holds two electrons with opposite spins. Each higher n adds states with larger l up to n − 1. The noble gases correspond to filled shells. The alkali metals have one electron outside a filled shell. Halogens lack one electron in an outer p shell.
 
-The periodic table is thereby reduced to the quantum mechanics of a single electron in a central potential plus the exclusion principle. Residual interactions split the degeneracies and produce the detailed chemical behavior.
+The periodic table is thereby reduced to the quantum mechanics of a single electron in a central potential plus the exclusion principle. Residual interactions split the degeneracies and produce the detailed chemical behavior. Core electrons screen the nuclear charge, so outer levels follow an effective hydrogenic ordering. Chemical properties are determined by the number of electrons in the outermost shell. The same quantum numbers organize the entire table.
 
-The n = 1 shell holds two electrons with opposite spins; each higher n adds states with larger l up to n − 1. Alkali metals have a single outer s electron; halogens lack one electron in an outer p shell. Core electrons screen the nuclear charge so outer levels follow an effective hydrogenic ordering.
-
-Implication: the structure of the periodic table is a consequence of the quantum mechanics of the Coulomb problem and the exclusion principle. Chemistry begins where that approximation ends.
+The structure of the periodic table is a consequence of the quantum mechanics of the Coulomb problem and the exclusion principle. Chemistry begins where that approximation ends.
 
 ## Official text
 

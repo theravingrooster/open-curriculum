@@ -1,6 +1,6 @@
 ## Thesis
 
-An electron in a crystal lattice can be described by a wave that propagates through the periodic potential; the energy-momentum relation is no longer that of a free particle.
+An electron in a crystal lattice can be described by a wave that propagates through the periodic potential. The energy-momentum relation is no longer that of a free particle.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ An electron in a crystal lattice can be described by a wave that propagates thro
 
 ## Bloch waves and energy gaps
 
-Feynman writes the amplitude equations for an electron that can hop from atom to atom. The solutions are waves whose wave number is defined modulo a reciprocal-lattice vector. Plotting energy against wave number produces bands separated by gaps.
+The amplitude to be on a given atom satisfies a difference equation. The electron can hop from atom to atom. Solutions are Bloch waves, plane waves modulated by a periodic function. The wave number is defined modulo a reciprocal-lattice vector. Plotting energy against wave number produces bands separated by gaps. Hopping amplitudes between neighboring sites produce a cosine dispersion in the tight-binding limit. Gap edges appear when counterpropagating waves interfere destructively.
 
-Near the top of a band the curvature is negative, so the effective mass is negative. An electron near the top of a band accelerates in the opposite direction from a free electron.
+Near the top of a band the curvature is negative, so the effective mass is negative. An electron near the top of a band accelerates in the opposite direction from a free electron. Metals fill bands partly. Insulators leave a gap with the Fermi level below it. Semiconductors carry a small gap that thermal carriers can bridge at room temperature. The same formalism describes phonons and other excitations in a lattice.
 
-Hopping amplitudes between neighboring sites produce a cosine dispersion in the tight-binding limit; gap edges appear when counterpropagating waves interfere destructively. Metals fill bands partly, insulators leave a gap with the Fermi level below it, and semiconductors carry a small gap that thermal carriers can bridge at room temperature.
-
-Implication: the periodic potential of a crystal replaces the free-particle parabola with a band structure. The effective mass can be positive or negative depending on where in the band the electron sits.
+The periodic potential of a crystal replaces the free-particle parabola with a band structure. The effective mass can be positive or negative depending on where in the band the electron sits.
 
 ## Official text
 

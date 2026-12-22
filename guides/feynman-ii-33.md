@@ -4,19 +4,19 @@ Reflection and refraction at a surface follow from the requirement that the phas
 
 ## The main ideas
 
-- The law of reflection (angle of incidence equals angle of reflection) follows from phase matching.
-- Snell's law follows from the same phase-matching condition applied to the transmitted wave.
+- The law of reflection, that the angle of incidence equals the angle of reflection, follows from phase matching.
+- Snell’s law follows from the same phase-matching condition applied to the transmitted wave.
 - The amplitudes of the reflected and transmitted waves are fixed by the continuity of the tangential E and H.
-- At Brewster's angle the reflection of one polarization vanishes.
+- At Brewster’s angle the reflection of one polarization vanishes.
 - Total internal reflection occurs when the angle of incidence exceeds the critical angle.
 
 ## Phase matching and Fresnel coefficients
 
-Feynman derives the kinematic laws from the requirement that the wave crests match along the interface. The dynamic laws—the Fresnel coefficients—follow from the boundary conditions on the fields. He works out the reflection coefficient for both polarizations and shows that it vanishes for the polarization in the plane of incidence at Brewster's angle.
+Wave crests must match along the interface. That kinematic requirement fixes the directions. The angle of incidence equals the angle of reflection. Snell’s law follows from the same phase-matching condition applied to the transmitted wave. Direction is settled before any amplitude is computed.
 
-For total internal reflection he shows that the transmitted wave becomes evanescent; the energy is entirely reflected, but a field still exists on the far side of the interface.
+The amplitudes of the reflected and transmitted waves are fixed by the continuity of the tangential E and H. Those are the Fresnel coefficients. For the polarization in the plane of incidence, the reflection coefficient vanishes at Brewster’s angle. Beyond the critical angle the transmitted wave becomes evanescent. Total internal reflection then sends the energy back, yet a field still exists on the far side of the interface.
 
-Implication: the direction of the reflected and refracted rays is fixed by phase matching alone. The fraction of the energy that goes into each ray is fixed by the boundary conditions on the fields.
+The direction of the reflected and refracted rays is fixed by phase matching alone. The fraction of the energy that goes into each ray is fixed by the boundary conditions on the fields. Separate the two jobs. Phase matching gives the angles. Continuity of the fields gives the intensities.
 
 ## Official text
 
