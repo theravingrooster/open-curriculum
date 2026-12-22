@@ -88,32 +88,22 @@
     },
     {
       "source": "/tracks/judgment",
-      "destination": "/tracks/mind",
+      "destination": "/tracks/thinking",
       "permanent": true
     },
     {
       "source": "/tracks/judgment.html",
-      "destination": "/tracks/mind",
+      "destination": "/tracks/thinking",
       "permanent": true
     },
     {
       "source": "/tracks/capital",
-      "destination": "/tracks/market",
+      "destination": "/tracks/investing",
       "permanent": true
     },
     {
       "source": "/tracks/capital.html",
-      "destination": "/tracks/market",
-      "permanent": true
-    },
-    {
-      "source": "/tracks/power",
-      "destination": "/tracks/state",
-      "permanent": true
-    },
-    {
-      "source": "/tracks/power.html",
-      "destination": "/tracks/state",
+      "destination": "/tracks/investing",
       "permanent": true
     },
     {
@@ -124,6 +114,166 @@
     {
       "source": "/tracks/character.html",
       "destination": "/tracks/self",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/mind",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/mind.html",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-mind",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-mind.html",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/universe",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/universe.html",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-universe",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-universe.html",
+      "destination": "/tracks/thinking",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/market",
+      "destination": "/tracks/investing",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/market.html",
+      "destination": "/tracks/investing",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-market",
+      "destination": "/tracks/investing",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-market.html",
+      "destination": "/tracks/investing",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/firm",
+      "destination": "/tracks/companies",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/firm.html",
+      "destination": "/tracks/companies",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-firm",
+      "destination": "/tracks/companies",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-firm.html",
+      "destination": "/tracks/companies",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-body",
+      "destination": "/tracks/body",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-body.html",
+      "destination": "/tracks/body",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/state",
+      "destination": "/tracks/power",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/state.html",
+      "destination": "/tracks/power",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-state",
+      "destination": "/tracks/power",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-state.html",
+      "destination": "/tracks/power",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/past",
+      "destination": "/tracks/history",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/past.html",
+      "destination": "/tracks/history",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-past",
+      "destination": "/tracks/history",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-past.html",
+      "destination": "/tracks/history",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-self",
+      "destination": "/tracks/self",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-self.html",
+      "destination": "/tracks/self",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/imagination",
+      "destination": "/tracks/literature",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/imagination.html",
+      "destination": "/tracks/literature",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-imagination",
+      "destination": "/tracks/literature",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/the-imagination.html",
+      "destination": "/tracks/literature",
       "permanent": true
     },
     {

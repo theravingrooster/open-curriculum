@@ -112,7 +112,8 @@ const booksInTrack = (id) => {
 };
 
 const bookTracks = tracks.filter((t) => t.id !== FEYNMAN_TRACK);
-const feynmanChapters = booksInTrack(FEYNMAN_TRACK);
+const feynmanTrackBooks = booksInTrack(FEYNMAN_TRACK);
+const feynmanChapters = feynmanTrackBooks.filter((b) => parseFeynmanChapter(b.slug));
 const coreBooks = books.filter((b) => !b.tracks.includes(FEYNMAN_TRACK) && !VOLUME_OVERVIEW_SLUGS.has(b.slug));
 
 for (const route of scienceRoutes.routes || []) {
@@ -129,30 +130,30 @@ for (const vol of scienceRoutes.volumes || []) {
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const TRACK_CODES = {
-  mind: 'MND',
-  market: 'MKT',
-  firm: 'FRM',
+  thinking: 'THK',
   body: 'BDY',
-  state: 'STA',
-  past: 'PST',
   self: 'SLF',
-  universe: 'UNI',
-  imagination: 'IMG',
+  investing: 'INV',
+  trading: 'TRD',
+  companies: 'CMP',
+  power: 'PWR',
+  history: 'HIS',
+  literature: 'LIT',
   feynman: 'FEY',
 };
 // Canonical shelf order matches the homepage curriculum schematic (not curriculum.json order).
 const SCHEMATIC_ACTS = [
   {
-    kicker: '01 REALITY',
-    trackIds: ['universe', 'mind', 'body'],
+    kicker: '01 REALITY, BODY & SELF',
+    trackIds: ['thinking', 'body', 'self'],
   },
   {
-    kicker: '02 POWER & MARKETS',
-    trackIds: ['market', 'firm', 'state', 'past'],
+    kicker: '02 MARKETS & FIRMS',
+    trackIds: ['investing', 'trading', 'companies'],
   },
   {
-    kicker: '03 JUDGMENT',
-    trackIds: ['self', 'imagination'],
+    kicker: '03 POWER, HISTORY & LITERATURE',
+    trackIds: ['power', 'history', 'literature'],
   },
 ];
 const SHELF_ORDER = SCHEMATIC_ACTS.flatMap((act) => act.trackIds);
@@ -186,8 +187,8 @@ tracks.filter((t) => t.id === FEYNMAN_TRACK).forEach((t) => {
 const shelvesByRank = [...bookTracks].sort((a, b) =>
   (shelfRankById.get(a.id) ?? 99) - (shelfRankById.get(b.id) ?? 99));
 
-// Deterministic call numbers from each book's primary track: MND-01 … IMG-NN;
-// Feynman chapters FEY-I.01 … (multi-track books keep the first track's shelf).
+// Deterministic call numbers from each book's primary track: THK-01 … LIT-NN;
+// Feynman chapters FEY-I.01 … (each book belongs to exactly one track).
 for (const t of bookTracks) {
   const list = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id);
   list.forEach((b, i) => {
@@ -358,7 +359,7 @@ function guideDossierBar(b, minutes) {
   const shelf = b.shelfLabel || '—';
   const level = Number.isInteger(b.level) ? `LEVEL ${b.level}` : 'LEVEL —';
   // Keep label and value in separate spans: .guide-dossier-item is inline-flex and
-  // collapses whitespace-only text nodes, which was rendering as "CALL NO.STA-08".
+  // collapses whitespace-only text nodes, which was rendering as "CALL NO.PWR-08".
   return `<div class="guide-dossier">
       <div class="guide-dossier-meta" aria-label="Catalog">
         <span class="guide-dossier-item"><span class="guide-dossier-key">CALL NO.</span><span class="guide-dossier-val">${esc(call)}</span></span>
@@ -463,15 +464,15 @@ function shortTrackName(t) {
 
 // Used only as a thesis fallback when a guide has no Thesis/Premise paragraph yet.
 const LEDGER_FALLBACK = {
-  universe: 'How physical reality works from atoms to cosmos, straight from the originators.',
-  mind: 'Why smart people fool themselves, and how to separate signal from story.',
-  body: 'Protocols tested against biology and self-experiment, not official food pyramids.',
-  market: 'How assets are priced, mispriced, and blown up from the investor\'s chair.',
-  firm: 'Building companies, products, and leverage outside the business-school playbook.',
-  state: 'How elites, war, and institutional capture actually operate behind the civics textbook.',
-  past: 'Wars, empires, and lives told from primary accounts before the myth calcifies.',
-  self: 'Philosophy and discipline that survive contact with work, risk, and time.',
-  imagination: 'Fiction that carries truths about power, freedom, and technology no argument can.',
+  thinking: 'How knowledge, probability, physics, and judgment actually work—and how they break.',
+  body: 'How human biology, medicine, diet, and attention hold up under real evidence.',
+  self: 'Skill acquisition, social dynamics, discipline, and how to direct your own life.',
+  investing: 'Valuing businesses, reading incentives, and compounding capital over decades.',
+  trading: 'Speculation, derivatives, tail risk, and what happens when leverage meets crowd psychology.',
+  companies: 'How firms get built, scaled, captured, and run by the people at the top.',
+  power: 'Strategy, statecraft, persuasion, and how institutions protect themselves.',
+  history: 'Lives, regimes, and close-up reporting on how people behave inside real systems.',
+  literature: 'Fiction and fables that strip away polite excuses about status, guilt, and human nature.',
 };
 
 function guideThesisExcerpt(b) {
@@ -539,15 +540,15 @@ ${schematicNode(feynmanTrack, {
 // Track-keyed archival book-cloth fills + matching spine borders.
 // IDs match data/curriculum.json (no "the-" prefix; no "world" track).
 const SPINE_CLOTH_BY_TRACK = {
-  universe: { fill: '#1f2f4d', border: '#385385' }, // cobalt
-  mind: { fill: '#1d363b', border: '#325c64' }, // slate teal
+  thinking: { fill: '#1f2f4d', border: '#385385' }, // cobalt
   body: { fill: '#1f3627', border: '#365e44' }, // forest moss
-  market: { fill: '#2b3620', border: '#4b5e38' }, // burnished olive
-  firm: { fill: '#3f301c', border: '#6b5230' }, // warm ochre
-  state: { fill: '#422024', border: '#70363d' }, // oxblood
-  past: { fill: '#3d2820', border: '#694538' }, // terracotta umber
   self: { fill: '#32223b', border: '#563b66' }, // aubergine
-  imagination: { fill: '#252642', border: '#404270' }, // steel indigo
+  investing: { fill: '#2b3620', border: '#4b5e38' }, // burnished olive
+  trading: { fill: '#1d363b', border: '#325c64' }, // slate teal
+  companies: { fill: '#3f301c', border: '#6b5230' }, // warm ochre
+  power: { fill: '#422024', border: '#70363d' }, // oxblood
+  history: { fill: '#3d2820', border: '#694538' }, // terracotta umber
+  literature: { fill: '#252642', border: '#404270' }, // steel indigo
 };
 
 for (const id of SHELF_ORDER) {
@@ -578,7 +579,7 @@ function spineShortTitle(title) {
 function spineBookMarkup(b, t) {
   const h = hashStr(b.slug);
   const height = 135 + (h % 56); // 135–190
-  const width = 22 + ((h >>> 8) % 17); // 22–38
+  const width = 26 + ((h >>> 8) % 4); // 26–29
   const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
   const short = spineShortTitle(b.title);
   const trackName = String(t.name).toUpperCase();
@@ -684,6 +685,8 @@ for (const t of bookTracks) {
   }
 }
 
+const PHYSICS_CORE_SLUGS = new Set(['hawking-brief-history', 'laughlin-different-universe']);
+
 // Soft links from science-adjacent books into the Feynman hub.
 for (const b of graphCoreBooks) {
   if (!b.hasGuide) continue;
@@ -693,7 +696,7 @@ for (const b of graphCoreBooks) {
     const other = bookBySlug.get(to);
     if (other && other.tracks.includes(FEYNMAN_TRACK)) { citesFeynman = true; break; }
   }
-  if (citesFeynman || b.tracks.includes('universe')) {
+  if (citesFeynman || PHYSICS_CORE_SLUGS.has(b.slug)) {
     const key = [b.slug, FEYNMAN_HUB_ID].sort().join('|');
     if (!refEdgeKeys.has(key)) {
       refEdgeKeys.add(key);
@@ -703,16 +706,16 @@ for (const b of graphCoreBooks) {
 }
 
 const CLUSTER_LAYOUT = {
-  universe: { x: 180, y: 120 },
-  mind: { x: 420, y: 100 },
-  body: { x: 660, y: 120 },
-  market: { x: 140, y: 320 },
-  firm: { x: 340, y: 340 },
-  state: { x: 540, y: 340 },
-  past: { x: 740, y: 320 },
-  self: { x: 280, y: 540 },
-  imagination: { x: 560, y: 540 },
-  feynman: { x: 860, y: 480 },
+  thinking: { x: 180, y: 120 },
+  body: { x: 420, y: 100 },
+  self: { x: 660, y: 120 },
+  investing: { x: 140, y: 320 },
+  trading: { x: 340, y: 340 },
+  companies: { x: 560, y: 340 },
+  power: { x: 180, y: 540 },
+  history: { x: 420, y: 560 },
+  literature: { x: 660, y: 540 },
+  feynman: { x: 860, y: 340 },
 };
 
 function placeCluster(cx, cy, count, radius) {
@@ -741,6 +744,7 @@ for (const t of shelvesByRank) {
   });
   list.forEach((b, i) => {
     const p = pts[i] || center;
+    const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#f4f4f2', border: '#3f3d3a' };
     graphNodes.push({
       id: b.slug,
       title: b.title,
@@ -749,6 +753,8 @@ for (const t of shelvesByRank) {
       code: t.code,
       shelf: t.shelfLabel,
       trackId: t.id,
+      fill: cloth.fill,
+      border: cloth.border,
       href: isPublished(b) ? guideHref(b) : '/library',
       thesis: guideThesisExcerpt(b),
       x: Math.round(p.x * 10) / 10,
@@ -766,6 +772,8 @@ graphNodes.push({
   code: 'FEY',
   shelf: 'SHELF FEY',
   trackId: FEYNMAN_TRACK,
+  fill: '#1f2f4d',
+  border: '#385385',
   href: '/science',
   thesis: 'Chapter-by-chapter guides to the complete Feynman Lectures on Physics—Caltech’s free edition.',
   hub: true,
@@ -786,7 +794,8 @@ function libraryShelfBar() {
   const spines = [
     ...shelvesByRank.map((t) => {
       const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
-      return { id: t.id, code: t.code, shelfIndex: t.shelfIndex, shelfLabel: t.shelfLabel, count };
+      const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
+      return { id: t.id, code: t.code, shelfIndex: t.shelfIndex, shelfLabel: t.shelfLabel, count, fill: cloth.fill, border: cloth.border };
     }),
     {
       id: FEYNMAN_TRACK,
@@ -794,12 +803,14 @@ function libraryShelfBar() {
       shelfIndex: 'FEY',
       shelfLabel: 'SHELF FEY',
       count: feynmanChapters.length,
+      fill: '#1f2f4d',
+      border: '#385385',
     },
   ];
   return `<div class="shelf-bar" aria-label="Browse by shelf" data-shelf-bar>
 ${spines.map((s, i) => {
     const h = 72 + ((i * 17) % 36);
-    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px" aria-pressed="false" title="${esc(s.shelfLabel)}">
+    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px;--spine-cloth:${s.fill};--spine-border:${s.border}" aria-pressed="false" title="${esc(s.shelfLabel)}">
           <span class="shelf-spine-code">${esc(s.shelfIndex)}</span>
           <span class="shelf-spine-count">${s.count}</span>
         </button>`;
@@ -963,12 +974,18 @@ for (const p of STATIC_PAGES) {
 
 // ---------- knowledge graph page ----------
 
-const GRAPH_FILTERS = ['ALL', 'MND', 'MKT', 'FRM', 'STA', 'PST', 'UNI', 'BDY', 'SLF', 'IMG', 'FEY'];
+const GRAPH_FILTERS = ['ALL', ...bookTracks.map((t) => t.code), 'FEY'];
+const GRAPH_CLOTH_BY_CODE = Object.fromEntries([
+  ...bookTracks.map((t) => [t.code, SPINE_CLOTH_BY_TRACK[t.id]]),
+  ['FEY', { fill: '#1f2f4d', border: '#385385' }],
+]);
 const graphFilterChips = GRAPH_FILTERS.map((code, i) => {
   const label = code === 'ALL' ? 'All' : code;
   const active = i === 0 ? ' is-active' : '';
   const pressed = i === 0 ? 'true' : 'false';
-  return `          <button type="button" class="filter-chip${active}" data-graph-filter="${code}" aria-pressed="${pressed}">${label}</button>`;
+  const cloth = GRAPH_CLOTH_BY_CODE[code];
+  const style = cloth ? ` style="--track-fill:${cloth.fill};--track-border:${cloth.border}"` : '';
+  return `          <button type="button" class="filter-chip${active}" data-graph-filter="${code}" aria-pressed="${pressed}"${style}>${label}</button>`;
 }).join('\n');
 
 pages.set('graph.html', layout({
@@ -1154,8 +1171,11 @@ pages.set('library.html', layout({
       <div class="filter-bar" data-filter-bar>
         <div class="filter-chips" role="group" aria-label="Show books from">
           <button type="button" class="filter-chip is-active" data-track="all" aria-pressed="true">All</button>
-${bookTracks.map((t) => `          <button type="button" class="filter-chip" data-track="${t.id}" aria-pressed="false">${esc(t.name.replace(/^The /, ''))}</button>`).join('\n')}
-          <button type="button" class="filter-chip" data-track="${FEYNMAN_TRACK}" aria-pressed="false">Science / Feynman</button>
+${bookTracks.map((t) => {
+    const cloth = SPINE_CLOTH_BY_TRACK[t.id];
+    return `          <button type="button" class="filter-chip" data-track="${t.id}" aria-pressed="false" style="--track-fill:${cloth.fill};--track-border:${cloth.border}">${esc(t.name.replace(/^The /, ''))}</button>`;
+  }).join('\n')}
+          <button type="button" class="filter-chip" data-track="${FEYNMAN_TRACK}" aria-pressed="false" style="--track-fill:#1f2f4d;--track-border:#385385">Science / Feynman</button>
         </div>
         <button type="button" class="filter-chip filter-toggle" data-filter-toggle hidden aria-expanded="false">Filters</button>
       </div>
@@ -1184,7 +1204,7 @@ ${booksInTrack(t.id).map((b) => '            ' + bookItem(b)).join('\n')}
           <h2><a href="/science">Science Curriculum — Feynman Lectures</a></h2>
           <p class="desc">${esc(trackById.get(FEYNMAN_TRACK).description)} See the full curriculum with study routes on the <a href="/science">Science</a> page.</p>
           <ul class="toc-list">
-${feynmanChapters.map((b) => '            ' + bookItem(b)).join('\n')}
+${[...feynmanTrackBooks.filter((b) => VOLUME_OVERVIEW_SLUGS.has(b.slug)), ...feynmanChapters].map((b) => '            ' + bookItem(b)).join('\n')}
           </ul>
         </div>
       </div>

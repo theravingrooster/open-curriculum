@@ -276,17 +276,17 @@
       var r = n.hub ? 9 : (isSel ? 6.5 : 4.6);
       ctx.beginPath();
       ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
-      if (isSel || isN) {
-        ctx.fillStyle = isSel ? '#E63B2E' : '#f4f4f2';
+      if (isSel) {
+        ctx.fillStyle = '#E63B2E';
+      } else if (isN) {
+        ctx.fillStyle = n.border || '#f4f4f2';
       } else {
-        ctx.fillStyle = '#f4f4f2';
+        ctx.fillStyle = n.fill || '#f4f4f2';
       }
       ctx.fill();
-      if (isSel) {
-        ctx.strokeStyle = '#E63B2E';
-        ctx.lineWidth = 2 / view.scale;
-        ctx.stroke();
-      }
+      ctx.strokeStyle = isSel ? '#E63B2E' : (n.border || '#3f3d3a');
+      ctx.lineWidth = (isSel ? 2 : 1.15) / view.scale;
+      ctx.stroke();
     }
 
     ctx.restore();
