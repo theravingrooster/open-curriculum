@@ -1,28 +1,22 @@
 ## Thesis
 
-Any periodic disturbance can be represented as a sum of sinusoidal harmonics with integer multiples of the fundamental frequency; the coefficients tell how much each harmonic contributes to the timbre.
+Any periodic disturbance is a sum of sinusoidal harmonics at integer multiples of the fundamental. The coefficients say how much each harmonic contributes to the timbre.
 
 ## The main ideas
 
-- A periodic function with period T repeats when f(t) = f(t + T); the fundamental frequency is f₀ = 1/T.
-- Harmonics at 2f₀, 3f₀, … are orthogonal building blocks over one period.
-- A string plucked at a point excites many harmonics; soft striking emphasizes lower harmonics.
-- The Fourier viewpoint separates pitch (fundamental) from tone color (relative harmonic strengths).
-- The same mathematical series will describe other periodic phenomena beyond sound.
+- A function with period T repeats when f(t) = f(t + T). The fundamental frequency is f₀ = 1/T.
+- The tones at 2f₀, 3f₀, and so on are orthogonal pieces over one period.
+- Pluck a string at a point and many harmonics start. A soft strike favors the lower ones.
+- Fourier analysis splits pitch, set by the fundamental, from tone color, set by relative harmonic strengths.
+- The same series describes other periodic phenomena besides sound.
 
 ## Harmonics
 
-Feynman connects musical consonance and the shape of a vibrating string to the spectrum of frequencies present. He shows how symmetry of the initial displacement selects which odd or even harmonics are suppressed.
+Feynman ties musical consonance and the shape of a vibrating string to the frequencies actually present. Symmetry of the initial displacement decides which odd or even harmonics are missing. If the medium obeys superposition, each harmonic evolves on its own, so the response to a complex periodic drive is the sum of the responses to sinusoids. More energy in the high harmonics makes a note sound brighter.
 
-The mechanism is linearity: if the medium obeys superposition, each harmonic evolves independently, so the response to a complex periodic input is the sum of responses to sinusoids. Energy in higher harmonics raises the perceived brightness of a note.
+Open and closed pipe ends change which harmonics are allowed, so timbre shifts while the fingering that sets the fundamental stays put. A square-wave-like disturbance on a string carries strong odd harmonics. Smooth the pluck and the high frequencies drop, and the brightness drops with them. Recording engineers use the same split when they equalize bands that sit on harmonic peaks of a steady tone.
 
-Pipe instruments illustrate how open and closed ends change which harmonics are allowed, shifting timbre without changing the fingering that sets the fundamental.
-
-Square-wave-like disturbances on a string contain strong odd harmonics; smoothing the pluck shape suppresses high frequencies and changes the listener’s impression of brightness.
-
-Recording engineers rely on the same decomposition when equalizing separate frequency bands that correspond to harmonic peaks in a steady tone.
-
-Implication: radiated overtones are drive harmonics that satisfy boundary conditions.
+Radiated overtones are drive harmonics that also satisfy the boundary conditions. The boundary, not the drive alone, decides which overtones can leave the instrument.
 
 ## Official text
 
@@ -30,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 50: Harmonics](https://www.feynmanle
 
 ## Related
 
-- [[feynman-i-49]] — normal modes as the spatial harmonics on bounded objects.
-- [[feynman-i-48]] — beats when two nearby frequencies are present without exact periodicity over long times.
+- [[feynman-i-49]] — normal modes as the spatial harmonics on a bounded object.
+- [[feynman-i-48]] — beats, when two nearby frequencies are present and the sum is not periodic over long times.

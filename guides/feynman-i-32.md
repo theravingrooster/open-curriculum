@@ -1,22 +1,20 @@
 ## Thesis
 
-An accelerated charge radiates energy, so driven atomic oscillators have a natural linewidth and damped response; the same reradiation accounts for elastic scattering of light by small particles.
+An accelerated charge radiates energy, so a driven atomic oscillator has a natural linewidth and a damped response. The same reradiation is the elastic scattering of light by small particles.
 
 ## The main ideas
 
-- Radiation reaction applies a force on a charge proportional to the time derivative of its acceleration, draining energy from the oscillator.
-- The driven oscillator with radiation damping has a finite width in frequency near ω₀ instead of a sharp infinite peak.
-- Thomson scattering is reradiation by a free or bound charge shaken by the incident field; intensity scales as ω⁴ at low frequencies for small particles.
-- The sky is blue because short wavelengths scatter more strongly from fluctuating density in air.
-- Absorption and scattering together determine how far light penetrates a medium.
+- Radiation reaction pushes on a charge with a force tied to the time derivative of the acceleration, and that force drains energy from the oscillator.
+- With radiation damping the driven oscillator has a finite width in frequency near ω₀, not a sharp infinite peak.
+- Thomson scattering is reradiation by a free or bound charge shaken by the incident field. For small particles at low frequency the intensity scales as ω⁴.
+- The sky is blue because short wavelengths scatter more strongly from density fluctuations in air.
+- Absorption and scattering together set how far light can penetrate a medium.
 
 ## Radiation damping and scattering
 
-Feynman revisits the model atom from the refractive-index chapter and adds the requirement that accelerating charge must lose energy to the field at the rate given by the Larmor formula. The steady amplitude of a driven oscillator then contains an imaginary part in the denominator, broadening the resonance. He interprets the width as the natural linewidth of spectral lines.
+The model atom from the refractive-index calculation cannot keep a steady amplitude unless something pays for the radiated energy. Larmor’s formula sets that loss. The steady driven amplitude then picks up an imaginary piece in the denominator, the resonance broadens, and the width is the natural linewidth of a spectral line. A free atom in empty space still dies out, because radiation itself is the friction.
 
-For scattering, an incident wave shakes electrons in a small sphere; reradiated dipole fields give Rayleigh's ω⁴ law for particles small compared to λ, explaining why scattered sky light is blue.
-
-Implication: linewidths in spectra and the color of scattered light follow from the same radiating-oscillator model; include damping when predicting peak height and width together.
+An incident wave shakes the electrons in a small sphere, and the sphere reradiates. When the sphere is small compared with λ, the reradiated intensity follows Rayleigh’s ω⁴ law. Blue light, with the higher frequency, scatters harder, so skylight looks blue while the transmitted beam looks redder. Linewidth and sky color come from one radiating oscillator. Peak height and peak width have to be predicted together, and damping belongs in both.
 
 ## Official text
 
@@ -24,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 32: Radiation damping. Light scatter
 
 ## Related
 
-- [[feynman-i-31]] — forward scattering that sets refractive index.
-- [[feynman-i-33]] — polarization of scattered and transmitted waves.
+- [[feynman-i-31]] — forward scattering that sets the refractive index.
+- [[feynman-i-33]] — polarization of the scattered and transmitted waves.

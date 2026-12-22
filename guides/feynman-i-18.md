@@ -1,22 +1,22 @@
 ## Thesis
 
-Rotation in a plane is most naturally represented by complex multiplication: multiplying a position x + iy by e^(iθ) rotates it through θ without changing its magnitude.
+A plane rotation is complex multiplication: z = x + iy times e^(iθ) turns the point through θ and leaves its distance from the origin unchanged.
 
 ## The main ideas
 
-- A vector (x, y) can be written as the complex number z = x + iy.
-- The rotation formulas x′ = x cos θ − y sin θ, y′ = x sin θ + y cos θ are equivalent to z′ = z e^(iθ).
-- Euler's relation e^(iθ) = cos θ + i sin θ packages sine and cosine into one exponential.
-- Differentiating e^(iωt) turns rotation into multiplication by iω, which is how oscillations link to imaginary rates.
-- Three-dimensional rotations require quaternions or matrices; the two-dimensional case is the template.
+- The pair (x, y) is the complex number z = x + iy.
+- The usual formulas x′ = x cos θ − y sin θ and y′ = x sin θ + y cos θ are the same act as z′ = z e^(iθ).
+- Euler’s relation e^(iθ) = cos θ + i sin θ writes sine and cosine as one exponential.
+- Differentiating e^(iωt) multiplies by iω, so an oscillation is a rotation at an imaginary rate.
+- Space rotations in three dimensions need quaternions or matrices. The plane case is the pattern they copy.
 
 ## Rotation in two dimensions
 
-Feynman uses the draining dish on a turntable as a physical rotation and then asks for the algebraic rule that produces the same transformation. Writing z = x + iy, he shows that a fixed-length rotation must be a multiplication by a complex number of unit magnitude. Identifying that number with cos θ + i sin θ gives the standard rotation matrix in one step.
+A plane rotation keeps every point at the same distance from the origin and swings it through one angle θ. Feynman’s picture is a draining dish on a turntable: the water and the dish turn together, and the algebra has to reproduce that turn.
 
-He points ahead to oscillators and waves: a displacement described by e^(iωt) rotates in the complex plane at frequency ω, and taking real or imaginary parts recovers cosine or sine motion. The chapter is partly mathematical scaffolding, but the mechanism is geometric: complex multiplication is rotation plus scaling.
+A turn that does not stretch the radius must multiply z by a complex number of unit magnitude, because only then does |z| stay fixed. That number is cos θ + i sin θ. Euler’s relation packs sine and cosine into e^(iθ), so the turn is z′ = z e^(iθ). Expanding the product recovers the usual rotation formulas.
 
-Implication: any harmonic motion or phasor analysis in later chapters rests on treating e^(iθ) as a rotation operator, not merely a notational trick.
+The same exponential later carries oscillations. Differentiating e^(iωt) multiplies by iω, so an imaginary rate is a rotation. Real or imaginary parts recover cosine or sine. Harmonic motion treats e^(iθ) as a rotation operator, not a notational trick. Three-dimensional turns still need quaternions or matrices, yet they copy this plane pattern.
 
 ## Official text
 
@@ -24,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 18: Rotation in two dimensions](http
 
 ## Related
 
-- [[feynman-i-17]] — space-time, another context where linear transformations preserve an invariant.
-- [[feynman-i-22]] — full development of complex numbers for oscillations.
+- [[feynman-i-17]] — space-time, where a linear transformation also protects an invariant.
+- [[feynman-i-22]] — complex numbers developed as the working language of oscillations.

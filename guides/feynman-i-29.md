@@ -1,22 +1,20 @@
 ## Thesis
 
-When two or more waves overlap, the observed intensity follows from adding amplitudes with phase; constructive and destructive interference produce the fringes in two-slit and thin-film experiments.
+Overlapping waves are read by adding amplitudes with their phases. Bright and dark fringes in a two-slit or a thin film are that addition, not a sum of intensities.
 
 ## The main ideas
 
-- The superposition principle: total field equals the sum of individual fields at each point.
-- Intensity is proportional to the time average of the square of the field, which depends on the relative phase.
-- Two coherent sources separated by distance d give maxima when path difference mλ and minima at (m + ½)λ.
-- Thin films produce colors because reflected and transmitted paths differ by orders of one wavelength.
-- Coherence length and time limit interference to path differences smaller than cτc.
+- Superposition: at each point the total field is the sum of the separate fields.
+- Intensity follows the time average of the field squared, so the relative phase decides the brightness.
+- Two coherent sources a distance d apart peak when the path difference is mλ and go dark at (m + ½)λ.
+- A thin film colors because the reflected and transmitted paths differ by a fraction of a wavelength.
+- Coherence length and coherence time cut interference off once the path difference exceeds cτc.
 
 ## Interference
 
-Feynman returns to the ripple tank picture and the two-slit geometry already used qualitatively for sound and water waves. He writes the sum of two sinusoids at the same frequency and shows that cos²(Δφ/2) modulates intensity. The double-slit formula d sin θ = mλ is derived from path difference.
+Two sinusoids of one frequency add to a wave whose intensity is modulated by cos²(Δφ/2). In the two-slit layout the path difference grows with angle, so the bright directions satisfy d sin θ = mλ. The ripple-tank picture is the same addition, drawn in water.
 
-He works the Michelson interferometer and the oil film on water: each color interferes differently because wavelength changes. He distinguishes intensity addition for incoherent sources from amplitude addition for coherent ones. Huygens' principle is mentioned as the statement that every point on a wavefront is a source of secondary waves, consistent with superposition.
-
-Implication: bright and dark regions follow from phase difference Δφ = 2πΔL/λ whenever path lengths differ by a fraction of a wavelength, not from adding intensities.
+A Michelson interferometer and an oil film on water are the worked cases. Each color paints its own fringe, because wavelength changes with color, which is why a thin film looks colored rather than gray. Incoherent lamps add intensities and wash the fringes out. Coherent sources add amplitudes, and the cross term is the fringe. Huygens’ principle writes that same superposition for a spreading front: every point on a wavefront acts as a source of secondary waves. Bright and dark bands appear wherever paths differ by a fraction of a wavelength, since Δφ = 2πΔL/λ. Adding intensities misses that term.
 
 ## Official text
 
@@ -24,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 29: Interference](https://www.feynma
 
 ## Related
 
-- [[feynman-i-28]] — electromagnetic waves that superpose in interference experiments.
-- [[feynman-i-30]] — diffraction when the number of contributing paths becomes continuous.
+- [[feynman-i-28]] — the electromagnetic waves that superpose in these interference experiments.
+- [[feynman-i-30]] — diffraction, when the contributing paths become a continuous set.

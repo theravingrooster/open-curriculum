@@ -1,22 +1,20 @@
 ## Thesis
 
-Accelerating charges radiate electromagnetic energy; the fields of a moving charge retard by r/c, and radiation from an oscillating dipole explains how antennas and atoms emit light.
+A charge that accelerates dumps energy into the electromagnetic field. The field at distance r is late by r/c, and an oscillating dipole is how an antenna, and an atom, sends out light.
 
 ## The main ideas
 
-- Maxwell's equations imply waves; an accelerating charge is a source that drains energy into the field.
-- The Larmor formula gives power radiated by a non-relativistic point charge proportional to (acceleration)².
-- A sinusoidally driven dipole radiates at the drive frequency with pattern and polarization fixed by the axis of motion.
-- Receiving antennas couple to the same fields; a resonant length captures energy at a chosen wavelength.
-- Light from atoms is dipole radiation from accelerating charge during electronic transitions.
+- Maxwell’s equations support waves. Acceleration is what lets a charge feed energy into the field and lose it.
+- Larmor’s formula: a slow point charge radiates power proportional to the square of its acceleration.
+- A dipole driven in a sine wave radiates at that same frequency. The axis of motion fixes the pattern and the polarization.
+- A receiving antenna feels the same fields. A resonant length picks up energy at one chosen wavelength.
+- Atomic light is dipole radiation from charge that accelerates while an electron changes state.
 
 ## Electromagnetic radiation
 
-Feynman connects the earlier wave solutions in Volume II preview to measurable emission. He describes how a current in an antenna launches propagating E and B fields whose energy flux is given by the Poynting vector. The dipole radiator pattern has nulls along the oscillation axis and maximum transverse intensity.
+A current in an antenna launches traveling E and B fields. The Poynting vector is the energy flux of those fields. Along the oscillation axis the dipole is silent, because the projected acceleration vanishes. Broadside, the same motion radiates hardest, with E in the plane of the wires.
 
-He qualitatively derives why acceleration is required: a charge moving at constant velocity carries a field that translates rigidly without sending energy to infinity. Jerk the charge and a kink in the field propagates outward at c. The retarded time t − r/c appears in the field of a fast-moving charge. He stresses that the optical chapters that follow treat the same waves at the level of superposition and interference.
-
-Implication: radiated power tracks charge acceleration; half-wave dipoles couple efficiently to the driven current wavelength.
+A charge at constant velocity carries a field that rides along with it and sends no energy to infinity. Jerk the charge and a kink in the field runs out at c. The distant field is therefore read at the retarded time t − r/c. Interference and diffraction are the same waves, added with their phases. Power follows the square of the acceleration, so a half-wave dipole couples cleanly only when its length matches the wavelength of the driven current.
 
 ## Official text
 
@@ -25,4 +23,4 @@ Read the full chapter at [Volume I, Chapter 28: Electromagnetic radiation](https
 ## Related
 
 - [[feynman-i-27]] — rays as the short-wavelength limit of these waves.
-- [[feynman-ii-20]] — plane-wave solutions of Maxwell's equations in free space.
+- [[feynman-ii-20]] — plane-wave solutions of Maxwell’s equations in free space.

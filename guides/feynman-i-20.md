@@ -1,22 +1,22 @@
 ## Thesis
 
-Three-dimensional rotation is described by angular momentum L = Iω only when ω and L align; in general L is fixed in space while the body wobbles, producing gyroscopic precession when a torque is applied.
+L = Iω describes a rigid body only when ω and L point the same way. Otherwise L can sit fixed while the body wobbles, and a torque on a fast spin turns into precession.
 
 ## The main ideas
 
-- For a rigid body, L = ∫ r × (ρ v) dV; symmetry determines whether L is parallel to ω.
-- A torque τ = dL/dt perpendicular to L changes the direction of L, not its magnitude, when the spin is rapid.
-- A spinning top precesses because gravity tries to tip it; the result is steady rotation of the symmetry axis instead of falling.
-- A flywheel on a gimbal keeps its axle direction in inertial space if no external torque acts on the axle.
-- The Earth itself is a gyroscope; its axis precesses over thousands of years.
+- Angular momentum of a rigid body is L = ∫ r × (ρ v) dV. Symmetry decides whether L lies along ω.
+- A rapid spin with τ = dL/dt perpendicular to L changes the direction of L and leaves its size nearly fixed.
+- Gravity tries to tip a spinning top. The spin turns that tip into a steady sweep of the symmetry axis.
+- A gimbaled flywheel holds its axle in inertial space when no external torque reaches the axle.
+- Earth is a gyroscope. Its axis precesses over thousands of years.
 
 ## Rotation in space
 
-Feynman analyzes the torque-free rotation of an asymmetric body and shows that ω and L generally diverge, which produces the observed wobble of a tossed book. He then adds gravity on a symmetric top: the weight applies a torque that continuously tries to align L with vertical, but the rapid spin converts that torque into precession at rate Ω ≈ mgr/(Iω).
+The compact rule L = Iω works only when ω and L align. Feynman takes a torque-free asymmetric body and finds that the two generally diverge. L stays put in space while the body wobbles. A tossed book shows the wobble.
 
-A gyroscope resists reorientation because swinging L requires sustained torque on the axle; navigation gyroscopes hold an inertial direction without a magnetic reference.
+When the spin is rapid, a torque perpendicular to L swings the direction of L and barely changes its size. Gravity tries to tip a spinning top. The rapid spin converts that torque into precession at Ω ≈ mgr/(Iω), so the top sweeps around instead of falling.
 
-Implication: any rapidly spinning object responds to applied torque by changing the direction of its angular momentum at right angles to both torque and spin, not by tipping over immediately.
+Changing L takes a sustained torque, so a gimbaled flywheel resists reorientation. Navigation gyroscopes hold an inertial direction with no magnetic reference. Earth precesses the same way over thousands of years. A fast spin answers a torque by turning L at right angles to both torque and spin.
 
 ## Official text
 
@@ -24,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 20: Rotation in space](https://www.f
 
 ## Related
 
-- [[feynman-i-19]] — center of mass and scalar moment of inertia.
-- [[feynman-i-21]] — harmonic oscillation as the small-motion limit of many systems.
+- [[feynman-i-19]] — the center of mass and the scalar moment of inertia used before L and ω split.
+- [[feynman-i-21]] — small motions about equilibrium, where many rigid systems reduce to oscillation.

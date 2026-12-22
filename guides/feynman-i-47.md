@@ -1,24 +1,22 @@
 ## Thesis
 
-Sound in a gas is a longitudinal wave of pressure and density obeying the wave equation ∂²χ/∂t² = c² ∂²χ/∂x², with speed c fixed by the gas stiffness and inertia.
+Sound in a gas is a longitudinal wave of pressure and density. It obeys ∂²χ/∂t² = c² ∂²χ/∂x², and the speed c is set by how stiff the gas is and how much inertia it has.
 
 ## The main ideas
 
-- A piston compresses a layer of gas; the compression propagates because pressure imbalances accelerate neighboring regions.
-- Displacement ξ(x,t), excess pressure s, and density change Δρ are linked by the gas law and continuity.
-- The coupled equations reduce to a one-dimensional wave equation with c² = γ P₀/ρ₀ for ideal gas with ratio γ of heat capacities.
-- c is on the order of hundreds of meters per second in air at room temperature.
-- The same mathematical form will reappear for light and other fields later in the course.
+- A piston squeezes a layer of gas. Neighboring layers then accelerate because the pressure is no longer balanced.
+- Displacement ξ(x,t), excess pressure s, and density change Δρ are tied together by the gas law and by continuity.
+- Those coupled relations collapse to a one-dimensional wave equation, with c² = γ P₀/ρ₀ for an ideal gas whose heat-capacity ratio is γ.
+- In room-temperature air, c is hundreds of meters per second.
+- The same wave equation returns later for light and other fields.
 
 ## Sound and the wave equation
 
-Feynman derives the wave equation from Newton’s law on a thin slab of gas plus adiabatic compression (no heat leaks during an oscillation). He tracks how displacement at x creates pressure gradient that accelerates the next slab.
+Feynman puts Newton's law on a thin slab of gas and adds adiabatic compression: during one oscillation, heat does not leak. Displacement at x creates a pressure gradient, and that gradient accelerates the next slab. Compressibility sets how much pressure change follows a density change. Density sets the inertia. Together they fix c.
 
-The mechanism is local elasticity: compressibility sets how much pressure change follows a density change, while density sets inertia. For sinusoidal solutions χ ∝ e^{i(kx−ωt)}, dispersion in the ideal gas model is weak and c is nearly frequency-independent.
+For sinusoidal solutions χ ∝ e^{i(kx−ωt)}, dispersion in the ideal-gas model is weak, so c barely depends on frequency. Gas motion is longitudinal: the oscillating variable lies along the direction of travel. A wave on a string is transverse, so the oscillating variable lies across that direction.
 
-He contrasts longitudinal gas motion with transverse waves on a string so the reader keeps track of which variable oscillates along the propagation direction in each medium.
-
-Implication: sound travel time over L is L/c from measured P and ρ; pressure waves exemplify propagating fields.
+Travel time over a distance L is L/c, once P and ρ are measured. A pressure wave is a propagating field, and the same mathematics will describe light.
 
 ## Official text
 
@@ -26,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 47: Sound. The wave equation](https:
 
 ## Related
 
-- [[feynman-i-48]] — superposition of sinusoidal solutions producing beats.
-- [[feynman-i-51]] — impedance and reflection when waves meet boundaries.
+- [[feynman-i-48]] — adding sinusoidal solutions to make beats.
+- [[feynman-i-51]] — impedance and reflection when a wave meets a boundary.

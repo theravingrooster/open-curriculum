@@ -1,23 +1,23 @@
 ## Thesis
 
-Physics is the same in every inertial frame and light in vacuum has speed c for all observers; these postulates require the Lorentz transformation, so simultaneity, length, and clock rates depend on relative motion.
+Every inertial observer sees the same physics and the same vacuum light speed c, so clocks, lengths, and simultaneity change with relative motion through the Lorentz transformation.
 
 ## The main ideas
 
-- Galilean relativity held for mechanics, but light experiments never showed c varying with the observer’s motion.
-- The first postulate: no inertial experiment detects uniform drift.
-- The second postulate: measured c is c in every inertial frame, regardless of source speed.
-- Lorentz coordinates mix (x, t) and (x′, t′) for relative speed v, preserving x² − c²t².
-- Moving rods contract along motion by √(1 − v²/c²) as judged from rest.
-- Events simultaneous in one frame need not be simultaneous in another when separated in space.
+- Mechanics already treated uniform drift as undetectable. Light experiments never found c riding on the observer’s speed.
+- First postulate: no inertial test can reveal a steady drift.
+- Second postulate: every inertial measurement of c returns c, whatever the source is doing.
+- For relative speed v, Lorentz rules mix (x, t) with (x′, t′) and keep x² − c²t² fixed.
+- A rod moving along its length looks shorter by √(1 − v²/c²) from the rest frame.
+- Events that share a time in one frame need not share a time in another if they sit at different places.
 
 ## Special relativity
 
-Feynman cites the Michelson-Morley null result, states both postulates, and derives time dilation and length contraction from a universal c. A light clock with mirrors along the motion ticks fewer times per lab second when the clock moves. He writes the Lorentz transformation and shows that two events simultaneous in one frame are offset in time in a frame where they are separated in x.
+Galilean rules add velocities. If light obeyed them, a moving observer would measure c plus or minus the observer’s own speed. Michelson-Morley looked for that shift and found none. The null result forces a new kinematics, because the old addition of speeds cannot keep c the same for every inertial observer.
 
-Mixing x and t removes absolute simultaneity for spatially separated events while leaving the speed of light unchanged.
+A constant c will not fit rigid clocks and rulers. Feynman times a light clock with mirrors along the motion. In the lab the light runs a longer diagonal at speed c, so the moving clock ticks fewer times per lab second. The same geometry is what shortens a rod along the motion. Those factors keep both observers on the same c.
 
-Implication: at speeds near c use Lorentz transforms, not Galilean ones; shortened lengths and shifted clock rates are coordinate requirements of constant c, not optional fixes.
+The Lorentz mix of (x, t) into (x′, t′) is the coordinate rule that preserves x² − c²t². Events that share a time in one frame pick up a time offset once they sit at different x, so absolute simultaneity at a distance is gone. Near c, Galilean lengths and clock rates fail. Shortened rods and slowed clocks are what constant c requires.
 
 ## Official text
 
@@ -25,6 +25,6 @@ Read the full chapter, with figures and equations, at [Volume I, Chapter 15: The
 
 ## Related
 
-- [[feynman-i-16]] — relativistic momentum and energy.
-- [[feynman-i-17]] — space-time and the invariant interval.
-- [[feynman-i-14]] — classical energy as the low-speed limit.
+- [[feynman-i-16]] — momentum and energy rebuilt so conservation survives the new transformation.
+- [[feynman-i-17]] — the invariant interval that the Lorentz rules leave unchanged.
+- [[feynman-i-14]] — classical K + U as the slow-speed limit of the later energy formulas.

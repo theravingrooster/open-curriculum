@@ -1,24 +1,20 @@
 ## Thesis
 
-Many physical laws are unchanged under translations, rotations, and reflections, yet parity is violated in weak beta decay; combined charge conjugation, parity, and time reversal (CPT) remains a deep symmetry of relativistic quantum field theory.
+Many physical laws look the same after a translation, a rotation, or a reflection, yet weak beta decay violates parity. Combined charge conjugation, parity, and time reversal (CPT) still holds as a deep symmetry of relativistic quantum field theory.
 
 ## The main ideas
 
-- Translational invariance implies conservation of momentum; rotational invariance implies conservation of angular momentum.
-- Mirror reflection tests whether laws distinguish left from right; most classical and electromagnetic laws do not.
-- Wu’s cobalt-60 experiment at low temperature shows more electrons emitted opposite the spin direction than along it, breaking parity.
-- After parity violation, physicists asked which remaining discrete symmetries survive in fundamental interactions.
-- CPT symmetry is tied to locality and unitarity in quantum field theory even when P alone fails.
+- If the laws ignore a shift of origin, momentum is conserved. If they ignore a rotation, angular momentum is conserved.
+- A mirror test asks whether the laws know left from right. Most classical and electromagnetic laws do not.
+- Wu cooled cobalt-60 and found more electrons leaving opposite the spin than along it, so parity fails.
+- Once parity fell, the remaining question was which discrete symmetries still constrain the fundamental interactions.
+- CPT is tied to locality and unitarity in quantum field theory, even when P by itself fails.
 
 ## Symmetry in physical laws
 
-Feynman reviews symmetry as a statement that the equations look the same after a transformation, then focuses on mirror experiments that would have been unthinkable before 1956. He describes how aligning nuclear spin and magnetic field picks a handedness, and beta decay prefers one side.
+A symmetry means the equations look the same after a transformation. Before 1957 most physicists expected every fundamental law to pass the mirror test. Mirror experiments of that kind were unthinkable before 1956. Aligning nuclear spin with a magnetic field picks a handedness. Wu's cobalt-60 experiment at low temperature then showed the electrons preferring one side. That result broke parity and forced a rewrite of how discrete symmetries constrain interaction Lagrangians.
 
-The mechanism for violated parity is specific to the weak interaction; strong and electromagnetic processes still respect mirror symmetry to high precision. CPT is presented as the residual invariance when P is lost, with experimental checks on mass and lifetime equality of particles and antiparticles.
-
-He recalls that before 1957 most physicists expected mirror symmetry in all fundamental laws, so the cobalt-60 result forced a rewrite of how discrete symmetries constrain interaction Lagrangians.
-
-Implication: weak interactions violate mirror symmetry; beta-decay and parity tests must allow left-right asymmetry.
+The failure belongs to the weak interaction. Strong and electromagnetic processes still respect mirror symmetry to high precision. CPT is what remains when P is lost. Checks compare mass and lifetime of particles with those of antiparticles. Beta-decay and parity tests have to allow left-right asymmetry. A mirror-symmetric weak interaction is not what the cobalt-60 counts show.
 
 ## Official text
 
@@ -26,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 52: Symmetry in physical laws](https
 
 ## Related
 
-- [[feynman-i-11]] — conservation laws linked to continuous symmetries earlier in mechanics.
+- [[feynman-i-11]] — conservation laws tied to continuous symmetries earlier in mechanics.
 - [[feynman-iii-17]] — symmetries and conservation in the quantum formalism of Volume III.

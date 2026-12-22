@@ -1,23 +1,23 @@
 ## Thesis
 
-Work is W = ∫ F·dr along a path; for conservative forces the integral depends only on endpoints and defines potential energy U with F = −∇U, and near Earth U = mgh trades with kinetic energy in free fall.
+Work is W = ∫ F·dr along a path. For a conservative force the integral depends only on the endpoints and defines potential energy U with F = −∇U. Near Earth, U = mgh trades with kinetic energy in free fall.
 
 ## The main ideas
 
-- Infinitesimal work is F·dr; total work is the line integral of the force along the displacement.
-- The work-energy theorem: net work equals change in kinetic energy, ΔK = W_net.
-- Conservative forces give the same ∫ F·dr between two points for every path.
-- Near the surface, U = mgy with y up and F = −mg ĵ.
-- Dropping a mass converts U to K with ΔK = −ΔU when only gravity works.
-- Power is dW/dt = F·v.
+- A tiny bit of work is F·dr. Total work is the line integral of the force along the displacement.
+- Net work equals the change in kinetic energy: ΔK = W_net.
+- A conservative force gives the same ∫ F·dr between two points on every path.
+- Near the surface, U = mgy with y up, and F = −mg ĵ.
+- A falling mass turns U into K, with ΔK = −ΔU when only gravity works.
+- Power is the rate of doing work, dW/dt = F·v.
 
 ## Work and potential energy
 
-Feynman defines work so only the force along the motion counts, derives ΔK = W from Newton’s law, and specializes to gravity. Lifting mass m through height h against gravity stores work mgh as potential energy. For conservative forces, work from A to B equals U(A) − U(B); the force points toward lower U.
+Only the force along the motion counts, because work is a dot product with the displacement. Newton's law then yields the work-energy theorem, so a force that never lines up with the motion does no work.
 
-He notes sign conventions carefully: F = −∇U means the particle accelerates down the potential slope.
+Gravity is the worked case. Lifting mass m through height h against gravity stores work mgh as potential energy. Drop the mass and that store converts back to kinetic energy when only gravity works. For a conservative force, work from A to B equals U(A) − U(B), and the force points toward lower U. F = −∇U means the particle accelerates down the potential slope.
 
-Implication: with only conservative forces, obtain speeds from height or configuration via ΔK = −ΔU instead of integrating F = ma along the path.
+With only conservative forces, speeds follow from height or configuration through ΔK = −ΔU, without integrating F = ma along the path. Power is the rate at which the work is done.
 
 ## Official text
 

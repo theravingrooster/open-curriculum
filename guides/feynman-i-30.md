@@ -1,22 +1,20 @@
 ## Thesis
 
-When a wave passes an aperture or edge comparable in size to its wavelength, Huygens' wavelets spread and interfere, producing a diffraction pattern whose scale is set by λ.
+A wave that meets an opening or an edge comparable to its wavelength spreads. Huygens’ wavelets then interfere, and the width of the pattern is set by λ.
 
 ## The main ideas
 
-- Geometrical optics predicts sharp shadows; diffraction fills them when the aperture is not large compared to λ.
-- A single narrow slit projects a broad pattern whose angular width is roughly λ/b for slit width b.
-- The diffraction grating with many slits sharpens spectral lines because only certain angles satisfy all path differences in phase.
-- Resolving power improves with more slits or larger aperture; Rayleigh's criterion links resolution to λ and instrument size.
-- Babinet's principle relates complementary apertures.
+- Geometrical optics draws a sharp shadow. Diffraction fills that shadow once the aperture is not large compared with λ.
+- A single narrow slit of width b throws a broad pattern whose angular width is roughly λ/b.
+- A grating with many slits sharpens spectral lines, because only certain angles put every path difference in phase.
+- More slits, or a larger aperture, raise resolving power. Rayleigh’s criterion ties resolution to λ and to the size of the instrument.
+- Babinet’s principle pairs complementary apertures: a hole and an obstacle of the same outline share one diffraction pattern.
 
 ## Diffraction
 
-Feynman treats diffraction as interference with infinitely many paths. He rederives the two-slit pattern and then lets the slit width matter, showing how the envelope of many-slit maxima comes from single-slit diffraction. The grating equation mλ = d sin θ is obtained from requiring constructive interference across N equally spaced openings.
+A slit is a continuous row of Huygens sources. Their wavelets interfere, so the two-slit peaks sit inside a broader envelope set by the width of each opening. Equal spacing across N openings puts every path in phase only at certain angles, which is the grating equation mλ = d sin θ. More lines narrow those peaks, so a grating can split two nearby wavelengths that a prism would smear together.
 
-He describes the diffraction of starlight through a telescope aperture: the image of a point source is a disk surrounded by rings (Airy pattern), not a point, and close double stars merge when separated less than roughly λ/D radians. He emphasizes that every optical instrument trades aperture against wavelength for resolution. The chapter connects back to Fermat's principle as an approximation that fails when spreading is essential.
-
-Implication: angular resolution and linewidth scale as λ over aperture width; large ratios require the full interference sum, not the small-angle shortcut.
+Starlight through a telescope is the practical case. A point source images as a disk with rings, the Airy pattern, not as a point. Close double stars merge when their separation falls below roughly λ/D radians. Fermat’s principle fails once spreading is the effect that matters. Angular resolution and linewidth scale as λ over the aperture width. When that ratio is not small, the full interference sum is required, and the small-angle shortcut is not enough.
 
 ## Official text
 
@@ -24,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 30: Diffraction](https://www.feynman
 
 ## Related
 
-- [[feynman-i-29]] — two-path interference as the building block of diffraction sums.
-- [[feynman-i-31]] — microscopic scattering that retards waves and gives refractive index.
+- [[feynman-i-29]] — two-path interference, the piece from which diffraction sums are built.
+- [[feynman-i-31]] — scattering from many centers that delays a wave and sets the refractive index.

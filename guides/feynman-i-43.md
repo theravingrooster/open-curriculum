@@ -1,26 +1,22 @@
 ## Thesis
 
-A minor gas in air spreads by molecular random walks; the diffusion coefficient D sets the rate at which concentration gradients relax, with mean square displacement ⟨x²⟩ proportional to Dt in one dimension.
+A trace gas in air spreads by molecular random walks. The diffusion coefficient D sets how fast a concentration gradient relaxes, and in one dimension ⟨x²⟩ grows in proportion to Dt.
 
 ## The main ideas
 
-- Collision after collision, a molecule steps in an unpredictable direction; the smell of gas spreads without bulk wind.
-- The flux of particles is proportional to minus the concentration gradient (Fick’s law).
-- From random-walk statistics, a cloud’s width grows as √(2Dt).
-- D rises with temperature and falls with molecular size and gas density because collision rate changes.
-- Brownian motion of a visible grain is the same diffusion process observed on larger length scales.
+- A molecule changes direction at every collision, so a smell can fill a room with no bulk wind.
+- Net particle flux runs opposite the concentration gradient. That is Fick's law.
+- Random-walk statistics make a cloud's width grow as √(2Dt).
+- D rises with temperature and falls with molecular size and gas density, because the collision rate changes.
+- A visible grain's Brownian motion is the same diffusion, seen on a larger length scale.
 
 ## Diffusion
 
-Feynman opens with perfume molecules crossing a room and ties the observation to kinetic theory: each molecule undergoes many collisions, so net displacement is small compared to path length. He relates the phenomenological diffusion constant to how often molecules randomize direction.
+Perfume can cross a still room. Feynman ties that spread to kinetic theory: each molecule is scattered so often that net displacement stays small compared with path length. The diffusion constant records how often direction is randomized. Higher concentration on one side produces more random departures than arrivals, so the profile flattens. The phenomenological law is Fick's: flux proportional to minus the concentration gradient.
 
-The mechanism connects microscopic scattering to a macroscopic gradient law: higher concentration on one side produces more random departures than arrivals until the profile flattens.
+Cooking and chemistry show the same law for solutes in liquids. Molecular speeds are lower, yet collisions still drive net flux down the gradient, over minutes instead of milliseconds. A drop of ink in still water widens like √(2Dt). That measurable width checks that the microscopic walk and the macroscopic D describe one process at two scales.
 
-Cooking and chemistry examples show the same law for solutes in liquids, where molecular speeds are lower but collision rates still drive net flux down concentration gradients over minutes instead of milliseconds.
-
-A drop of ink in still water spreads with a width growing like √(2Dt), a measurable check that the microscopic random walk and the macroscopic diffusion constant describe one process at different scales.
-
-Implication: diffusive arrival time at distance L scales as L²/D, not as L divided by molecular speed.
+Arrival at distance L therefore waits a time that scales as L²/D. Molecular speed alone does not set the wait, because the path is a random walk. Doubling the distance roughly quadruples the wait.
 
 ## Official text
 
@@ -28,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 43: Diffusion](https://www.feynmanle
 
 ## Related
 
-- [[feynman-i-41]] — single-particle random walk underlying Fick’s law.
-- [[feynman-i-42]] — mean free path and collision rates that set D in gases.
+- [[feynman-i-41]] — the single-particle random walk under Fick's law.
+- [[feynman-i-42]] — mean free path and collision rates that set D in a gas.

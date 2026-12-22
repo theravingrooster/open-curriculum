@@ -1,28 +1,20 @@
 ## Thesis
 
-Two sinusoidal disturbances at nearly equal frequencies beat: their sum oscillates at the average frequency with amplitude modulated at |f₁ − f₂|, producing the slow waxing and waning heard when tuning instruments.
+Two sine waves at nearly equal frequencies beat. Their sum runs at the average frequency, while the amplitude waxes and wanes at |f₁ − f₂|, which is the slow pulse heard when instruments are tuned.
 
 ## The main ideas
 
-- Linear systems allow adding solutions; two tones at ω₁ and ω₂ superpose point by point.
-- Trigonometric identities rewrite cos ω₁t + cos ω₂t as a carrier at (ω₁+ω₂)/2 with amplitude varying at (ω₁−ω₂)/2.
-- The beat frequency heard is |f₁ − f₂| when f₁ ≈ f₂.
-- Piano tuners listen for beats going to zero when strings match.
-- Beats are a local-time phenomenon; spatial beat patterns appear when two similar k vectors interfere.
+- A linear system lets solutions be added, so two tones at ω₁ and ω₂ combine point by point.
+- The identity for cos ω₁t + cos ω₂t yields a carrier at (ω₁+ω₂)/2 whose amplitude varies at (ω₁−ω₂)/2.
+- When f₁ ≈ f₂, the pulse rate heard is |f₁ − f₂|.
+- A piano tuner listens until that pulse dies, which means the strings match.
+- The same identities, with space and time swapped, make spatial beats from two nearby wave numbers k.
 
 ## Beats
 
-Feynman works the algebra explicitly for two equal-amplitude cosines and plots the slow envelope against the fast oscillation. He relates the mathematics to tuning forks and strings where small tension changes shift one frequency slightly.
+Feynman adds two equal-amplitude cosines and plots the slow envelope against the fast oscillation. Tuning forks and strings show the same pattern: a small tension change shifts one frequency, and the waxing and waning slow down as the tones approach each other. No new force is required. Superposition is enough. Energy drifts slowly between nearly resonant modes because phase accumulates. Match the frequencies and the beat period diverges, so the combined tone sounds steady.
 
-The mechanism is pure superposition without new forces: energy transfers slowly between nearly resonant modes because phase drift accumulates. When frequencies match, the beat period diverges and the combined tone sounds steady.
-
-He remarks that two traveling waves of slightly different k also produce moiré-like spatial beats, governed by the same trigonometric identities with space and time roles traded.
-
-Oscilloscope traces of two slightly mistuned oscillators show the envelope drifting slowly compared with the carrier, turning the algebra into a measurable beat period.
-
-Radio engineers use the same beat note when aligning local oscillators before demodulation.
-
-Implication: beat period T_beat ≈ 1/|f₁ − f₂| resolves small frequency differences without counting each fast oscillation.
+Two traveling waves of slightly different k produce moiré-like spatial beats. An oscilloscope trace of two slightly mistuned oscillators shows the envelope crawling compared with the carrier, so the algebra becomes a measured period. Radio engineers use that beat note when aligning local oscillators before demodulation. The period T_beat ≈ 1/|f₁ − f₂| resolves a small frequency difference without counting each fast cycle.
 
 ## Official text
 
@@ -30,5 +22,5 @@ Read the full chapter at [Volume I, Chapter 48: Beats](https://www.feynmanlectur
 
 ## Related
 
-- [[feynman-i-25]] — linear superposition principle underlying beat formation.
-- [[feynman-i-49]] — standing modes when boundaries select discrete frequencies instead of continuous beats.
+- [[feynman-i-25]] — linear superposition, the rule that lets beats form.
+- [[feynman-i-49]] — standing modes, when boundaries pick discrete frequencies instead of continuous beats.

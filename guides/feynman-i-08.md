@@ -1,20 +1,22 @@
 ## Thesis
 
-Mechanical motion is specified by position as a function of time, and velocity and acceleration are the first and second time derivatives of that function, which is the kinematic language Newton's laws will consume.
+Motion is position as a function of time. Velocity and acceleration are the first and second time derivatives of that function, and Newton's laws will consume that language.
 
 ## The main ideas
 
-- A particle's state at an instant is its position; the history is the curve x(t) in one dimension or r(t) in three.
-- Average velocity is displacement divided by elapsed time; instantaneous velocity is the limit as the interval shrinks, written dx/dt.
-- Acceleration is the rate of change of velocity, d²x/dt², and constant acceleration produces the familiar parabolic fall and glide.
-- Feynman uses calculus notation because smooth changes are the norm in mechanics, even though nature under a microscope is discrete.
-- Given acceleration as a function of position, velocity, and time, integration determines the motion once initial position and velocity are fixed.
+- At one instant a particle is just where it is. The history is the curve x(t) on a line, or r(t) in three dimensions.
+- Average velocity is displacement over elapsed time. Instantaneous velocity is the limit as that interval shrinks, written dx/dt.
+- Acceleration is how fast velocity changes, d²x/dt². Constant acceleration gives the familiar parabolic fall and glide.
+- Calculus notation fits mechanics because the changes look smooth, even though nature under a microscope is discrete.
+- If acceleration is known as a function of position, velocity, and time, integration recovers the motion once the starting position and velocity are fixed.
 
 ## Motion
 
-The chapter defines the symbols that appear in every later example: differentiate position to get velocity, differentiate again for acceleration, and recognize that the operations run in reverse when recovering position from acceleration. Feynman notes that many motions look complicated only because x(t) is a nonlinear function, not because the definitions themselves are obscure.
+The symbols that later examples use are built by running derivatives forward and integrals backward. Differentiate position to get velocity. Differentiate again for acceleration. Reverse the operations to recover position from acceleration. A motion looks complicated when x(t) is a nonlinear function, not because the definitions themselves are obscure.
 
-Implication: kinematics fixes x(t), v(t), and a(t) before forces enter; ambiguous signs propagate through dynamics.
+Feynman keeps calculus because smooth change is the working picture in mechanics, even though a microscope would show discrete events. Constant acceleration is the simple case: the path in time is a parabola, as in a fall or a glide. Once acceleration is given as a function of position, velocity, and time, the starting position and velocity pick out one history.
+
+Kinematics fixes x(t), v(t), and a(t) before forces enter. Ambiguous signs propagate through dynamics, so the direction chosen at this stage has to stay consistent.
 
 ## Official text
 

@@ -1,22 +1,20 @@
 ## Thesis
 
-When a charge moves at relativistic speed, its radiation pattern concentrates into a narrow forward cone and the observed frequency shifts because of the Doppler effect; both follow from the retarded Liénard-Wiechert fields.
+A charge moving at relativistic speed crowds its radiation into a narrow forward cone, and the observed frequency shifts by the Doppler effect. Both follow from the retarded Liénard-Wiechert fields.
 
 ## The main ideas
 
-- A charge at rest radiates symmetrically; at high v radiation crowds into directions nearly perpendicular to v in the lab frame.
-- Synchrotron radiation from electrons bent in a storage ring is beamed forward with high power at X-ray energies.
-- The relativistic Doppler formula f′ = f√((1 + β cos θ)/(1 − β cos θ)) raises frequency in the forward direction.
-- The aberration of light means a moving observer sees star fields compressed toward the direction of motion.
-- Radiation reaction grows in importance as v approaches c and acceleration is large.
+- A charge at rest radiates symmetrically. At high v the radiation crowds into directions nearly along the motion in the lab frame.
+- Synchrotron radiation from electrons bent in a storage ring is beamed forward, with high power at X-ray energies.
+- The relativistic Doppler formula f′ = f√((1 + β cos θ)/(1 − β cos θ)) raises the frequency in the forward direction.
+- Aberration of light compresses a star field toward the direction of motion for a moving observer.
+- Radiation reaction grows in importance as v approaches c and the acceleration is large.
 
 ## Relativistic effects in radiation
 
-Feynman describes the "searchlight" beaming of radiation from a fast charge spiraling in a magnetic field, emphasizing that the solid angle into which power is sent shrinks as 1/γ². Observers in that cone see a pulse of short duration, hence high harmonic content, explaining bright X-rays from synchrotrons.
+The radiation pattern of a fast charge is a searchlight. An electron spiraling in a magnetic field beams its power forward, and the solid angle that receives that power shrinks as 1/γ². An observer in the cone sees a short pulse, so the spectrum carries high harmonics. That is why a storage ring is bright in X-rays even though the orbital frequency itself is much lower.
 
-The relativistic Doppler shift for light follows from invariance of wavefront phase along world lines; f′ is fixed by emission and reception times in the observer frame, not by a classical headlight picture.
-
-Implication: for radiating charges with v comparable to c, use the retarded field solution and transform angles and frequencies to the observer frame; isotropic non-relativistic patterns are misleading.
+The Doppler shift follows from the invariance of wavefront phase along world lines. The observed frequency f′ is fixed by emission and reception times in the observer’s frame, not by a classical headlight picture. Aberration is the same motion read as a tilt of the incoming ray. For a charge with v comparable to c, the retarded Liénard-Wiechert field is the solution to use, and angles and frequencies have to be transformed into the observer’s frame. An isotropic non-relativistic pattern gives the wrong beam and the wrong color.
 
 ## Official text
 
@@ -25,4 +23,4 @@ Read the full chapter at [Volume I, Chapter 34: Relativistic effects in radiatio
 ## Related
 
 - [[feynman-i-33]] — polarization of the beamed synchrotron fields.
-- [[feynman-i-16]] — relativistic energy-momentum of the radiating charges.
+- [[feynman-i-16]] — relativistic energy and momentum of the radiating charges.

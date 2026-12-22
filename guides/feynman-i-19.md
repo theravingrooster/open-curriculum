@@ -1,22 +1,22 @@
 ## Thesis
 
-The motion of an extended body separates into translation of the center of mass and rotation about that point; the moment of inertia quantifies how mass distribution resists angular acceleration.
+An extended body splits into two motions: the center of mass translates as if all external force sat there, and the moment of inertia sets how hard the body is to spin up.
 
 ## The main ideas
 
-- The center of mass R = (Σ mi ri)/(Σ mi) moves as if all external force acted at that point.
-- Internal forces cancel in pairs and do not shift the center of mass.
-- Torque τ = r × F produces angular momentum L = Iω with I = Σ mi ri² for rotation about a fixed axis.
-- The parallel-axis theorem relocates the axis: I = Icm + Md² for distance d from the center of mass.
-- Different shapes (rod, disk, sphere) have different I; folding mass toward the axis lowers I and eases spin-up.
+- R = (Σ mi ri)/(Σ mi) is the center of mass. External force accelerates that point as if the mass were concentrated there.
+- Internal forces come in equal-and-opposite pairs, so they do not move the center of mass.
+- About a fixed axis, τ = r × F drives L = Iω, with I = Σ mi ri².
+- Shift the axis by d from the center of mass and I becomes Icm + Md².
+- A rod, a disk, and a sphere store different I. Pulling mass inward lowers I and makes spin-up easier.
 
 ## Center of mass and moment of inertia
 
-Feynman derives the center-of-mass theorem by summing Newton's laws for each particle and showing internal forces enter in equal-and-opposite pairs. He works examples such as a thrown dumbbell: the wobble about the center of mass superimposes on smooth parabolic flight of that point. For rotation he replaces F = ma with τ = Iα, defining moment of inertia as the sum of mass times squared distance from the axis.
+Feynman adds Newton’s law over every particle. Internal forces cancel in pairs, so the leftover external force accelerates the center of mass. A thrown dumbbell shows the split: that point flies on a smooth parabola, and the wobble rides on top. Translation and rotation can therefore be followed separately.
 
-He calculates I for a uniform stick about its center and about an end, illustrating the parallel-axis theorem. Flywheel and ice-skater examples show ½Iω² trading with ω when I changes.
+About a fixed axis the linear law becomes τ = Iα. Mass far from the axis counts more, because ri² grows. Feynman works I for a uniform stick about its center and about an end. The parallel-axis theorem says moving the axis a distance d from the center of mass adds Md², because the extra term is the whole mass sitting at that offset.
 
-Implication: for any rigid-body problem, locate the center of mass first, then treat external forces on that point and internal torques about it separately.
+A flywheel and an ice skater trade ½Iω² against ω when I changes. Locate the center of mass first, put the external forces on that point, and treat the torques about it separately.
 
 ## Official text
 
@@ -24,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 19: Center of mass; Moment of inerti
 
 ## Related
 
-- [[feynman-i-18]] — planar rotation as the two-dimensional case of angular motion.
-- [[feynman-i-20]] — three-dimensional rotation and gyroscopic precession.
+- [[feynman-i-18]] — plane rotation, the two-dimensional case of this angular motion.
+- [[feynman-i-20]] — rotation in space, where L and ω need not point the same way.

@@ -1,23 +1,23 @@
 ## Thesis
 
-Force laws differ by whether they depend only on position, also on velocity, or only classically; gravity and springs are conservative, friction and magnetism illustrate velocity dependence, and quantum mechanics marks where the classical picture fails.
+Force laws split by what they depend on: position only, velocity as well, or the classical picture itself. Gravity and springs are conservative. Friction and magnetism depend on velocity. Quantum mechanics marks where the classical force law fails.
 
 ## The main ideas
 
-- Near Earth, gravity is approximately F = −mg k̂; point masses obey inverse-square F ∝ 1/r².
-- Springs give F = −kx for small displacements from equilibrium.
-- Friction opposes relative motion; static friction adjusts up to a limit, kinetic friction scales with normal force.
-- Magnetic forces on moving charges depend on v and are not gradients of a position-only potential.
-- Conservative forces give path-independent work; non-conservative ones dissipate mechanical energy as heat.
-- At atomic scales, definite trajectories and forces at each instant give way to quantum mechanics.
+- Near Earth, gravity is about F = −mg k̂. Point masses pull with inverse-square F ∝ 1/r².
+- A spring pulls back with F = −kx for small displacements from equilibrium.
+- Friction fights relative motion. Static friction rises only as far as needed, up to a limit. Kinetic friction scales with the normal force.
+- A magnetic force on a moving charge depends on v, so it is not the gradient of a potential that depends only on position.
+- Conservative forces do the same work on every path between two points. Non-conservative forces turn mechanical energy into heat.
+- At atomic scales, a definite path and a force at each instant give way to quantum mechanics.
 
 ## Characteristics of force
 
-Feynman catalogs dependences on r, v, and constants such as charge or spring stiffness. He works ideal strings, gravity, and oscillators without friction, then adds friction as a force opposing motion so that mechanical energy drops. Magnetism appears as a force perpendicular to v, so no scalar U(r) alone can reproduce it.
+Each force law names a dependence on r, on v, and on constants such as charge or spring stiffness. Ideal strings, gravity, and frictionless oscillators are the position-only cases, so a potential can store the work. Friction is added as a force opposing relative motion, and mechanical energy then drops as heat, because the work around a path is no longer recovered.
 
-He remarks that at atomic scales trajectories blur and forces at instants cease to be the right description; quantum amplitudes replace the classical force law.
+Magnetism is different again. The force on a moving charge is perpendicular to v, so no scalar U(r) alone can reproduce it. Whether a force is conservative or velocity-dependent decides whether potential-energy bookkeeping covers the whole trajectory.
 
-Implication: conservative versus velocity-dependent forces determine whether potential-energy bookkeeping covers the whole trajectory.
+At atomic scales the classical description breaks. Trajectories blur, forces at instants cease to be the right language, and quantum amplitudes replace the classical force law.
 
 ## Official text
 

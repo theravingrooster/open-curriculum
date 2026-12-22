@@ -1,21 +1,23 @@
 ## Thesis
 
-Time and distance are defined operationally by regular natural or atomic motions and by the speed of light, and those conventions let us state physical laws in numbers that apply from atoms to galaxies.
+Clocks and rulers are conventions tied to repeatable motions and to the speed of light. Those conventions let physical laws be written as numbers from atoms to galaxies.
 
 ## The main ideas
 
-- The day comes from Earth's rotation; the year from its orbit; both were early clocks with visible imperfections.
-- Modern time ties the second to a cesium atomic transition, a reproducible microscopic rhythm instead of astronomy alone.
-- Distance on Earth was historically compared to a standard bar; in space the meter is linked to light travel time and the defined speed of light.
-- A light-year is the distance light travels in one year, a length scale for stars built from time and c.
-- Parallax uses Earth's orbital baseline to triangulate nearby stars; the smaller the shift, the farther the star.
-- Atomic diameters are inferred from how far apart molecules sit in a gas, connecting invisible scale to measurable spacing.
+- A day tracks Earth's spin. A year tracks its orbit. Both were early clocks, and both drift.
+- The modern second is a cesium atomic transition, a rhythm that can be copied in a lab.
+- Earth distances once used a standard bar. The meter now rides on light travel time and a defined speed of light.
+- A light-year is how far light goes in one year, so stellar length is built from time and c.
+- Parallax uses Earth's orbit as a baseline. A smaller shift means a farther star.
+- Atomic diameters come from the spacing of molecules in a gas, so an invisible size is tied to a measurable gap.
 
 ## Clocks and light-years
 
-Feynman reviews how each unit is anchored to a repeatable phenomenon rather than to an innate property of space. Once c and the second are fixed, wavelengths of spectral lines and radar echoes to planets become rulers. Stellar distances that cannot be paced off directly follow from geometry at astronomical baseline and from brightness arguments when parallax is too small.
+A unit is useful only if someone else can reproduce it. Earth's rotation and orbit were the first clocks, yet both show imperfections, so they cannot carry modern precision. Cesium supplies a microscopic tick that does not wait on the sky.
 
-Implication: any reported length is a chain of comparisons to a clock and defined speed; error concentrates at the weakest link.
+Length followed the same path. A standard bar compared distances on Earth. In space the meter is linked to light travel time and the defined speed of light. Once c and the second are fixed, wavelengths of spectral lines and radar echoes to planets become rulers. A light-year then turns a year of light travel into a stellar length.
+
+Nearby stars are triangulated from Earth's orbital baseline. The smaller the parallax, the farther the star. When that shift is too small to measure, brightness arguments extend the chain. Atomic diameters are inferred from how far apart molecules sit in a gas. Any reported length is a chain of comparisons to a clock and a defined speed. Error concentrates at the weakest link.
 
 ## Official text
 

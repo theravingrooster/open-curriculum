@@ -1,20 +1,22 @@
 ## Thesis
 
-Energy is a single conserved numerical quantity that can change form but not total value, and that bookkeeping rule organizes every physical process even though we do not have a mechanical picture of what energy "is."
+Energy is one conserved number. It can change form, yet the total does not change, and that count organizes every process even though nobody has a mechanical picture of what energy "is."
 
 ## The main ideas
 
-- Feynman's block-counting parable shows energy as an abstract invariant updated by adding terms for every hidden place energy can hide.
-- Gravitational, kinetic, heat, elastic, electrical, chemical, radiant, nuclear, and mass forms each have a formula; the sum stays fixed if nothing enters or leaves.
-- Near Earth's surface, gravitational potential energy is weight times height and kinetic energy is mass times velocity squared over two, in the nonrelativistic limit.
-- Reversible weight-lifting machines set how high one weight can be raised for a given fall of another; impossible perpetual motion would violate the conservation count.
-- The same energy principle replaces many separate lever-and-pulley rules, including inclined planes and virtual-work balances on bars.
+- A child counting indestructible blocks is Feynman's picture of energy: an abstract total, updated whenever a new hiding place appears.
+- Gravity, motion, heat, elasticity, electricity, chemistry, radiation, nuclei, and mass each get a formula. The sum stays fixed if nothing enters or leaves.
+- Near Earth, gravitational potential energy is weight times height. Kinetic energy is mass times velocity squared over two, at nonrelativistic speeds.
+- Reversible machines that lift weights fix how high one weight can rise for a given fall of another. Perpetual motion would break the count.
+- The same energy rule replaces separate lever, pulley, inclined-plane, and virtual-work rules.
 
 ## Conservation of energy
 
-The child with indestructible blocks finds a constant total even when blocks sit in a locked toy box, dirty bath water, or a visiting friend's pocket; each new hiding place adds a calculable term to the sum. Physics has no blocks, only formulas for gravitational energy, motion, heat, and the rest. Feynman insists we have no intuitive image of energy in little lumps, only the fact that the arithmetic always closes.
+The child with indestructible blocks is the whole lesson. Blocks vanish into a locked toy box, dirty bath water, or a visiting friend's pocket, yet the total stays the same once each hiding place gets a term. Physics copies that bookkeeping with formulas instead of blocks: gravitational, kinetic, heat, elastic, electrical, chemical, radiant, nuclear, and mass energy. Nobody sees energy as little lumps. The arithmetic still closes if nothing enters or leaves.
 
-Implication: in any claimed machine or reaction, list every energy account before concluding that output exceeds input; a missing term is more likely than a violation of the law.
+Near the ground the gravitational formula is weight times height and the motion formula is mass times velocity squared over two, in the nonrelativistic limit, so a falling weight trades one term for the other. Reversible lifting machines use that trade to fix how high one weight can rise when another falls. A machine that claimed extra output would need a missing term or a broken law, and the missing term is the better bet. Levers, pulleys, inclined planes, and virtual-work balances on bars then become one rule instead of a pile of separate tricks.
+
+In any claimed machine or reaction, list every energy account before concluding that output exceeds input.
 
 ## Official text
 

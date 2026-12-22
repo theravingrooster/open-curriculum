@@ -1,21 +1,23 @@
 ## Thesis
 
-The physical world is a few kinds of particles moving in space-time under a small set of interactions and conservation laws, and most of what we see is those simple rules applied at enormous scale.
+A few kinds of particles, a few interactions, and a few conservation laws already generate most of what we see, once those rules run at enormous scale.
 
 ## The main ideas
 
-- Understanding means knowing the rules of the game; we learn them by observation, reason, and experiment, not by cataloguing every phenomenon.
-- Before quantum mechanics the stage was Euclidean space and time with particles, inertia, inverse-square gravitation, and electrical charges that create fields.
-- Heat, pressure, wind, and sound on the seashore are already consequences of atoms in motion and their collisions.
-- Quantum mechanics merges particles and fields, forbids definite simultaneous position and momentum, and makes only statistical predictions in many situations.
-- Quantum electrodynamics accounts for ordinary chemistry and electromagnetism; nuclear physics adds mesons and baryons whose strong interactions are still not fully understood.
-- Conservation laws such as energy, momentum, and charge constrain motion even when the full path is too complex to calculate.
+- To understand nature is to know the rules of the game, learned by watching, reasoning, and testing, not by listing every event.
+- Before quantum mechanics the stage was Euclidean space and time, with particles, inertia, inverse-square gravity, and charges that make fields.
+- Heat, pressure, wind, and seashore sound are atoms colliding.
+- Quantum mechanics joins particles to fields, blocks a definite position and momentum at once, and often predicts only statistics.
+- Quantum electrodynamics covers ordinary chemistry and electromagnetism. Nuclear physics adds mesons and baryons, whose strong interactions are still not fully understood.
+- Energy, momentum, and charge still constrain the motion when the full path is too hard to compute.
 
 ## The chess game
 
-Feynman compares nature to chess: we deduce rules from patterns and find that some rules fail in new corners of the board. Like charges repel and unlike charges attract, yet macroscopic objects are neutral until friction separates charge. Fields replace action at a distance: a charge disturbs the electromagnetic field, and waves in that field unify radio, light, and gamma rays on one frequency spectrum.
+Nature is like chess. Rules read off the patterns hold until a new corner of the board breaks them. Like charges repel. Unlike charges attract. Yet a table is neutral until friction separates charge, so the everyday object hides the electrical rule.
 
-Implication: separate sciences are human partitions; particles, fields, and conservation laws already link most phenomena.
+Action at a distance is the wrong picture. A charge disturbs the electromagnetic field. Waves in that field put radio, light, and gamma rays on one frequency spectrum, so those radiations are the same kind of thing at different frequencies.
+
+That classical stage later fails. Particles and fields merge, position and momentum cannot both be definite, and many predictions become statistical. Even when a path is too messy to compute, the conserved quantities still limit what can happen. Heat, pressure, wind, and sound on the seashore are already the atomic rules at huge scale. Separate sciences are human partitions. Particles, fields, and conservation laws already connect most of the phenomena those partitions split.
 
 ## Official text
 

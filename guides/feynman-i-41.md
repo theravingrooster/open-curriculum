@@ -1,26 +1,22 @@
 ## Thesis
 
-Visible jitter of pollen grains in water is thermal bombardment by molecules; the mean square displacement grows in proportion to time and Einstein’s relation D = kT/(6πηa) fixes Avogadro’s number from microscopic motion.
+Pollen jittering in water is molecules kicking a visible grain. Mean square displacement grows with time, and Einstein's relation D = kT/(6πηa) turns that microscopic motion into a measurement of Avogadro's number.
 
 ## The main ideas
 
-- Brownian motion is not biological “life” in the fluid but random kicks from unseen molecules.
-- Each grain executes a random walk: steps in random directions add, so ⟨x²⟩ grows with time.
-- Larger grains move less because the same molecular impulses change velocity less on a heavy body.
-- Viscosity η of the fluid damps the motion and enters the diffusion constant for a sphere of radius a.
-- Measuring D and knowing kT, η, and a yields N_A and confirms the atomic hypothesis.
+- The dance under the microscope is random molecular bombardment, not life in the fluid.
+- Uncorrelated steps add as a random walk, so ⟨x²⟩ grows with time while typical travel grows only as √t.
+- The same kick changes a heavy grain's velocity less, so large particles wander less.
+- Fluid viscosity η damps the motion and sits in D for a sphere of radius a.
+- A measured D, with kT, η, and a known, yields N_A and supports the atomic hypothesis.
 
 ## Brownian movement
 
-Feynman describes pollen under the microscope and connects the dancing particle to molecular chaos predicted by kinetic theory. He outlines the random-walk statistics: after many uncorrelated steps, typical displacement scales like √t rather than t.
+Pollen under the microscope will not sit still. Feynman ties that dance to the molecular chaos of kinetic theory. Each grain is hit from random sides. After many uncorrelated steps the typical displacement scales like √t rather than t, because each new step forgets the last direction. A straight-line trip at molecular speed would cover far more ground.
 
-Einstein and Smoluchowski relate the spread to measurable fluid properties and particle size. The mechanism is fluctuation–dissipation: the same molecular collisions that maintain thermal equilibrium also agitate visible particles.
+Einstein and Smoluchowski relate the spread to fluid properties and particle size: D = kT/(6πηa). The same collisions that hold thermal equilibrium also shake the visible grain. That pairing is fluctuation–dissipation. Microscope measurements of Brownian displacement were among the first quantitative proofs that Avogadro's number is near 6×10²³, so laboratory mechanics and atomic chemistry share one count.
 
-Historical measurements of Brownian displacement with microscopes supplied one of the first quantitative proofs that Avogadro’s number is near 6×10²³, closing the gap between laboratory mechanics and atomic chemistry.
-
-The same random-walk scaling explains why diffusing fronts broaden slowly compared with molecular speeds, because direction randomizes at each collision rather than persisting in a straight line.
-
-Implication: slow diffusion of large particles evidences molecular kicks; measured D links macroscopic spreading to molecular constants including Avogadro’s number.
+Diffusing fronts broaden slowly compared with molecular speeds for the same reason: direction randomizes at each collision. Slow spreading of large particles is evidence of the kicks. Measured D ties that macroscopic spread to molecular constants, including Avogadro's number.
 
 ## Official text
 
@@ -28,5 +24,5 @@ Read the full chapter at [Volume I, Chapter 41: The Brownian movement](https://w
 
 ## Related
 
-- [[feynman-i-39]] — molecular speeds and mean free path underlying the kicks.
-- [[feynman-i-43]] — diffusion of concentrations beyond single-particle Brownian motion.
+- [[feynman-i-39]] — molecular speeds and mean free path behind the kicks.
+- [[feynman-i-43]] — spreading of a concentration, beyond one grain's random walk.
