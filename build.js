@@ -52,7 +52,11 @@ const booksInTrack = (id) => books.filter((b) => b.tracks.includes(id)).sort(byL
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 tracks.forEach((t, i) => { t.numeral = ROMAN[i] || String(i + 1); t.label = `Track ${t.numeral}`; });
 
-const esc = (s) => String(s).replace(/&/g, '&').replace(/</g, '<').replace(/>/g, '>').replace(/"/g, '"');
+const esc = (s) => String(s)
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;');
 const guideHref = (b, prefix) => `${prefix}readings/${b.slug}.html`;
 const trackHref = (t, prefix) => `${prefix}tracks/${t.id}.html`;
 
