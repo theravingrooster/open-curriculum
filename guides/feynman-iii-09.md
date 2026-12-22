@@ -16,6 +16,8 @@ Feynman models the ammonia molecule as a two-state system. The tunneling amplitu
 
 Molecules in the upper state passing through a resonant cavity are stimulated to emit. The emitted radiation is coherent and monochromatic. The ammonia maser was the first maser and the precursor of the laser.
 
+The resonant cavity length is chosen so a round-trip phase matches the inversion frequency, reinforcing stimulated transitions. Stark-effect separators make the population inversion practical by steering upper-state molecules into the cavity while lower-state molecules are discarded. Linewidth is set by the cavity Q and the interaction time of the beam.
+
 Implication: a two-state system with a small splitting can be used as a source of coherent radiation if the upper state can be preferentially populated and then stimulated to decay.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 9: The ammonia maser](https://www.
 
 ## Related
 
-- [[feynman-iii-08]] — previous chapter.
-- [[feynman-iii-10]] — next chapter.
+- [[feynman-iii-08]] — Hamiltonian matrix elements for the tunneling split that sets the maser frequency.
+- [[feynman-iii-10]] — universal two-state mathematics reused for spins and other molecules.

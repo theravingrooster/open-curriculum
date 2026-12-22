@@ -16,6 +16,8 @@ Feynman writes the most general two-state Hamiltonian and solves it. He then sho
 
 The approximation is valid when the two levels of interest are well separated from all other levels, so that transitions to those levels can be neglected.
 
+A spin in a magnetic field has diagonal energies ±μB and an off-diagonal coupling appears when the field is not aligned with the quantization axis, producing precession at the Larmor frequency. Polarized light passing through a sugar solution is another two-state problem: the right- and left-circular components acquire different phases because the medium distinguishes handedness.
+
 Implication: any system whose relevant physics involves only two nearby states can be analyzed with the same 2×2 Hamiltonian. The names of the states change; the mathematics does not.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 10: Other two-state systems](https
 
 ## Related
 
-- [[feynman-iii-09]] — previous chapter.
-- [[feynman-iii-11]] — next chapter.
+- [[feynman-iii-09]] — ammonia maser as the concrete device behind the abstract 2×2 Hamiltonian.
+- [[feynman-iii-06]] — spin one-half matrices governing magnetic-field precession in the same formalism.

@@ -16,6 +16,8 @@ Feynman adds the viscous term to Euler's equation and defines the Reynolds numbe
 
 He notes that the ideal-fluid theory of the previous chapter fails completely for drag; viscosity, however small, changes the qualitative behavior at high Reynolds number.
 
+Poiseuille flow in a pipe gives a parabolic velocity profile and a flow rate proportional to pressure gradient and R⁴/(ηL). Skin friction on a flat plate grows the boundary-layer thickness downstream, while turbulent eddies at high Re mix momentum and raise drag coefficients above laminar predictions.
+
 Implication: the drag on an object moving through a fluid cannot be calculated from ideal-fluid theory. Viscosity, even when small, controls the boundary layer and the wake.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 41: The flow of wet water](https://
 
 ## Related
 
-- [[feynman-ii-40]] — previous chapter.
-- [[feynman-ii-42]] — next chapter.
+- [[feynman-ii-40]] — circulation and Bernoulli limits that break once separation and wakes appear.
+- [[feynman-i-40]] — statistical mechanics of molecules underlying the transport coefficient η.

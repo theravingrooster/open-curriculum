@@ -16,6 +16,8 @@ Feynman defines the lattice and the basis and then derives the Bragg condition. 
 
 He notes that the same geometry governs electron diffraction and neutron diffraction. The internal arrangement of the crystal is encoded in the directions and intensities of the diffracted beams.
 
+Miller indices label planes by intercepts on the primitive axes; systematic absences then reveal whether the lattice is body-centered, face-centered, or has glide symmetry. The structure factor sums the scattering amplitude from every atom in the basis, so intensities discriminate not only spacing but how atoms sit inside each cell.
+
 Implication: the directions in which a crystal diffracts a wave are fixed by the reciprocal lattice. Measuring those directions measures the real-space lattice.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 30: The internal geometry of crysta
 
 ## Related
 
-- [[feynman-ii-29]] — previous chapter.
-- [[feynman-ii-31]] — next chapter.
+- [[feynman-ii-29]] — linear arrays as the one-dimensional limit before full three-dimensional lattices.
+- [[feynman-iii-13]] — electrons propagating in the same periodic potential described geometrically here.

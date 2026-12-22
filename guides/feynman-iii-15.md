@@ -16,6 +16,8 @@ Feynman explains why the independent-particle picture works as well as it does. 
 
 The approximation fails when electrons are strongly correlated, as in some transition-metal compounds and in superconductors. For most ordinary materials it is the appropriate first step.
 
+Self-consistent Hartree calculations adjust the potential until the electron density from solved orbitals matches the density used to build the potential. Shell structure in atoms and the qualitative band widths in solids follow without tracking every pairwise Coulomb term explicitly.
+
 Implication: the independent-particle approximation replaces a many-body problem with a set of one-body problems in an average potential. The replacement is often accurate and always simpler.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 15: The independent particle appro
 
 ## Related
 
-- [[feynman-iii-14]] — previous chapter.
-- [[feynman-iii-16]] — next chapter.
+- [[feynman-iii-13]] — tight-binding bands as the independent-electron limit on a lattice.
+- [[feynman-iii-19]] — hydrogen-like orbitals that seed shell filling in heavier atoms.

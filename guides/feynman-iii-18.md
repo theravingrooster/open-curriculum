@@ -16,6 +16,8 @@ Feynman derives the possible values of m and j from the commutation relations of
 
 The result is model-independent. Any system whose states transform under rotations must have angular momenta of this form.
 
+Orbital angular momentum restricts l to integers because the wave function must be single-valued on a loop. Spin one-half fits the same ladder with j = ½, which is why only two states appear. Addition of angular momenta couples multiplets with coupling coefficients fixed entirely by the algebra.
+
 Implication: the possible values of angular momentum are fixed by the rotation group. No additional dynamical assumptions are required.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume III, Chapter 18: Angular momentum](https://www.
 
 ## Related
 
-- [[feynman-iii-17]] — previous chapter.
-- [[feynman-iii-19]] — next chapter.
+- [[feynman-iii-05]] — spin-one rotations as a concrete 3×3 example of the ladder algebra.
+- [[feynman-iii-19]] — hydrogen degeneracy labeled by n, l, and m from this quantization.

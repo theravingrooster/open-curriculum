@@ -14,7 +14,9 @@ The equations of electromagnetism take a simpler form when written in four-dimen
 
 Feynman introduces the four-potential and shows that the electric and magnetic fields are the components of an antisymmetric tensor. The homogeneous Maxwell equations are then the statement that the divergence of the dual tensor vanishes; the inhomogeneous equations relate the divergence of F_μν to the four-current.
 
-The advantage is bookkeeping. Quantities that transform into each other under Lorentz transformations are grouped together, and the invariance of the equations is obvious by inspection.
+The components of F_μν are the electric and magnetic field strengths; for example F₀₁ = E_x and F₁₂ = cB_z in suitable units. The homogeneous equations ∇·B = 0 and ∇×E = −∂B/∂t become ∂_μ F̃^{μν} = 0 for the dual tensor, while ∂_μ F^{μν} = μ₀ j^ν carries Gauss’s law and Ampère’s law with displacement current.
+
+The Lorentz force is also a four-vector relation: dp^μ/dτ = q F^{μν} u_ν. The advantage is bookkeeping. Quantities that mix under a boost are grouped into tensors, and invariance of the equations is visible without rederiving each law.
 
 Implication: once the potentials are assembled into a four-vector, the relativistic transformation properties of the fields follow automatically from the tensor transformation law.
 
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 25: Electrodynamics in relativistic
 
 ## Related
 
-- [[feynman-ii-24]] — previous chapter.
-- [[feynman-ii-26]] — next chapter.
+- [[feynman-ii-19]] — least action as the route into relativistic field equations.
+- [[feynman-ii-26]] — Lorentz boosts applied directly to the field tensor components.

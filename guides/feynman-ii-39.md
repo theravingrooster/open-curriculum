@@ -16,6 +16,8 @@ Feynman discusses the ideal strength of a crystal, estimated from the energy req
 
 He also treats the propagation of cracks and the conditions under which a material is brittle or ductile.
 
+Dislocations multiply under stress and interact with impurities; annealing lets them rearrange and lowers residual stress. Grain boundaries block slip planes, so fine-grained metals can be stronger than single crystals even though each perfect lattice would fail at nearly the same ideal stress.
+
 Implication: the practical strength of a material is determined by its defects, not by the ideal bond strength. Controlling the defects is the central problem of materials engineering.
 
 ## Official text
@@ -24,5 +26,5 @@ Read the full chapter at [Volume II, Chapter 39: Elastic materials](https://www.
 
 ## Related
 
-- [[feynman-ii-38]] — previous chapter.
-- [[feynman-ii-40]] — next chapter.
+- [[feynman-ii-38]] — linear elasticity whose moduli set the scale for ideal strength estimates.
+- [[feynman-ii-41]] — viscous flow after plastic deformation gives way to fluid-like motion in metals near melt.
