@@ -1,62 +1,56 @@
 ## Thesis
 
-Speculation is not an occasional madness that strikes otherwise rational markets but a permanent feature of capitalism, recurring in every era with new instruments and new justifications, and neither markets nor regulators have ever been able to tame it for long.
+Speculation is not a rare madness that hits otherwise rational markets. It is a permanent feature of capitalism, returning in every era with new instruments and new excuses, and neither markets nor regulators have tamed it for long.
 
 ## The main ideas
 
-- Speculation is as old as markets themselves, traced here from ancient Rome to the late twentieth century.
-- Each mania arrives with a story of a new era: new technology, new markets or new financial instruments that seem to make the old rules obsolete.
+- Speculation is as old as markets, traced here from ancient Rome to the late twentieth century.
+- Each mania arrives with a new-era story: a technology, a market or an instrument that supposedly makes the old rules obsolete.
 - Speculators are a recurring human type, and their biographies repeat across centuries.
-- Markets are not reliably efficient. Prices can detach from value for years.
-- Speculation invites regulation after each crash, but eventually escapes its restraints.
+- Markets are not reliably efficient. Prices can sit far from value for years.
+- Each crash brings regulation, and speculation eventually slips the restraints.
 
 ## Speculation is permanent
 
-Edward Chancellor's history opens with the origins of financial speculation, tracing the speculative spirit back to ancient Rome and through the Dutch tulip mania of the 1630s. It then moves through the London stock-jobbers of the 1690s, the South Sea scheme of 1720, the emerging-market loans of the 1820s, the British railway mania of 1845, the American Gilded Age, the crash of 1929, the period from Bretton Woods to the junk-bond era and Michael Milken, and Japan's bubble economy of the 1980s.
+Chancellor follows the speculative spirit from ancient Rome through the Dutch tulip mania of the 1630s. Then come the London stock-jobbers of the 1690s, the South Sea scheme of 1720, the emerging-market loans of the 1820s, the British railway mania of 1845, the American Gilded Age, the crash of 1929, the stretch from Bretton Woods to junk bonds and Michael Milken, and Japan's bubble of the 1980s.
 
-His argument, in the description of *Kirkus Reviews*, is that speculation is common, human behavior, found across classes and centuries, from tulips to the crash of 1929 to the Internet boom. It is not a deviation from normal markets but one of their normal states.
+*Kirkus Reviews* summarized the argument this way: speculation is common human behavior, found across classes and centuries, from tulips to 1929 to the Internet boom. It is not a deviation from normal markets. It is one of their normal states.
 
-The mechanism is that the desire to get rich quickly, and the fear of missing out as others do, are permanent features of human nature. Whenever markets offer the chance, some people take it, and their success draws in others.
+The wish to get rich quickly, and the fear of missing out while others do, do not expire. Whenever markets offer the chance, some people take it, and their success draws others in. Manias recur wherever prices can rise quickly. The hard problem is recognizing the boom while it is happening, not preventing it in advance. By the time the crash makes the mania obvious, the people who needed the warning have already bought.
 
-Implication: manias recur wherever prices can rise quickly; recognition during the boom, not prevention in advance, is the recurring problem.
+Tulips, railway shares, junk bonds and internet stocks are different objects. The sequence is the same: a story that prices can only go up, a crowd that cannot bear to be left out, and a later reckoning that looks inevitable in hindsight. The history is useful because it makes that sequence familiar before the next story arrives under a new name.
 
 ## New eras
 
-Chancellor's chapter titles trace a pattern: each mania arrives with a story of a new era. The projectors of the 1690s promised fortunes from inventions and joint-stock companies. The investors of the 1820s poured money into the bonds and mines of newly independent Latin American states. The railway mania of 1845 was driven by a technology that genuinely transformed Britain, a "ready communication" between places, in the phrase of his chapter title. The chapter on 1929 is titled "The End of a New Era."
+The chapter titles trace a pattern. Each mania arrives with a story of a new era. The projectors of the 1690s promised fortunes from inventions and joint-stock companies. Investors in the 1820s poured money into bonds and mines of newly independent Latin American states. The railway mania of 1845 rode a technology that genuinely transformed Britain, a "ready communication" between places, in the phrase of his chapter title. The chapter on 1929 is titled "The End of a New Era."
 
-The pattern is that the new technology or market is often real, and the gains to society are real, but the prices paid for shares in it run far ahead of what any company could earn. Investors lose not because the railways or the new markets failed, but because they paid too much for them.
+The new technology or market is often real, and the gains to society are real, yet the prices paid for shares run far ahead of what any company could earn. Investors lose not because the railways or the new markets failed, but because they paid too much. Genuine novelty makes valuation hard. When the old measures seem not to apply, investors drop them, and enthusiasm sets the price.
 
-The mechanism is that genuine novelty makes valuation hard. When the old measures do not seem to apply, investors abandon them, and price is set by enthusiasm.
-
-Implication: a claim that a new technology or market has made old valuation rules obsolete is the most familiar signal in financial history.
+A claim that a new technology or market has made old valuation rules obsolete is the most familiar signal in financial history. The railways did change Britain. That fact did not make every railway share worth what the mania paid. Confusing a real invention with a fair price means paying for the invention twice: once in the social benefit, and again in the loss on the shares.
 
 ## The speculator as a type
 
-Alongside the manias, Chancellor profiles the people who drove them, including the railroad operator Cornelius Vanderbilt and the stock manipulator Jim Fisk of the Gilded Age, and the savings-and-loan operator Charles Keating of the 1980s. His chapter on the Gilded Age describes the era's investors as befooled, bewitched and bedeviled, and his chapter on the postwar decades calls its subject cowboy capitalism.
+Chancellor profiles the people who drove the manias, including the railroad operator Cornelius Vanderbilt and the stock manipulator Jim Fisk of the Gilded Age, and the savings-and-loan operator Charles Keating of the 1980s. The Gilded Age chapter describes that era's investors as befooled, bewitched and bedeviled. The chapter on the postwar decades calls its subject cowboy capitalism.
 
-The pattern across these figures is that the same personality, bold, persuasive and contemptuous of rules, appears in every era, and is celebrated during the boom and condemned after the bust.
+The same personality appears in every era: bold, persuasive, contemptuous of rules. The boom celebrates it. The bust condemns it. Booms reward the traits that later cause ruin: risk-taking, leverage, and faith in one's own exceptional judgment. The hero of the rising market is often the person who will amplify losses on the way down, because traits that thrive when prices rise overextend when prices fall.
 
-The mechanism is that booms reward exactly the traits that later cause ruin: risk-taking, leverage and confidence in one's own exceptional judgment.
-
-Implication: boom heroes amplify losses on the way down because the traits that thrive in a rising market overextend in a falling one.
+The names change. The temperament does not. A crowd that cheered the operator in the boom will call the same operator a menace after the bust, without noticing it was buying the same behavior both times. Judge the operator by who pays when the leverage turns, not by the applause of the boom.
 
 ## Doubting efficient markets
 
-Chancellor doubts that markets are inherently efficient. His chapter on Japan's bubble economy of the 1980s, titled "Kamikaze Capitalism," shows prices for shares and land detached from any reasonable estimate of value for years.
+Chancellor doubts that markets are inherently efficient. The chapter on Japan's bubble of the 1980s, titled "Kamikaze Capitalism," shows share and land prices detached from any reasonable estimate of value for years. Efficiency would have closed that gap quickly. It did not.
 
-His epilogue, "The Case of the Rogue Economists," turns to Long-Term Capital Management, the hedge fund run with Nobel-prize-winning economists that collapsed in 1998. Its models assumed markets behave according to stable statistical patterns; a single crisis broke those assumptions.
+The epilogue, "The Case of the Rogue Economists," turns to Long-Term Capital Management, the hedge fund run with Nobel-prize-winning economists that collapsed in 1998. Its models assumed markets follow stable statistical patterns. One crisis broke those assumptions. Credentials did not save the models. The crisis did not care that the partners could write the equations.
 
-The mechanism is that markets are made of people, whose collective behavior can push prices far from value and keep them there longer than models or rational traders expect.
-
-Implication: market prices embed recent behavior; models fit to the latest regime misprice the turn.
+Markets are made of people, and collective behavior can push prices far from value and keep them there longer than models or rational traders expect. Prices embed recent behavior. Models fit to the latest regime misprice the turn. A trader who treats the last calm stretch as the law of the market is using a map drawn in weather that has already changed.
 
 ## Regulation and its limits
 
-Chancellor closes by describing speculation as an anarchic force. After each crash, it provokes government restriction: new laws, new regulators, new rules on trading and credit. But in time, he argues, it slips its chains and runs amok again, as memories fade and new instruments escape the old rules. Each generation of investors, having missed the last crash, comes to believe the old lessons do not apply to it.
+Chancellor closes by calling speculation an anarchic force. After each crash it provokes restriction: new laws, new regulators, new rules on trading and credit. In time, he argues, it slips its chains and runs amok again, as memories fade and new instruments escape the old rules. Each generation of investors, having missed the last crash, comes to believe the old lessons do not apply.
 
-The mechanism is that regulation is written for the last crisis, while speculation moves to whatever is new and unregulated.
+Regulation is written for the last crisis. Speculation moves to whatever is new and unregulated. The next mania rarely arrives in the form the last statute named, so the statute is late by design. New rules feel like a cure because they address the instrument that just failed. The crowd then finds an instrument the rules do not cover, and the cycle restarts.
 
-Implication: regulation rarely prevents the next mania; the durable defense is recognizing speculative signs, not trusting new rules.
+Regulation rarely prevents the next mania. The durable defense is recognizing speculative signs, not trusting new rules. Watch for the new-era story, the celebrated operator, and the claim that this time the old measures of value no longer apply. Those signs have outlasted every statute written to stop them.
 
 ## Limits
 

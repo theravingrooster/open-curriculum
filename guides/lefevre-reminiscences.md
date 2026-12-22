@@ -1,65 +1,55 @@
 ## Thesis
 
-Speculation succeeds not through cleverness or information but through character: reading what the market is actually doing, waiting for the big movements, cutting losses quickly, adding only to positions that are working and refusing other people's tips, because the market's patterns repeat as long as human nature does not change.
+A speculator wins by character, not by being clever or well informed: watch what prices are actually doing, wait for the large moves, cut a loss at once, add only when a trade is already working, and ignore tips, because markets keep repeating the same patterns for as long as human nature stays the same.
 
 ## The main ideas
 
-- There is nothing new on Wall Street. Speculation is as old as the hills, because human nature does not change.
-- The big money is made in the main movements, not the daily fluctuations, and by sitting tight rather than by thinking.
-- Prices move along the line of least resistance. Trade with it, not against it.
-- Cut losses at once and never average down. Keep what shows a profit and sell what shows a loss.
-- Tips, inside information and other people's opinions are the speculator's greatest danger.
-- Even the best speculator is ruined by abandoning his own rules.
+- Wall Street has nothing new in it. Speculation is ancient, because the people doing it do not change.
+- The large profits sit in the main swing, not in the daily wiggles, and they go to the trader who sits still.
+- Price travels the path of least resistance. Trade that path. Do not fight it.
+- Take a loss immediately and never average down. Hold what is making money and sell what is losing it.
+- Tips, inside talk and other people's views are the most dangerous thing a speculator can take in.
+- Even a gifted speculator goes broke by walking away from his own rules.
 
 ## Nothing new on Wall Street
 
-Edwin Lefèvre's book, serialized in the *Saturday Evening Post* in 1922 and 1923 and published as a book in 1923, is told in the first person by a speculator called Larry Livingston, a thinly fictionalized Jesse Livermore. Its first lesson comes in the opening chapter: there is nothing new in Wall Street, and there cannot be, because speculation is as old as the hills.
+Lefèvre ran the story in the *Saturday Evening Post* through 1922 and 1923, then issued it as a book in 1923. The narrator is Larry Livingston, a thin disguise for Jesse Livermore, talking in the first person. The opening chapter states the premise without decoration: nothing on Wall Street is new, and nothing can be, because speculation is as old as the hills.
 
-Livingston's point is that markets are driven by hope, fear and greed, and these do not change. A trader who learns how prices behaved in one boom or panic has learned how they will behave in the next, because the people buying and selling are the same kind of people.
+Hope, fear and greed move prices. Those motives stay put. Learn how a boom or a panic behaved once, and you have learned how the next one will behave, because the buyers and sellers are the same kind of people. The scenery changes. The crowd does not.
 
-His education begins as a boy chalking up prices in a brokerage office, where he learns to see patterns in the numbers. He takes that skill to the bucket shops, gambling parlors where customers bet on price changes without any shares changing hands, and beats them so consistently that he is barred from them, including the Cosmopolitan, the richest bucket shop in New England.
-
-Implication: study the history of booms and panics. The details differ, but the behavior that drives them repeats.
+Livermore's training starts as a boy chalking quotations in a brokerage office, where he learns to read patterns in the figures. He carries that skill into the bucket shops, parlors where customers wagered on price changes and no shares ever moved. He beats them so steadily that they shut him out, including the Cosmopolitan, the richest bucket shop in New England. The practical use of the history is plain. Study old booms and panics. The tape is different. The people are not.
 
 ## The big money is in the big moves
 
-The book's central lesson comes from an old trader called Partridge, who answers every request for advice with some version of the same remark: this is a bull market, you know. Livingston comes to see that Partridge meant the big money was not in the individual fluctuations but in the main movements, in sitting on a position through a long trend instead of trading in and out of it.
+An old trader named Partridge meets every request for advice with some version of one line: this is a bull market, you know. Livingston eventually understands him. The large money was never in the small fluctuations. It was in the main movement, in holding a position through a long trend instead of jumping in and out.
 
-He later puts it in his own words: it never was his thinking that made the big money, it was his sitting. Many traders are right early; few hold their positions long enough to collect.
+Livingston later says it in his own words: it never was his thinking that made the big money, it was his sitting. Plenty of traders are right early. Few stay long enough to collect. Livermore's edge is sitting with winners. Impulse trading gets out of a trend before the trend has paid.
 
-Prices, he argues, move along the line of least resistance. A trader should wait until the market shows which way that line runs, then trade in its direction, adding to the position as the market confirms it. But he qualifies the practice of pyramiding: a speculator ought not to buy a full position all at once, and should add only as the trade proves itself, not persistently and regardless of what the market is doing.
-
-Implication: Livermore's edge is sitting winners; impulse trading exits trends early.
+He argues that prices travel the line of least resistance. Wait until the market shows which way that line runs, then trade with it, adding only as the market confirms the trade. He qualifies pyramiding. Do not buy a full position at once. Add only as the trade proves itself, not persistently and regardless of what the market is doing. Size follows confirmation. Adding because you are impatient turns a sound idea into a large loss.
 
 ## Cut losses, never average down
 
-Livingston's rules on losses are absolute. "Of all speculative blunders there are few greater than trying to average a losing game." Adding to a losing position in the hope of recovering throws good money after bad. His positive rule is the mirror image: always sell what shows a loss and keep what shows a profit.
+Livingston treats losses as a closed subject. "Of all speculative blunders there are few greater than trying to average a losing game." Adding to a loser in the hope of getting even throws good money after bad. The matching rule is simple: always sell what shows a loss and keep what shows a profit.
 
-Most people do the opposite. They take small profits quickly, for the pleasure of being right, and hold losses in the hope of being proved right later. Livingston argues that a loss never hurt him once he took it; what did the damage was being wrong and not taking the loss.
+Most people reverse that. They snatch small profits for the pleasure of being right, and they sit on losses hoping to be proved right later. A loss never hurt him once he took it. The damage came from being wrong and refusing to take the loss.
 
-The mechanism is psychological. Hope keeps a trader in a losing position, and fear pushes him out of a winning one; both lead to small gains and large losses.
-
-Implication: predefined stop-outs prevent narrative drift; early profit-taking truncates winners.
+Hope keeps a trader in a loser. Fear pushes him out of a winner. Both produce small gains and large losses. A stop set in advance cuts off the story a trader tells himself about why this loss is special. Taking profits early cuts off the winners that were supposed to pay for the losses. The account then fills with small wins and a few disasters, which is the opposite of the payoff a speculator needs.
 
 ## Other people's judgment
 
-The book's costliest episodes come from abandoning his own judgment. In one, a respected cotton trader named Percy Thomas persuades Livingston to buy cotton against his own reading of the market. He holds a huge losing cotton position, about 440,000 bales, while selling a winning wheat position too early, and the episode wipes out nearly all he has. The lesson he draws is that a speculator must trade only on his own judgment, however eminent the person advising otherwise.
+The worst episodes come from dropping his own judgment. A respected cotton trader named Percy Thomas talks Livingston into buying cotton against his own reading of the market. He sits on a huge losing cotton position, about 440,000 bales, while selling a winning wheat position too early, and the episode wipes out nearly all he has. A speculator has to trade on his own judgment, however eminent the adviser.
 
-His successes come from the opposite. He sells Union Pacific short on his own reading of the market shortly before the 1906 San Francisco earthquake, though he admits luck played a part. In the panic of 1907 he makes a fortune shorting the falling market, then, at the request of leading bankers trying to stop the panic, covers his shorts and buys.
+The wins come from the opposite habit. He sells Union Pacific short on his own reading shortly before the 1906 San Francisco earthquake, though he admits luck played a part. In the panic of 1907 he makes a fortune shorting the falling market, then, at the request of leading bankers trying to stop the panic, covers the shorts and buys.
 
-The mechanism is that tips and advice substitute someone else's reasons for your own, so you cannot know when those reasons have stopped applying.
-
-Implication: tips are not acted on, however reliable their source seems. A position that cannot be explained in one's own terms is one that cannot be managed.
+A tip replaces your reasons with someone else's, so you cannot tell when those reasons have expired. A position you cannot explain in your own terms is a position you cannot manage. The source can be honest and experienced and still useless, because the trade was never yours.
 
 ## Corners, manipulation and ruin
 
-The later chapters turn to the larger game of corners and manipulation. Livingston corners the July cotton market and makes a million-dollar day. He takes a loss on a corn position when a Chicago operator named Stratton corners corn. During the First World War he goes long coffee, and coffee roasters complain to the government's Price Fixing Committee that he has cornered it; the price is fixed, and he makes no profit.
+The later chapters move into corners and manipulation. Livingston corners the July cotton market and makes a million-dollar day. He takes a loss on corn when a Chicago operator named Stratton corners that market. During the First World War he goes long coffee. Coffee roasters complain to the government's Price Fixing Committee that he has cornered it. The price is fixed, and he makes no profit.
 
-He also describes his bankruptcies. At one point he owes more than a million dollars, obtains releases from most of his creditors and later repays all of them in full, the last being a creditor owed $800 who had pestered him the most.
+He also records the bankruptcies. At one point he owes more than a million dollars, gets releases from most of his creditors, and later pays every one of them in full. The last was a creditor owed $800 who had pestered him the most.
 
-The mechanism the book shows is that the same speculator who wins by following rules loses by breaking them, through overconfidence, outside advice or forcing trades when the market offers nothing.
-
-Implication: success tempts larger, looser bets. The rules matter most just after they have produced wealth.
+The same speculator who wins by following rules loses by breaking them, through overconfidence, outside advice, or forcing trades when the market offers nothing. Success invites larger, looser bets. The rules matter most just after they have made money, because that is when the trader feels entitled to ignore them.
 
 ## Limits
 
