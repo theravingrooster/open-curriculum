@@ -1,6 +1,6 @@
 ## Thesis
 
-Quantum behavior is characterized by interference that cannot be explained by classical particles or classical waves; the probability of an event is the absolute square of a complex amplitude.
+Quantum behavior is characterized by interference that cannot be explained by classical particles or classical waves. The probability of an event is the absolute square of a complex amplitude.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ Quantum behavior is characterized by interference that cannot be explained by cl
 
 ## The double slit
 
-Feynman presents the double-slit experiment as the essential mystery. Electrons arrive as particles, yet the arrival rate shows an interference pattern. Any attempt to determine which slit an electron passed through eliminates the interference. The mathematical description uses complex amplitudes whose absolute squares are probabilities.
+The double-slit experiment is the essential mystery. Electrons arrive as particles, yet the arrival rate shows an interference pattern. Any attempt to determine which slit an electron passed through eliminates the interference. The mathematical description uses complex amplitudes whose absolute squares are probabilities. The same pattern is observed with light, with atoms, and with molecules. The rules are universal.
 
-He emphasizes that the same pattern is observed with light, with atoms, and with molecules. The rules are universal.
+Bullets through two holes would add arrival probabilities. Electrons add amplitudes first, then square the sum. Turning up the gun intensity does not wash out the fringes, which rules out accidental cooperation between electrons. A light flash that marks which slit was used destroys the pattern, because the alternatives become distinguishable and the exchange term in |φ₁ + φ₂|² vanishes.
 
-Bullets through two holes would add arrival probabilities; electrons add amplitudes first, then square the sum. Turning up the gun intensity does not wash out fringes, which rules out accidental cooperation between electrons. A light flash that marks which slit was used destroys the pattern because the alternatives become distinguishable and the exchange term in |φ₁ + φ₂|² vanishes.
-
-Implication: the interference pattern is not a property of the detector or of the slits. It is a property of the alternatives available to the particle. When the alternatives are distinguishable, the interference disappears.
+The interference pattern is not a property of the detector or of the slits. It is a property of the alternatives available to the particle. When the alternatives are distinguishable, the interference disappears. Probability is |φ|². Amplitudes add only while the routes remain indistinguishable.
 
 ## Official text
 

@@ -1,6 +1,6 @@
 ## Thesis
 
-The electric and magnetic fields mix under a Lorentz transformation; what is a pure electric field in one frame is a combination of electric and magnetic fields in another.
+The electric and magnetic fields mix under a Lorentz transformation. What is a pure electric field in one frame is a combination of electric and magnetic fields in another.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ The electric and magnetic fields mix under a Lorentz transformation; what is a p
 
 ## Field transformations
 
-Feynman derives the transformation rules by applying a Lorentz boost to the field tensor. A charge at rest produces only an electric field. In a frame where the charge is moving, the same field configuration contains a magnetic part. The magnetic field of a moving charge is therefore not an independent entity; it is the electric field seen from a different frame.
+Apply a Lorentz boost to the field tensor. A charge at rest produces only an electric field. In a frame where the charge is moving, the same field configuration contains a magnetic part. The magnetic field of a moving charge is therefore not an independent entity. It is the electric field seen from a different frame. A pure electric field in one frame acquires a magnetic component in a moving frame.
 
-He checks that the Lorentz force transforms correctly between frames.
+The combinations E² − c²B² and E·B are Lorentz invariants. They classify configurations. A null field has E parallel to B with E = cB. A pure E or B in one frame has E·B = 0. A uniform B seen from a frame moving across it becomes a combination of B and an induced E, which is the motional emf of a moving conductor written in relativity. The force on a charge transforms consistently with the relativistic transformation of momentum.
 
-The invariants E² − c²B² and E·B classify configurations: a null field has E ∥ B with E = cB; a pure E or B in one frame has E·B = 0. A uniform B seen from a frame moving across it becomes a combination of B and an induced E, giving the motional emf of a moving conductor in relativity.
-
-Implication: electric and magnetic fields are not separate physical objects. They are different components of a single tensor, and a change of frame mixes them.
+Electric and magnetic fields are not separate physical objects. They are different components of a single tensor, and a change of frame mixes them. Calculations that treat B as extra physics, rather than as transformed E, miss that mixing.
 
 ## Official text
 

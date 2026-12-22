@@ -1,24 +1,22 @@
 ## Thesis
 
-Real fluids have viscosity; the viscous term in the Navier-Stokes equation produces drag, boundary layers, and turbulence.
+Real fluids have viscosity. The viscous term in the Navier-Stokes equation produces drag, boundary layers, and turbulence.
 
 ## The main ideas
 
 - Viscosity is the transport of momentum across streamlines.
 - The Reynolds number Re = ρvL/η measures the relative importance of inertia and viscosity.
-- At low Re the flow is laminar; at high Re it becomes turbulent.
+- At low Re the flow is laminar. At high Re it becomes turbulent.
 - The boundary layer is the thin region near a surface where viscosity matters.
 - The drag on a body at high Re is dominated by the pressure difference caused by separation.
 
 ## Viscosity and turbulence
 
-Feynman adds the viscous term to Euler's equation and defines the Reynolds number. He describes the transition from laminar to turbulent flow and the role of the boundary layer. Separation of the boundary layer produces a wake and a large pressure drag.
+Viscosity is the transport of momentum across streamlines. Add the viscous term to Euler’s equation and the Navier-Stokes equation appears. The Reynolds number Re = ρvL/η measures the relative importance of inertia and viscosity. At low Re the flow is laminar. At high Re it becomes turbulent. Poiseuille flow in a pipe gives a parabolic velocity profile and a flow rate proportional to the pressure gradient and to R⁴/(ηL).
 
-He notes that the ideal-fluid theory of the previous chapter fails completely for drag; viscosity, however small, changes the qualitative behavior at high Reynolds number.
+The boundary layer is the thin region near a surface where viscosity matters. Skin friction on a flat plate grows the boundary-layer thickness downstream. Separation of the boundary layer produces a wake and a large pressure drag. Turbulent eddies at high Re mix momentum and raise drag coefficients above laminar predictions. The ideal-fluid theory of the previous chapter fails completely for drag. Viscosity, however small, changes the qualitative behavior at high Reynolds number.
 
-Poiseuille flow in a pipe gives a parabolic velocity profile and a flow rate proportional to pressure gradient and R⁴/(ηL). Skin friction on a flat plate grows the boundary-layer thickness downstream, while turbulent eddies at high Re mix momentum and raise drag coefficients above laminar predictions.
-
-Implication: the drag on an object moving through a fluid cannot be calculated from ideal-fluid theory. Viscosity, even when small, controls the boundary layer and the wake.
+The drag on an object moving through a fluid cannot be calculated from ideal-fluid theory. Viscosity, even when small, controls the boundary layer and the wake.
 
 ## Official text
 

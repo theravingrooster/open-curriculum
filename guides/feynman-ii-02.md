@@ -1,26 +1,24 @@
 ## Thesis
 
-Vector fields are analyzed through the gradient of a scalar potential, the divergence measuring local source strength, and the curl measuring local circulation; Maxwell’s laws are compactly written with these operators.
+Vector fields are analyzed through the gradient of a scalar potential, the divergence measuring local source strength, and the curl measuring local circulation. Maxwell’s laws are compactly written with these operators.
 
 ## The main ideas
 
 - The gradient ∇f points uphill in f with magnitude equal to the steepest rate of increase.
 - Divergence ∇·F at a point is the limit of outward flux per unit volume through a shrinking box.
-- Curl ∇×F measures circulation per unit area; zero curl means the field is locally conservative (no vortex).
-- Laplacian ∇² appears as divergence of gradient in potential equations.
+- Curl ∇×F measures circulation per unit area. Zero curl means the field is locally conservative, with no vortex.
+- The Laplacian ∇² appears as divergence of gradient in potential equations.
 - Fluids, heat flow, and electromagnetism share the same differential vocabulary.
 
 ## Differential calculus of vector fields
 
-Feynman introduces the del operator with components ∂/∂x, ∂/∂y, ∂/∂z and shows geometric pictures: divergence as “stuff spreading out,” curl as “swirl.” He calculates divergence and curl for representative fields, including radial and rotational patterns.
+The del operator has components ∂/∂x, ∂/∂y, ∂/∂z. Divergence is stuff spreading out of a point. Curl is swirl around a point. Those pictures are the content of the operators. A radial field from a point source has divergence concentrated at the origin and zero curl away from it. A rotational field around a line has curl concentrated on the line and zero divergence away from it.
 
-The mechanism is local linearization: any smooth field near a point is described by its value, gradient, divergence, and curl. Electrostatic E fields have zero curl and divergence proportional to charge density; magnetic B has zero divergence and curl proportional to current (in steady state).
+Near a point, any smooth field is described by its value, its gradient, its divergence, and its curl. That local linearization is why the operators suffice. Electrostatic E has zero curl, and its divergence is proportional to charge density. Magnetic B has zero divergence, and in the steady state its curl is proportional to current.
 
-Worked examples include the field of a point source and a vortex line so the operators produce familiar inverse-square and circulating patterns with explicit arithmetic.
+The Laplacian of 1/r vanishes away from the origin. Singular sources hide inside divergence or curl statements that look empty until a small shell is integrated. Work the arithmetic on the point-source field and the vortex line, and the operators produce the familiar inverse-square and circulating patterns.
 
-The Laplacian of 1/r vanishes away from the origin, showing how singular sources hide inside seemingly empty divergence or curl statements that appear only after integrating over a small shell.
-
-Implication: divergence signals sources and curl signals vortices; the choice between scalar and vector potentials follows.
+Divergence signals sources. Curl signals vortices. If the curl vanishes, a scalar potential can carry the field. If the divergence vanishes, a vector potential can. Maxwell’s laws use this vocabulary.
 
 ## Official text
 

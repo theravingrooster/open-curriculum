@@ -12,11 +12,11 @@ A cavity resonator is a closed conducting box in which electromagnetic standing 
 
 ## Standing waves in a box
 
-Feynman solves Maxwell's equations inside a rectangular box with perfectly conducting walls. The boundary conditions force the tangential E to vanish on the walls, which quantizes the wave numbers. The lowest mode of a cubic cavity has frequency c/(√2 L).
+Solve Maxwell’s equations inside a rectangular box with perfectly conducting walls. The boundary conditions force the tangential E to vanish on the walls, which quantizes the wave numbers. An integer number of half-wavelengths must fit in each dimension. The lowest mode of a cubic cavity has frequency c/(√2 L). Energy is stored in the oscillating electric and magnetic fields.
 
-He estimates the energy loss due to the finite conductivity of real walls and shows that the decay time can be many thousands of cycles. The same ideas apply to microwave cavities used in accelerators and in atomic clocks.
+Real walls have finite conductivity, so energy is lost to wall resistance. The decay time can still be many thousands of cycles. The Q is high because the fields are confined. The same ideas apply to microwave cavities used in accelerators and in atomic clocks. A cavity can serve as a frequency standard or as an energy-storage element.
 
-Implication: a closed conducting cavity supports electromagnetic oscillations only at discrete frequencies fixed by its size. Those frequencies are stable and can serve as standards.
+A closed conducting cavity supports electromagnetic oscillations only at discrete frequencies fixed by its size. Those frequencies are stable and can serve as standards. Change the size and the frequencies move. Confine the fields and the Q stays high.
 
 ## Official text
 

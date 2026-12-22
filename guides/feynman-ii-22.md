@@ -6,19 +6,17 @@ In alternating-current circuits the voltages and currents can be represented by 
 
 - A sinusoidal voltage V = V₀ e^{iωt} produces a current of the same frequency in a linear circuit.
 - The impedance of a resistor is R, of an inductor is iωL, of a capacitor is 1/(iωC).
-- Impedances in series add; admittances in parallel add.
+- Impedances in series add. Admittances in parallel add.
 - Resonance occurs when the imaginary part of the impedance vanishes.
 - The average power is (1/2) Re(V I*).
 
 ## Complex impedance
 
-Feynman introduces the complex representation because differentiation with respect to time becomes multiplication by iω. The circuit equations then become algebraic. He works the series RLC circuit and finds the resonance condition ω = 1/√(LC). At resonance the current is limited only by the resistance.
+A sinusoidal drive is written V = V₀ e^{iωt}. Differentiation with respect to time becomes multiplication by iω, so the circuit equations become algebraic. In a linear circuit the current has the same frequency. The impedance of a resistor is R, of an inductor is iωL, of a capacitor is 1/(iωC). Impedances in series add. Admittances in parallel add.
 
-He also discusses the Q of a circuit and the sharpness of the resonance. High-Q circuits store energy for many cycles before dissipating it.
+In a series RLC circuit, resonance occurs when the imaginary part of the impedance vanishes, at ω = 1/√(LC). At resonance the current is limited only by the resistance. The Q of a circuit measures the sharpness of the resonance. High-Q circuits store energy for many cycles before dissipating it. For parallel RLC, admittances add and resonance again requires zero imaginary part of the total impedance seen by the source.
 
-For parallel RLC, admittances add and resonance again requires zero imaginary part of the total impedance seen by the source. Transformers match impedances between stages because the ratio of primary to secondary voltage equals the turns ratio, while the reflected impedance scales with the square of that ratio.
-
-Implication: complex impedances turn AC circuits into algebra; physical current is the real part of the solution.
+Transformers match impedances between stages because the ratio of primary to secondary voltage equals the turns ratio, while the reflected impedance scales with the square of that ratio. The average power is (1/2) Re(V I*). Complex impedances turn AC circuits into algebra. Physical current is the real part of the solution.
 
 ## Official text
 

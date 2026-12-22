@@ -1,6 +1,6 @@
 ## Thesis
 
-The time dependence of a quantum amplitude is given by a phase factor e^{-iEt/ℏ}; when several energies are present the relative phases produce oscillations.
+The time dependence of a quantum amplitude is given by a phase factor e^{-iEt/ℏ}. When several energies are present the relative phases produce oscillations.
 
 ## The main ideas
 
@@ -12,13 +12,11 @@ The time dependence of a quantum amplitude is given by a phase factor e^{-iEt/�
 
 ## Phase evolution
 
-Feynman states the rule for the time dependence of an energy eigenstate and then considers a superposition. The probability of finding the system in one or the other of two states oscillates at the Bohr frequency (E₁ − E₂)/ℏ. He identifies the Hamiltonian as the operator that generates the time evolution.
+A state of definite energy E evolves by the phase factor e^{-iEt/ℏ}. For a single energy eigenstate the probability is constant, because the absolute square of a pure phase is 1. A superposition of two energies is different. The relative phase changes with time, and the probability of finding the system in one or the other of two states oscillates at the Bohr frequency (E₁ − E₂)/ℏ.
 
-The chapter sets up the machinery used in all later time-dependent problems.
+If |ψ⟩ = a|1⟩ + b|2⟩ with energies E₁ and E₂, the probability |a|² oscillates at frequency ω = (E₂ − E₁)/ℏ while |b|² oscillates oppositely, so total probability stays unity. That beat frequency is the Bohr condition of atomic spectroscopy expressed in time rather than in space. The Hamiltonian determines the energy and therefore the time dependence. The same rule applies in every quantum system.
 
-If |ψ⟩ = a|1⟩ + b|2⟩ with energies E₁ and E₂, the probability |a|² oscillates at frequency ω = (E₂ − E₁)/ℏ while |b|² oscillates oppositely so total probability stays unity. That beat frequency is the Bohr wavelength of atomic spectroscopy expressed in time rather than in space.
-
-Implication: the time dependence of any quantum state is fixed once its decomposition into energy eigenstates is known. Relative phases produce observable oscillations.
+The time dependence of any quantum state is fixed once its decomposition into energy eigenstates is known. Relative phases produce observable oscillations. Absolute phases of a single eigenstate do not.
 
 ## Official text
 

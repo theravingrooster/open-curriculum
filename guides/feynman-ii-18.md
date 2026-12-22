@@ -1,22 +1,22 @@
 ## Thesis
 
-Maxwell's addition of the displacement current makes the equations of electromagnetism consistent with charge conservation and predicts electromagnetic waves that travel at the speed of light.
+Maxwell’s addition of the displacement current makes the equations of electromagnetism consistent with charge conservation and predicts electromagnetic waves that travel at the speed of light.
 
 ## The main ideas
 
-- Ampère's law as stated for steady currents is incomplete; the displacement current ε₀ ∂E/∂t must be added.
-- The full set of Maxwell's equations in vacuum is then ∇·E = ρ/ε₀, ∇·B = 0, ∇×E = −∂B/∂t, ∇×B = μ₀ J + μ₀ ε₀ ∂E/∂t.
+- Ampère’s law as stated for steady currents is incomplete. The displacement current ε₀ ∂E/∂t must be added.
+- The full set of Maxwell’s equations in vacuum is then ∇·E = ρ/ε₀, ∇·B = 0, ∇×E = −∂B/∂t, ∇×B = μ₀ J + μ₀ ε₀ ∂E/∂t.
 - These equations imply that electromagnetic waves propagate at c = 1/√(μ₀ ε₀).
 - The displacement current is required for consistency with the continuity equation.
 - Light is an electromagnetic wave.
 
 ## The displacement current
 
-Feynman shows that the original Ampère law, ∇×B = μ₀ J, contradicts charge conservation when charge is accumulating. The fix is to add the term μ₀ ε₀ ∂E/∂t. With that term the divergence of the right-hand side vanishes whenever the continuity equation holds.
+The original Ampère law, ∇×B = μ₀ J, contradicts charge conservation when charge is accumulating. Take the divergence of both sides. The left side vanishes because the divergence of a curl is zero. The right side is μ₀ ∇·J, which is not zero when charge is piling up. The fix is to add the term μ₀ ε₀ ∂E/∂t. With that term the divergence of the right-hand side vanishes whenever the continuity equation holds.
 
-He then derives the wave equation for the fields in free space. The speed that appears is 1/√(μ₀ ε₀), which equals the measured speed of light. The identification of light with electromagnetic waves follows at once.
+The completed vacuum set is ∇·E = ρ/ε₀, ∇·B = 0, ∇×E = −∂B/∂t, and ∇×B = μ₀ J + μ₀ ε₀ ∂E/∂t. In free space these equations yield a wave equation for the fields. The speed that appears is 1/√(μ₀ ε₀), which equals the measured speed of light. Light is an electromagnetic wave.
 
-Implication: the displacement current is not an optional correction. Without it the equations are inconsistent with charge conservation, and electromagnetic waves do not exist.
+The displacement current is required, not optional. Without it the equations are inconsistent with charge conservation, and electromagnetic waves do not exist. Every later radiation calculation in the volume rests on that added term.
 
 ## Official text
 
