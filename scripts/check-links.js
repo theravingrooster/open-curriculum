@@ -1,7 +1,9 @@
 #!/usr/bin/env node
 // Fails if any internal link or asset reference in dist/ is broken.
 // Resolves links the way Vercel serves the site (cleanUrls, vercel.json rewrites)
-// and checks #fragments against element ids. Run after the build: node scripts/check-links.js
+// and checks #fragments against element ids. Also fails if built HTML still emits
+// internal .html hrefs (those cause 308 redirects under cleanUrls).
+// Run after the build: node scripts/check-links.js
 const fs = require('fs');
 const path = require('path');
 
@@ -29,12 +31,19 @@ function idsOf(file) {
   return ids.get(file);
 }
 
+// Resolve a filesystem path the way cleanUrls serves it:
+//   /           → dist/index.html
+//   /foo        → dist/foo.html or dist/foo/index.html
+//   /foo.html   → dist/foo.html (legacy; still resolvable)
 function resolve(target) {
-  const candidates = target.endsWith('/') ? [target + 'index.html'] : [target, target + '.html', path.join(target, 'index.html')];
+  const candidates = target.endsWith('/') || target === DIST || target === DIST + path.sep
+    ? [path.join(target, 'index.html')]
+    : [target, target + '.html', path.join(target, 'index.html')];
   return candidates.find((c) => fs.existsSync(c) && fs.statSync(c).isFile());
 }
 
 const broken = [];
+const htmlHrefs = [];
 let checked = 0;
 for (const file of files) {
   const ext = path.extname(file);
@@ -50,19 +59,35 @@ for (const file of files) {
     const [pathPart, frag] = ref.split('#');
     const clean = decodeURIComponent(pathPart.split('?')[0]);
     const rel = path.relative(ROOT, file);
+
+    // Internal page links should be extensionless (assets like styles.css are fine).
+    if (ext === '.html' && /\.html(?:$|[?#])/i.test(raw) && !/\.(?:css|js|svg|png|jpg|jpeg|gif|webp|ico)(?:$|[?#])/i.test(raw)) {
+      htmlHrefs.push(`${rel}: ${raw}`);
+    }
+
     if (clean === '' && frag === undefined) { broken.push(`${rel}: empty link`); continue; }
     let target;
     if (clean === '') target = file;
     else {
-      const abs = clean.startsWith('/') ? path.join(DIST, clean) : path.join(path.dirname(file), clean);
+      const abs = clean.startsWith('/')
+        ? path.join(DIST, clean === '/' ? '' : clean)
+        : path.join(path.dirname(file), clean);
       if (!abs.startsWith(DIST)) { broken.push(`${rel}: ${raw} (outside the site)`); continue; }
-      const urlPath = '/' + path.relative(DIST, abs).split(path.sep).join('/');
-      target = resolve(abs);
-      if (!target && routed.has(urlPath)) continue;
+      const urlPath = '/' + path.relative(DIST, abs).split(path.sep).join('/').replace(/\/$/, '');
+      const urlPathSlash = urlPath === '/' ? '/' : urlPath;
+      target = resolve(abs === DIST ? DIST + path.sep : abs);
+      if (!target && (routed.has(urlPathSlash) || routed.has(urlPathSlash + '/'))) continue;
     }
     if (!target) { broken.push(`${rel}: ${raw}`); continue; }
     if (frag && target.endsWith('.html') && !idsOf(target).has(frag)) broken.push(`${rel}: ${raw} (no id="${frag}")`);
   }
+}
+
+if (htmlHrefs.length) {
+  console.error(`Link check failed: ${htmlHrefs.length} internal .html href(s) (use extensionless URLs)\n` +
+    htmlHrefs.slice(0, 40).map((b) => '  ✗ ' + b).join('\n') +
+    (htmlHrefs.length > 40 ? `\n  … and ${htmlHrefs.length - 40} more` : ''));
+  process.exit(1);
 }
 
 if (broken.length) {

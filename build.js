@@ -105,8 +105,8 @@ const esc = (s) => String(s)
   .replace(/</g, '&lt;')
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
-const guideHref = (b, prefix) => `${prefix}readings/${b.slug}.html`;
-const trackHref = (t, prefix) => (t.id === FEYNMAN_TRACK ? `${prefix}science.html` : `${prefix}tracks/${t.id}.html`);
+const guideHref = (b) => `/readings/${b.slug}`;
+const trackHref = (t) => (t.id === FEYNMAN_TRACK ? '/science' : `/tracks/${t.id}`);
 
 function chapterCodeAndTitle(b) {
   const parsed = parseFeynmanChapter(b.slug);
@@ -116,22 +116,35 @@ function chapterCodeAndTitle(b) {
   return { code, title: stripped || b.title };
 }
 
-function bookItem(b, prefix) {
+function bookSearchMeta(b) {
+  const trackNames = (b.tracks || []).map((id) => {
+    const t = trackById.get(id);
+    if (!t) return '';
+    if (id === FEYNMAN_TRACK) return 'Science Feynman Lectures';
+    return `${t.label} ${t.name}`;
+  }).filter(Boolean).join(' ');
+  const topicNames = (b.topics || []).map((id) => (topicById.get(id) || {}).name || id).join(' ');
+  return { trackNames, topicNames };
+}
+
+function bookItem(b) {
+  const meta = bookSearchMeta(b);
+  const attrs = ` data-title="${esc(b.title)}" data-author="${esc(b.author)}" data-track-names="${esc(meta.trackNames)}" data-topics="${esc(meta.topicNames)}"`;
   const inner = `<span class="title">${esc(b.title)}</span><span class="who">${esc(b.author)}</span>`;
   return isPublished(b)
-    ? `<li><a href="${guideHref(b, prefix)}">${inner}</a></li>`
-    : `<li><span class="row">${inner}</span></li>`;
+    ? `<li${attrs}><a href="${guideHref(b)}">${inner}</a></li>`
+    : `<li${attrs}><span class="row">${inner}</span></li>`;
 }
 
 const NAV = [
-  ['library', 'Library', 'library.html'],
-  ['science', 'Science', 'science.html'],
-  ['mission', 'Mission', 'mission.html'],
+  ['library', 'Library', '/library'],
+  ['science', 'Science', '/science'],
+  ['mission', 'Mission', '/mission'],
 ];
 
 function layout({ title, body, prefix = '', active = '', head = '', footer = '' }) {
   const nav = NAV.map(([id, label, href]) =>
-    `        <a${id === active ? ' class="active"' : ''} href="${prefix}${href}">${label}</a>`).join('\n');
+    `        <a${id === active ? ' class="active"' : ''} href="${href}">${label}</a>`).join('\n');
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -148,7 +161,7 @@ function layout({ title, body, prefix = '', active = '', head = '', footer = '' 
 <body>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="${prefix}index.html"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
+      <a class="brand" href="/"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
       <nav>
 ${nav}
       </nav>
@@ -174,7 +187,7 @@ const trackCards = `<div class="tracks home-tracks">
 ${bookTracks.map((t) => {
   // Volume overview pages live under Science; exclude them so card totals match the 93 core books.
   const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
-  return `        <a class="track" href="${trackHref(t, '')}">
+  return `        <a class="track" href="${trackHref(t)}">
           <div class="n">${t.label}</div>
           <h3>${esc(t.name)}</h3>
           <p>${esc(t.description)}</p>
@@ -251,7 +264,7 @@ function authorItem(a, prefix, copy) {
     : '';
   const inner = `${quote}${face}<span class="name">${esc(a.name)}</span>`;
   if (!a.guide) return `<li class="author">${inner}</li>`;
-  return `<li class="author"><a href="${guideHref(a.guide, prefix)}"${copy ? ' tabindex="-1"' : ''}>${inner}</a></li>`;
+  return `<li class="author"><a href="${guideHref(a.guide)}"${copy ? ' tabindex="-1"' : ''}>${inner}</a></li>`;
 }
 
 const shownAuthors = (() => {
@@ -323,18 +336,18 @@ for (const p of STATIC_PAGES) {
 
 // ---------- science curriculum (data-driven) ----------
 
-function scienceChapterLink(b, prefix = '') {
+function scienceChapterLink(b) {
   const { code, title } = chapterCodeAndTitle(b);
   const label = code ? `${code} ${title}` : b.title;
-  if (isPublished(b)) return `<a href="${guideHref(b, prefix)}">${esc(label)}</a>`;
+  if (isPublished(b)) return `<a href="${guideHref(b)}">${esc(label)}</a>`;
   return `<span>${esc(label)}</span>`;
 }
 
-function scienceChapterRow(b, prefix = '') {
+function scienceChapterRow(b) {
   const { code, title } = chapterCodeAndTitle(b);
   const inner = `<span class="chap-code">${esc(code)}</span><span class="chap-title">${esc(title)}</span>`;
   return isPublished(b)
-    ? `<li><a href="${guideHref(b, prefix)}">${inner}</a></li>`
+    ? `<li><a href="${guideHref(b)}">${inner}</a></li>`
     : `<li><span class="row">${inner}</span></li>`;
 }
 
@@ -381,7 +394,7 @@ const scienceVolumes = (scienceRoutes.volumes || []).map((vol) => {
   const chapters = feynmanChapters.filter((b) => b.slug.startsWith(vol.slugPrefix));
   const overview = bookBySlug.get(vol.overview);
   const overviewLink = overview && isPublished(overview)
-    ? `<a class="volume-overview-link" href="${guideHref(overview, '')}">Volume overview →</a>`
+    ? `<a class="volume-overview-link" href="${guideHref(overview)}">Volume overview →</a>`
     : '';
   return `    <section class="science-volume" id="${vol.id}">
       <div class="science-volume-head">
@@ -443,29 +456,30 @@ pages.set('library.html', layout({
     <div class="wrap">
       <p class="kicker">The library</p>
       <h1>Every book, by track.</h1>
-      <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides. Published guides are linked; drafts are listed without a page yet.</p>
+      <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides.</p>
       <div class="library-search">
         <label class="sr-only" for="library-search">Search books</label>
-        <input id="library-search" type="search" placeholder="Search by title or author…" autocomplete="off" />
+        <input id="library-search" type="search" placeholder="Search by title, author, track, or topic…" autocomplete="off" />
       </div>
     </div>
   </div>
 
-  <section>
+  <section class="library-filter">
     <div class="wrap">
-      <div class="tracks track-filter" role="group" aria-label="Show books from">
-        <button type="button" class="track filter-box is-active" data-track="all" aria-pressed="true">
-          <span class="n">All</span>
-          <span class="name">All tracks</span>
-        </button>
-${bookTracks.map((t) => `        <button type="button" class="track filter-box" data-track="${t.id}" aria-pressed="false">
-          <span class="n">${t.label}</span>
-          <span class="name">${esc(t.name)}</span>
-        </button>`).join('\n')}
-        <button type="button" class="track filter-box" data-track="${FEYNMAN_TRACK}" aria-pressed="false">
-          <span class="n">Science</span>
-          <span class="name">Feynman Lectures</span>
-        </button>
+      <div class="filter-bar" data-filter-bar>
+        <div class="filter-chips" role="group" aria-label="Show books from">
+          <button type="button" class="filter-chip is-active" data-track="all" aria-pressed="true">All</button>
+${bookTracks.map((t) => `          <button type="button" class="filter-chip" data-track="${t.id}" aria-pressed="false">${esc(t.name.replace(/^The /, ''))}</button>`).join('\n')}
+          <button type="button" class="filter-chip" data-track="${FEYNMAN_TRACK}" aria-pressed="false">Science / Feynman</button>
+        </div>
+        <button type="button" class="filter-chip filter-toggle" data-filter-toggle hidden aria-expanded="false">Filters</button>
+      </div>
+      <div class="library-status" aria-live="polite">
+        <p class="library-count" data-library-count></p>
+        <div class="library-empty" data-library-empty hidden>
+          <p data-empty-message></p>
+          <button type="button" class="btn ghost library-reset" data-library-reset>Clear search and filters</button>
+        </div>
       </div>
     </div>
   </section>
@@ -473,19 +487,19 @@ ${bookTracks.map((t) => `        <button type="button" class="track filter-box" 
   <section class="library-list">
     <div class="wrap">
       <div class="toc">
-${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}">
-          <h2><a href="${trackHref(t, '')}">${t.label} — ${esc(t.name)}</a></h2>
+${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}" data-track-label="${esc(t.name)}">
+          <h2><a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a></h2>
           <p class="desc">${esc(t.description)}</p>
           <ul class="toc-list">
-${booksInTrack(t.id).map((b) => '            ' + bookItem(b, '')).join('\n')}
+${booksInTrack(t.id).map((b) => '            ' + bookItem(b)).join('\n')}
           </ul>
         </div>`).join('\n\n')}
 
-        <div class="toc-track" id="${FEYNMAN_TRACK}">
-          <h2><a href="science.html">Science Curriculum — Feynman Lectures</a></h2>
-          <p class="desc">${esc(trackById.get(FEYNMAN_TRACK).description)} See the full curriculum with study routes on the <a href="science.html">Science</a> page.</p>
+        <div class="toc-track" id="${FEYNMAN_TRACK}" data-track-label="Science Feynman Lectures">
+          <h2><a href="/science">Science Curriculum — Feynman Lectures</a></h2>
+          <p class="desc">${esc(trackById.get(FEYNMAN_TRACK).description)} See the full curriculum with study routes on the <a href="/science">Science</a> page.</p>
           <ul class="toc-list">
-${feynmanChapters.map((b) => '            ' + bookItem(b, '')).join('\n')}
+${feynmanChapters.map((b) => '            ' + bookItem(b)).join('\n')}
           </ul>
         </div>
       </div>
@@ -518,13 +532,13 @@ bookTracks.forEach((t, i) => {
 ${levels.map((lv) => `      <div class="topic">
         <h3>Level ${lv}</h3>
         <ul class="readings">
-${list.filter((b) => b.level === lv).map((b) => '          ' + bookItem(b, '../')).join('\n')}
+${list.filter((b) => b.level === lv).map((b) => '          ' + bookItem(b)).join('\n')}
         </ul>
       </div>`).join('\n')}
     </div>
   </section>`,
-    footer: `${prev ? `<a href="${prev.id}.html">← ${esc(prev.name)}</a>` : `<span>${t.label} of ${ROMAN[bookTracks.length - 1] || bookTracks.length}</span>`}
-      ${next ? `<a href="${next.id}.html">Next: ${esc(next.name)} →</a>` : ''}`,
+    footer: `${prev ? `<a href="${trackHref(prev)}">← ${esc(prev.name)}</a>` : `<span>${t.label} of ${ROMAN[bookTracks.length - 1] || bookTracks.length}</span>`}
+      ${next ? `<a href="${trackHref(next)}">Next: ${esc(next.name)} →</a>` : ''}`,
   }));
 });
 
@@ -548,7 +562,7 @@ ${(data.topics || []).map((tp) => `      <div class="topic" id="${tp.id}">
         <h3>${esc(tp.name)}</h3>
         <p class="desc">${esc(tp.description)}</p>
         <ul class="readings">
-${books.filter((b) => (b.topics || []).includes(tp.id)).map((b) => '          ' + bookItem(b, '')).join('\n')}
+${books.filter((b) => (b.topics || []).includes(tp.id)).map((b) => '          ' + bookItem(b)).join('\n')}
         </ul>
       </div>`).join('\n')}
     </div>
@@ -582,7 +596,7 @@ function inline(s, ctx) {
     .replace(/\[\[([a-z0-9-]+)\]\]/g, (m, slug) => {
       const b = bookBySlug.get(slug);
       if (!b) { errors.push(`${ctx}: [[${slug}]] is not a book in data/curriculum.json`); return m; }
-      return isPublished(b) && !b.hidden ? `<a href="${b.slug}.html"><em>${esc(b.title)}</em></a>` : `<em>${esc(b.title)}</em>`;
+      return isPublished(b) && !b.hidden ? `<a href="${guideHref(b)}"><em>${esc(b.title)}</em></a>` : `<em>${esc(b.title)}</em>`;
     })
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
     .replace(/\*\*([^\*\n]+)\*\*/g, '<strong>$1</strong>')
@@ -645,10 +659,10 @@ books.filter(isPublished).forEach((b) => {
   const prev = list[idx - 1];
   const next = list[idx + 1];
   const kicker = feynman
-    ? `<a href="../science.html">Science Curriculum</a> · <a href="../science.html#${feynman.sectionId}">Volume ${feynman.roman}</a>`
-    : tracksOf.map((t) => `<a href="../${t.id === FEYNMAN_TRACK ? 'science.html' : `tracks/${t.id}.html`}">${t.label} — ${esc(t.name)}</a>`).join(' · ');
+    ? `<a href="/science">Science Curriculum</a> · <a href="/science#${feynman.sectionId}">Volume ${feynman.roman}</a>`
+    : tracksOf.map((t) => `<a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a>`).join(' · ');
   const volumeLink = feynman && !feynman.isChapter
-    ? `\n    <p class="volume-chapters-link"><a href="../science.html#${feynman.sectionId}">Browse Volume ${feynman.roman} chapters →</a></p>`
+    ? `\n    <p class="volume-chapters-link"><a href="/science#${feynman.sectionId}">Browse Volume ${feynman.roman} chapters →</a></p>`
     : '';
   const startLabel = feynman && feynman.isChapter
     ? 'Start of the Feynman Lectures'
@@ -664,8 +678,8 @@ books.filter(isPublished).forEach((b) => {
     <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>${volumeLink}
 ${body}
   </article>`,
-    footer: `${prev ? `<a href="${prev.slug}.html">← ${esc(prev.title)}</a>` : `<span>${startLabel}</span>`}
-      ${next ? `<a href="${next.slug}.html">Next: ${esc(next.title)} →</a>` : ''}`,
+    footer: `${prev ? `<a href="${guideHref(prev)}">← ${esc(prev.title)}</a>` : `<span>${startLabel}</span>`}
+      ${next ? `<a href="${guideHref(next)}">Next: ${esc(next.title)} →</a>` : ''}`,
   }));
 });
 

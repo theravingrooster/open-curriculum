@@ -1,16 +1,90 @@
 // Library track filter and search.
-// Track boxes filter by track id. Search input filters books by title or author text.
-// Both can be active: search narrows the currently selected track (or all).
+// Chips filter by track id. Search matches title, author, track name, and topics
+// (accent-insensitive). Both can be active. Search state syncs to ?q= in the URL.
 (function () {
-  var boxes = Array.prototype.slice.call(document.querySelectorAll('.filter-box'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.filter-chip[data-track]'));
   var sections = Array.prototype.slice.call(document.querySelectorAll('.toc-track'));
   var search = document.getElementById('library-search');
-  if (!boxes.length && !search) return;
+  var filterBar = document.querySelector('[data-filter-bar]');
+  var chipRow = document.querySelector('.filter-chips');
+  var filterToggle = document.querySelector('[data-filter-toggle]');
+  var countEl = document.querySelector('[data-library-count]');
+  var emptyEl = document.querySelector('[data-library-empty]');
+  var emptyMsg = document.querySelector('[data-empty-message]');
+  var resetBtn = document.querySelector('[data-library-reset]');
+  if (!chips.length && !search) return;
 
   var currentTrack = 'all';
+  var filtersForcedOpen = false;
+
+  function sectionCount(section) {
+    var list = section.querySelector('.toc-list');
+    return list ? list.children.length : 0;
+  }
+
+  function trackPoolSize() {
+    if (currentTrack === 'all') {
+      return sections.reduce(function (n, section) { return n + sectionCount(section); }, 0);
+    }
+    var section = document.getElementById(currentTrack);
+    return section ? sectionCount(section) : 0;
+  }
+
+  function normalize(s) {
+    return String(s || '')
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase();
+  }
+
+  function itemText(li) {
+    return normalize([
+      li.getAttribute('data-title'),
+      li.getAttribute('data-author'),
+      li.getAttribute('data-track-names'),
+      li.getAttribute('data-topics'),
+      li.textContent
+    ].join(' '));
+  }
+
+  function syncUrl() {
+    if (!window.history || !history.replaceState) return;
+    var params = new URLSearchParams();
+    if (currentTrack !== 'all') params.set('track', currentTrack);
+    var q = search && search.value.trim();
+    if (q) params.set('q', q);
+    var qs = params.toString();
+    history.replaceState(null, '', location.pathname + (qs ? '?' + qs : '') + location.hash);
+  }
+
+  function updateFilterCollapse(q) {
+    if (!filterBar) return;
+    var searching = !!q;
+    filterBar.classList.toggle('is-searching', searching);
+    filterBar.classList.toggle('is-collapsed', searching && !filtersForcedOpen);
+    if (filterToggle) {
+      filterToggle.hidden = !searching;
+      filterToggle.setAttribute('aria-expanded', searching && filtersForcedOpen ? 'true' : 'false');
+      if (filtersForcedOpen) {
+        filterToggle.textContent = 'Hide filters';
+        filterToggle.classList.toggle('is-active', currentTrack !== 'all');
+      } else if (currentTrack !== 'all') {
+        var active = chips.find(function (c) { return c.getAttribute('data-track') === currentTrack; });
+        filterToggle.textContent = active ? active.textContent.trim() : 'Filters';
+        filterToggle.classList.add('is-active');
+      } else {
+        filterToggle.textContent = 'Filters';
+        filterToggle.classList.remove('is-active');
+      }
+    }
+  }
 
   function apply() {
-    var q = (search && search.value || '').trim().toLowerCase();
+    var rawQ = (search && search.value || '').trim();
+    var q = normalize(rawQ);
+    var visible = 0;
+    var pool = trackPoolSize();
+
     sections.forEach(function (section) {
       var trackId = section.id;
       var trackVisible = currentTrack === 'all' || trackId === currentTrack;
@@ -18,41 +92,89 @@
       var items = list ? Array.prototype.slice.call(list.children) : [];
       var anyMatch = false;
       items.forEach(function (li) {
-        var text = (li.textContent || '').toLowerCase();
-        var match = !q || text.indexOf(q) !== -1;
+        var match = !q || itemText(li).indexOf(q) !== -1;
         li.hidden = !match;
-        if (match) anyMatch = true;
+        if (match) {
+          anyMatch = true;
+          if (trackVisible) visible++;
+        }
       });
       section.hidden = !trackVisible || (q && !anyMatch);
     });
+
+    updateFilterCollapse(rawQ);
+
+    if (countEl) {
+      if (!rawQ && currentTrack === 'all') {
+        countEl.textContent = visible + ' readings';
+      } else if (visible === pool) {
+        countEl.textContent = visible + ' results';
+      } else {
+        countEl.textContent = 'Showing ' + visible + ' of ' + pool;
+      }
+    }
+
+    if (emptyEl && emptyMsg) {
+      var empty = visible === 0;
+      emptyEl.hidden = !empty;
+      if (empty) {
+        var parts = [];
+        if (rawQ) parts.push('"' + rawQ + '"');
+        if (currentTrack !== 'all') {
+          var section = document.getElementById(currentTrack);
+          var label = section ? section.getAttribute('data-track-label') : currentTrack;
+          parts.push('in ' + (label || currentTrack));
+        }
+        emptyMsg.textContent = parts.length
+          ? 'No readings match ' + parts.join(' ') + ' — try clearing the search or filter.'
+          : 'No readings match — try clearing the search or filter.';
+      } else {
+        emptyMsg.textContent = '';
+      }
+    }
   }
 
   function show(id, updateUrl) {
     var known = id === 'all' || sections.some(function (s) { return s.id === id; });
     if (!known) id = 'all';
     currentTrack = id;
-    boxes.forEach(function (b) {
+    chips.forEach(function (b) {
       var on = b.getAttribute('data-track') === id;
       b.classList.toggle('is-active', on);
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     apply();
-    if (updateUrl && window.history && history.replaceState) {
-      var url = location.pathname + (id === 'all' ? '' : '?track=' + id);
-      if (search && search.value) url += (id === 'all' ? '?' : '&') + 'q=' + encodeURIComponent(search.value);
-      history.replaceState(null, '', url);
-    }
+    if (updateUrl) syncUrl();
   }
 
-  boxes.forEach(function (b) {
+  chips.forEach(function (b) {
     b.addEventListener('click', function () { show(b.getAttribute('data-track'), true); });
   });
 
+  if (filterToggle) {
+    filterToggle.addEventListener('click', function () {
+      filtersForcedOpen = !filtersForcedOpen;
+      apply();
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      if (search) search.value = '';
+      filtersForcedOpen = false;
+      show('all', true);
+      if (search) search.focus();
+    });
+  }
+
   if (search) {
-    search.addEventListener('input', function () { apply(); });
-    // Restore q from URL if present
-    var fromQ = (location.search.match(/[?&]q=([^&]+)/) || [])[1];
-    if (fromQ) search.value = decodeURIComponent(fromQ);
+    search.addEventListener('input', function () {
+      filtersForcedOpen = false;
+      apply();
+      syncUrl();
+    });
+    var fromQ = (location.search.match(/[?&]q=([^&]*)/) || [])[1];
+    if (fromQ) search.value = decodeURIComponent(fromQ.replace(/\+/g, ' '));
   }
 
   // Former track ids, from before the tracks were renamed.
