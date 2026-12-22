@@ -1,6 +1,6 @@
 ## Thesis
 
-At bottom, reality is made not of matter but of countless simple, indivisible substances, monads, each a center of perception that unfolds by its own inner principle, coordinated with all the others by God in a pre-established harmony, so that the world they make up is the best of all possible worlds.
+Reality, at bottom, is not matter but countless simple indivisible substances, monads, each a center of perception that unfolds by its own inner principle, coordinated with all the others by God in a pre-established harmony, so that the world they make up is the best of all possible worlds.
 
 ## The main ideas
 
@@ -14,13 +14,13 @@ At bottom, reality is made not of matter but of countless simple, indivisible su
 
 ## A philosophy in brief
 
-Gottfried Wilhelm Leibniz, the German philosopher and mathematician who invented calculus independently of Newton, wrote the work now called the *Monadology* in French in 1714, while living in Vienna, two years before his death. It is a summary of his metaphysics in about ninety short numbered paragraphs.
+Gottfried Wilhelm Leibniz wrote the work now called the *Monadology* in French in 1714, while living in Vienna, two years before his death. It is a summary of his metaphysics in about ninety short numbered paragraphs. He invented calculus independently of Newton.
 
 Leibniz never published it, and he did not give it its title. It first appeared in 1720, in a German translation by Heinrich Köhler, who named it. At the same time in Vienna, Leibniz wrote a companion summary, the *Principles of Nature and Grace*.
 
-The *Monadology* is extremely compressed. Many of its claims summarize arguments Leibniz made at greater length elsewhere, especially in his *Theodicy* (1710), so it reads less as a sustained argument than as a map of an entire system.
+The *Monadology* is extremely compressed. Many of its claims summarize arguments Leibniz made at greater length elsewhere, especially in his *Theodicy* (1710), so it reads less as a sustained argument than as a map of an entire system. The longer works carry the proofs. A reader who treats the ninety paragraphs as self-contained will miss the arguments those paragraphs compress.
 
-Implication: the Monadology is compressed; longer works carry the proofs.
+The compression is itself a clue to how Leibniz works. He starts from a few premises and follows them until they reach God, harmony, and the best world. Each later claim is meant to follow from an earlier one. If a premise fails, the later claims fail with it. That is why the system is easy to mock and hard to dismiss without attacking the starting points.
 
 ## Monads
 
@@ -28,9 +28,9 @@ The work begins with an argument. There must be simple substances, because there
 
 Because monads have no parts, nothing can enter or leave them. In Leibniz's famous image, monads have no windows. No monad can act on another, and each changes only through an internal principle of its own.
 
-The mechanism is that whatever is truly simple cannot be affected by anything outside it, so all its changes must come from within.
+Whatever is truly simple cannot be affected by anything outside it, so all its changes must come from within. The system shows how far a single premise, that the ultimate elements of reality must be simple, can be pushed when followed rigorously. If the premise is granted, ordinary causation, one thing pushing another, becomes a surface appearance. The real change is always internal.
 
-Implication: Leibniz's system shows how far a single premise, that the ultimate elements of reality must be simple, can be pushed when followed rigorously.
+That conclusion is costly. When a body is struck, the striking is not a transfer of force between two windowless substances. It is two internal sequences that happen to line up. Leibniz accepts the cost because he thinks the alternative, treating composites as ultimate, never reaches a true element.
 
 ## Perception and degrees of mind
 
@@ -40,7 +40,9 @@ He distinguishes perception from apperception, or consciousness. Monads can perc
 
 Monads differ by the clarity of their perceptions. The simplest have only bare perception. Those whose perception is more distinct and accompanied by memory deserve the name of souls, as in animals. The highest, spirits or rational souls, can know necessary truths and reflect on themselves.
 
-Implication: think of mind as a matter of degree rather than something a thing either has or lacks, and of much of it as operating below awareness.
+Mind, on this account, is a matter of degree rather than something a thing either has or lacks, and much of it operates below awareness. A creature can register the world without knowing that it is registering it. The difference between a bare monad and a rational spirit is not a new kind of substance. It is a difference in how clearly the same kind of internal state represents the world.
+
+Appetition is what keeps the sequence moving. Without it, a monad would sit in one perception. With it, each state gives way to the next according to the monad's own law. Change is not imposed from outside. It is the unfolding of what the monad already is.
 
 ## The mill
 
@@ -48,9 +50,9 @@ In one of the most famous passages in the work, Leibniz argues that perception c
 
 From this he concludes that perception must belong to simple substances rather than to composite machines.
 
-The argument anticipates a question philosophers of mind still debate: how physical processes in the brain could give rise to experience. Its interpreters disagree about whether it shows that matter cannot think, or only that we cannot see how it could.
+The argument anticipates a question philosophers of mind still debate: how physical processes in the brain could give rise to experience. Its interpreters disagree about whether it shows that matter cannot think, or only that we cannot see how it could. Mechanical accounts of motion leave consciousness unexplained in Leibniz's frame. Walking through the mill shows gears. It does not show the seeing.
 
-Implication: mechanical accounts of motion leave consciousness unexplained in Leibniz's frame.
+The mill is a test of reduction. If thought were only the motion of parts, then enlarging the machine should make the thought visible as motion. Leibniz says it would not. Either perception is not mechanical, or the enlargement still hides something the mechanical picture cannot name. He takes the first option, and that is why monads, not machines, carry perception.
 
 ## Two great principles
 
@@ -60,7 +62,9 @@ These correspond to two kinds of truth. Truths of reasoning, like those of mathe
 
 Applying the principle of sufficient reason to the whole series of contingent things, Leibniz argues that its ultimate reason must lie outside the series, in a necessary being that contains the reason for its own existence. That being is God.
 
-Implication: Leibniz's principle of sufficient reason drives both theology and scientific explanation.
+The principle of sufficient reason drives both theology and scientific explanation. A fact without a reason is, for him, not a fact that has been fully stated. The demand for a reason does not stop at local causes. It runs until it reaches something that does not need a further cause.
+
+That demand is also why the system cannot leave the world as a brute given. If every contingent fact needs a reason, the whole series of contingent facts needs a reason too, and that reason cannot be another contingent fact inside the series.
 
 ## Harmony and the best world
 
@@ -70,7 +74,7 @@ As a result, every monad reflects the entire universe from its own point of view
 
 Since God is perfect and chose freely among infinitely many possible worlds, Leibniz argues, he must have chosen the best: the one with the greatest variety joined with the greatest order. Spirits, which can know God, form together a moral community he calls the City of God.
 
-Implication: Leibniz's optimism is a conclusion from premises about God and reason, so to reject it, one must reject a premise, not only point to the world's suffering.
+Leibniz's optimism is a conclusion from premises about God and reason, so to reject it, one must reject a premise, not only point to the world's suffering. The suffering is real in the system. Leibniz's claim is that a world with less of it would lose more variety or more order than the loss of suffering would buy. That trade is the point later critics refuse.
 
 ## Limits
 
