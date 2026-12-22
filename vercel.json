@@ -45,6 +45,16 @@
       "permanent": true
     },
     {
+      "source": "/topics",
+      "destination": "/library",
+      "permanent": true
+    },
+    {
+      "source": "/topics.html",
+      "destination": "/library",
+      "permanent": true
+    },
+    {
       "source": "/tracks",
       "destination": "/library",
       "permanent": true
