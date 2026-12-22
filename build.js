@@ -27,14 +27,15 @@ const hashedAssets = Object.fromEntries([
   ['library.js', 'public/library.js'],
   ['marquee.js', 'public/marquee.js'],
   ['tracks.js', 'public/tracks.js'],
-  ['hero-cube.js', 'assets/js/hero-cube.js'],
+  ['spine-wall.js', 'public/spine-wall.js'],
+  ['curriculum-map.js', 'public/curriculum-map.js'],
+  ['graph.js', 'public/graph.js'],
 ].map(([key, srcRel]) => {
   const content = readBuf(srcRel);
   return [key, { srcRel, content, name: hashedBasename(key, content) }];
 }));
 
 function assetHref(key, prefix = '') {
-  if (key === 'hero-cube.js') return `${prefix}assets/js/${hashedAssets[key].name}`;
   return `${prefix}${hashedAssets[key].name}`;
 }
 
@@ -139,22 +140,22 @@ const TRACK_CODES = {
   imagination: 'IMG',
   feynman: 'FEY',
 };
-// Canonical shelf order matches the homepage 3-Act Curriculum Ledger (not curriculum.json order).
-const LEDGER_ACTS = [
+// Canonical shelf order matches the homepage curriculum schematic (not curriculum.json order).
+const SCHEMATIC_ACTS = [
   {
-    kicker: 'PART I // REALITY & PERCEPTION',
+    kicker: '01 REALITY',
     trackIds: ['universe', 'mind', 'body'],
   },
   {
-    kicker: 'PART II // POWER, MARKETS & HISTORY',
+    kicker: '02 POWER & MARKETS',
     trackIds: ['market', 'firm', 'state', 'past'],
   },
   {
-    kicker: 'PART III // JUDGMENT & MEANING',
+    kicker: '03 JUDGMENT',
     trackIds: ['self', 'imagination'],
   },
 ];
-const SHELF_ORDER = LEDGER_ACTS.flatMap((act) => act.trackIds);
+const SHELF_ORDER = SCHEMATIC_ACTS.flatMap((act) => act.trackIds);
 const shelfRankById = new Map(SHELF_ORDER.map((id, i) => [id, i]));
 for (const id of SHELF_ORDER) {
   if (!trackById.has(id)) errors.push(`ledger: unknown track "${id}"`);
@@ -252,9 +253,17 @@ function seoMeta({ title, description, canonicalPath, ogType = 'website', noinde
 }
 
 function footerHtml(inner = '') {
-  const credits = '<a href="/credits">Credits</a>';
-  if (!inner) return `<span>The Open Curriculum</span>\n      ${credits}`;
-  return `${inner}\n      ${credits}`;
+  const siteLinks = [
+    ['Library', '/library'],
+    ['Graph', '/graph'],
+    ['Science', '/science'],
+    ['Mission', '/mission'],
+    ['Credits', '/credits'],
+  ].map(([label, href]) => `<a href="${href}">${label}</a>`).join('<span class="footer-sep" aria-hidden="true">·</span>');
+  if (!inner) {
+    return `<span>The Open Curriculum</span>\n      <span class="footer-nav">${siteLinks}</span>`;
+  }
+  return `${inner}\n      <span class="footer-nav">${siteLinks}</span>`;
 }
 
 const guideHref = (b) => `/readings/${b.slug}`;
@@ -379,6 +388,7 @@ ${nextCell}
 
 const NAV = [
   ['library', 'Library', '/library'],
+  ['graph', 'Graph', '/graph'],
   ['science', 'Science', '/science'],
   ['mission', 'Mission', '/mission'],
 ];
@@ -441,8 +451,18 @@ ${body.trim()}
 
 const pages = new Map();
 
-// Homepage 3-Act Curriculum Ledger: act order (not curriculum.json order).
-const LEDGER_THESES = {
+function flagshipBook(trackId) {
+  return booksInTrack(trackId)
+    .filter((b) => isPublished(b) && !VOLUME_OVERVIEW_SLUGS.has(b.slug))
+    .sort(byLevel)[0] || null;
+}
+
+function shortTrackName(t) {
+  return t.name.replace(/^The\s+/i, '');
+}
+
+// Used only as a thesis fallback when a guide has no Thesis/Premise paragraph yet.
+const LEDGER_FALLBACK = {
   universe: 'How physical reality works from atoms to cosmos, straight from the originators.',
   mind: 'Why smart people fool themselves, and how to separate signal from story.',
   body: 'Protocols tested against biology and self-experiment, not official food pyramids.',
@@ -454,112 +474,224 @@ const LEDGER_THESES = {
   imagination: 'Fiction that carries truths about power, freedom, and technology no argument can.',
 };
 
-function flagshipBooks(trackId, n = 3) {
-  return booksInTrack(trackId)
-    .filter((b) => isPublished(b) && !VOLUME_OVERVIEW_SLUGS.has(b.slug))
-    .slice(0, n);
+function guideThesisExcerpt(b) {
+  if (!b.hasGuide) return truncateDescription(LEDGER_FALLBACK[b.tracks[0]] || b.title, 140);
+  const src = read(b.guidePath);
+  const tracksOf = b.tracks.map((id) => trackById.get(id)).filter(Boolean);
+  const fiction = tracksOf.some((t) => t.guide === 'fiction');
+  const leadHeading = fiction ? 'Premise' : 'Thesis';
+  const blocks = src.replace(/\r/g, '').trim().split(/\n\s*\n/);
+  for (const block of blocks) {
+    if (block.startsWith(`## ${leadHeading}`)) {
+      const lines = block.split('\n').slice(1).filter((l) => l.trim() && !l.startsWith('- '));
+      if (lines.length) return truncateDescription(stripMdHeading(lines.join(' ')), 140);
+    }
+  }
+  return truncateDescription(LEDGER_FALLBACK[b.tracks[0]] || b.title, 140);
 }
 
-const curriculumLedger = `<div class="curriculum-ledger">
-${LEDGER_ACTS.map((act) => {
-  const rows = act.trackIds.map((id) => {
+function schematicNode(t, { start = false, href, starterTitle, countLabel } = {}) {
+  const count = countLabel != null
+    ? countLabel
+    : `${booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length} BOOKS`;
+  const starter = starterTitle || (flagshipBook(t.id)?.title || '');
+  const link = href || `/library?track=${encodeURIComponent(t.id)}`;
+  const startBadge = start ? '<span class="schematic-start">START</span>' : '';
+  return `          <a class="schematic-node" href="${link}" data-schematic-node data-label="${esc(t.shelfLabel)} // ${esc(shortTrackName(t))}" data-starter="${esc(starter)}">
+            ${startBadge}
+            <span class="schematic-shelf">${esc(t.shelfLabel)}</span>
+            <span class="schematic-name">${esc(shortTrackName(t))}</span>
+            <span class="schematic-count">${esc(count)}</span>
+          </a>`;
+}
+
+const feynmanTrack = trackById.get(FEYNMAN_TRACK);
+const curriculumSchematic = `<div class="curriculum-map" data-curriculum-map>
+        <div class="schematic-blueprint" aria-label="Curriculum progression schematic">
+${SCHEMATIC_ACTS.map((act) => {
+  const nodes = act.trackIds.map((id, idx) => {
     const t = trackById.get(id);
-    if (!t) return '';
-    const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
-    const starters = flagshipBooks(t.id, 3);
-    const starterLinks = starters.map((b) =>
-      `<a class="ledger-starter" href="${guideHref(b)}">${esc(b.title)}</a>`).join('<span class="ledger-starter-sep" aria-hidden="true">/</span>');
-    const thesis = LEDGER_THESES[t.id] || t.description;
-    return `        <article class="ledger-row">
-          <div class="ledger-shelf">${esc(t.shelfLabel)}</div>
-          <div class="ledger-main">
-            <h3 class="ledger-title"><a href="${trackHref(t)}">${esc(t.name)}</a></h3>
-            <p class="ledger-thesis">${esc(thesis)}</p>
-            <div class="ledger-starters">${starterLinks}</div>
-          </div>
-          <a class="ledger-count" href="${trackHref(t)}">${count} BOOKS →</a>
-        </article>`;
+    if (!t) { errors.push(`schematic: unknown track "${id}"`); return ''; }
+    const isStart = act === SCHEMATIC_ACTS[0] && idx === 0;
+    return schematicNode(t, { start: isStart });
   }).filter(Boolean).join('\n');
-  return `      <div class="ledger-act">
-        <p class="ledger-act-kicker">${esc(act.kicker)}</p>
-${rows}
-      </div>`;
+  return `          <div class="schematic-tier">
+            <p class="schematic-tier-kicker">${esc(act.kicker)}</p>
+            <div class="schematic-tier-nodes">
+${nodes}
+            </div>
+          </div>`;
 }).join('\n')}
-    </div>`;
+          <div class="schematic-tier schematic-tier-parallel">
+            <p class="schematic-tier-kicker">PARALLEL TRACK</p>
+            <div class="schematic-tier-nodes">
+${schematicNode(feynmanTrack, {
+  href: '/science',
+  starterTitle: 'The Feynman Lectures on Physics',
+  countLabel: `${feynmanChapters.length} CH.`,
+})}
+            </div>
+          </div>
+        </div>
+        <div class="schematic-readout" data-schematic-readout data-default="HOVER A NODE // START WITH A LEVEL-1 BOOK">HOVER A NODE // START WITH A LEVEL-1 BOOK</div>
+      </div>`;
 
-const TENSION_CARDS = [
-  {
-    kicker: 'INTUITION // BIAS VS. EXPERTISE',
-    title: 'Kahneman vs. Klein',
-    body: 'Lab experiments show human intuition fails systematically; field studies of firefighters show experts recognize patterns under pressure faster than deliberation can.',
-    links: [
-      { slug: 'kahneman-thinking', label: 'Thinking, Fast and Slow' },
-      { slug: 'klein-sources-of-power', label: 'Sources of Power' },
-    ],
-  },
-  {
-    kicker: 'SCIENCE // CONFIRMATION VS. REFUTATION',
-    title: 'Popper vs. Induction',
-    body: 'Stacking confirming evidence proves nothing—only bold claims that risk falsification advance knowledge, even though Duhem–Quine shows no hypothesis is tested in isolation.',
-    links: [
-      { slug: 'popper-conjectures', label: 'Conjectures and Refutations' },
-    ],
-  },
-  {
-    kicker: 'POWER // CIVICS VS. REALITY',
-    title: 'Machiavelli vs. Institutional Piety',
-    body: 'Hold power by reading how people actually behave, not how textbooks say they ought to—though even Rousseau argued The Prince was secretly warning the public.',
-    links: [
-      { slug: 'machiavelli-prince', label: 'The Prince' },
-    ],
-  },
-  {
-    kicker: 'MARKETS // CORRUPTION VS. GROWTH',
-    title: 'Ang vs. Single-Score Indices',
-    body: 'Unbundling corruption shows elite "access money" acts like growth steroids while building systemic risk, overturning the consensus that all graft simply stalls economies.',
-    links: [
-      { slug: 'ang-chinas-gilded-age', label: "China's Gilded Age" },
-    ],
-  },
-];
+const spineWallBooks = shelvesByRank.flatMap((t) =>
+  booksInTrack(t.id)
+    .filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id)
+    .map((b) => ({
+      slug: b.slug,
+      title: b.title,
+      author: b.author,
+      callNo: b.callNo || '',
+      code: t.code,
+      href: isPublished(b) ? guideHref(b) : '/library',
+    })));
 
-for (const card of TENSION_CARDS) {
-  for (const link of card.links) {
-    const b = bookBySlug.get(link.slug);
-    if (!b) errors.push(`tension card: unknown slug "${link.slug}"`);
-    else if (b.hidden) errors.push(`tension card: "${link.slug}" is hidden`);
-    else if (!isPublished(b)) errors.push(`tension card: "${link.slug}" is not published`);
+if (spineWallBooks.length !== coreBooks.length) {
+  warnings.push(`spine wall: ${spineWallBooks.length} spines vs ${coreBooks.length} core books`);
+}
+
+// ---------- knowledge graph (build-time) ----------
+
+function parseGuideRefs(src) {
+  const slugs = new Set();
+  for (const m of String(src).matchAll(/\[\[([a-z0-9-]+)\]\]/g)) slugs.add(m[1]);
+  for (const m of String(src).matchAll(/\/readings\/([a-z0-9-]+)/g)) slugs.add(m[1]);
+  return slugs;
+}
+
+const graphCoreBooks = coreBooks.filter((b) => b.tracks[0] !== FEYNMAN_TRACK);
+const graphNodeIds = new Set(graphCoreBooks.map((b) => b.slug));
+const FEYNMAN_HUB_ID = 'feynman-hub';
+graphNodeIds.add(FEYNMAN_HUB_ID);
+
+const refEdgeKeys = new Set();
+const refEdges = [];
+for (const b of graphCoreBooks) {
+  if (!b.hasGuide) continue;
+  const refs = parseGuideRefs(read(b.guidePath));
+  for (const to of refs) {
+    if (to === b.slug) continue;
+    if (!graphNodeIds.has(to)) continue;
+    const key = [b.slug, to].sort().join('|');
+    if (refEdgeKeys.has(key)) continue;
+    refEdgeKeys.add(key);
+    refEdges.push({ source: b.slug, target: to, kind: 'ref' });
+  }
+}
+const edgeCount = refEdges.length;
+
+const seqEdges = [];
+for (const t of bookTracks) {
+  const list = booksInTrack(t.id)
+    .filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id && graphNodeIds.has(b.slug));
+  for (let i = 0; i < list.length - 1; i++) {
+    const a = list[i].slug;
+    const c = list[i + 1].slug;
+    const key = [a, c].sort().join('|');
+    if (refEdgeKeys.has(key)) continue;
+    seqEdges.push({ source: a, target: c, kind: 'seq' });
   }
 }
 
-const argumentsInTension = `<div class="tension-grid">
-${TENSION_CARDS.map((card) => {
-  const links = card.links.map((link) =>
-    `<a href="/readings/${esc(link.slug)}">${esc(link.label)}</a>`).join('');
-  return `        <article class="tension-card">
-          <p class="tension-kicker">${esc(card.kicker)}</p>
-          <h3 class="tension-title">${esc(card.title)}</h3>
-          <p class="tension-body">${esc(card.body)}</p>
-          <div class="tension-links">${links}</div>
-        </article>`;
-}).join('\n')}
-      </div>`;
-
-const COUNTER_FACULTY = [
-  'Feynman', 'Taleb', 'Kahneman', 'Graham', 'Machiavelli', 'Popper',
-  'Schelling', 'Cialdini', 'Plutarch', 'Dostoevsky', 'Huxley', 'Ang',
-];
-
-for (const surname of COUNTER_FACULTY) {
-  const q = surname.toLowerCase();
-  const hit = books.some((b) => String(b.author).toLowerCase().includes(q));
-  if (!hit) errors.push(`counter-faculty: no visible book author matches "${surname}"`);
+// Soft links from science-adjacent books into the Feynman hub.
+for (const b of graphCoreBooks) {
+  if (!b.hasGuide) continue;
+  const refs = parseGuideRefs(read(b.guidePath));
+  let citesFeynman = false;
+  for (const to of refs) {
+    const other = bookBySlug.get(to);
+    if (other && other.tracks.includes(FEYNMAN_TRACK)) { citesFeynman = true; break; }
+  }
+  if (citesFeynman || b.tracks.includes('universe')) {
+    const key = [b.slug, FEYNMAN_HUB_ID].sort().join('|');
+    if (!refEdgeKeys.has(key)) {
+      refEdgeKeys.add(key);
+      refEdges.push({ source: b.slug, target: FEYNMAN_HUB_ID, kind: 'ref' });
+    }
+  }
 }
 
-const counterFacultyIndex = `<ul class="faculty-index" aria-label="Counter-faculty index">
-${COUNTER_FACULTY.map((name) =>
-  `        <li><a href="/library?q=${encodeURIComponent(name)}">${esc(name.toUpperCase())}</a></li>`).join('\n')}
-      </ul>`;
+const CLUSTER_LAYOUT = {
+  universe: { x: 180, y: 120 },
+  mind: { x: 420, y: 100 },
+  body: { x: 660, y: 120 },
+  market: { x: 140, y: 320 },
+  firm: { x: 340, y: 340 },
+  state: { x: 540, y: 340 },
+  past: { x: 740, y: 320 },
+  self: { x: 280, y: 540 },
+  imagination: { x: 560, y: 540 },
+  feynman: { x: 860, y: 480 },
+};
+
+function placeCluster(cx, cy, count, radius) {
+  const pts = [];
+  if (count <= 1) return [{ x: cx, y: cy }];
+  for (let i = 0; i < count; i++) {
+    const ang = -Math.PI / 2 + (i / count) * Math.PI * 2;
+    const r = radius * (0.55 + (i % 3) * 0.18);
+    pts.push({ x: cx + Math.cos(ang) * r, y: cy + Math.sin(ang) * r });
+  }
+  return pts;
+}
+
+const graphNodes = [];
+const graphLabels = [];
+for (const t of shelvesByRank) {
+  const list = booksInTrack(t.id)
+    .filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id);
+  const center = CLUSTER_LAYOUT[t.id] || { x: 400, y: 300 };
+  const pts = placeCluster(center.x, center.y, list.length, 28 + list.length * 3.2);
+  graphLabels.push({
+    text: t.code,
+    code: t.code,
+    x: center.x,
+    y: center.y - (38 + list.length * 2.2),
+  });
+  list.forEach((b, i) => {
+    const p = pts[i] || center;
+    graphNodes.push({
+      id: b.slug,
+      title: b.title,
+      author: b.author,
+      callNo: b.callNo || '',
+      code: t.code,
+      shelf: t.shelfLabel,
+      trackId: t.id,
+      href: isPublished(b) ? guideHref(b) : '/library',
+      thesis: guideThesisExcerpt(b),
+      x: Math.round(p.x * 10) / 10,
+      y: Math.round(p.y * 10) / 10,
+    });
+  });
+}
+const feyCenter = CLUSTER_LAYOUT.feynman;
+graphLabels.push({ text: 'FEY', code: 'FEY', x: feyCenter.x, y: feyCenter.y - 36 });
+graphNodes.push({
+  id: FEYNMAN_HUB_ID,
+  title: 'Feynman Lectures',
+  author: 'Richard P. Feynman',
+  callNo: 'FEY',
+  code: 'FEY',
+  shelf: 'SHELF FEY',
+  trackId: FEYNMAN_TRACK,
+  href: '/science',
+  thesis: 'Chapter-by-chapter guides to the complete Feynman Lectures on Physics—Caltech’s free edition.',
+  hub: true,
+  x: feyCenter.x,
+  y: feyCenter.y,
+});
+
+// edgeCount is the curated cross-reference count before hub soft-links appended above.
+const curatedEdgeCount = edgeCount;
+const graphData = {
+  nodes: graphNodes,
+  edges: [...refEdges, ...seqEdges],
+  labels: graphLabels,
+  edgeCount: curatedEdgeCount,
+};
 
 function libraryShelfBar() {
   const spines = [
@@ -697,14 +829,13 @@ const shownAuthors = (() => {
   return mixed;
 })();
 const vars = {
-  arguments_in_tension: argumentsInTension,
-  counter_faculty_index: counterFacultyIndex,
-  curriculum_ledger: curriculumLedger,
+  curriculum_schematic: curriculumSchematic,
+  spine_wall_json: JSON.stringify(spineWallBooks).replace(/</g, '\\u003c'),
   track_count: String(bookTracks.length),
   book_count: String(coreBooks.length),
   guide_count: String(books.filter(isPublished).length),
   feynman_count: String(feynmanChapters.length),
-  hero_cube_js: assetHref('hero-cube.js'),
+  edge_count: String(graphData.edgeCount),
 };
 const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
   if (!(k in vars)) { errors.push(`unknown placeholder ${m}`); return m; }
@@ -713,10 +844,14 @@ const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
 
 const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.test(b.slug)).map((b) => b.slug).join(',');
 
+const HOME_SCRIPTS = `
+  <script src="${assetHref('spine-wall.js')}" defer></script>
+  <script src="${assetHref('curriculum-map.js')}" defer></script>`;
+
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — The establishment syllabus is broken`, active: 'home',
-    head: '',
-    description: `Universities sell credentials for compliance. ${coreBooks.length} primary books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides—stripped to claims, evidence, and where every argument breaks.`,
+    head: HOME_SCRIPTS,
+    description: `${coreBooks.length} primary books and ${feynmanChapters.length} Feynman Lectures—free, self-directed, zero fluff.`,
     canonicalPath: '/' },
   { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
     description: 'The best education in the world is free. Nobody told you because no one profits from it. The age of waiting for a syllabus is over.',
@@ -736,6 +871,58 @@ for (const p of STATIC_PAGES) {
     canonicalPath: p.canonicalPath,
   }));
 }
+
+// ---------- knowledge graph page ----------
+
+const GRAPH_FILTERS = ['ALL', 'MND', 'MKT', 'FRM', 'STA', 'PST', 'UNI', 'BDY', 'SLF', 'IMG', 'FEY'];
+const graphFilterChips = GRAPH_FILTERS.map((code, i) => {
+  const label = code === 'ALL' ? 'All' : code;
+  const active = i === 0 ? ' is-active' : '';
+  const pressed = i === 0 ? 'true' : 'false';
+  return `          <button type="button" class="filter-chip${active}" data-graph-filter="${code}" aria-pressed="${pressed}">${label}</button>`;
+}).join('\n');
+
+pages.set('graph.html', layout({
+  title: `Knowledge Graph — ${SITE}`,
+  active: 'graph',
+  head: `\n  <script src="${assetHref('graph.js')}" defer></script>`,
+  description: `${coreBooks.length} books and ${graphData.edgeCount} direct cross-references across ${bookTracks.length} tracks—click any node to trace ideas across disciplines or open its guide.`,
+  canonicalPath: '/graph',
+  body: `
+  <div class="hero graph-hero">
+    <div class="wrap">
+      <p class="kicker">// KNOWLEDGE GRAPH</p>
+      <h1>How the ideas connect.</h1>
+      <p class="lede">${esc(String(coreBooks.length))} books and ${esc(String(graphData.edgeCount))} direct cross-references across ${esc(String(bookTracks.length))} tracks—click any node to trace ideas across disciplines or open its guide.</p>
+    </div>
+  </div>
+
+  <section class="graph-section">
+    <div class="wrap graph-shell" data-knowledge-graph>
+      <div class="graph-toolbar">
+        <div class="filter-chips graph-filters" role="group" aria-label="Filter by shelf">
+${graphFilterChips}
+        </div>
+        <div class="graph-tools">
+          <label class="sr-only" for="graph-search">Search books</label>
+          <input id="graph-search" class="graph-search" type="search" placeholder="Search title, author, call no…" data-graph-search autocomplete="off" />
+          <button type="button" class="btn ghost graph-tool-btn" data-graph-zoom-in aria-label="Zoom in">+</button>
+          <button type="button" class="btn ghost graph-tool-btn" data-graph-zoom-out aria-label="Zoom out">−</button>
+          <button type="button" class="btn ghost graph-tool-btn" data-graph-reset>Reset</button>
+        </div>
+      </div>
+      <div class="graph-layout">
+        <div class="graph-stage">
+          <canvas class="graph-canvas" data-graph-canvas role="img" aria-label="Interactive knowledge graph of curriculum books"></canvas>
+        </div>
+        <aside class="graph-dossier" data-graph-dossier aria-live="polite" aria-hidden="true">
+          <p class="graph-dossier-empty">Click a node to open its dossier.</p>
+        </aside>
+      </div>
+      <script type="application/json" id="graph-data">${JSON.stringify(graphData).replace(/</g, '\\u003c')}</script>
+    </div>
+  </section>`,
+}));
 
 // ---------- science curriculum (data-driven) ----------
 
@@ -969,7 +1156,6 @@ pages.set('credits.html', layout({
     <h1>Credits</h1>
     <ul>
 ${credited.map((a) => `      <li><strong>${esc(a.name)}</strong> — portrait by ${esc(a.credit.creator)}, <a href="${a.credit.licenseUrl}" rel="license noopener">${esc(a.credit.license)}</a>, <a href="${a.credit.source}" rel="noopener">source</a>.</li>`).join('\n')}
-      <li>The home page background is rendered with <a href="https://threejs.org/" rel="noopener">Three.js</a>, © Three.js Authors, <a href="https://github.com/mrdoob/three.js/blob/dev/LICENSE" rel="license noopener">MIT License</a>.</li>
       <li>Type is Archivo by Omnibus-Type, IBM Plex Sans / Serif / Mono by IBM, all under the <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
     </ul>
   </article>`,
@@ -1146,7 +1332,7 @@ pages.set('404.html', layout({
       <p class="kicker">404</p>
       <h1>Page not found.</h1>
       <p class="lede">That URL is not part of this site.</p>
-      <p class="not-found-links"><a href="/">Home</a> · <a href="/library">Library</a> · <a href="/science">Science</a></p>
+      <p class="not-found-links"><a href="/">Home</a> · <a href="/library">Library</a> · <a href="/graph">Graph</a> · <a href="/science">Science</a></p>
     </div>
   </div>`,
 }));
@@ -1170,12 +1356,13 @@ for (const [rel, html] of pages) {
 
 // Emit content-hashed CSS/JS, then copy remaining public/ and assets/ files.
 for (const [key, asset] of Object.entries(hashedAssets)) {
-  const destDir = key === 'hero-cube.js' ? path.join(OUT, 'assets', 'js') : OUT;
-  fs.mkdirSync(destDir, { recursive: true });
-  fs.writeFileSync(path.join(destDir, asset.name), asset.content);
+  fs.writeFileSync(path.join(OUT, asset.name), asset.content);
 }
 
-const hashedPublic = new Set(['styles.css', 'progress.js', 'library.js', 'marquee.js', 'tracks.js']);
+const hashedPublic = new Set([
+  'styles.css', 'progress.js', 'library.js', 'marquee.js', 'tracks.js',
+  'spine-wall.js', 'curriculum-map.js', 'graph.js',
+]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
   if (hashedPublic.has(name)) continue;
   fs.cpSync(path.join(ROOT, 'public', name), path.join(OUT, name), { recursive: true });
@@ -1186,9 +1373,15 @@ function copyAssets(srcDir, destDir) {
   for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
     const from = path.join(srcDir, entry.name);
     const to = path.join(destDir, entry.name);
-    // Skip unused reference stills and the unhashed hero bundle (emitted hashed above).
+    // Drop retired Three.js hero assets; portraits remain.
     if (entry.name === 'hero-reference.png') continue;
-    if (entry.name === 'hero-cube.js' && path.basename(srcDir) === 'js') continue;
+    if (entry.name === 'hero-static.webp') continue;
+    if (entry.name === 'hero-cube.js') continue;
+    if (entry.name === 'js' && entry.isDirectory()) {
+      // Only copy non-hero JS if any remain.
+      const children = fs.readdirSync(from).filter((n) => n !== 'hero-cube.js');
+      if (!children.length) continue;
+    }
     if (entry.isDirectory()) copyAssets(from, to);
     else fs.copyFileSync(from, to);
   }
@@ -1198,6 +1391,7 @@ if (fs.existsSync(path.join(ROOT, 'assets'))) copyAssets(path.join(ROOT, 'assets
 const sitemapPaths = [
   '/',
   '/library',
+  '/graph',
   '/science',
   '/mission',
   '/credits',
