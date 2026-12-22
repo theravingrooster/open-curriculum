@@ -1,74 +1,64 @@
 ## Thesis
 
-Individual investors can earn exceptional returns by looking where large institutions are not: in spinoffs, restructurings, mergers, bankruptcies, recapitalizations and long-dated options, where corporate events create mispricings that careful readers of public filings can find and exploit.
+Exceptional returns for an individual investor sit where large institutions are not looking: spinoffs, restructurings, mergers, bankruptcies, recapitalizations and long-dated options, where corporate events create mispricings that a careful reader of public filings can find and exploit.
 
 ## The main ideas
 
-- The best opportunities lie in special situations that institutions ignore, are barred from or sell without looking.
-- Spinoffs tend to beat the market, because the new shares are dumped by holders who never wanted them.
-- Follow the insiders' incentives. The best spinoffs are those institutions don't want and insiders do.
-- Partial spinoffs, rights offerings, merger securities and bankruptcies create similar mispricings, each with its own risks.
-- Recapitalizations, stub stocks and LEAPS offer built-in leverage on a good idea.
-- Concentrate in six to eight well-researched positions. Beyond that, diversification adds little.
+- Look in special situations that institutions ignore, cannot own, or sell without studying.
+- Spinoffs tend to beat the market at first, because holders who never wanted the shares dump them.
+- Follow insider incentives. The best spinoffs are the ones institutions dislike and insiders want.
+- Partial spinoffs, rights offerings, merger securities and bankruptcies create similar gaps, each with its own risks.
+- Recapitalizations, stub stocks and LEAPS can build leverage into a good idea without a margin loan.
+- Six to eight well-researched positions are enough. Past that, extra diversification adds little.
 
 ## Where the bargains hide
 
-Joel Greenblatt, who founded Gotham Capital, argues that the stock market is not as efficient as academics claim in the places where few professionals look. His book is a tour of special situations: corporate events such as spinoffs, mergers, bankruptcies and recapitalizations, which create securities that institutions sell or ignore for reasons unrelated to their value. The book's appendix reports that Gotham Capital compounded at about 50 percent a year from 1985 to 1994, before the general partner's share of profits.
+Greenblatt founded Gotham Capital and argues that markets are less efficient than academics claim in the corners few professionals bother with. The book tours special situations: spinoffs, mergers, bankruptcies, recapitalizations, events that create securities institutions sell or ignore for reasons that have nothing to do with value. The appendix reports that Gotham Capital compounded at about 50 percent a year from 1985 to 1994, before the general partner's share of profits.
 
-The research method is reading: following corporate news in the *Wall Street Journal* and other publications, then studying the documents companies are required to file. The edge comes not from secret information but from doing work that most investors and institutions do not do.
+The work is reading. Follow corporate news in the *Wall Street Journal* and elsewhere, then study the documents companies must file. The edge is not secret information. It is doing work most investors and institutions skip.
 
-The mechanism is that institutions face constraints that individuals do not: size limits, mandates restricting what they may own, and too little time to study small or unusual situations. Where they are forced or inclined to sell, prices can fall below value.
-
-Implication: forced sellers disconnected from value create special-situation discounts.
+Institutions live under constraints individuals do not: size limits, mandates that restrict what they may own, and too little time for small or unusual situations. When they are forced or inclined to sell, price can fall below value. The buyer who reads the filing is taking the other side of a sale that was never about the business.
 
 ## Spinoffs
 
-A spinoff is a company that a parent separates and distributes to its own shareholders. Greenblatt's central claim is that spinoffs are systematically cheap at first, because the shareholders who receive them never chose them. Institutions holding the parent often sell the new shares without even looking, because the spinoff is too small, in the wrong industry or outside their mandate.
+A spinoff is a company a parent separates and hands to its own shareholders. Greenblatt's central claim is that those shares are systematically cheap at first, because the recipients never chose them. Institutions holding the parent often sell without looking: the spinoff is too small, sits in the wrong industry, or falls outside the mandate.
 
-He cites a Penn State study covering 25 years to 1988, which found that spinoffs beat their industry peers and the S&P 500 by about 10 percent a year in their first three years, with the largest gains in the second year rather than the first. Parent companies that made spinoffs also outperformed their peers.
+A Penn State study covering 25 years to 1988 found that spinoffs beat their industry peers and the S&P 500 by about 10 percent a year in their first three years, with the largest gains in the second year rather than the first. Parent companies that spun businesses off also outperformed their peers.
 
-His main example is Marriott's 1993 split into Marriott International, which kept the hotel management business, and Host Marriott, which took the hotel properties and most of the debt. Host Marriott looked unwanted, but Marriott's finance chief, who designed the plan, went with it, and about 20 percent of its stock was set aside for management and employee incentives. Host Marriott roughly tripled in the four months after the spinoff.
-
-Implication: spinoff orphans trade cheap while index funds mechanically sell.
+Marriott's 1993 split is his main example. Marriott International kept the hotel management business. Host Marriott took the hotel properties and most of the debt. Host Marriott looked unwanted, yet Marriott's finance chief, who designed the plan, went with it, and about 20 percent of its stock was set aside for management and employee incentives. Host Marriott roughly tripled in the four months after the spinoff. Mechanical selling by mandated holders can leave a sound business cheap. That gap is the opportunity.
 
 ## Follow the insiders
 
-Greenblatt's most important test for a spinoff is incentives. He tells readers to study the Form 10 or the information statement that describes the new company, and to check how insiders are paid and how much stock they will own. Since management's stock options are often priced from early trading, insiders may benefit from a low initial price.
+Incentives are Greenblatt's most important spinoff test. Read the Form 10 or the information statement that describes the new company. Check how insiders are paid and how much stock they will own. Management's stock options are often priced from early trading, so insiders may benefit from a low initial price.
 
-The best situations, he argues, combine three features: institutions do not want the spinoff, insiders do, and something valuable about the business has been obscured, for example by debt or by an unglamorous industry.
-
-The same logic runs through the book. Corporate events are designed by people with incentives, and reading those incentives in the filings shows whether the event is likely to favor shareholders.
-
-Implication: event architects profit paths that may not align with outside holders.
+The best setups, he argues, combine three features: institutions do not want the spinoff, insiders do, and something valuable is obscured, for example by debt or by an unglamorous industry. Corporate events are designed by people with incentives. Reading those incentives in the filings shows whether the event is likely to favor outside shareholders. If management is paid in stock that will be priced after a stretch of forced selling, they have a reason to let the early price stay low. That is useful information for the buyer who arrives later.
 
 ## Partial spinoffs, rights and mergers
 
-Related events create related opportunities. In 1993, Sears spun off its brokerage, Dean Witter, and 20 percent of its insurer, Allstate. By Greenblatt's arithmetic, those holdings were worth about $15 and $29 for each Sears share, leaving Sears's retail business priced at about $5 a share, against $79 a share in annual sales. Sears rose about 50 percent within months. A rights offering, in which existing shareholders get the right to buy new shares, can be similarly mispriced: buyers in the Liberty Media rights offering of 1990 and 1991 made about ten times their money in under two years.
+Related events create related gaps. In 1993 Sears spun off its brokerage, Dean Witter, and 20 percent of its insurer, Allstate. By Greenblatt's arithmetic those holdings were worth about $15 and $29 for each Sears share, leaving the retail business priced at about $5 a share, against $79 a share in annual sales. Sears rose about 50 percent within months. A rights offering, which gives existing shareholders the right to buy new shares, can be similarly mispriced: buyers in the Liberty Media rights offering of 1990 and 1991 made about ten times their money in under two years.
 
-Risk arbitrage, betting on announced mergers, is less attractive for individuals. Greenblatt compares it to running around the house with scissors: the gains are small and the occasional failed deal produces large losses. Bankruptcies and restructurings can produce bargains in the new securities issued afterward, such as Charter Medical, which traded at just over $7 a few months after emerging from bankruptcy while comparable companies suggested a value of about $15.
+Risk arbitrage, betting on announced mergers, is a poorer fit for individuals. Greenblatt compares it to running around the house with scissors: the gains are small and the occasional failed deal produces large losses. Bankruptcies and restructurings can leave bargains in the new securities issued afterward. Charter Medical traded at just over $7 a few months after emerging from bankruptcy, while comparable companies suggested a value of about $15.
 
-Implication: corporate-event value is sum-of-parts; strategies that stack small gains behind one failure point collapse asymmetrically.
+Event value is a sum of parts. Strategies that stack small gains behind one failure point collapse asymmetrically. A merger arb that works nine times and fails once can wipe out the nine. A rights offering or a post-bankruptcy security, bought after the forced selling, does not have that shape.
 
 ## Leverage built in
 
-Some special situations offer leverage without borrowing. In a recapitalization, a company pays shareholders a large sum in cash and leaves them with a heavily indebted "stub" stock. Greenblatt's example is FMC in 1986, which offered shareholders $80 in cash plus one new share, while management received 5.66 new shares each instead of the cash. A stub can rise many times over if the business performs.
+Some special situations offer leverage without borrowing. In a recapitalization a company pays shareholders a large cash sum and leaves them with a heavily indebted stub stock. FMC in 1986 offered shareholders $80 in cash plus one new share, while management received 5.66 new shares each instead of the cash. A stub can rise many times over if the business performs.
 
-LEAPS, long-term listed options, offer similar leverage on a single idea. Greenblatt describes buying LEAPS on Wells Fargo in 1992 and 1993, with the stock near $77, when he estimated normalized earnings of about $18 a share and a fair value of $160 to $180. He used LEAPS because he knew little about the California real estate on which the bank's loans depended, and wanted limited downside.
+LEAPS, long-term listed options, offer similar leverage on a single idea. Greenblatt describes buying LEAPS on Wells Fargo in 1992 and 1993, with the stock near $77, when he estimated normalized earnings of about $18 a share and a fair value of $160 to $180. He used LEAPS because he knew little about the California real estate behind the bank's loans and wanted limited downside.
 
-Implication: where there is a strong view on a single situation, instruments that magnify the result while capping the loss can be used, kept as a small part of the portfolio.
+When the view on one situation is strong, instruments that magnify the result while capping the loss can be used, kept small in the portfolio. The cap is the point. Borrowed leverage has no such cap. A stub or a LEAPS position can go to zero and stop there.
 
 ## Concentration
 
-Greenblatt rejects wide diversification. Owning six or eight stocks in different industries, he argues, removes most of the risk specific to individual companies. His figures: two stocks eliminate about 46 percent of that risk, four about 72 percent, eight about 81 percent, sixteen about 93 percent and 32 about 96 percent. Market risk remains however many stocks are owned.
+Greenblatt rejects wide diversification. Six or eight stocks in different industries, he argues, remove most company-specific risk. His figures: two stocks eliminate about 46 percent of that risk, four about 72 percent, eight about 81 percent, sixteen about 93 percent and 32 about 96 percent. Market risk remains however many stocks you own.
 
-The mechanism is diminishing returns. Each additional stock removes less risk than the last, while diluting the investor's best ideas and their capacity to research each holding.
-
-Implication: enough positions in different industries protect against a single disaster. Concentration belongs in the ideas understood best.
+Each added stock removes less risk than the last, while diluting the best ideas and the time available to research each holding. Enough positions in different industries protect against a single disaster. Concentration belongs in the ideas understood best. The thirty-second stock is a way of owning something unstudied, which is a different risk from the one diversification was meant to remove.
 
 ## Limits
 
-- The book helped crowd the trade. The investment firm GreenWood Investors argued that interest in special situations peaked around 2004 and that by 2014 and 2015 spinoffs no longer sold off in the way the book describes, so their returns were no longer categorically great. Academic studies disagree: John McConnell and colleagues found that spinoffs from 2001 to 2013 still beat their benchmarks.
-- The title promises more than the method allows. Reviewers have called it poorly named. The strategy depends on reading filings closely, judging management incentives and accepting concentrated positions, which demands far more work and tolerance for risk than the title suggests.
+- The book helped crowd the trade. GreenWood Investors argued that interest in special situations peaked around 2004 and that by 2014 and 2015 spinoffs no longer sold off as the book describes, so returns were no longer categorically great. Academic work disagrees: John McConnell and colleagues found that spinoffs from 2001 to 2013 still beat their benchmarks.
+- The title oversells the method. Reviewers have called it poorly named. The strategy needs close reading of filings, judgment of management incentives and concentrated positions, which is far more work and risk than the title suggests.
 
 ## Related
 

@@ -1,67 +1,67 @@
 ## Thesis
 
-The stocks that multiply a hundredfold share a small number of features, above all a high return on capital that the business can reinvest for many years, so the investor's task is to find such companies while they are small and then, hardest of all, to hold them through long periods and deep declines.
+Stocks that multiply a hundredfold share a short list of traits, above all a high return on capital that the business can reinvest for many years, so the job is to find those companies while they are still small and then, hardest of all, to hold them through long stretches and deep declines.
 
 ## The main ideas
 
-- 100-baggers, stocks that return 100 times the money invested, are rare but recur, and they share common traits.
-- Their returns come from twin engines: growth in earnings and a rise in the multiple the market pays for them.
-- The key feature is a high return on capital, earned repeatedly and reinvested over a long period.
-- Owner-operators with significant stakes in their companies outperform.
-- Buy right and hold on. The biggest challenge is not selling.
-- Most 100-baggers took decades to get there and fell by half or more along the way.
+- 100-baggers, stocks that return 100 times the money put in, are rare, they recur, and they share traits.
+- Two engines drive the return: earnings growth, and a rise in the multiple the market pays for those earnings.
+- The central trait is a high return on capital, earned again and again and reinvested over a long period.
+- Owner-operators with large stakes in their companies outperform.
+- Buy right and hold on. Not selling is the hard part.
+- Most 100-baggers took decades, and nearly all fell by half or more on the way.
 
 ## Buy right and hold on
 
-Christopher Mayer's book updates an earlier one, Thomas Phelps's *100 to 1 in the Stock Market* (1972), which studied stocks that multiplied a hundredfold between 1932 and 1971. Phelps's advice was summed up in a phrase Mayer adopts: buy right and hold on.
+Mayer updates Thomas Phelps's *100 to 1 in the Stock Market* (1972), which studied stocks that multiplied a hundredfold between 1932 and 1971. Phelps boiled the advice down to a phrase Mayer keeps: buy right and hold on.
 
-Mayer identified 365 stocks that returned 100 times their price between 1962 and 2014. The average time to reach that mark was about 26 years. The best performer was Berkshire Hathaway, which rose more than 18,000-fold from 1965.
+Mayer found 365 stocks that returned 100 times their price between 1962 and 2014. Reaching that mark took about 26 years on average. Berkshire Hathaway was the best performer, up more than 18,000-fold from 1965.
 
-The mechanism is compounding. A stock that compounds at about 20 percent a year multiplies a hundredfold in roughly 25 years. The returns come late, so an investor who sells after the first doubling or tripling captures only a small part of them.
-
-Implication: 100-baggers require decades on a few winners; turnover forfeits compounding tails.
+Compounding does the work late. About 20 percent a year multiplies a stock a hundredfold in roughly 25 years. Selling after the first double or triple captures only a sliver, because most of the multiple arrives after the early gains already feel like success. 100-baggers need decades on a few winners. Turnover throws away the compounding tail. The first double is the cheap part. The last fifty-fold is where the money sits.
 
 ## The twin engines
 
-Mayer explains that 100-baggers usually benefit from two engines at once. The first is growth in earnings: the business becomes much larger and more profitable. The second is multiple expansion: the market comes to pay a higher price for each dollar of earnings, as the company's quality and growth become recognized.
+Mayer's 100-baggers usually get two engines at once. Earnings grow: the business becomes much larger and more profitable. The multiple expands: the market comes to pay more for each dollar of earnings as quality and growth get recognized.
 
-The two tend to come together. A small, overlooked company with growing earnings is often priced cheaply; as it grows and attracts attention, the price investors are willing to pay rises as well. Sustained growth in revenue is a precondition, because earnings cannot grow for decades without it.
+The engines tend to arrive together. A small overlooked company with growing earnings is often cheap. As it grows and draws attention, the price investors will pay rises too. Sustained revenue growth is a precondition, because earnings cannot compound for decades without it. Cost cuts can help for a while. A shrinking top line cannot carry 26 years of earnings growth.
 
-Implication: the best opportunities are growing businesses whose quality the market has not yet recognized, where both engines can still run.
+The best openings are growing businesses whose quality the market has not yet recognized, where both engines can still run. Once a high multiple is already awarded, one engine is spent. Earnings can still grow, but the re-rating that multiplied early holders' gains has already happened. Buying after recognition is buying one engine instead of two.
 
 ## Return on capital
 
-The single most important trait, in Mayer's account, is a high return on capital earned repeatedly over a long period. A business that earns high returns on the money it invests, and can keep reinvesting its profits at those returns, compounds its value from within.
+The single most important trait, Mayer argues, is a high return on capital earned repeatedly over a long period. A business that earns high returns on the money it invests, and can keep putting profits back to work at those returns, compounds from within. The owner does not need the market to cooperate every year. Retained earnings become more earning power.
 
-He connects this to how companies are run. Owner-operators, managers who own significant stakes in their businesses, have skin in the game and tend to allocate capital well. Chapters on the best chief executives, on share buybacks and on competitive moats extend the same theme: what matters is how well a company reinvests its earnings and protects its returns from competitors.
+How the company is run matters for the same reason. Owner-operators, managers with significant stakes, have skin in the game and tend to allocate capital well. A manager who owns a large stake eats the cost of a bad acquisition. A manager paid on size does not. Chapters on the best chief executives, share buybacks and competitive moats stay on that theme: how well the company reinvests earnings, and how well it protects returns from competitors.
 
-The mechanism is that a company's growth over decades is limited by how much it can reinvest and at what return. High and durable returns on reinvested capital produce compounding growth.
-
-Implication: 100-bagger candidates combine high ROIC, reinvestment runway, and insider ownership.
+Growth over decades is capped by how much can be reinvested and at what return. High, durable returns on reinvested capital produce compounding growth. Candidates combine high return on invested capital, a long reinvestment runway, and insider ownership. Without the runway, high returns get paid out or wasted. Without the ownership, the people allocating capital may be optimizing for something other than the owner's compounding.
 
 ## The coffee can
 
-To hold through the long periods that 100-baggers require, Mayer borrows the idea of the coffee-can portfolio from the investment manager Robert Kirby, who described it in 1984. Kirby told of a client whose late husband had bought the stocks Kirby recommended but ignored his advice to sell, leaving the certificates untouched. The neglected holdings, including a few large winners, had outperformed the managed account.
+To hold for the years 100-baggers require, Mayer borrows Robert Kirby's coffee-can portfolio, described in 1984. Kirby told of a client whose late husband had bought the stocks Kirby recommended and then ignored the advice to sell, leaving the certificates untouched. The neglected holdings, including a few large winners, had beaten the managed account.
 
-The lesson is to buy good stocks and leave them alone for years, as if they were stored in a coffee can. Mayer argues that most investors sell their best stocks far too early, out of impatience or fear.
+Buy good stocks and leave them alone for years, as if stored in a coffee can. The managed account kept acting. The neglected account kept compounding. Mayer argues that most investors sell their best stocks far too early, from impatience or fear. The sale feels like prudence. Over 26 years it is how a hundredfold gain gets cut down to a double.
 
-He also argues for concentrating on the best ideas, drawing on the Kelly formula from betting theory, and against holding dozens of stocks in what he calls Noah's ark portfolios.
-
-Implication: Mayer's hold discipline sizes winners and sells only on thesis break.
+He also argues for concentrating on the best ideas, drawing on the Kelly formula from betting theory, and against holding dozens of stocks in what he calls Noah's ark portfolios. A portfolio built to hold two of everything cannot hold enough of the winner to matter. Size the winners. Sell only when the thesis breaks. A moving quote is not a thesis break. A business that no longer earns high returns on capital, or whose managers have started allocating like hired hands, is.
 
 ## Holding through declines
 
-The hardest part of owning a 100-bagger, Mayer stresses, is staying with it. Nearly all of the stocks in his study fell by more than 50 percent at some point on the way to their hundredfold gains. An investor who sold in the declines, or who sold to lock in an early profit, missed most of the return.
+Staying with a 100-bagger is the hardest part, Mayer stresses. Nearly all the stocks in his study fell by more than 50 percent at some point on the way to their hundredfold gains. Selling in those declines, or selling to lock in an early profit, missed most of the return.
 
-Mayer concedes that there is no magic formula for finding these stocks in advance. The traits he identifies describe the winners, but many companies with the same traits never become 100-baggers.
+A 50 percent drop feels like a verdict. In this sample it was a normal stop on the way. The stocks that later multiplied a hundredfold still had to be owned through those drops, so the holder needed a reason to stay that was stronger than the quote. Mayer concedes there is no magic formula for finding these stocks in advance. The traits describe the winners, but many companies with the same traits never become 100-baggers.
 
-Implication: multiyear winners draw deep drawdowns; price alone should not break a fundamental hold rule.
+Multiyear winners draw deep drawdowns. Price alone should not break a fundamental hold rule. The same patience that captures a 100-bagger also keeps an investor in a company that never recovers, which is why the hold rule has to be about the business, not about unwillingness to admit a mistake.
+
+## What the traits do not do
+
+Mayer's list describes companies that already won. High return on capital, owner-operators, reinvestment runway and a willingness to sit through a 50 percent decline are common to the 365. They are not a screen that, applied in advance, reliably produces the next 365. Many small companies with high returns on capital stall. Many owner-operators allocate badly. Many stocks that fall 50 percent never come back.
+
+That is why the coffee can sits next to concentration on the best ideas rather than next to a mechanical list. The investor still has to judge which businesses can keep reinvesting at high rates, then sit through the years when the market disagrees. Phelps's phrase puts the two jobs in order. Buying right is the research. Holding on is the temperament. Most of the return sits in the second job, and most investors fail it.
 
 ## Limits
 
-- It studies only the winners. The 365 stocks were identified after the fact, so the traits they share may be common to many companies that failed, and the book does not measure how often its criteria pick losers.
+- Only the winners are in the sample. The 365 stocks were identified after the fact, so the traits they share may be common to many companies that failed, and the book does not measure how often its criteria pick losers.
 - 100-baggers are extremely rare. Hendrik Bessembinder found in 2018 that most American stocks since 1926 returned less than Treasury bills over their lifetimes, and that just 4 percent of companies accounted for all of the stock market's net gains.
-- Concentrating on a few holdings and holding through deep declines raises the risk of large losses. The same patience that captures a 100-bagger keeps an investor in a company that never recovers.
+- A few holdings, held through deep declines, raise the risk of large losses. The patience that captures a 100-bagger also keeps an investor in a company that never recovers.
 
 ## Related
 

@@ -1,77 +1,65 @@
 ## Thesis
 
-An ordinary investor who pays attention to the companies and products around them can spot promising stocks before professional investors do, and by sorting each company into the right category, researching it, and judging its price against its growth, can beat most of the experts.
+An ordinary investor who watches the companies and products around them can notice promising stocks before professionals do, and can beat most of those professionals by putting each company in the right category, doing the research, and judging the price against the growth.
 
 ## The main ideas
 
-- The amateur has an edge: they see products and companies at work and in shops before Wall Street notices them.
-- Noticing is only the start. Investing without research is like playing poker without looking at your cards.
-- Every stock belongs to one of six categories, and each category calls for different expectations.
-- The biggest winners, tenbaggers, often start as dull companies with dull names in dull industries.
-- Before buying, be able to explain in two minutes why the stock will succeed and what could go wrong.
-- A fairly priced company's price-earnings ratio roughly equals its growth rate.
-- Market timing is futile. Watch companies, not the market.
+- Amateurs have an edge of proximity: they see products at work and in shops before Wall Street notices.
+- Noticing is not enough. Buying without research is poker without looking at the cards.
+- Six categories of stock behave differently, so each needs different expectations and a different sell rule.
+- Tenbaggers, stocks that rise tenfold, often start as dull companies with dull names in dull industries.
+- Before buying, be able to say in two minutes why the stock should work and what could stop it.
+- Fair value, as a rule of thumb, puts the price-earnings ratio near the growth rate.
+- Timing the market is futile. Study companies.
 
 ## The amateur's edge
 
-Peter Lynch, who ran Fidelity's Magellan Fund, opens with what he calls the advantages of dumb money: an ordinary investor can do as well as, or better than, the average Wall Street expert. Professionals are bound by committees, rules about what they may buy and the need to avoid looking foolish; they often reach a company only after it has already risen.
+Lynch ran Fidelity's Magellan Fund and opens with the advantages of dumb money. An ordinary investor can match or beat the average Wall Street expert. Professionals sit inside committees, face rules about what they may own, and hate looking foolish. They often arrive after the stock has already moved.
 
-The amateur's advantage is proximity. Lynch's tenbaggers, stocks that rose tenfold, often first showed themselves as great products rather than as stocks. His wife Carolyn discovered L'eggs pantyhose at the grocery store, and her report was worth more to him than his own research on the textile industry. He noticed Taco Bell after eating a burrito on a road trip, and Dunkin' Donuts as a customer.
+Proximity is the amateur's advantage. Lynch's tenbaggers often showed up first as products, not as tickers. His wife Carolyn found L'eggs pantyhose at the grocery store, and that report beat his own work on the textile industry. He noticed Taco Bell after a burrito on a road trip, and Dunkin' Donuts as a customer.
 
-But noticing is not buying. Lynch insists that "Investing without research is like playing stud poker and never looking at the cards." A product you like is a lead to investigate, not a reason to buy the stock.
-
-Implication: the companies known through work and daily life are the ones to research. The research comes before buying.
+A liked product is a lead. Lynch's line is that investing without research is like playing stud poker and never looking at the cards. Work and daily life tell you which companies to investigate. Investigation comes before the purchase. Fondness starts the lead. It does not finish the decision.
 
 ## Six kinds of stock
 
-Lynch sorts companies into six categories, because each behaves differently and should be held for different reasons. Slow growers are large, mature companies growing about as fast as the economy, bought mainly for dividends. Stalwarts are big, solid companies such as Coca-Cola and Procter & Gamble that grow faster than slow growers; Lynch looks for gains of 30 to 50 percent and then considers selling. Fast growers are small, aggressive new enterprises growing at 20 to 25 percent a year, where the tenbaggers are found. Cyclicals rise and fall with the economy, and timing their cycle matters more than their quality. Turnarounds are battered companies that may recover; Chrysler was one of his greatest successes. Asset plays are companies sitting on something valuable, such as real estate or cash, that the market has overlooked.
+Lynch sorts companies into six buckets because they behave differently and should be owned for different reasons. Slow growers are large mature firms growing about as fast as the economy, held mainly for dividends. Stalwarts are big solid names such as Coca-Cola and Procter & Gamble, growing faster than slow growers; Lynch looks for 30 to 50 percent gains and then considers selling. Fast growers are small aggressive firms growing 20 to 25 percent a year, the usual home of tenbaggers. Cyclicals rise and fall with the economy, so the cycle matters more than quality. Turnarounds are battered firms that may recover; Chrysler was one of his greatest successes. Asset plays sit on something valuable, such as real estate or cash, that the market has overlooked.
 
-The mechanism is that a stock's prospects, risks and right selling point depend on its category. Holding a stalwart for tenbagger returns, or a cyclical as if it were a stalwart, leads to disappointment.
-
-Implication: Lynch's buckets set different upside and sell rules; miscategorization misprices upside.
+Prospects, risks and the right exit depend on the bucket. A stalwart held for a tenbagger, or a cyclical held as if it were a stalwart, ends in disappointment. Put the company in the right bucket first. The upside you are waiting for, and the moment to leave, follow from that choice.
 
 ## The perfect stock and the ones to avoid
 
-Lynch's ideal company sounds dull, or better yet ridiculous. A boring name keeps analysts and fund managers away, so the stock stays cheap until the results are impossible to ignore. He also likes companies in disagreeable or depressing businesses, which put off professional investors for the same reason. His example of a promising name is the auto parts chain Pep Boys – Manny, Moe and Jack, which he says sounds like the Three Stooges.
+Lynch's ideal company sounds dull, or better, ridiculous. A boring name keeps analysts and fund managers away, so the stock stays cheap until results are too loud to ignore. Disagreeable or depressing businesses do the same job: professionals stay away. Pep Boys – Manny, Moe and Jack, the auto parts chain, is his example of a promising name. He says it sounds like the Three Stooges.
 
-The opposite is the stock to avoid: "If I could avoid a single stock, it would be the hottest stock in the hottest industry." Popular stocks in popular industries are priced for perfection and fall hard when the excitement fades. He also warns against "diworseification," his term for companies that use their profits to make unwise acquisitions outside what they know.
+The name to avoid is the opposite. If he could avoid a single stock, it would be the hottest stock in the hottest industry. Popular stocks in popular industries are priced for perfection and drop hard when excitement fades. He also warns against diworseification, his word for firms that spend profits on unwise acquisitions outside what they know.
 
-The mechanism is attention. Stocks that nobody is watching can be underpriced; stocks that everybody is watching rarely are.
-
-Implication: Lynch finds edge in neglected boring names; crowded stories are picked over.
+Attention sets the price. Unwatched stocks can be cheap. Watched stocks rarely are. Neglected boring names are where Lynch looks. Crowded stories have been picked over, and the crowd that piled in will pile out together when the story cracks.
 
 ## The two-minute drill
 
-Before buying a stock, Lynch says, you should be able to give a short monologue, a two-minute drill, covering why you are interested, what has to happen for the company to succeed and what could stand in its way. What the story must cover depends on the category: for a cyclical, the state of the cycle; for a turnaround, what the company is doing to recover; for a fast grower, where and how it can keep expanding.
+Before buying, Lynch wants a short monologue, the two-minute drill: why you care, what has to happen for the company to succeed, and what could stand in the way. The required content depends on the bucket. A cyclical story needs the state of the cycle. A turnaround story needs what the company is doing to recover. A fast-grower story needs where and how expansion can continue.
 
-His example of a story told in a sentence is La Quinta Motor Inns. An executive at a competing Holiday Inn franchise told Lynch that La Quinta was killing them in Houston and Dallas. La Quinta offered rooms of Holiday Inn quality at about 30 percent less, saving money by doing without restaurants and meeting rooms. That single observation explained the company's advantage.
+La Quinta Motor Inns is his example of a story that fits in a sentence. An executive at a competing Holiday Inn franchise told him La Quinta was killing them in Houston and Dallas. La Quinta offered Holiday Inn quality rooms at about 30 percent less, saving money by skipping restaurants and meeting rooms. That one observation explained the advantage.
 
-The mechanism is that putting the reason for a purchase into words exposes whether there is a reason at all. If the story cannot be told simply, the investor does not understand the business.
-
-Implication: why each stock is owned, and what would make it be sold, is written down in a few sentences. The story is rechecked periodically, not the price.
+If the reason cannot be said simply, the investor does not understand the business. Write the reason for owning each stock, and the reason you would sell, in a few sentences. Recheck that story from time to time. Rechecking the quote only tells you what the crowd thinks today.
 
 ## Price against growth
 
-Lynch's rule of thumb for value is simple: "The p/e ratio of any company that's fairly priced will equal its growth rate." A company growing earnings at 15 percent a year is fairly priced at about 15 times earnings; one selling at half its growth rate may be a bargain, and one at twice its growth rate is probably overpriced.
+Lynch's value rule of thumb: the p/e ratio of any company that's fairly priced will equal its growth rate. Earnings growing at 15 percent a year are fairly priced near 15 times earnings. Half the growth rate may be a bargain. Twice the growth rate is probably overpriced.
 
-He refines the rule for dividends: add the dividend yield to the growth rate and divide by the price-earnings ratio. A company growing at 12 percent with a 3 percent yield and a price-earnings ratio of 10 scores 1.5. Below 1 is poor, 1.5 is acceptable, and 2 or better is what to look for.
+Dividends get a refinement. Add the dividend yield to the growth rate and divide by the price-earnings ratio. Growth of 12 percent, a 3 percent yield and a price-earnings ratio of 10 scores 1.5. Below 1 is poor, 1.5 is acceptable, and 2 or better is what to look for.
 
-The mechanism is that a company's value follows its earnings over time, so a fast-growing company deserves a higher multiple than a slow one, but only up to a point.
-
-Implication: P/E without growth rate misranks fast and slow earners.
+Value follows earnings over time, so faster growth can justify a higher multiple, up to a point. A price-earnings ratio with no growth rate attached ranks fast and slow earners wrongly. The same multiple can be cheap on one company and expensive on another.
 
 ## The cocktail party theory
 
-Lynch does not believe market timing works, and illustrates the market's moods with his cocktail party theory. Early in a rise, when people at a party learn he manages a mutual fund, they move away to talk to the dentist about plaque. As the market climbs, they listen a little longer. Near the top, they crowd around him and then start telling him which stocks to buy. When the guests are giving the fund manager tips, Lynch suggests, the market has probably peaked.
+Lynch does not think market timing works. His cocktail party theory is a sketch of market moods. Early in a rise, guests who learn he runs a mutual fund drift off to talk to the dentist about plaque. As the market climbs, they listen a bit longer. Near the top they crowd him, then start telling him which stocks to buy. When guests are tipping the fund manager, Lynch suggests, the market has probably peaked.
 
-He offers the theory half in jest. His serious point is that nobody can predict the market, so an investor's time is better spent studying companies.
-
-Implication: market forecasts, including one's own, are ignored. The time is spent on the businesses owned.
+He offers the sketch half in jest. The serious claim is that nobody can predict the market, so time is better spent on companies. Ignore market forecasts, including your own. Spend the hours on the businesses you own. A market forecast is a forecast of other people's moods. The companies are what you hold.
 
 ## Limits
 
-- Lynch has repeatedly said his advice was misread. In the introduction to the book's 2000 edition, he wrote that he does not advise buying stock in a favorite store just because you like shopping there, and in a later interview he said he never told people to buy a company's stock because they liked its coffee.
-- Most investors cannot repeat his results. Lynch himself told *Barron's* in 1990 that most investors would be better off in an index fund. Magellan's managers after him did not match his record: under Robert Stansky, from 1996 to 2005, the fund failed to match its benchmark.
+- Lynch has said more than once that readers misread him. In the 2000 edition's introduction he wrote that he does not advise buying stock in a favorite store just because you like shopping there, and in a later interview he said he never told people to buy a company's stock because they liked its coffee.
+- His results are hard to copy. Lynch told *Barron's* in 1990 that most investors would be better off in an index fund. Later Magellan managers did not match him: under Robert Stansky, from 1996 to 2005, the fund failed to match its benchmark.
 
 ## Related
 
