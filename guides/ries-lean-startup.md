@@ -1,84 +1,74 @@
 ## Thesis
 
-Startups fail mainly by building products nobody wants, and they can avoid it by treating every plan as a set of untested hypotheses: building the smallest product that can test them, measuring real customer behavior and deciding quickly whether to change course, so that progress is measured in validated learning rather than in features shipped.
+Most startups fail because they build something nobody wants, and they can avoid it by treating the plan as a stack of guesses: build the smallest thing that tests a guess, watch what customers actually do, and decide quickly whether to change course, counting progress in what has been proven about customers instead of in features shipped.
 
 ## The main ideas
 
-- A startup is an institution creating something new under extreme uncertainty. Its unit of progress is validated learning about customers.
-- Every business plan rests on leap-of-faith assumptions, above all whether customers value the product and how it will grow.
-- The minimum viable product is the version that tests those assumptions with the least effort.
-- Startups should cycle through Build-Measure-Learn as fast as possible.
-- Innovation accounting replaces vanity metrics with actionable ones, such as cohort analysis, to show whether a product is improving.
-- When the evidence says a strategy is failing, pivot: change one fundamental hypothesis while keeping what has been learned.
-- Small batches, a clear engine of growth and root-cause analysis let a company learn faster as it grows.
+- A startup is any group creating something new under extreme uncertainty. Its unit of progress is validated learning about customers.
+- Every business plan rests on leap-of-faith assumptions, above all that customers will value the product and that it has a way to grow.
+- The minimum viable product tests those assumptions with the least effort.
+- Get through the Build-Measure-Learn loop as fast as possible.
+- Vanity metrics flatter everyone. Innovation accounting uses actionable ones, such as cohort analysis, to show whether the product is improving.
+- When the evidence says the strategy is failing, pivot: change one fundamental hypothesis and keep what has been learned.
+- Small batches, a clear engine of growth and root-cause analysis keep a company learning fast as it grows.
 
 ## Validated learning
 
-Eric Ries defines a startup as "a human institution designed to create a new product or service under conditions of extreme uncertainty." The definition covers a team inside a large corporation as much as a company in a garage. What distinguishes it is uncertainty: neither the customer nor the product is known in advance.
+Eric Ries defines a startup as "a human institution designed to create a new product or service under conditions of extreme uncertainty." Size and setting do not matter. A team inside a large corporation qualifies as much as a company in a garage, because neither can say in advance who the customer is or what the product should be.
 
-Ries developed his method as co-founder and chief technology officer of IMVU, a company founded in 2004 that sold three-dimensional avatars for instant messaging. He combined Steve Blank's method of customer development with the principles of lean manufacturing from the Toyota Production System.
+Ries learned this by wasting months. He was co-founder and chief technology officer of IMVU, founded in 2004 to sell three-dimensional avatars for instant messaging. The team built the avatars as an add-on to existing messaging networks, on the theory that users would bring their friends. Nobody downloaded it. Only then did they talk to customers, who said they did not want to look foolish in front of friends with an unfamiliar product. They were happy to use a standalone service to meet strangers. Most of the integration work had been wasted.
 
-His own founding mistake is the book's starting case. IMVU spent months building its avatars as an add-on to existing instant-messaging networks, on the theory that users would bring their friends. Nobody downloaded it. When the team finally talked to customers, they learned that people did not want to risk looking foolish in front of their friends with an unfamiliar product, but were happy to use a standalone service to meet strangers. Most of the integration work had been wasted.
-
-The lesson Ries draws is that the measure of a startup's progress is not output but validated learning: knowledge about customers demonstrated by real behavior, not opinion.
-
-Implication: validated learning about customers beats shipped features as progress metric.
+So Ries stops counting output. Finishing on schedule means nothing if nobody wants what was finished. He counts validated learning: knowledge about customers shown by what they do, not by what they say or what the team believes. The method joins Steve Blank's customer development to the lean manufacturing of the Toyota Production System, where work the customer would not pay for is waste. When a team reports progress, ask what it now knows about customers that it did not know last month, and what behavior proved it.
 
 ## The minimum viable product
 
-Every plan, Ries argues, rests on leap-of-faith assumptions, of which two matter most. The value hypothesis asks whether the product delivers value to customers once they use it. The growth hypothesis asks how new customers will discover it.
+A business plan looks like analysis, but it stands on what Ries calls leap-of-faith assumptions. Two carry most of the weight. The value hypothesis says the product is worth something to customers once they use it. The growth hypothesis says how new customers will find it. If either is false, everything built on top is wasted.
 
-The tool for testing them is the minimum viable product, which Ries defines as the version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least effort. It is often far less than a working product. Dropbox tested demand with a short demonstration video aimed at an online technology community; the waiting list for its beta jumped from 5,000 to 75,000 people overnight. Nick Swinmurn tested whether people would buy shoes online, before founding Zappos, by photographing shoes in local stores, posting the pictures and buying each pair at full price when an order arrived.
+The minimum viable product is the version that lets a team collect the most validated learning about customers with the least effort. It is often far less than a working product. Dropbox tested demand with a short demonstration video aimed at an online technology community, and its beta waiting list jumped from 5,000 to 75,000 people overnight. Before founding Zappos, Nick Swinmurn wanted to know whether people would buy shoes online. He photographed shoes in local stores, posted the pictures, and bought each pair at full price when an order came in. He got his answer without owning any inventory.
 
-Other forms include the concierge minimum viable product, in which founders deliver the service by hand to a first customer, as Food on the Table did with its meal-planning service, and the Wizard of Oz test, in which people secretly perform what customers believe is automated, as the question-answering service Aardvark did.
+Other versions put people where the software would go. In a concierge test, founders deliver the service by hand to a first customer, as Food on the Table did with meal planning. In a Wizard of Oz test, people secretly do what customers think is automated, as the question-answering service Aardvark did.
 
-Implication: riskiest assumptions need cheapest customer tests before build.
+Teams resist this because building is more comfortable than being told no. Find the assumption that would sink the business if it were wrong, and test that one first, in the cheapest way that gets a real response from a real customer.
 
 ## Build-Measure-Learn and innovation accounting
 
-Ries describes a startup's activity as a feedback loop: build a product, measure how customers respond, learn whether to change course. The aim is to minimize the total time through the loop.
+A startup runs in a loop: build something, measure how customers respond, learn whether to change course. What matters is the total time around the loop.
 
-Measuring requires what he calls innovation accounting, built on three learning milestones: establish a baseline with a minimum viable product, tune the product toward the ideal, then decide whether to pivot or persevere.
+Measuring is where teams fool themselves. Total sign-ups and cumulative revenue rise over time almost regardless of what a company does, so every team can show a chart going up. Ries calls these vanity metrics. They survive because everyone reporting them looks good.
 
-The obstacle is vanity metrics, such as total sign-ups or cumulative revenue, which rise over time almost regardless of what a company does and so make every team look successful. Ries recommends actionable metrics, which show cause and effect, and particularly cohort analysis, which follows groups of customers who joined at the same time, so that a team can see whether each new group behaves better than the last. Good reports, he argues, are actionable, accessible and auditable.
+His replacement is innovation accounting, with three milestones: set a baseline using a minimum viable product, tune the product toward the ideal, then decide whether to pivot or persevere. It needs numbers that show cause and effect. Cohort analysis follows groups of customers who joined at the same time, so a team can see whether this month's group behaves better than last month's. Good reports, he says, are actionable, accessible and auditable.
 
-His example is Grockit, an online test-preparation company that had been adding features while its gross numbers rose. When it switched to cohort analysis and split tests, comparing versions of the product on separate groups of users, it found that many features made no difference to customer behavior.
-
-Implication: cohort and control metrics reveal product changes; totals hide regression.
+Grockit, an online test-preparation company, had been adding features while its gross numbers rose. Then it switched to cohorts and split tests, which show different versions of the product to separate groups of users. Many of the features turned out to make no difference to what customers did. Before crediting a feature for a rising number, compare people who had it with people who did not.
 
 ## Pivot or persevere
 
-Ries defines a pivot as "a structured course correction designed to test a new fundamental hypothesis about the product, strategy, and engine of growth." A pivot keeps what the company has learned and changes one element of its strategy, rather than starting over.
+A pivot is "a structured course correction designed to test a new fundamental hypothesis about the product, strategy, and engine of growth." It changes one element of the strategy and keeps everything the company has learned. Starting over throws that learning away.
 
-He lists ten kinds: zoom-in, where a single feature becomes the whole product; zoom-out, the reverse; customer segment; customer need; platform; business architecture; value capture; engine of growth; channel; and technology.
+Ries lists ten kinds: zoom-in, where a single feature becomes the whole product; zoom-out, the reverse; customer segment; customer need; platform; business architecture; value capture; engine of growth; channel; and technology.
 
-His case is Votizen, which began as a social network for verified voters. Its first minimum viable product cost about $1,200 and took three months. When the numbers stayed flat, its founder, David Binetti, pivoted several times, eventually turning it into a platform for citizens to lobby their representatives.
+Votizen began as a social network for verified voters. Its first minimum viable product cost about $1,200 and took three months. The numbers stayed flat, so its founder, David Binetti, pivoted several times and eventually turned it into a platform for citizens to lobby their representatives.
 
-The mechanism is that innovation accounting makes the decision possible. Without actionable metrics, a team cannot tell whether a strategy is failing slowly or about to work, and the usual response is to persevere too long.
-
-Implication: pivot-or-persevere calls need scheduled cohort evidence, not hope.
+Without actionable metrics, a strategy that is slowly dying looks the same as one about to work. The people deciding have their reputations tied to the current plan, so they usually wait, and they wait too long. Put the pivot-or-persevere decision on the calendar, and bring cohort numbers to it, so that carrying on is a choice someone has to defend.
 
 ## Small batches and engines of growth
 
-Ries borrows from lean manufacturing the case for small batches. His illustration, taken from James Womack and Daniel Jones's *Lean Thinking*, is a father and two young daughters stuffing newsletters into envelopes. The children want to fold every letter, then seal every envelope; doing one envelope at a time turns out to be faster, because problems surface immediately and no work piles up. For software, this means releasing small changes continuously, so that each mistake is found quickly.
+A father and two young daughters have to stuff newsletters into envelopes. The children want to fold every letter, then seal every envelope. Doing one envelope at a time turns out to be faster, because no half-finished work piles up and a problem shows itself on the first envelope instead of the last. Ries takes the story from James Womack and Daniel Jones's *Lean Thinking*. For software it means releasing small changes continuously. When something breaks, only a few changes could have caused it.
 
-He identifies three engines of growth, each with its own measure. The sticky engine depends on retaining customers: growth is the rate of new customers minus the rate of those lost. The viral engine depends on customers bringing in others: growth becomes self-sustaining when each customer brings in more than one new one. The paid engine depends on revenue: the value of a customer over their lifetime must exceed the cost of acquiring them.
+Growth comes from one of three engines, and each has its own test. The sticky engine lives on keeping customers, so growth is the rate of new customers minus the rate of those lost. The viral engine lives on customers bringing in others, and it sustains itself once each customer brings in more than one new one. The paid engine lives on revenue, so a customer's lifetime value must exceed the cost of acquiring them.
 
-Implication: each startup engine has one metric that matters; measuring everything obscures it.
+Each engine breaks in its own way. A sticky business that pours effort into sign-ups while customers leave is filling a leaking bucket. A paid one that spends more on a customer than it earns back loses more as it grows. Work out which engine the company runs on and watch that number. Tracking everything gives a team enough data to find good news somewhere.
 
 ## The adaptive organization
 
-To keep learning fast as a company grows, Ries adapts Toyota's Five Whys: when something goes wrong, ask why five times to reach the root cause, and make an investment at each level proportional to the problem. He warns that the method can turn into the Five Blames if it becomes a search for someone to punish.
+Companies slow down as they grow because the same problems keep coming back. Ries borrows Toyota's Five Whys: when something goes wrong, ask why five times until you reach the root cause, then invest in a fix at each level in proportion to the problem. A small failure earns a small fix. The method can turn into the Five Blames, where the questions become a search for someone to punish. Once that happens people hide what they know, and the causes stay buried.
 
-He argues that large companies can use the same methods if leaders protect experimental teams. His example is Intuit's SnapTax, which let users file simple tax returns by photographing a wage statement with a phone. A small team built it inside the company with senior management's protection, and it was downloaded about 350,000 times in its first three weeks after the national launch.
-
-Implication: recurring failures usually indicate system design; internal startup autonomy is Ries's fix inside large firms.
+Large companies can use the same methods if leaders protect the teams doing the experiments. At Intuit, a small team with senior management's protection built SnapTax, which let users file simple tax returns by photographing a wage statement with a phone. It was downloaded about 350,000 times in its first three weeks after the national launch. The protection matters because an experiment looks like failure by the standards of an established business: small revenue, uncertain plans, mistakes in public. A company that wants new products has to judge those teams by what they learn, and keep the existing business from starving them first.
 
 ## Limits
 
-- It fits some businesses better than others. The fast, cheap experiments it recommends are easiest in software and consumer internet products; in hardware, medicine or regulated industries, a minimum viable product can be expensive, slow or unsafe.
-- Its tools are often misused. The minimum viable product is frequently cited to justify releasing poor products, and Wizard of Oz tests raise questions about misleading customers.
-- The evidence for the method is still limited. A randomized trial of about 100 Italian startups by Arnaldo Camuffo and colleagues, published in 2020, found that founders trained to treat their plans as hypotheses to test pivoted more and earned more, but it tested a scientific approach to decisions rather than the book's method as a whole.
+- It fits some businesses much better than others. Fast, cheap experiments are easiest in software and consumer internet products. In hardware, medicine or regulated industries, a minimum viable product can be expensive, slow or unsafe.
+- Its tools are easy to abuse. Teams cite the minimum viable product to justify releasing poor products, and Wizard of Oz tests raise questions about misleading customers.
+- The evidence is still limited. Arnaldo Camuffo and colleagues ran a randomized trial of about 100 Italian startups, published in 2020. Founders trained to treat their plans as hypotheses pivoted more and earned more. The trial tested a scientific approach to decisions, though, not the book's method as a whole.
 
 ## Related
 

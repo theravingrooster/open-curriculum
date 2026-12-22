@@ -1,85 +1,73 @@
 ## Thesis
 
-The leading artificial intelligence companies, OpenAI foremost, have become a new kind of empire: in pursuit of ever-larger models, they lay claim to data, land, energy and water that are not theirs, depend on cheap and hidden labor, and concentrate knowledge and power in a few hands, all justified by a quasi-religious belief in the coming of artificial general intelligence.
+The leading artificial intelligence companies, OpenAI foremost, have become a new kind of empire: to build ever-larger models they take data, land, energy and water that are not theirs, run on cheap and hidden labor, and gather knowledge and power into a few hands, and they excuse all of it with a quasi-religious belief that artificial general intelligence is coming.
 
 ## The main ideas
 
-- AI companies resemble empires in structure, not just by metaphor: they seize resources, exploit labor and monopolize knowledge.
-- OpenAI was founded as an open, nonprofit counterweight to big technology companies and became one of them.
-- The push for scale, ever more data and computing power, drives the costs the book documents.
-- Belief in artificial general intelligence divides insiders into those who want to build fast and those who fear it, but both conclude they must control it.
-- The 2023 firing and return of Sam Altman exposed how little the company's governance could check its leader.
-- The costs fall on workers and communities far from Silicon Valley, from data labelers in Kenya to towns in Chile facing data centers.
+- AI companies work like empires in structure, not just by metaphor: they seize resources, exploit labor and monopolize knowledge.
+- OpenAI was founded as an open, nonprofit counterweight to the big technology companies. The need for money turned it into one of them.
+- Scale is a choice, and the bill for it, in data, labor and computing power, is mostly paid by someone else.
+- Insiders split between those who want to build fast and those who fear the result. Both sides conclude that they should be the ones in control.
+- The 2023 firing and return of Sam Altman showed that the company's governance could not check its leader.
+- The costs land far from Silicon Valley, on data labelers in Kenya and on towns in Chile facing data centers.
 
 ## The empire
 
-Karen Hao studied mechanical engineering at MIT before turning to journalism. As a senior artificial intelligence reporter at *MIT Technology Review*, she embedded at OpenAI for three days in 2019 and wrote what she describes as the first profile of the company, published in early 2020. She found it controlling about what she could see and whom she could speak to, despite its claims of openness. She later covered technology for the *Wall Street Journal*.
+Look past what an AI company says about itself and ask what it takes, from whom, and at what price. Hao's answer is that it behaves like a colonial empire, and she means the comparison structurally. These companies lay claim to resources that are not theirs, including data, land, energy and water. They exploit large amounts of labor. They monopolize the production of knowledge by drawing in the talent and the research, so the people best placed to judge the technology tend to work for the companies selling it.
 
-*Empire of AI*, published in 2025, draws on more than 300 interviews with about 260 people, along with correspondence and internal documents. OpenAI declined to cooperate. The book won the National Book Critics Circle Award for nonfiction.
+The gap between label and behavior showed up early. Hao, a mechanical engineer trained at MIT who became a senior AI reporter at *MIT Technology Review* and later covered technology for the *Wall Street Journal*, embedded at OpenAI for three days in 2019. The company advertised openness, yet it controlled what she could see and whom she could speak to. Her story, published in early 2020, was by her description the first profile of the company.
 
-Hao argues that the comparison to empire is structural. Like the colonial empires, AI companies lay claim to resources that are not theirs, including data, land, energy and water; they exploit large amounts of labor; and they monopolize the production of knowledge by drawing in talent and research.
-
-Implication: AI scale depends on who supplies data, compute, and labor; capability alone does not fund growth.
+For the book, published in 2025, OpenAI declined to cooperate. She worked around it with more than 300 interviews with about 260 people, plus correspondence and internal documents, and the result won the National Book Critics Circle Award for nonfiction. When you size up an AI company, a capability demo tells you what the model does. The supply of data, computing power and labor tells you what the business depends on.
 
 ## From nonprofit to empire
 
-OpenAI was founded in December 2015 as a nonprofit research laboratory by Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever and others, promising to develop artificial intelligence for the benefit of humanity and to share its research openly.
+OpenAI started in December 2015 as a nonprofit research laboratory. Sam Altman, Elon Musk, Greg Brockman, Ilya Sutskever and others promised to develop artificial intelligence for the benefit of humanity and to share the research openly.
 
-Hao traces how that mission changed. Building more capable models required ever more data and computing power, which required money on a scale no nonprofit could raise. In 2019 OpenAI created a capped-profit company under the nonprofit, and Microsoft invested $1 billion. The company became more secretive, more commercial and more focused on scale.
+Then the strategy met its price. Building more capable models took ever more data and computing power, and those took money on a scale no nonprofit could raise. In 2019 OpenAI created a capped-profit company under the nonprofit, and Microsoft invested $1 billion. The company became more secretive, more commercial and more focused on scale. A mission statement does not pay for computing power, so whoever does pay gains a say in what the mission means.
 
-The demand for scale, Hao argues, drove many of the harms she documents, pushing the company toward lower-quality data scraped from the internet, toward more labor to clean it, and toward vast data centers.
-
-The mechanism is that a strategy built on scale turns every constraint, from data to electricity, into something to be acquired, and the costs of acquiring it fall on others.
-
-Implication: scale strategies externalize costs onto suppliers, users, or regions unless someone else pays each input.
+Hao ties many of the harms she documents to that demand for scale. A bigger model needs more text, so the company reached for lower-quality data scraped from the internet. Dirtier data needs more people to clean it. Bigger training runs need vast data centers. Once scale is the plan, every constraint from data to electricity becomes something to acquire, and the cost of acquiring it falls on people who never agreed to the plan. A growth strategy that looks cheap usually has a supplier, a user or a region absorbing the difference. Find out who that is before you call it efficient.
 
 ## The firing
 
-The book opens with the board's firing of Sam Altman in November 2023, an episode the publisher says is told in full for the first time. Within days, after most of the staff threatened to leave, Altman was reinstated and the board largely replaced.
+In November 2023 OpenAI's board fired Sam Altman. Within days most of the staff had threatened to leave, Altman was back, and the board was largely replaced. The publisher says the book tells the episode in full for the first time.
 
-Hao's account gives a central role to Sutskever, OpenAI's chief scientist, and Mira Murati, its chief technology officer, both of whom had raised concerns about Altman's leadership. In an excerpt published in *The Atlantic*, Hao reports that Sutskever told colleagues, "I don't think Sam is the guy who should have the finger on the button for AGI." She also reports him saying at a 2023 meeting, "We're definitely going to build a bunker before we release AGI." Sutskever later reversed his position.
+Hao gives a central role to two senior insiders, chief scientist Ilya Sutskever and chief technology officer Mira Murati, both of whom had raised concerns about Altman's leadership. In an excerpt published in *The Atlantic*, she reports that Sutskever told colleagues, "I don't think Sam is the guy who should have the finger on the button for AGI." She also reports him saying at a 2023 meeting, "We're definitely going to build a bunker before we release AGI." He later reversed his position on the firing.
 
-The mechanism, in her account, is that a governance structure designed to restrain the company's leader failed the first time it was tested, because the leader commanded the loyalty of staff and investors.
-
-Implication: a company's safeguards are only as strong as their ability to survive a confrontation with the person who holds the most power.
+On paper, the board had the authority to restrain the company's leader. In practice, Altman had the loyalty of the staff and the investors, and a company without either is not worth controlling. So the safeguard failed the first time anyone used it. A governance clause is a claim about who wins a fight. Before you rely on one, work out who walks out, who holds the money and which side they take. If the answer is always the chief executive, the board is advisory.
 
 ## Boomers and doomers
 
-Hao describes belief in artificial general intelligence, machines that match or exceed human abilities, as quasi-religious. Within OpenAI and the wider industry, she identifies two factions. Boomers want to build and release quickly to bring the benefits sooner. Doomers fear the technology could be catastrophic and want more time for safety.
+Hao describes belief in artificial general intelligence, meaning machines that match or exceed human abilities, as quasi-religious. Inside OpenAI and across the industry she finds two factions. Boomers want to build and release quickly so the benefits come sooner. Doomers fear a catastrophe and want more time for safety.
 
-The two camps argue fiercely, but Hao finds that they share an assumption: that artificial general intelligence is possible and coming soon. From that premise, both conclude that the technology must be controlled by people like themselves rather than shaped democratically. In her account, the boomers have largely won.
+They fight hard, and the fight hides how much they agree on. Both assume that artificial general intelligence is possible and coming soon. From that premise both conclude that people like themselves must control it, instead of leaving it to be shaped democratically. The conclusion suits each camp, because either way the decision stays in the room. In Hao's account the boomers have largely won.
 
-The mechanism is that an argument conducted entirely within one belief leaves that belief unquestioned, so the debate over how to build the technology crowds out the question of whether, and on whose terms.
-
-Implication: insider speed debates share hidden assumptions and exclude affected parties.
+An argument held entirely inside one belief never tests the belief. Debating how fast to build crowds out whether to build it at all, and on whose terms. The people who label the data or live beside the data centers are not a third side in that debate; they are missing from it. When experts present you with two opposed options, check what both take for granted and who gains from the framing. A safety argument that ends with the speaker in charge deserves the same suspicion as a sales pitch.
 
 ## The hidden labor
 
-Systems like ChatGPT depend on human workers who label data and filter out harmful material. Hao follows these workers to the margins of the global economy.
+ChatGPT looks automatic. It depends on people paid to label data and filter out the worst of what the internet contains, and Hao follows those people to the margins of the global economy.
 
-In Kenya, OpenAI contracted the outsourcing firm Sama in late 2021 to label toxic text, descriptions of sexual abuse, hate speech and violence, so that its models could learn to avoid producing it. Workers were paid less than $2 an hour, and some described lasting psychological harm. Hao tells the story of Mophat Okinyi, one of these workers.
+In late 2021 OpenAI contracted the outsourcing firm Sama to label toxic text in Kenya: descriptions of sexual abuse, hate speech and violence, sorted so its models could learn not to produce it. Workers were paid less than $2 an hour. Some described lasting psychological harm. Hao tells the story of one of them, Mophat Okinyi.
 
-Her earlier reporting followed data labelers in Venezuela, where economic collapse had created a pool of educated workers willing to accept very low pay on labeling platforms.
+Her earlier reporting followed data labelers in Venezuela, where economic collapse had left a pool of educated people willing to accept very low pay on labeling platforms. The collapse was the attraction. Companies buy this work where workers have the fewest alternatives, because that is where it costs least and where refusing it is hardest.
 
-The mechanism is that companies whose products appear automatic rely on hidden human labor, and they buy it where workers have the fewest alternatives.
-
-Implication: apparent automation still rests on hidden human labor and contract terms.
+Outsourcing also puts a contract between the product and the harm, so the company that ships the clean model is one step removed from the person who read the filth. If you buy or build on these systems, the labor terms are part of the product. Ask who did the cleaning, what they were paid and what happened to them afterward.
 
 ## Water and land
 
-The last cost Hao documents falls on communities near data centers, which need land, electricity and, for cooling, large amounts of water.
+Software sounds weightless. Data centers need land, electricity and, for cooling, large amounts of water, and somebody already lives where those things are.
 
-In Uruguay, during a severe drought in 2023, when Montevideo's tap water became saline, Google's planned data center was disclosed to need about 2 million gallons of water a day from the drinking supply. Google later scaled back and switched to air cooling. In Cerrillos, near Santiago in Chile, local activists challenged a Google data center; in 2024 an environmental court partly revoked its permit over its water use, and Google paused the project to redesign it.
+Uruguay had a severe drought in 2023, and Montevideo's tap water turned saline. Against that background, Google's planned data center was disclosed to need about 2 million gallons of water a day from the drinking supply. Google later scaled the project back and switched to air cooling. In Cerrillos, near Santiago in Chile, local activists challenged another Google data center. In 2024 an environmental court partly revoked its permit over water use, and Google paused the project to redesign it.
 
-The mechanism is that the physical demands of large AI models are met in places with cheap land and power and weak bargaining positions, often in the Global South.
+Hao's point is about bargaining position. The physical demands of large models get met where land and power are cheap and the locals have little leverage, often in the Global South. The benefits travel to users everywhere, while the strain on the water supply stays put.
 
-Implication: data centers and fabs impose local environmental and political costs invisible in product demos.
+Both cases also show the terms can move. The switch to air cooling and the redesign came after disclosure, protest and a court ruling, which means the first plan was an opening offer. A community or regulator facing one of these projects should get the resource numbers in public before the permit is granted, because that is when leverage is highest.
 
 ## Limits
 
-- One of its water figures was badly wrong. The researcher Andy Masley showed that the book overstated a planned data center's water use relative to the town of Cerrillos by a factor of about 1,000, and Hao acknowledged the error. Masley and other critics argue that the book's case on water is weaker than it appears.
-- The empire framing has been questioned. Critics argue that the analogy to colonial empires is sometimes forced, since an AI company is not a state, and that the labor chapters rely on moving individual stories selected to fit it.
-- It is built without OpenAI's cooperation. Its portrait of Altman is darker than that of other accounts published at the same time, and much of it rests on sources hostile to him.
+- One of the water figures was badly wrong. The researcher Andy Masley showed that the book overstated a planned data center's water use relative to the town of Cerrillos by a factor of about 1,000, and Hao acknowledged the error. Masley and other critics argue that the book's whole case on water is weaker than it looks.
+- The empire framing gets stretched. Critics argue that the analogy to colonial empires is sometimes forced, since an AI company is not a state, and that the labor chapters lean on moving individual stories selected to fit it.
+- OpenAI did not cooperate, and it shows in the sourcing. The portrait of Altman is darker than in other accounts published at the same time, and much of it rests on people hostile to him.
 
 ## Related
 

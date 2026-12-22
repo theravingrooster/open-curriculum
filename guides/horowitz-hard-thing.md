@@ -1,83 +1,73 @@
 ## Thesis
 
-There is no formula for running a company through a crisis: the hardest problems a chief executive faces have no clean answers, and what carries a company through them is the leader's willingness to face reality, tell the truth, do the unglamorous work that no single fix replaces, and keep going through despair.
+No formula gets a company through a crisis, because the hardest problems a chief executive faces have no clean answers; what saves the company is a leader who looks at the facts, tells people the truth, does the dull work that no single fix replaces, and keeps going through despair.
 
 ## The main ideas
 
-- Every founder goes through the Struggle, when the vision collapses and self-doubt sets in. It is normal, and it is where great companies are made.
-- A company facing an existential threat needs a wartime CEO, whose methods differ sharply from those of a peacetime CEO.
-- When a company is losing, there is rarely a silver bullet. The fix is usually many lead bullets: hard, unglamorous work on the core problem.
+- Every founder hits the Struggle, when the vision falls apart and self-doubt takes over. It is a normal stage of the job, and great companies are made in it.
+- A company facing a threat to its existence needs a wartime CEO, who behaves very differently from a peacetime one.
+- A company losing in its main market rarely has a silver bullet available. It needs many lead bullets: hard, unglamorous work on the core problem.
 - Take care of the people, the products and the profits, in that order.
-- Nobody cares about the reasons a company is struggling. The only response is to fix it.
-- Bad news should be shared, layoffs done quickly and directly, and executives fired with preparation rather than avoidance.
+- Nobody cares why a company is struggling. Fix it.
+- Share bad news, do layoffs quickly and directly, and fire executives with preparation instead of avoiding it.
 
 ## The Loudcloud story
 
-Ben Horowitz builds his advice on one company's survival. He co-founded Loudcloud, a provider of internet hosting and software services, with Marc Andreessen in September 1999. By the time it went public in March 2001, a year after the dot-com peak, the offering had to be cut to $6 a share. In 2002 the stock fell to 35 cents.
+The advice comes from one company that nearly died several times. Ben Horowitz co-founded Loudcloud, which sold internet hosting and software services, with Marc Andreessen in September 1999. When it went public in March 2001, a year after the dot-com peak, the offering had to be cut to $6 a share. In 2002 the stock fell to 35 cents.
 
-To survive, Horowitz sold the services business, which was most of the company, to the computer services firm EDS for $63.5 million in 2002, and renamed what remained Opsware, a seller of data-center automation software. EDS also signed a license for Opsware's software, which made it the new company's most important customer. In 2007 Hewlett-Packard bought Opsware for $14.25 a share, about $1.6 billion.
+Horowitz survived by selling most of what he had built. In 2002 the computer services firm EDS bought the services business, the bulk of the company, for $63.5 million. What remained was renamed Opsware and sold data-center automation software. EDS also licensed that software, which made the buyer of the old company the most important customer of the new one. In 2007 Hewlett-Packard bought Opsware for $14.25 a share, about $1.6 billion.
 
-The book is a sequence of lessons from those years, many first published as essays on the website of Andreessen Horowitz, the venture capital firm he and Andreessen founded in 2009.
-
-Implication: the book records near-death CEO decisions at one firm, not universal laws.
+Many of the lessons first appeared as essays on the website of Andreessen Horowitz, the venture capital firm the two men founded in 2009. They are records of decisions made with cash running out, so weigh them as evidence from one firm under extreme pressure, not as laws of management. The EDS sale shows what that pressure does to a choice: Horowitz gave up most of the company so that a smaller one could live. A chief executive attached to the company as it was could not have made that trade.
 
 ## The Struggle
 
-Horowitz's central essay describes what he calls the Struggle. Every entrepreneur, he writes, starts a company with a clear vision for success, then reaches a point where the vision collapses: the product does not work, the money runs low, key people leave. "The Struggle is when you wonder why you started the company in the first place." It is also "where self-doubt becomes self-hatred."
+Founders start with a clear vision of success. Then the product does not work, the money runs low and key people leave. Horowitz calls this stage the Struggle: "The Struggle is when you wonder why you started the company in the first place." It is also "where self-doubt becomes self-hatred."
 
-His argument is that the Struggle is not a sign of failure but a normal stage that every great entrepreneur passes through. There is no answer to it in any book or from any adviser; what gets a leader through is to keep playing, recognizing that there may be a move that saves the company even when it cannot yet be seen. "The Struggle is where greatness comes from."
+The job itself produces this. A chief executive is isolated, responsible for other people's livelihoods, and handed the problems nobody else could solve. Those conditions come with running any company, so feeling crushed by them says little about whether the leader is any good. Every great entrepreneur, Horowitz argues, passes through the same stage. "The Struggle is where greatness comes from."
 
-The mechanism is that the conditions that create the Struggle, isolation, responsibility for others' livelihoods and unanswerable problems, are inherent in running a company. A leader who expects them can endure them; one who sees them as personal failure is more likely to quit.
-
-Implication: startup nadirs bring despair as a normal load; survival turns on continuing to search for moves.
+No book or adviser has the answer. What Horowitz offers is a reason to stay in the game: there may be a move that saves the company even when nobody can see it yet, and only someone still playing can find it. A founder who reads despair as a verdict on themselves is more likely to quit while such a move still exists. One who expected the despair can treat it as a cost of the position and keep looking. When things are at their worst, separate how bad it feels from how many options are left. The first is a poor measure of the second.
 
 ## Wartime and peacetime CEOs
 
-Horowitz distinguishes two modes of leadership. A peacetime CEO leads a company with a large advantage in a growing market and focuses on expanding the market and the company's strengths. A wartime CEO leads a company fending off an imminent threat to its existence, from competition, a changing market or running out of money.
+A peacetime CEO has a large advantage in a growing market, and the job is to widen the market and build on the company's strengths. A wartime CEO is fending off something that could kill the company soon: a competitor, a shift in the market or an empty bank account.
 
-The two require different behavior. In peacetime, a leader encourages broad creativity, consensus and protocol. In wartime, the leader sets a narrow goal, tolerates little deviation and may violate protocol to win.
+Each situation rewards behavior that would do damage in the other. With time to spare, broad creativity, consensus and protocol pay off, because many people trying many things will find new growth and a few failures are affordable. With months to live, the same habits burn the one resource the company lacks. So the wartime leader sets a narrow goal, tolerates little deviation from it and breaks protocol when protocol gets in the way of winning. Keep that up once the danger has passed and it smothers the people who would have found the next opportunity.
 
-His model of a wartime CEO is Andy Grove, who led Intel out of the memory-chip business, where Japanese competitors were destroying its position, and into microprocessors. Horowitz saw himself in the same position at Opsware, as a series of threats followed one another.
+Horowitz's model is Andy Grove, who took Intel out of memory chips, where Japanese competitors were destroying its position, and into microprocessors. Horowitz saw himself in the same spot at Opsware, with one threat arriving behind another.
 
-The mechanism is that the same management style cannot serve both situations. Consensus and broad delegation work when time is plentiful and wasteful when it is not; command and focus save a company in crisis and stifle it in peace.
-
-Implication: peacetime and wartime CEOs need different tools; misreading the phase misapplies the playbook.
+Most management advice does not say which situation it was written for. Decide first whether the company could die from what it is facing, then choose the style. A leader who runs consensus meetings through a cash crisis fails for the same reason as one who barks orders at a company that is comfortably winning: both are answering a problem they do not have.
 
 ## Lead bullets
 
-The lead-bullets lesson comes from Opsware's competition with a rival, BladeLogic, which had begun winning large deals. Opsware's team proposed what Horowitz calls silver bullets, such as building a lighter, cheaper product for a different market. He recalls a line from the Netscape engineer Bill Turpin: there is no silver bullet that will fix this; we will have to use a lot of lead bullets.
+Opsware began losing large deals to a rival, BladeLogic. The team came back with clever ways around the problem, such as a lighter, cheaper product for a different market. Horowitz calls these silver bullets. He remembered a line from the Netscape engineer Bill Turpin: no silver bullet would fix this, so they would have to use a lot of lead bullets.
 
-Horowitz rejected the shortcuts. Opsware spent about nine months of engineering work making its core product better than BladeLogic's, and won back the lead.
+He turned the shortcuts down. Opsware spent about nine months of engineering work making its core product better than BladeLogic's, and won back the lead.
 
-The mechanism is that when a company is losing in its main market, the problem is usually that its product is not good enough. Strategic maneuvers, new markets or acquisitions avoid that problem without solving it, and the company keeps losing.
+When customers in your main market compare two products and pick the other one, the usual reason is that the other one is better. A new segment, an acquisition or a repositioning leaves that fact untouched, so the losses continue while everyone is busy with the new plan. These plans are attractive because they let a team avoid saying that its product is worse.
 
-Implication: losing to a better core product requires product work; strategy shifts dodge the hard fix.
+Before approving a change of direction, ask customers who left why they left. If they answer that the competitor's product works better, spend the money on the product.
 
 ## People, products and profits
 
-Horowitz takes a rule from his former boss, Netscape's chief executive Jim Barksdale: take care of the people, the products and the profits, in that order. Profits come from products, and products from people, so a company that neglects its people loses everything downstream.
+Horowitz takes his order of priorities from Jim Barksdale, his former boss and the chief executive of Netscape: people, products, profits. The order follows cause and effect. People make the products and products make the profits, so a company that neglects its people is cutting off its income at the source, even if the accounts take a while to show it.
 
-Taking care of people, in Horowitz's account, is concrete. He argues that startups should train their employees, which he describes as one of the most valuable things a manager can do, rather than expecting new hires to work things out. He also warns against what he calls management debt: expedient short-term fixes, such as giving a valued employee an unusual raise to stop them leaving, that create long-term costs in fairness and morale.
+Care, in his account, means specific work. Startups should train their employees instead of expecting new hires to work things out, and he calls training one of the most valuable things a manager can do. They should also avoid what he calls management debt, a quick fix that buys relief now and charges for it later. Give a valued employee an unusual raise to stop them leaving and you keep that person this month. The bill arrives as unfairness and damaged morale among everyone who did not threaten to quit, and it teaches them what gets rewarded.
 
-The book applies the same priority to the hardest tasks: laying people off, firing an executive and demoting a loyal friend. Horowitz argues that these should be done directly and quickly, by the leaders responsible, and that chief executives should tell employees the truth about bad news, because hiding it destroys trust.
-
-Implication: cutting training and honesty under stress erodes the product long before layoffs show in margins.
+The same priority governs the worst tasks: laying people off, firing an executive, demoting a loyal friend. Horowitz wants these done directly and quickly by the leaders responsible, with preparation in place of delay. He also wants chief executives to tell employees the truth about bad news, since hiding it destroys trust. Avoidance protects the leader's comfort, and the staff pay for it. The people who remain watch how the people who leave are treated, and they decide what the company's word is worth.
 
 ## Nobody cares
 
-Horowitz's last lesson for hard times comes from American football. The Oakland Raiders owner Al Davis told the coach Bill Parcells, whose team had been hit by injuries, that nobody cares: just coach your team. Horowitz calls it the best advice a chief executive can receive.
+The coach Bill Parcells had a team hit by injuries. Al Davis, the owner of the Oakland Raiders, told him that nobody cares: just coach your team. Horowitz calls it the best advice a chief executive can receive.
 
-When a company is in trouble, there are always reasons: a bad market, departing employees, an unfair competitor. Investors, employees and customers have no interest in them. The only thing that matters is whether the company finds a way through.
+A company in trouble always has reasons. The market turned, good employees left, a competitor played unfairly. The reasons may all be true, yet they are worth nothing to the people the company depends on. Investors want their money back with a return, employees want a paycheck and a future, and customers want a product that works. A convincing explanation gives none of them what they want.
 
-The mechanism is that time spent on explanations and self-pity is time not spent on the problem. Accepting that nobody will rescue the company focuses the leader on what can be changed.
-
-Implication: Horowitz treats blame narratives as wasted energy during crises.
+Explaining also costs something. Hours spent on the story of what went wrong come out of the hours available to fix it, and self-pity keeps attention on the parts nobody can change. Once a leader accepts that no rescue is coming, the question shrinks to what can be done with the players still on the field. When a crisis review produces a list of causes, keep only the ones that lead to an action.
 
 ## Limits
 
-- Its lessons come from one company in one industry. Opsware was a venture-backed enterprise software company of the dot-com era, and much of the advice, such as the wartime model and the reliance on venture financing, does not transfer directly to companies of other kinds.
-- Its proof is the outcome. Opsware's sale to Hewlett-Packard makes the hard decisions look right in hindsight; the same decisions at companies that failed are not part of the record.
-- It is a collection of essays rather than a sustained argument, and many chapters first appeared as blog posts, so the advice is organized by problem rather than built into a framework.
+- The evidence is one company in one industry. Opsware was a venture-backed enterprise software firm of the dot-com era, and much of the advice, including the wartime model and the reliance on venture financing, does not transfer directly to other kinds of company.
+- The proof is the outcome. The sale to Hewlett-Packard makes the hard decisions look right in hindsight. Companies that made the same decisions and died are not in the record, so the book cannot show how often they work.
+- It is a collection of essays, many of them first published as blog posts. The advice is sorted by problem and never built into a framework, so it gives little help when two of its lessons pull in different directions.
 
 ## Related
 

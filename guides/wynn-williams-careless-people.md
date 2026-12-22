@@ -1,69 +1,71 @@
 ## Thesis
 
-Facebook's leaders, in the account of a former senior policy executive, wielded power over politics and societies around the world with little regard for its consequences, pursuing growth into China, ignoring warnings about violence in Myanmar and helping shape elections, while treating the people around them with the same carelessness.
+Facebook's leaders, in the account of a former senior policy executive, held power over politics and societies around the world and cared little what it did to them: they chased growth into China, ignored warnings about violence in Myanmar, helped shape elections, and treated the people around them with the same carelessness.
 
 ## The main ideas
 
-- A company with global reach can affect politics and human rights in countries its leaders barely understand.
-- Facebook, the author reports, spent years trying to enter China, including building censorship tools for its government.
-- In Myanmar, the company failed to moderate hate speech that fed violence against the Rohingya.
-- Facebook staff worked closely with the Trump campaign in 2016, while its chief executive publicly denied the company had influenced the election.
+- A company with global reach can change politics and human rights in countries its leaders barely understand.
+- Facebook, the author reports, spent years trying to get into China and built censorship tools for its government along the way.
+- In Myanmar the company failed to moderate hate speech that fed violence against the Rohingya.
+- Facebook staff worked closely with the Trump campaign in 2016 while the chief executive publicly denied that the company had influenced the election.
 - The company offered advertisers ways to reach teenagers at moments of emotional vulnerability.
-- The culture at the top, in her account, was insular, entitled and indifferent to its effects on others.
+- The culture at the top, in her account, was insular, entitled and indifferent, because other people paid for its mistakes.
 
 ## Careless people
 
-Sarah Wynn-Williams, a former New Zealand diplomat who had worked at the United Nations and her country's embassy in Washington, joined Facebook in 2011 and became its director of global public policy. She was fired in 2017. Her memoir, published in 2025, takes its title from the passage at the end of *The Great Gatsby* in which the narrator judges Tom and Daisy Buchanan, wealthy people who smash things and let others clean up.
+The title comes from the end of *The Great Gatsby*, where the narrator judges Tom and Daisy Buchanan: rich people who smash things and let others clean up. Wynn-Williams applies the description to Mark Zuckerberg, Sheryl Sandberg and Joel Kaplan. Her charge is less that they set out to do harm than that harm did not interest them, because it never landed on them.
 
-She joined, she writes, believing Facebook could do enormous good. The book traces her disillusionment as she watched its leaders, Mark Zuckerberg, Sheryl Sandberg and Joel Kaplan, exercise power over governments and populations with little interest in the consequences.
+She saw it from inside. A former New Zealand diplomat who had worked at the United Nations and at her country's embassy in Washington, she joined Facebook in 2011 believing it could do enormous good. She became its director of global public policy, was fired in 2017 and published the memoir in 2025. The belief wore down as she watched the three exercise power over governments and whole populations with little interest in the consequences.
 
-Her portrait of them is personal. She describes Zuckerberg refusing to meet New Zealand's prime minister, John Key, even when Key was standing in front of him, and makes allegations of inappropriate behavior by Sandberg and Kaplan, which Meta has called false.
+The portrait is personal. She describes Zuckerberg refusing to meet New Zealand's prime minister, John Key, even with Key standing in front of him. She also makes allegations of inappropriate behavior by Sandberg and Kaplan, which Meta has called false.
 
-Implication: concentrated tech control makes product quality insufficient as a power metric.
+A snubbed prime minister is a small thing, but it shows the relationship. A politician answers to voters. An executive whose platform those voters use can decline to look up. When a few people control a product on that scale, judging the company by the quality of the product misses the question that matters, which is who can make its leaders pay for a mistake. In her telling, nobody.
 
 ## China
 
-Wynn-Williams reports that Facebook spent years trying to enter China, where it was blocked, including a 2014 plan called Project Aldrin. In her account, the company was prepared to build custom censorship tools for the Chinese government as the price of access.
+Facebook was blocked in China, and a company that lives on growth reads a blocked market of that size as unfinished business. Wynn-Williams reports years of attempts to get in, including a 2014 plan called Project Aldrin. The price of access was control over what people could say, and in her account Facebook was prepared to pay it by building custom censorship tools for the Chinese government.
 
-In April 2025 she testified before a Senate subcommittee chaired by Josh Hawley that Meta had worked hand in glove with the Chinese Communist Party to construct and test these tools. A Senate investigations subcommittee later said internal Meta documents corroborated her account. Meta called her testimony divorced from reality and said it does not operate its services in China.
+She took the claim beyond the memoir. In April 2025 she testified before a Senate subcommittee chaired by Josh Hawley that Meta had worked hand in glove with the Chinese Communist Party to construct and test these tools. A Senate investigations subcommittee later said internal Meta documents corroborated her account. Meta called her testimony divorced from reality and said it does not operate its services in China.
 
-The mechanism, as she describes it, is that a company driven by growth will treat the values it professes at home as negotiable abroad when a large market is at stake.
+Those two positions can both be literally accurate. Not operating in a market today says nothing about what was built and offered to enter it. The denial answers a narrower question than the one she raised.
 
-Implication: market entry deals trade stated values for access.
+A value costs nothing to profess at home, where it also happens to be good marketing. It gets tested when a large market is on the other side of it, and as she describes it, Facebook treated its values as negotiable once the market was big enough. To learn what a company believes, skip the principles page and look at what it offered to do for the customer it wanted most and could not get.
 
 ## Myanmar
 
-The book's gravest charge concerns Myanmar, where Facebook became for many people the internet itself. Wynn-Williams argues that the company failed to moderate anti-Rohingya hate speech, had very few moderators who could read Burmese, and that its leadership showed little concern as the platform spread incitement before the violence that the United Nations later called genocidal.
+This is the gravest charge in the book. In Myanmar, Facebook became for many people the internet itself. A failure of moderation there was a failure across most of what those people saw online.
 
-United Nations investigators said in 2018 that Facebook played a role in spreading hate in Myanmar, and the company has since acknowledged that it did not do enough.
+Wynn-Williams argues that the company failed to moderate hate speech against the Rohingya, that it had very few moderators who could read Burmese, and that its leadership showed little concern as the platform spread incitement. The violence that followed was later called genocidal by the United Nations. United Nations investigators said in 2018 that Facebook had played a role in spreading hate in the country, and the company has since acknowledged that it did not do enough.
 
-The mechanism is that a company that expands into a country faster than it builds the knowledge and staff to understand it cannot see the harm its product is doing there.
+The failure follows from the order in which things were bought. Adding users in a new country brings growth. Hiring people who can read the language is a cost, and it brings nothing that shows up as growth. So reach arrives first and understanding arrives late or never, and a company in that position cannot even see the harm its product is doing. Nobody has to choose the outcome. It is enough that nobody is paid to notice.
 
-Implication: global platforms inherit harms they lack staff and local knowledge to manage; scale outruns responsibility.
+If you launch in a place you do not understand, the staff who can read what users are writing are part of the launch, and so is someone with the authority to act on what they report. Leaving them until the problem is visible from headquarters means leaving them until it is too late for the people living there.
 
 ## Elections and teenagers
 
-Wynn-Williams reports that during the 2016 American election, Facebook staff were embedded with the Trump campaign's digital operation, helping it use the platform, while Zuckerberg publicly dismissed the idea that Facebook had influenced the result.
+Facebook sells the ability to reach the right person at the right moment. Wynn-Williams describes two places where that led, and in both the product was working as designed.
 
-She also describes a leaked 2017 document showing that Facebook offered advertisers the ability to reach users aged 13 to 17 at moments of emotional vulnerability, for example targeting beauty products at a girl who had just deleted a selfie, or weight-loss products at teenagers anxious about their bodies. In her Senate testimony she said the company could identify when teenagers felt worthless or like a failure and share that with advertisers.
+The first is politics. She reports that during the 2016 American election Facebook staff were embedded with the Trump campaign's digital operation, helping it use the platform, while Zuckerberg publicly dismissed the idea that Facebook had influenced the result. The two do not sit together. A company cannot send its own people to make a campaign's use of the platform more effective and also hold that the platform makes no difference.
 
-The mechanism is that an advertising business optimizes for what sells, and emotional vulnerability sells. Without limits imposed from outside, the incentive is to exploit it.
+The second is children. She describes a leaked 2017 document showing that Facebook offered advertisers the ability to reach users aged 13 to 17 at moments of emotional vulnerability. A girl who had just deleted a selfie could be shown beauty products. Teenagers anxious about their bodies could be shown weight-loss products. In her Senate testimony she said the company could identify when teenagers felt worthless or like a failure and share that with advertisers.
 
-Implication: ad-funded free products monetize user weakness; care claims face that incentive structure.
+An advertising business optimizes for what sells, and a person who feels bad is easier to sell to. The advertiser pays and the teenager does not, so the teenager's distress enters the accounts as inventory. Statements about caring for young users have to survive that arithmetic every quarter. Without a limit imposed from outside, expect the incentive to win, and judge any promise of restraint by whether it costs the company revenue.
 
 ## The response
 
-Meta's reaction became part of the story. On the day the book was published, the company sought arbitration, arguing that Wynn-Williams had broken a non-disparagement agreement in her severance. An emergency arbitrator ordered her to stop promoting the book. Her publisher, which was not bound by the agreement, kept selling it, and it sold about 60,000 copies in its first week and became a *New York Times* bestseller.
+Meta answered the book by going after the author's right to talk about it. On publication day the company sought arbitration, arguing that Wynn-Williams had broken a non-disparagement agreement in her severance. An emergency arbitrator ordered her to stop promoting the book.
 
-Meta called the book a mix of out-of-date and previously reported claims and false accusations about its executives, and said a 2017 investigation had found her harassment complaint against Kaplan misleading and unfounded.
+The order bound her and did not bind her publisher, which kept selling. The book sold about 60,000 copies in its first week and became a *New York Times* bestseller.
 
-Implication: when a company works to silence a critic rather than rebut her, the effort can draw more attention to the claims than they would otherwise receive.
+Meta did contest the substance too. It called the book a mix of out-of-date and previously reported claims and false accusations about its executives, and said a 2017 investigation had found her harassment complaint against Kaplan misleading and unfounded. But a rebuttal asks people to weigh evidence, while a gag order tells them there is something worth gagging, and the second message travels faster.
+
+A non-disparagement clause buys silence from one person. It does not bind everyone holding a copy, and enforcing it on launch day hands the critic a story better than any promotion she could have done herself. If the claims are wrong, publish the evidence and leave the author alone. If you are the one signing a severance agreement, read that clause as the thing the company is paying for.
 
 ## Limits
 
-- It is one person's account, by a dismissed employee. Meta disputes its claims, and its personal anecdotes about executives cannot be independently checked.
-- Former colleagues have challenged its accuracy and emphasis. Katie Harbath, who worked in Facebook's policy team, alleged inaccuracies and exaggerations, and other former staff argued that the book plays down the author's own role, including warnings about Myanmar that civil society groups gave her in 2012.
-- Some of its material had been reported before. Facebook's role in Myanmar and its ambitions in China were widely covered before publication, so the book's contribution is mainly an insider's view of how leaders responded.
+- This is one person's account, written by an employee the company dismissed. Meta disputes its claims, and the personal anecdotes about executives cannot be independently checked.
+- Former colleagues have challenged its accuracy and its emphasis. Katie Harbath, who worked in Facebook's policy team, alleged inaccuracies and exaggerations. Other former staff argued that the book plays down the author's own role, including warnings about Myanmar that civil society groups gave her in 2012.
+- Some of the material was already public. Facebook's role in Myanmar and its ambitions in China were widely covered before publication, so what the book mainly adds is an insider's view of how the leaders responded.
 
 ## Related
 
