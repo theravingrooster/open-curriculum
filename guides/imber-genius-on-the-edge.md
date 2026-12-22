@@ -21,7 +21,7 @@ Its subject was a man with two lives. In New York in the early 1880s, Halsted wa
 
 Imber's book is as much about the founding of Johns Hopkins and the transformation of American medicine as about Halsted himself, and it places his private struggles against his professional achievements.
 
-Implication: the people who build lasting institutions are not always what they seem. Judge the work on its merits, but recognize the cost it may have carried for the person.
+Implication: institutional builders often pay personal costs hidden behind public achievements.
 
 ## Cocaine
 
@@ -31,7 +31,7 @@ The experiments made him a pioneer of local anesthesia. They also made him depen
 
 The mechanism is that self-experimentation, common in medicine at the time, exposed researchers to the very effects they were studying, and cocaine's addictive power was not yet understood.
 
-Implication: be wary of any substance whose benefits are discovered before its risks, and of experiments in which the researcher is also the subject.
+Implication: benefit-first narratives and self-experimentation inflate placebo and suppress harm signals.
 
 ## Butler Hospital and Baltimore
 
@@ -65,9 +65,9 @@ Implication: even the work of a genius should be tested, and the more an authori
 
 ## Limits
 
-- Halsted himself remains elusive. Reviewers, including *Kirkus*, found that what drove him stays a mystery, and that the book is as much about Johns Hopkins as about its subject.
-- Its view is narrow. A review in a medical journal noted that it gives little space to the wider medical world outside Hopkins, and Imber does not present it as the definitive biography.
-- Some of its portrait of his private life is inference. Its discussion of his marriage and personal life rests on limited evidence, and the extent and duration of his morphine use are still debated.
+- Imber leans on Osler's private memorial and other posthumous accounts for Halsted's addictions, and the extent, timing and career impact of his morphine use remain disputed among historians of medicine.
+- The radical mastectomy Halsted championed dominated breast-cancer surgery for decades but randomized trials later showed no survival gain over less disfiguring operations, so the guide treats his oncologic theory as influential and wrong, not as current standard.
+- Reviewers note the portrait stays thin on Halsted's inner life; the biography is largely an institutional history of Johns Hopkins in which Halsted is the organizing figure rather than a fully penetrated character.
 
 ## Related
 

@@ -31,7 +31,7 @@ The mechanism, as he describes it, is that observing a thought breaks the identi
 
 A second technique directs attention to the present directly. Tolle suggests asking what problem you have right now, not next year, tomorrow or in five minutes. The answer is usually none: what feels like a problem is a projection into the future, which can never be dealt with, while the present moment can always be handled.
 
-Implication: when a worry dominates, observe it as a thought, and check whether anything requires action in this moment. If it does, act; if not, the worry is a projection.
+Implication: dominant worries are often mental projections; present-moment action needs distinguish real tasks from imagined futures.
 
 ## The pain-body
 
@@ -43,7 +43,7 @@ The remedy is the same presence used on thought. Watching the pain-body as it ri
 
 In the chapter on relationships, Tolle extends the idea to a collective female pain-body, built, he claims, from millennia of women's subjugation and suffering, which he says becomes active around menstruation.
 
-Implication: when a reaction is far stronger than its trigger, treat it as old pain activating, observe it and decline to act on it.
+Implication: disproportionate reactions signal stored pain, not present threat.
 
 ## Clock time and psychological time
 
@@ -63,7 +63,7 @@ Surrender is not resignation. If the here and now is intolerable, Tolle writes, 
 
 He separates peace from happiness. Happiness depends on conditions being perceived as positive; inner peace does not, so it can survive circumstances that destroy happiness. He applies this to illness: surrender to the physical facts of pain or weakness in the moment, rather than to the mental story of being ill.
 
-Implication: when a situation is unacceptable, choose between leaving it and changing it. If neither is possible, stop arguing with it inwardly.
+Implication: endured unacceptable situations consume energy until exit, change, or inner surrender.
 
 ## The inner body and the Unmanifested
 
@@ -73,7 +73,7 @@ He describes several portals into the Unmanifested besides the inner body: the p
 
 He also makes physical claims for the practice: that inner-body awareness slows the aging of the body and strengthens the immune system, because illness takes hold when a person is not present in the body.
 
-Implication: when caught in thought, shift attention to physical sensation, or to silence or space, as a direct route back to the present.
+Implication: attention trapped in thought returns to the present through bodily sensation or perceived silence, in Tolle's method.
 
 ## Limits
 

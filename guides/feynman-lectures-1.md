@@ -34,7 +34,7 @@ The same chapter sets out the method. "The test of all knowledge is experiment."
 
 The mechanism is that a single correct picture of the underlying reality explains an enormous range of everyday phenomena that otherwise seem unrelated. Once the atomic hypothesis is accepted, the behavior of solids, liquids and gases, the existence of chemical reactions and the nature of heat all become consequences rather than separate facts.
 
-Implication: when trying to understand any complex subject, look for the one underlying idea from which the most else follows. In physics that idea is the atomic hypothesis; in other fields it is often a comparable reduction.
+Implication: complex subjects often reduce to one underlying idea; in physics that anchor is the atomic hypothesis.
 
 ## The rules of the game
 
@@ -44,7 +44,7 @@ Even knowing every rule of chess, he points out, does not make it easy to see wh
 
 The mechanism is that the laws of nature are simple, but their consequences are complex, so knowing the laws is only the beginning of understanding. The survey is deliberately incomplete; its point is to show how little is settled and how much follows from a few known rules.
 
-Implication: distinguish between knowing the rules of a system and understanding its behavior, which requires working out their consequences. A complete set of fundamental laws would still leave most practical questions unsolved.
+Implication: fundamental laws do not substitute for working out consequences; most practical questions remain after rules are known.
 
 ## A glass of wine
 
@@ -54,7 +54,7 @@ The chapter closes with a famous passage. A poet once said, "The whole universe 
 
 The mechanism is that the divisions between sciences are human conveniences, while nature is one connected system. The same atoms and the same forces appear in a glass of wine, a star and a living cell.
 
-Implication: when studying any subject, look for its connections to others, since the boundaries between fields are drawn by people, not by nature. A problem that seems purely chemical or biological may have a physical mechanism that explains more.
+Implication: field boundaries are human; cross-links often reveal a physical mechanism behind chemical or biological puzzles.
 
 ## What energy is
 
@@ -74,7 +74,7 @@ He works through concrete cases: a falling body under constant gravity, motion o
 
 The mechanism is that a single differential equation, together with a force law, determines the entire future motion once the initial position and velocity are given. The complexity of real trajectories is the complexity of the solutions, not of the law itself.
 
-Implication: when a system can be reduced to a force law and an initial condition, its future is determined. The practical difficulty is finding the correct force law and solving the equation, not the form of the law.
+Implication: classical determinism holds once force law and initial conditions are fixed; difficulty is identification and solution, not principle.
 
 ## Conservation of momentum
 
@@ -84,7 +84,7 @@ He also treats the center of mass: the motion of the center of mass of a system 
 
 The mechanism is that every internal force appears twice, once on each body, equal and opposite, so the internal contributions to the total momentum change cancel. Only external forces can change the total momentum.
 
-Implication: when analyzing a complicated system, first check whether momentum is conserved. If it is, the center-of-mass motion is simple even if the internal motions are not.
+Implication: conserved momentum simplifies center-of-mass motion even when internal dynamics are messy.
 
 ## Work and potential energy
 
@@ -94,7 +94,7 @@ Feynman works through gravity (potential mgh or –GMm/r), springs (½kx²) and 
 
 The mechanism is that path-independence of the work allows the definition of a scalar function whose difference gives the work. Once that function exists, energy bookkeeping replaces the need to track every force at every instant.
 
-Implication: when a force is conservative, look for the potential. The motion is then constrained by the conservation of the total energy, which often determines the possible trajectories without solving the full differential equation.
+Implication: conservative forces admit potentials; energy conservation then constrains trajectories without full integration.
 
 ## The principle of least time
 
@@ -104,7 +104,7 @@ He illustrates refraction with a lifeguard who must reach a drowning swimmer, ru
 
 The mechanism is that one general principle can replace a collection of separate rules, explaining them all. Reflection, refraction and the straight-line propagation of light in a uniform medium are all consequences of the same stationary-time condition.
 
-Implication: look for the general principle behind a set of rules. It often explains more, and shows what the rules have in common. The least-time principle is one of the clearest examples in physics.
+Implication: general principles unify rule sets; least time is the clearest optical example.
 
 ## Special relativity
 

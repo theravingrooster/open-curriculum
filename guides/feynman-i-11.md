@@ -17,7 +17,7 @@ Feynman builds algebra so mechanics is coordinate-independent. He adds vectors g
 
 Differentiating vectors in a fixed frame differentiates each component; this is how v and a are obtained from r(t).
 
-Implication: use components when geometry is messy but choose axes so symmetry zeros some components; dot products for energy, cross products for moments and rotations.
+Implication: symmetric axes zero components; dot products carry energy, cross products carry moments and rotations.
 
 ## Official text
 

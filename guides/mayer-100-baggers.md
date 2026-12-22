@@ -19,7 +19,7 @@ Mayer identified 365 stocks that returned 100 times their price between 1962 and
 
 The mechanism is compounding. A stock that compounds at about 20 percent a year multiplies a hundredfold in roughly 25 years. The returns come late, so an investor who sells after the first doubling or tripling captures only a small part of them.
 
-Implication: the large returns in stocks come from a few companies held for decades, so build a portfolio around holding winners rather than trading them.
+Implication: 100-baggers require decades on a few winners; turnover forfeits compounding tails.
 
 ## The twin engines
 
@@ -37,7 +37,7 @@ He connects this to how companies are run. Owner-operators, managers who own sig
 
 The mechanism is that a company's growth over decades is limited by how much it can reinvest and at what return. High and durable returns on reinvested capital produce compounding growth.
 
-Implication: look for companies that earn high returns on capital, have room to reinvest, and are run by people who own a large share of them.
+Implication: 100-bagger candidates combine high ROIC, reinvestment runway, and insider ownership.
 
 ## The coffee can
 
@@ -47,7 +47,7 @@ The lesson is to buy good stocks and leave them alone for years, as if they were
 
 He also argues for concentrating on the best ideas, drawing on the Kelly formula from betting theory, and against holding dozens of stocks in what he calls Noah's ark portfolios.
 
-Implication: once a company is owned and believed in, a rule is set not to sell for years except for a fundamental change, and the best ideas are kept large.
+Implication: Mayer's hold discipline sizes winners and sells only on thesis break.
 
 ## Holding through declines
 
@@ -55,7 +55,7 @@ The hardest part of owning a 100-bagger, Mayer stresses, is staying with it. Nea
 
 Mayer concedes that there is no magic formula for finding these stocks in advance. The traits he identifies describe the winners, but many companies with the same traits never become 100-baggers.
 
-Implication: expect any great long-term holding to suffer deep declines, and decide in advance that a falling price alone is not a reason to sell.
+Implication: multiyear winners draw deep drawdowns; price alone should not break a fundamental hold rule.
 
 ## Limits
 

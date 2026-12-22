@@ -29,7 +29,7 @@ The detective Porfiry Petrovich has read an article Raskolnikov published months
 
 The murder was a test of whether Raskolnikov himself belongs to the second category. When he finally confesses to Sonya, he admits that he did not kill to help his mother or to benefit humanity: he wanted to become a Napoleon. And his collapse after the murder tells him the answer. He calls himself an aesthetic louse, a man who wanted to step over the line and found he could not bear what he had done.
 
-Implication: be wary of any theory that places its holder above the rules that bind others. It is usually a flattering self-description disguised as philosophy.
+Implication: theories that exempt the thinker from ordinary moral rules usually flatter the holder; Raskolnikov's logic is self-description, not impartial ethics.
 
 ## Punishment before the law
 

@@ -19,7 +19,7 @@ The book, published in 2024, describes the desk and its culture: long hours, hea
 
 Stevenson presents trading as a game in the literal sense. A trader's task is to anticipate what other people will do and what prices will do as a result. Understanding the economy matters only insofar as it predicts prices.
 
-Implication: judge a trader's success by what it measures, a talent for anticipating prices, not by any contribution to the economy.
+Implication: trading skill is price anticipation, not value creation.
 
 ## The real economy
 
@@ -29,7 +29,7 @@ Stevenson looked instead at his own world: the families he grew up among in East
 
 The mechanism is that forecasters relied on models of how economies normally recover, while the conditions of ordinary life suggested that the normal pattern had broken.
 
-Implication: when forecasts and what can be seen around disagree, what can be seen is taken seriously. It may be evidence the models are missing.
+Implication: on-the-ground signals trump models when they diverge in Stevenson's trading floor account.
 
 ## The bet on inequality
 
@@ -39,7 +39,7 @@ His argument was about inequality. When wealth flows to the rich, they save and 
 
 He claims that his bet made him Citibank's most profitable trader in 2011.
 
-Implication: if wealth is concentrating, expect weak growth and rising asset prices together, and do not assume that a recovery in markets means a recovery for most people.
+Implication: wealth concentration pairs with asset inflation and weak broad growth; market recoveries can bypass most households.
 
 ## The cost
 
@@ -57,7 +57,7 @@ After leaving the bank, Stevenson studied economics at the University of Oxford,
 
 His argument is that inequality is not a side issue but the central problem of modern economies, because the concentration of wealth weakens demand, drives up asset prices and reduces most people's living standards. Unless it is reversed, he argues, the pattern he profited from will continue.
 
-Implication: when judging economic policy, ask how it affects the distribution of wealth, not only total growth.
+Implication: aggregate growth hides distributional shifts that trading floors feel first.
 
 ## Limits
 

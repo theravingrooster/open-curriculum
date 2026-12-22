@@ -19,7 +19,7 @@ His argument concerned valuation. Business development companies hold illiquid p
 
 The book follows the dispute from April 2002 to December 2007.
 
-Implication: where a company sets the value of its own assets, ask how it marks down investments that go bad, and treat slow write-downs as a warning.
+Implication: self-marked assets slow to impair signal overstated books.
 
 ## Business Loan Express
 
@@ -39,7 +39,7 @@ The most striking episode came in 2007. Allied disclosed that an agent acting fo
 
 The mechanism is that a company under attack can turn the debate from its own conduct to the motives of its critic, and short sellers are easy to cast as villains.
 
-Implication: when a company responds to criticism by attacking the critic rather than answering the evidence, treat the response itself as information.
+Implication: ad hominem replies signal weak answers on the merits; the response is negative evidence about the books.
 
 ## The system that did not act
 
@@ -49,7 +49,7 @@ The SEC's eventual finding, in June 2007, was a settled order that Allied had vi
 
 Einhorn argued that the fight was costly and unpleasant, and that it deterred others from publishing critical research. In an updated edition, he drew parallels between Allied's practices and those of Lehman Brothers before its collapse in 2008.
 
-Implication: do not assume that regulators or the press will act on evidence of wrongdoing. The burden of proof often falls on the critic.
+Implication: regulators and the press often leave evidence of wrongdoing uninvestigated; the burden of proof falls on the critic.
 
 ## The outcome
 

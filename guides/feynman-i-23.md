@@ -16,7 +16,7 @@ Feynman solves the driven damped equation with the complex method and plots |x̃
 
 He distinguishes transient buildup from steady state: if the drive is turned on slowly, the large amplitude is approached gradually; a sudden drive excites transients treated in the next chapter. He notes that a child pumping a swing times pushes to ω₀, not faster. The quality factor Q relates peak height to bandwidth.
 
-Implication: when a system vibrates violently at a particular frequency, identify the mode whose ω₀ matches the drive; reducing damping or mistuning the drive changes only the peak height and width, not the identity of the resonating mode.
+Implication: violent vibration at one frequency marks the mode whose ω₀ matches the drive; damping and mistuning resize the peak, not the mode identity.
 
 ## Official text
 

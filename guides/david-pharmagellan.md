@@ -32,7 +32,7 @@ Pricing and market share complete the picture. A forecast must estimate what pay
 
 The mechanism is that each step narrows the market, and an error at any step multiplies through the rest.
 
-Implication: build revenue forecasts from the patient up, step by step, so that each narrowing is visible and can be checked.
+Implication: patient-up forecasts expose each narrowing; top-down sales guesses hide where assumptions enter.
 
 ## Launch curves
 
@@ -40,7 +40,7 @@ A drug does not reach its peak sales at launch. Its uptake follows a curve that 
 
 Robey and David published research on launch curves in *Nature Reviews Drug Discovery* in 2016. Studying drugs approved from 2000 to 2002, they found that first-in-class drugs and later entrants took about the same time, roughly six years, to reach peak market penetration. This contradicted an older study of cardiovascular drugs from the 1980s, which had found that first-in-class drugs ramped up much more slowly than later ones. They argued that small changes in the assumed time to peak can sharply change how attractive an asset appears.
 
-Implication: test how much an asset's value depends on the speed of its launch, and do not assume a novel drug will ramp up faster or slower without evidence.
+Implication: launch speed dominates many pharma valuations; novel ramps need evidence, not genre assumptions.
 
 ## Loss of exclusivity
 
@@ -50,7 +50,7 @@ The book treats loss of exclusivity as a distinct input. A forecast must estimat
 
 The mechanism is that most of a drug's value is earned in the years between peak sales and the end of exclusivity, so the date of that end sets a ceiling on its value.
 
-Implication: check the patent and exclusivity timeline before trusting any long-range revenue forecast.
+Implication: long-range revenue without a patent and exclusivity timeline is fiction; the cliff date caps the cash-flow story.
 
 ## Costs
 
@@ -58,7 +58,7 @@ The second part of the book covers expenses. A model must estimate the cost of g
 
 These inputs are often treated more casually than revenue, but they determine how much of the revenue becomes profit. Development costs come early, before any revenue, and so weigh heavily in a valuation. A sales force must be built before launch, and its size depends on how many physicians need to be reached.
 
-Implication: give costs the same scrutiny as revenue. A plausible sales forecast with unrealistically low costs overstates value as much as an inflated sales forecast does.
+Implication: inflated sales with understated costs double-count optimism; value needs matched skepticism on both sides.
 
 ## Valuation
 
@@ -70,7 +70,7 @@ The discount rate then reduces future cash flows to their value today, reflectin
 
 The mechanism is that an early-stage drug's value is a probability-weighted average of success and failure, and a forecast that assumes success overstates it many times over.
 
-Implication: when an early-stage asset is valued, find out what probability of success and what discount rate were assumed, since small changes in either move the answer a long way.
+Implication: early-stage value swings on tiny changes in probability of success and discount rate; the assumptions matter more than the spreadsheet.
 
 ## Limits
 

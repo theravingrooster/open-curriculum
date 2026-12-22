@@ -43,7 +43,7 @@ In the novel's view, the problem is not the drug but the person's relationship t
 
 The mechanism is that prohibition addresses supply while leaving untouched the demand that drives it, so users pay higher costs without being cured.
 
-Implication: when judging a drug policy, ask whether it addresses why people use, or only how they obtain.
+Implication: supply-side drug policy ignores why people use; demand and meaning drive relapse when access alone is blocked.
 
 ## King Lamus
 
@@ -55,7 +55,7 @@ Lamus is an idealized self-portrait of Crowley, and the abbey is a flattering ve
 
 The mechanism, as the novel presents it, is that a person who chooses not to use, with the drug in reach, has gained a strength that a person kept from it by force has not.
 
-Implication: compare cures based on removing temptation with those based on building the strength to refuse it, and ask which lasts.
+Implication: temptation removal and willpower training produce different relapse curves; the book contrasts both without treating either as automatic cure.
 
 ## True will
 
@@ -65,7 +65,7 @@ Peter and Louise come to see that they turned to drugs because their lives lacke
 
 The mechanism is that a person absorbed in meaningful work has less room and less need for a substance that fills emptiness.
 
-Implication: when trying to break a habit, look for what it is replacing. Something must fill the place it held.
+Implication: habits occupy a functional slot; breaking one without a replacement leaves the slot open.
 
 ## Where it falls short
 

@@ -22,7 +22,7 @@ Its title comes from a phrase a nineteenth-century surgeon inscribed in a book: 
 
 The book is framed by a patient, Carla Reed, a kindergarten teacher from Ipswich, Massachusetts, diagnosed with leukemia in 2004. Her treatment runs through the book, while Mukherjee narrates the history behind each step of it, from ancient Egypt to the laboratories of the 2000s.
 
-Implication: read the treatments offered for any disease as the latest chapter of a history, shaped by what was tried and what failed.
+Implication: cancer therapy is historical trial-and-error, not a clean ladder of progress.
 
 ## The oldest disease
 
@@ -44,7 +44,7 @@ The theory went untested for nearly a century. In 1971, the surgeon Bernard Fish
 
 The mechanism is that a plausible theory backed by revered authority can dictate practice for generations if no one tests it.
 
-Implication: when a treatment is justified by its logic rather than by trial results, ask whether it has ever been compared with something less drastic.
+Implication: logical rationales without controlled comparison repeat pre-trial-era mistakes.
 
 ## Chemotherapy
 
@@ -66,7 +66,7 @@ The money built institutions and research programs. But the promise of a swift v
 
 The mechanism is that political campaigns need simple goals and deadlines, while science advances through understanding that cannot be scheduled.
 
-Implication: welcome public investment in research, but distrust promises of a cure by a set date.
+Implication: political cancer deadlines overpromise; sustained funding outlasts date-certain cure rhetoric.
 
 ## Prevention
 
@@ -74,7 +74,7 @@ Some of the greatest gains came not from treatment but from prevention. In 1950,
 
 The mechanism is that identifying a cause can prevent cancers that would be very hard to cure once they had developed.
 
-Implication: when weighing the fight against a disease, count the cases prevented as well as the patients treated.
+Implication: prevention and treatment both belong in the disease-fighting ledger.
 
 ## Knowing the enemy
 

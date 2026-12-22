@@ -19,7 +19,7 @@ Their portrait of the typical millionaire contradicts the popular image. He is 5
 
 The book's central distinction is that wealth is not the same as income. A household that earns a high income and spends it remains without wealth; a household that earns a moderate income and invests the difference over decades becomes rich.
 
-Implication: measure financial progress by net worth, not salary, and do not assume that people who spend like the rich are rich.
+Implication: high spend mimics wealth; net worth separates prodigious earners from accumulators.
 
 ## Frugal, frugal, frugal
 
@@ -49,7 +49,7 @@ In a chapter titled "Affirmative Action, Family Style," they argue that parents 
 
 The mechanism is that regular subsidies change behavior: recipients spend at a level their own incomes cannot sustain and do not build the habits of saving.
 
-Implication: help adult children in ways that build their independence, such as education, rather than by subsidizing their spending.
+Implication: parental gifts that subsidize consumption undermine wealth accumulation; education transfers build independence.
 
 ## Find your niche
 
@@ -57,7 +57,7 @@ Many of the millionaires surveyed owned what the authors call dull-normal busine
 
 The authors argue that millionaires are proficient in targeting market opportunities and chose the right occupation. A final chapter compares self-made millionaires with heirs, who are more often found in high-status but lower-accumulating professions.
 
-Implication: when choosing work or a business, how much of the income can be kept and invested is weighed, not how impressive the work appears.
+Implication: millionaire next door types optimize investable surplus, not occupational prestige.
 
 ## Limits
 

@@ -20,7 +20,7 @@ Its central story is a failure. In 1982 Dalio foresaw the Latin American debt cr
 
 "I saw that I was being an arrogant jerk who was totally confident in a totally incorrect view," he writes. He came to call going broke one of the best things that ever happened to him, because it gave him "the humility I needed to balance my audacity." His lesson was to replace the conviction that he was right with the question of how he knew he was right, to seek out people who disagreed with him, and to diversify his bets.
 
-Implication: when certainty is highest, the smartest people who disagree are sought, and why is found out.
+Implication: Dalio's believability-weighted dissent is strongest when confidence peaks.
 
 ## Embrace reality
 
@@ -42,7 +42,7 @@ He insists on doing the steps one at a time and in order, and on not confusing t
 
 He adds that people are rarely good at all five steps. Some are strong at setting goals but poor at execution; others are good at spotting problems but not at designing fixes. Anyone can succeed, he argues, by recognizing their weaker steps and getting help from people strong in them.
 
-Implication: when a plan fails, find which of the five steps broke down, and get help with the weakest steps.
+Implication: failed plans trace to a broken step in Dalio's five-step loop; weakness in one step poisons the rest.
 
 ## Radical open-mindedness
 

@@ -30,7 +30,7 @@ He calls the process numbers to leave numbers, or form to leave form. Technical 
 
 The mechanism is that conscious attention is limited. A player still calculating basic values has no attention left for the deeper features of the position; once the basics run unconsciously, attention moves up a level.
 
-Implication: in learning any skill, drill the fundamentals until they no longer require thought. Do not try to work by feel before the explicit knowledge has been absorbed.
+Implication: Waitzkin's progression requires thoughtless fundamentals before feel; explicit structure precedes intuition.
 
 ## The soft zone
 
@@ -40,7 +40,7 @@ His example is a tournament in his youth in which a song stuck in his head ruine
 
 He describes a progression in three steps: learning to flow with whatever happens, then learning to use whatever happens to one's advantage, and finally becoming self-sufficient enough to create one's own challenges rather than depend on outside ones. He applied it when he broke his hand before a national Push Hands championship: instead of withdrawing, he trained his other side intensively, and when the injured hand healed, his weaker side had become far stronger.
 
-Implication: training is done under the conditions of competition, including noise and disruption. The use in each setback is looked for instead of waiting for ideal conditions.
+Implication: Waitzkin trains under competitive noise; setbacks become data because ideal conditions never arrive.
 
 ## The downward spiral
 
@@ -72,7 +72,7 @@ The principle is depth over breadth. In his phrase, depth beats breadth any day 
 
 The same idea governs his account of how expertise speeds up perception, which he calls slowing down time. Through chunking, the mind's ability to assimilate many pieces of information into a single file accessed as one, an expert perceives more in a moment with less conscious effort. What looks to observers like mystical intuition, such as a Tai Chi master seeming to read an opponent's mind, is refined perception of small cues built through this kind of layered practice.
 
-Implication: practice time is spent on fewer things, in greater depth, until the principles behind them are internalized.
+Implication: depth on fewer principles beats breadth without internalization in deliberate practice.
 
 ## Building your trigger
 

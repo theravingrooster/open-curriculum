@@ -20,7 +20,7 @@ He emphasizes that enthalpy and internal energy bookkeeping must include hidden 
 
 Irreversible free expansion of a gas into vacuum increases entropy without doing external work, a concrete case where energy is conserved while usefulness degrades.
 
-Implication: check whether a proposed engine or chemical process respects both energy balance and the requirement that total entropy cannot fall for the combined system plus environment.
+Implication: feasible engines and reactions conserve energy and cannot lower total entropy of system plus environment.
 
 ## Official text
 

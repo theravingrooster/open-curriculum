@@ -16,7 +16,7 @@ Feynman returns to the ripple tank picture and the two-slit geometry already use
 
 He works the Michelson interferometer and the oil film on water: each color interferes differently because wavelength changes. He distinguishes intensity addition for incoherent sources from amplitude addition for coherent ones. Huygens' principle is mentioned as the statement that every point on a wavefront is a source of secondary waves, consistent with superposition.
 
-Implication: whenever two paths from source to detector differ by a fraction of a wavelength, predict bright and dark regions from the phase difference Δφ = 2πΔL/λ, not from intensity sums.
+Implication: bright and dark regions follow from phase difference Δφ = 2πΔL/λ whenever path lengths differ by a fraction of a wavelength, not from adding intensities.
 
 ## Official text
 

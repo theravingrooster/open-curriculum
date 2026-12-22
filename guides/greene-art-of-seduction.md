@@ -22,7 +22,7 @@ The book is in two parts. The first describes the seductive character: nine type
 
 The mechanism common to all of it is that people defend themselves against open influence but not against influence they experience as their own desire.
 
-Implication: when persuasion is needed, the path is through what the other person already wants, not through argument or pressure.
+Implication: seduction travels through existing desire, not argument.
 
 ## The seductive character
 
@@ -44,7 +44,7 @@ The other half of the character is the target. Greene lists eighteen types, amon
 
 The mechanism is that desire grows out of lack. A person who feels complete cannot be seduced; the seducer's task is to find the gap and appear to fill it.
 
-Implication: before trying to persuade, the question is what the other person feels is missing from their situation, and whether one's own behavior shows the self-absorption of the Anti-Seducer.
+Implication: persuasion starts from the other's felt lack; self-absorption reads as Anti-Seducer and repels.
 
 ## Separation: stirring interest and desire
 
@@ -54,7 +54,7 @@ The next maneuvers rest on indirection. Create a false sense of security by appr
 
 The mechanism is that direct pursuit triggers resistance, while ambiguity and apparent indifference make the target do the work of pursuit in their own imagination.
 
-Implication: when someone needs to be won over, the approach is indirect. Value is discovered rather than announced, and the key ideas are left as theirs.
+Implication: indirect seduction lets targets discover value and own conclusions.
 
 ## Lead astray: pleasure and confusion
 
@@ -74,7 +74,7 @@ The fourth phase, Moving In for the Kill, closes. Give them space to fall: withd
 
 The mechanism is that commitment deepens with emotional intensity, and that a target who believes they made the final move commits more fully than one who was pressed.
 
-Implication: in any long effort to win someone over, let them take the final step, and expect enthusiasm to fade unless it is renewed.
+Implication: seduction completes when the target chooses; enthusiasm decays without renewal.
 
 ## Soft seduction
 
@@ -84,7 +84,7 @@ A second appendix deals with environment and timing: theatrical spaces and festi
 
 The mechanism is the same as in private seduction. Audiences resist obvious persuasion and accept what feels like entertainment or their own discovery.
 
-Implication: in marketing or public persuasion, make the message entertaining and indirect, and let the audience feel they found it rather than that it was sold to them.
+Implication: indirect entertainment persuasion works when audiences claim discovery, not sales.
 
 ## Limits
 

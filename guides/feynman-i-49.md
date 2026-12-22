@@ -22,7 +22,7 @@ On a string fixed at both ends, the nth mode has n antinodes and frequency propo
 
 Higher drum modes split degeneracies once the membrane is not perfectly uniform, which is why real percussion timbres are not pure ideal normal modes.
 
-Implication: identify which frequencies a cavity supports by enforcing boundary conditions on the wave equation before solving for ω.
+Implication: cavity modes are the ω values that satisfy boundary conditions on the wave equation.
 
 ## Official text
 

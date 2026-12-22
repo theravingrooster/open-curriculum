@@ -20,7 +20,7 @@ Magnetization curves and spin alignment in a model chain illustrate how macrosco
 
 When energy is added slowly, the most probable distribution of excitations is the one that maximizes Ω at fixed total energy, which is the statistical content of the second law stated earlier as entropy increase.
 
-Implication: read “spontaneous” macroscopic change as motion toward overwhelmingly more microstates, and use e^{-E/kT} to compare populations of states at known temperature.
+Implication: spontaneous macroscopic change moves toward dominant microstate counts; relative state populations scale as e^{-E/kT} at fixed temperature.
 
 ## Official text
 

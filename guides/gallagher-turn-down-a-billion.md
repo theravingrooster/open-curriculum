@@ -19,7 +19,7 @@ Gallagher was given no official access. Snap did not take part, so he could not 
 
 The book follows Snapchat from its founding in 2011 to its stock market listing in 2017.
 
-Implication: read it as a reporter's reconstruction from the outside, stronger on the early years he covered than on a company that later closed its doors to him.
+Implication: the book is outsider reconstruction, strongest on years the reporter covered before access closed.
 
 ## Picaboo
 
@@ -29,7 +29,7 @@ Ephemerality was the founding idea. On Facebook, every photo became a permanent 
 
 The mechanism is that a product that removes a hidden cost of existing tools, here the permanence of everything posted, can unlock behavior that people had been suppressing.
 
-Implication: look for the costs that users of existing products accept without noticing, and ask what they would do if those costs disappeared.
+Implication: disruption starts with unnoticed user costs; removal of those costs reshapes behavior.
 
 ## The cofounder cut out
 
@@ -39,7 +39,7 @@ The case was settled in 2014 for $157.5 million in cash, with no equity, an amou
 
 The mechanism is that disputes over who did what at a company's founding grow more expensive as the company grows, because the stakes rise while memories and documents remain unclear.
 
-Implication: when starting a company with others, ownership and roles belong in writing at the beginning, when the stakes are small.
+Implication: WhatsApp's story shows early written splits prevent costly fights when stakes grow.
 
 ## Teenagers first
 
@@ -49,7 +49,7 @@ Facebook noticed too. In December 2012 it launched Poke, a close copy of Snapcha
 
 The mechanism is that teenagers adopt new forms of communication first, because they have the most time, the strongest need for privacy from adults and the least attachment to existing tools.
 
-Implication: watch what the youngest users of a technology adopt, because it often shows where the rest of the market will go.
+Implication: youngest adopters preview mainstream technology shifts.
 
 ## Saying no
 
@@ -59,7 +59,7 @@ Gallagher presents the refusal as an expression of Spiegel's conviction that Sna
 
 The mechanism is that a founder who believes a company's long-term value far exceeds a current offer, and who controls the decision, can refuse money that would make most people rich.
 
-Implication: before selling, estimate what the business could be worth if it succeeds on its own, and weigh how much is being bet on that estimate.
+Implication: WhatsApp's price was a bet on independent success at a scale ordinary metrics did not capture.
 
 ## Growing up in public
 
@@ -81,7 +81,7 @@ But in August 2016, Facebook's Instagram had launched its own Stories, a near-co
 
 The mechanism is that a feature without network effects or other protections can be copied by a rival that already has a larger audience.
 
-Implication: if the advantage is a product feature, larger competitors will copy it. The work is to keep building what they cannot.
+Implication: copyable features erode; durable advantage requires compounding assets incumbents cannot replicate quickly.
 
 ## Limits
 

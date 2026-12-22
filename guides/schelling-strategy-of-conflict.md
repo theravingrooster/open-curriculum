@@ -49,7 +49,7 @@ His examples include the Yalu River in the Korean War, a line that both sides co
 
 The mechanism is the same as for focal points. Without communication, each side needs a limit it can expect the other to recognize, and only a distinctive boundary serves. Once it is crossed, the next stopping point may be far away.
 
-Implication: to keep a conflict limited, choose boundaries that are simple and visible, and treat the crossing of an established threshold as far more costly than its immediate effects suggest.
+Implication: simple visible thresholds make limited war credible because crossing them signals escalation beyond immediate stakes.
 
 ## The threat that leaves something to chance
 
@@ -59,7 +59,7 @@ This is his definition of brinkmanship: deliberately creating a recognizable ris
 
 The mechanism is that uncertainty does the work that resolve cannot. A threat of certain retaliation that is too costly to carry out will be disbelieved. A risk of uncontrolled retaliation is credible because it does not depend on anyone's choosing it. In the account of Schelling's contribution given with his 2005 Nobel Prize, uncertain retaliation can be more credible and more efficient than certain retaliation.
 
-Implication: when a direct threat would not be believed, a credible escalating risk can coerce. When an opponent is creating such a risk, the danger is real, not a bluff, because neither side controls it.
+Implication: Schelling's brinkmanship coerces through shared loss of control, not cheap threats.
 
 ## The reciprocal fear of surprise attack
 

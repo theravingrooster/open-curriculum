@@ -17,7 +17,7 @@ Feynman sketches equipotential maps, links them to acceleration direction, and s
 
 Non-conservative friction makes ∫ F·dr around a loop negative, showing where the potential picture fails. The differential relation F = −∇U ties the field lines of force to the contours of U.
 
-Implication: sketch equipotentials and force direction first; constant E fixes where K vanishes and limits speeds without step-by-step integration.
+Implication: equipotentials and constant E bound speeds and turning points without integrating the full path.
 
 ## Official text
 

@@ -19,7 +19,7 @@ Proctor's introduction distinguishes three kinds of ignorance. The first is igno
 
 The mechanism the taxonomy reveals is that only the first kind shrinks naturally as research proceeds. The other two are sustained by choices and interests, so more research does not remove them.
 
-Implication: when a question seems unresolved, ask which kind of ignorance is at work. If it is chosen or constructed, the remedy is to change the incentives, not to wait for more data.
+Implication: constructed ignorance needs incentive change, not more facts alone.
 
 ## Doubt as a product
 
@@ -29,7 +29,7 @@ Several chapters trace the same strategy in other fields. David Michaels, an epi
 
 The mechanism is asymmetry. Establishing harm takes years of evidence; casting doubt takes funding for alternative explanations, demands for more certainty and access to the press. Every year of doubt is a year without regulation.
 
-Implication: when a well-funded party argues that the science is not settled, ask who benefits from delay and what evidence would satisfy them. A standard of proof that can never be met is a tactic, not a scientific position.
+Implication: movable proof standards are delay tactics, not science.
 
 ## Removing knowledge
 
@@ -37,7 +37,7 @@ Peter Galison's chapter, "Removing Knowledge: The Logic of Modern Censorship," a
 
 The mechanism is structural. Classified knowledge cannot be criticized, built on or corrected by outsiders, so it develops without the checks that open science relies on, and the open world remains ignorant of what has already been learned.
 
-Implication: in fields where much is secret, such as defense, intelligence and some industrial research, the public record understates what is known. Treat the open literature as a partial map.
+Implication: classified and proprietary work leaves the public record systematically incomplete.
 
 ## Knowledge that failed to travel
 
@@ -49,7 +49,7 @@ Adrienne Mayor's chapter traces a related pattern in another field: indigenous k
 
 The mechanism is filtering. What crosses from one culture to another depends on who travels, what they are looking for and whose interests the knowledge serves.
 
-Implication: when knowledge from another culture or field seems absent, consider that it may exist but was never recorded by the people who wrote the record.
+Implication: archival silence does not prove absence of knowledge elsewhere.
 
 ## Ignorance as a social position
 
@@ -57,7 +57,7 @@ The final part of the volume theorizes ignorance. Michael Smithson surveys socia
 
 The mechanism Mills describes is that ignorance serves the position that holds it. What a group does not know can protect its interests and its view of itself, so the ignorance is maintained even when the knowledge is available.
 
-Implication: ask what your own position makes it easy not to know. Ignorance that benefits the person who holds it is the hardest kind to see.
+Implication: interested ignorance is the hardest to detect from inside a position.
 
 ## Limits
 

@@ -32,7 +32,7 @@ His historical examples include Abraham Lincoln, whom Greene presents as a reali
 
 The mechanism is that every strategy rests on a reading of the situation. A realistic reading allows effective action; a hopeful one guarantees surprises.
 
-Implication: before acting, what is known is separated from what is hoped. The information one would rather not hear, especially about one's own position, is the information worth seeking.
+Implication: action fails when hope masquerades as knowledge; unwelcome facts about one's position carry the highest marginal value.
 
 ## Ownership
 
@@ -54,7 +54,7 @@ The principle of momentum, "Keep Moving," holds that a fixed plan breaks under c
 
 The mechanism is that setbacks remove options people were clinging to and force them to look for new ones. Those who keep moving find them; those who freeze wait for conditions that do not return.
 
-Implication: after a setback, ask what it makes possible that was not possible before, and act on it quickly.
+Implication: setbacks open paths that comfort blocked; speed matters before the window closes.
 
 ## Aggression and authority
 
@@ -74,7 +74,7 @@ The eighth is of boredom. Fools, Greene argues, want things fast and easy; maste
 
 The last chapter turns to death itself. Greene argues that awareness of mortality, instead of being suppressed, should give life urgency, so that time is not wasted on what does not matter.
 
-Implication: expect any worthwhile skill to require a long stretch of dull work, and use the fact that time is limited as a reason to begin now.
+Implication: mastery needs long dull practice; finite time makes delay costly.
 
 ## Limits
 

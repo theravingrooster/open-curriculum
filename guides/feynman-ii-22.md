@@ -18,7 +18,7 @@ He also discusses the Q of a circuit and the sharpness of the resonance. High-Q 
 
 For parallel RLC, admittances add and resonance again requires zero imaginary part of the total impedance seen by the source. Transformers match impedances between stages because the ratio of primary to secondary voltage equals the turns ratio, while the reflected impedance scales with the square of that ratio.
 
-Implication: replace each circuit element by its complex impedance and solve the resulting algebraic equations. The physical current is the real part of the complex solution.
+Implication: complex impedances turn AC circuits into algebra; physical current is the real part of the solution.
 
 ## Official text
 

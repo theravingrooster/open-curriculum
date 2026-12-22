@@ -28,7 +28,7 @@ His method combines close observation, broad specialized knowledge and the willi
 
 The mechanism is that most people see without observing. Attending deliberately to details that seem trivial supplies evidence others never notice.
 
-Implication: before drawing a conclusion, look for the small, specific details of a situation and ask what each one implies.
+Implication: Holmes's conclusions rest on small specific details; each fact implies a narrow range of causes.
 
 ## The brain attic
 
@@ -38,7 +38,7 @@ Holmes explains: "I consider that a man's brain originally is like a little empt
 
 The mechanism is that attention and memory are limited, so what a person chooses not to learn shapes their thinking as much as what they learn.
 
-Implication: decide deliberately what knowledge your work requires, and do not feel obliged to stock your mind with everything.
+Implication: Holmes's attic stores only tools the work needs; undifferentiated knowledge crowds out relevant detail.
 
 ## Rache
 
@@ -56,7 +56,7 @@ The case that follows rescues him from boredom. At its end, Watson announces tha
 
 The mechanism is that a mind tuned for intense problem-solving finds ordinary life intolerable, and seeks stimulation wherever it can.
 
-Implication: when work is the main source of stimulation, the gaps between challenges, and what fills them, are worth examining for harm.
+Implication: Holmes's stimulant use tracks idle gaps between cases; empty time becomes the hazard.
 
 ## The Agra treasure
 
@@ -68,7 +68,7 @@ Small tells the story behind it. During the Indian rebellion of 1857, he and thr
 
 The mechanism is that wealth taken by crime binds its holders in suspicion and betrayal, so it destroys them rather than enriching them.
 
-Implication: judge a fortune by how it was obtained. Gains won by wrongdoing carry obligations and dangers that can outweigh their value.
+Implication: inherited guilt attaches to fortunes won by crime; the moral cost can exceed the cash.
 
 ## The legend of the hound
 
@@ -80,7 +80,7 @@ He is right. The hound is real, a huge dog made to glow with phosphorus, and its
 
 The mechanism is that a frightening legend provides cover for a crime, because people who believe in the supernatural stop looking for human causes.
 
-Implication: when an event seems to have a mysterious explanation, look first for someone who benefits from that belief.
+Implication: mystery narratives usually serve someone who profits from confusion; beneficiaries precede supernatural explanations.
 
 ## Appearances on the moor
 
@@ -92,7 +92,7 @@ The convict, wearing old clothes of Sir Henry's, is hunted by the hound in Sir H
 
 The mechanism is that people who seem suspicious often have ordinary secrets, while the dangerous one is often the person who seems most helpful.
 
-Implication: separate what is merely odd from what is actually threatening, and do not let a pleasant manner exempt anyone from suspicion.
+Implication: pleasant manners conceal threat in Holmes's cases; oddity without danger and danger without oddity are distinct categories.
 
 ## Watson
 
@@ -102,7 +102,7 @@ In *The Hound of the Baskervilles*, Doyle gives Watson his largest role, sending
 
 The mechanism is that a narrator who sees the evidence without grasping its meaning lets readers attempt the solution themselves, and makes Holmes's reasoning visible when it is revealed.
 
-Implication: when explaining a line of reasoning, show the evidence before the conclusion, so that others can follow the steps.
+Implication: Holmes presents evidence before conclusion so the chain is auditable; reversed order reads as assertion.
 
 ## Where it falls short
 

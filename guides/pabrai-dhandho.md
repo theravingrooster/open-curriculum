@@ -20,7 +20,7 @@ His account of their method is the book's foundation. A Patel family buys a stru
 
 Pabrai calls this Dhandho, a Gujarati word for endeavors that create wealth, and summarizes the attitude in the line he uses throughout: heads, I win; tails, I don't lose that much.
 
-Implication: before any investment, what is lost if it fails and what is gained if it succeeds are compared. Situations where the second is much larger than the first are the ones sought.
+Implication: Pabrai seeks bets where upside dominates downside; asymmetric payoffs define the hunt.
 
 ## Low risk, high uncertainty
 
@@ -30,7 +30,7 @@ His examples come from outside the stock market. Richard Branson started Virgin 
 
 The mechanism is that investors flee uncertainty, so situations whose outcomes are hard to predict but whose downside is protected sell at prices that offer high expected returns.
 
-Implication: do not avoid an investment because its future is hard to predict. Avoid it only if the downside is large.
+Implication: uncertain futures are fine when downside is capped; large downside kills the Dhandho logic.
 
 ## The framework
 
@@ -40,7 +40,7 @@ Make few bets, big bets and infrequent bets. Fixate on arbitrage, situations whe
 
 The last principle reflects the Patels themselves, who copied a business model that worked rather than inventing a new one. Innovators bear the cost of experimentation; copycats adopt what has been proven.
 
-Implication: run any prospective investment through the nine principles as a checklist, and be suspicious of those that fail several of them.
+Implication: multiple failed Dhandho principles flag misclassified risk.
 
 ## Few bets, big bets
 

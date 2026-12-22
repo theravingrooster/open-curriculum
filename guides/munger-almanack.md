@@ -20,7 +20,7 @@ The mechanism is the one in the proverb he cites: to a man with a hammer, every 
 
 His prescription for the models themselves is to learn the elementary version of each thoroughly, including compound interest, basic probability, and the reliable principles of each field, and to use them routinely, not only when a problem looks like it belongs to that field.
 
-Implication: when analyzing a business, a policy or a person, the problem is run through the main models of several disciplines before the answer one's own specialty produces is trusted.
+Implication: Munger's latticework delays trust in single-discipline answers.
 
 ## Interests first, then psychology
 
@@ -40,7 +40,7 @@ His cases: Federal Express could not get its night shift to move packages throug
 
 The mechanism is double. Incentives change effort directly, and they also bend perception: people come to believe that what pays them is right. Munger extends this to professional advice, where the adviser's compensation shapes the advice sincerely, not just cynically.
 
-Implication: before diagnosing a performance problem as a people problem, look at what the people are paid for. When taking advice, identify how the adviser gets paid and discount accordingly.
+Implication: incentives manufacture behavior that looks like talent problems; adviser pay shapes advice.
 
 ## Inversion
 
@@ -50,7 +50,7 @@ His 1986 commencement speech at the Harvard School in Los Angeles applies it to 
 
 Inversion works because failure modes are fewer and more concrete than paths to success, and avoiding a known cause of ruin needs no brilliance. Munger's broader claim is that he and Buffett gained more from consistently avoiding stupidity than from seeking brilliance.
 
-Implication: before planning how to make a project, investment or relationship succeed, list what would reliably make it fail, and check the plan against that list first.
+Implication: inversion lists failure modes faster than success recipes.
 
 ## The business is the return
 
@@ -60,7 +60,7 @@ This is why he steered Buffett away from buying poor businesses because they wer
 
 The same logic governs who keeps the gains from improvement. In a commodity business, gains from better productivity go to customers, not owners. When Berkshire owned a textile mill, people brought Buffett a new loom that did twice as much work. His answer, as Munger tells it, was that he hoped it did not work, because if it did he would have to close the mill: every competitor would buy the same loom and the savings would pass to the buyers of cloth.
 
-Implication: value a business by what it can earn on reinvested capital over decades, and ask of every productivity gain whether the owner or the customer will keep it.
+Implication: long-run value is reinvestment economics; productivity gains flow to owners or customers, not both.
 
 ## Few big bets
 
@@ -68,7 +68,7 @@ Munger argues that an investor needs only a few great decisions, made when the o
 
 The mechanism combines the latticework and the misjudgment catalog. Most of the time the investor has no edge. Opportunities where the analysis is clear and the price is wrong are rare, and diversifying across many mediocre bets dilutes the few good ones. The discipline is patience; the model he borrows is the racetrack's pari-mutuel system, in which the odds reflect the crowd's betting and the winner is the bettor who waits for a mispriced horse.
 
-Implication: keep a very high bar for new commitments, and when one clears it, size it to matter. Treat activity as a cost, not a sign of diligence.
+Implication: few large commitments beat many small ones; activity is overhead, not virtue.
 
 ## Solving backward from the target
 
@@ -76,7 +76,7 @@ In "Practical Thought About Practical Thought?" (1996), Munger demonstrates his 
 
 He then works backward from the target. By 2034 there will be about 8 billion people. If the new beverage and its imitators flavor 25% of the water humans drink, and the company takes half of that market, it sells 2.92 trillion eight-ounce servings a year. At a net of four cents a serving, it earns $117 billion, which supports the $2 trillion valuation. The rest of the talk shows how conditioning, social proof and a protected trademark could produce that result, which is what Coca-Cola did.
 
-Implication: for any ambitious goal, fix the end number first, work out the arithmetic it requires, and only then ask which mechanisms could deliver it.
+Implication: Munger inverts from required terminal numbers; mechanisms are chosen only after arithmetic binds.
 
 ## Limits
 

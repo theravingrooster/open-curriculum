@@ -19,7 +19,7 @@ To survive, Horowitz sold the services business, which was most of the company, 
 
 The book is a sequence of lessons from those years, many first published as essays on the website of Andreessen Horowitz, the venture capital firm he and Andreessen founded in 2009.
 
-Implication: read the advice as lessons from one company that nearly died several times, written by the chief executive who made the calls.
+Implication: the book records near-death CEO decisions at one firm, not universal laws.
 
 ## The Struggle
 
@@ -29,7 +29,7 @@ His argument is that the Struggle is not a sign of failure but a normal stage th
 
 The mechanism is that the conditions that create the Struggle, isolation, responsibility for others' livelihoods and unanswerable problems, are inherent in running a company. A leader who expects them can endure them; one who sees them as personal failure is more likely to quit.
 
-Implication: when a venture reaches its lowest point, expect despair as part of the work, and keep looking for the move that saves it rather than for permission to stop.
+Implication: startup nadirs bring despair as a normal load; survival turns on continuing to search for moves.
 
 ## Wartime and peacetime CEOs
 
@@ -41,7 +41,7 @@ His model of a wartime CEO is Andy Grove, who led Intel out of the memory-chip b
 
 The mechanism is that the same management style cannot serve both situations. Consensus and broad delegation work when time is plentiful and wasteful when it is not; command and focus save a company in crisis and stifle it in peace.
 
-Implication: decide which situation your organization is in and lead accordingly. Recognize when it has changed.
+Implication: peacetime and wartime CEOs need different tools; misreading the phase misapplies the playbook.
 
 ## Lead bullets
 
@@ -51,7 +51,7 @@ Horowitz rejected the shortcuts. Opsware spent about nine months of engineering 
 
 The mechanism is that when a company is losing in its main market, the problem is usually that its product is not good enough. Strategic maneuvers, new markets or acquisitions avoid that problem without solving it, and the company keeps losing.
 
-Implication: when a competitor is winning, the first question is whether the core product is worse. If it is, the remedy is the hard work of making it better, not a change of strategy.
+Implication: losing to a better core product requires product work; strategy shifts dodge the hard fix.
 
 ## People, products and profits
 
@@ -61,7 +61,7 @@ Taking care of people, in Horowitz's account, is concrete. He argues that startu
 
 The book applies the same priority to the hardest tasks: laying people off, firing an executive and demoting a loyal friend. Horowitz argues that these should be done directly and quickly, by the leaders responsible, and that chief executives should tell employees the truth about bad news, because hiding it destroys trust.
 
-Implication: treat training, fair treatment and honest communication as the foundation of the company's products and profits, not as costs to be cut when things go badly.
+Implication: cutting training and honesty under stress erodes the product long before layoffs show in margins.
 
 ## Nobody cares
 
@@ -71,7 +71,7 @@ When a company is in trouble, there are always reasons: a bad market, departing 
 
 The mechanism is that time spent on explanations and self-pity is time not spent on the problem. Accepting that nobody will rescue the company focuses the leader on what can be changed.
 
-Implication: when things go wrong, the explanation of why it is not one's fault is skipped, and the energy goes into what can still be done.
+Implication: Horowitz treats blame narratives as wasted energy during crises.
 
 ## Limits
 

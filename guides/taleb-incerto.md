@@ -20,7 +20,7 @@ The mechanism is the problem of induction. Taleb's illustration is a turkey fed 
 
 The retrospective explanation is what keeps the error alive. Once an event has happened, a story makes it seem foreseeable, which persuades people that the next one will be foreseeable too. Taleb calls this the narrative fallacy: the habit of fitting a causal story to a sequence of facts, which makes the world seem more predictable than it is.
 
-Implication: a long, stable record is not evidence of safety when the risk that matters is rare. Ask what event the record could not have shown, and what it would cost.
+Implication: stable records miss tail risks that have not yet occurred; missing events define the true exposure.
 
 ## Mediocristan and Extremistan
 
@@ -30,7 +30,7 @@ His thought experiment: line up 1,000 people at random and weigh them. Add the h
 
 The mechanism is that physical limits cap the size of observations in Mediocristan, while in Extremistan nothing caps them, so the largest event can be many times larger than any seen before. The bell curve describes Mediocristan well, and Taleb calls its use in Extremistan the Great Intellectual Fraud. For those domains he follows Benoit Mandelbrot's fractal randomness, in which large deviations are far more frequent than the bell curve allows.
 
-Implication: before using an average, a standard deviation or a historical maximum, decide which kind of domain the quantity lives in. In Extremistan, plan around the largest possible deviation, not the typical one.
+Implication: Extremistan quantities are dominated by rare extremes, not means or past maxima.
 
 ## Silent evidence
 
@@ -40,7 +40,7 @@ The mechanism is that losers leave no record. Successful writers, entrepreneurs 
 
 Silent evidence also hides the cost of risk. People who survived a risky course of action conclude it was less dangerous than it was, because the cases that would show the danger are the ones that are missing.
 
-Implication: before inferring a cause from a set of successes, how many others did the same thing and failed is asked. Survival of a risk is not evidence that the risk was small.
+Implication: visible winners omit failed copies; survival does not prove small risk.
 
 ## Epistemic arrogance and the Procrustean bed
 
@@ -52,7 +52,7 @@ In *The Bed of Procrustes* (2010; expanded 2016), a book of aphorisms, Taleb nam
 
 The mechanism is that a model can only price the risks its builders thought of, and the large losses come from outside it.
 
-Implication: treat any risk estimate as conditional on the model that produced it, and ask what the model leaves out.
+Implication: model-based risk excludes what the model omits.
 
 ## The barbell
 
@@ -60,7 +60,7 @@ Because Black Swans cannot be predicted, Taleb recommends arranging exposure to 
 
 The mechanism is asymmetry. The safe end limits the worst case: whatever happens, losses are capped at the speculative portion. The speculative end gives exposure to positive Black Swans, rare events with very large payoffs, such as a venture that succeeds beyond any forecast. Middle-of-the-road investments look moderate, but in Extremistan their risk is badly estimated, so they can carry hidden exposure to large losses while offering little upside.
 
-Implication: set a hard limit on what can be lost, then spread the remainder across many small bets where the gain is open-ended and the loss is limited to the stake.
+Implication: capped ruin exposure plus many small open-ended bets is the barbell structure.
 
 ## Antifragility
 
@@ -80,7 +80,7 @@ The mechanism is that decision makers who keep the upside and pass the downside 
 
 Taleb extends the argument to what he calls the Intellectual Yet Idiot: credentialed experts, commentators and policymakers who are rewarded for sounding right and never pay for being wrong. Their errors persist because nothing in their position filters them out.
 
-Implication: before acting on advice or a forecast, ask what the adviser loses if it is wrong. Give more weight to those who bear the consequences of their own recommendations.
+Implication: skin in the game separates advisers who pay for error from those who do not.
 
 ## Ruin and ergodicity
 
@@ -88,7 +88,7 @@ Taleb distinguishes two situations that people treat as the same. One hundred pe
 
 The mechanism is that ruin is absorbing: once it happens, no later gains can offset it. A strategy with a positive average outcome but any repeated chance of ruin will eventually reach it. For this reason Taleb argues that cost-benefit analysis, which weighs average costs against average benefits, does not apply to risks of ruin, whether for a person, a firm or a species.
 
-Implication: separate risks that can be recovered from and risks that cannot, and refuse any exposure to the second kind regardless of the expected return. A small chance of ruin taken repeatedly is not small.
+Implication: unrecoverable ruin risk compounds across repeated small probabilities.
 
 ## Limits
 

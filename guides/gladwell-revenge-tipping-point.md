@@ -29,7 +29,7 @@ His examples include a 2020 conference held by the biotechnology company Biogen 
 
 The mechanism is that contagion, whether of a virus or a behavior, is concentrated, so the few who spread it most matter far more than the many who spread it little.
 
-Implication: to stop a harmful epidemic, find the small number of people or places that drive most of it, and act on them first.
+Implication: epidemics concentrate in few drivers; interventions on those nodes outperform scattershot effort.
 
 ## Overstories
 
@@ -39,7 +39,7 @@ He uses it to explain why epidemics take hold in some places and not others. Mia
 
 He also finds overstories that changed for the better. The 1978 television miniseries *Holocaust*, in his account, shifted America's overstory and opened far wider public discussion of the genocide.
 
-Implication: when a behavior is unusually common in a place, look at the stories the place tells about itself, not only at the individuals involved.
+Implication: local stories explain unusually common behaviors better than individual pathology alone.
 
 ## The magic third
 
@@ -49,7 +49,7 @@ He also applies proportions to contagion. In a community he calls Poplar Grove, 
 
 The mechanism is that the composition of a group, not only the qualities of its individuals, shapes how its members act and what spreads among them.
 
-Implication: when a group behaves badly, look at its composition, and consider whether changing the mix would change the behavior.
+Implication: group composition drives collective behavior; changing the mix changes the outcome.
 
 ## Social engineering
 
@@ -59,7 +59,7 @@ Gladwell argues that by recruiting athletes for niche sports, played in his acco
 
 The mechanism is that institutions that control who joins a group can shape its culture, and they often do so quietly.
 
-Implication: when an institution says it chooses on merit, look at the categories it uses to admit people and what they do to the group's composition.
+Implication: merit categories shape who enters and therefore how the group behaves.
 
 ## Limits
 

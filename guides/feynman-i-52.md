@@ -18,7 +18,7 @@ The mechanism for violated parity is specific to the weak interaction; strong an
 
 He recalls that before 1957 most physicists expected mirror symmetry in all fundamental laws, so the cobalt-60 result forced a rewrite of how discrete symmetries constrain interaction Lagrangians.
 
-Implication: do not assume mirror symmetry when designing tests of weak interactions or interpreting nuclear beta spectra.
+Implication: weak interactions violate mirror symmetry; beta-decay and parity tests must allow left-right asymmetry.
 
 ## Official text
 

@@ -19,7 +19,7 @@ The firm charged fees of 2 percent of assets and 25 percent of profits, above th
 
 Lowenstein's theme is hubris. The partners believed their models and their talent let them see risk more clearly than anyone else, and their early success seemed to prove it.
 
-Implication: credentials and a strong record are not evidence that a strategy is safe. Ask what conditions the record was earned in and whether they could change.
+Implication: LTCM's record reflected regime-specific conditions that reversed; credentials do not hedge regime change.
 
 ## Convergence and leverage
 
@@ -29,7 +29,7 @@ Each such trade earned very little. To make large returns, LTCM borrowed heavily
 
 As the obvious opportunities were competed away, the fund moved into less familiar trades, including selling long-term options on stock indexes, a bet that markets would stay calm.
 
-Implication: when a strategy depends on leverage to make small edges profitable, its survival depends on the edges never turning sharply against it.
+Implication: leveraged small-edge strategies die on sharp reversals because margin calls force exit.
 
 ## The models
 
@@ -39,7 +39,7 @@ Lowenstein argues that both assumptions were wrong in the conditions that matter
 
 The mechanism is that a model built on recent, calm history measures the risk of normal times. The losses that destroy a leveraged fund come from abnormal times, which the model treats as nearly impossible.
 
-Implication: when a risk model says a large loss is a once-in-many-lifetimes event, ask whether the model's assumptions would survive a crisis.
+Implication: Gaussian tail labels underestimate crisis losses when assumptions break.
 
 ## August 1998
 
@@ -57,7 +57,7 @@ By September, LTCM's failure threatened the banks that had lent to it and traded
 
 A last-minute offer from Warren Buffett's Berkshire Hathaway, together with AIG and Goldman Sachs, to buy the fund's portfolio for $250 million failed. On September 23, 1998, fourteen banks and brokerages agreed to inject $3.625 billion in exchange for 90 percent of the fund. Bear Stearns, which cleared LTCM's trades, declined to join. No public money was used; the Fed chairman, Alan Greenspan, told Congress the aim was to avoid a disorderly fire sale. The partners' own stake was nearly wiped out. The consortium recovered its money, and the fund was wound down by early 2000.
 
-Implication: when an institution becomes large and interconnected enough, its failure becomes everyone's problem, which is a reason to limit leverage before it reaches that point.
+Implication: LTCM's size made its failure systemic; leverage limits are ex-ante containment.
 
 ## Limits
 

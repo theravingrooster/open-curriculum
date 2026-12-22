@@ -18,7 +18,7 @@ The mechanism is that divergence and curl are precisely the volume and area limi
 
 He warns that the theorems assume smooth fields and simply connected regions when asserting a single-valued potential, conditions that matter once currents thread a loop or charges sit on surfaces.
 
-Implication: compute fields with high symmetry by picking surfaces or loops where F is constant or parallel to dA or dl, then equate to volume or area integrals of ∇·F or ∇×F.
+Implication: symmetric Gauss and Ampère surfaces reduce fields to a single flux or circulation integral.
 
 ## Official text
 

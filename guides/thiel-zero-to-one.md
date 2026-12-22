@@ -20,7 +20,7 @@ His central distinction is between two kinds of progress. Horizontal or extensiv
 
 Thiel argues that the world's future depends on the second. Globalization without new technology is unsustainable, because spreading current methods to billions more people would exhaust resources. Only new technology can make that growth possible.
 
-Implication: when evaluating a business, a career or a project, ask whether it creates something new or copies something existing. The returns, and the contribution, are concentrated in the first.
+Implication: copying competes away returns; zero-to-one creation concentrates profit and contribution.
 
 ## The lessons of 1999, reversed
 
@@ -30,7 +30,7 @@ He proposes the opposite principles. It is better to risk boldness than triviali
 
 The mechanism, in his account, is that the crash taught caution, and caution produces companies that make small improvements in crowded markets. The excesses of 1999 were real, but the ambition behind them was not the error.
 
-Implication: be wary of methods that guarantee small wins. Pursue a definite, ambitious plan, and treat crowded markets and neglected distribution as warning signs.
+Implication: indefinite small wins lose to definite plans; crowded markets and weak distribution kill startups.
 
 ## Competition and monopoly
 
@@ -62,7 +62,7 @@ He attacks the idea that success is mostly luck. A founder who believes in a def
 
 The same reasoning applies to investment returns, which follow a power law: a small number of outcomes outweigh all the others combined. Thiel says Facebook, the best investment in Founders Fund's 2005 fund, returned more than all its other investments combined. A venture investor should therefore back only companies that could return the entire fund.
 
-Implication: concentrate effort and capital on the few things that could matter most, with a specific plan, rather than spreading them thinly.
+Implication: Thiel's definite plan concentrates capital; thin diversification forfeits singular outcomes.
 
 ## Secrets
 
@@ -82,7 +82,7 @@ He describes the early PayPal team, later called the PayPal mafia, as a group of
 
 On distribution, he argues that poor sales rather than a bad product is the most common cause of failure. Engineers dismiss selling, but every product needs a means of reaching customers, whether personal sales, marketing or viral growth. PayPal paid new users to sign up and refer friends.
 
-Implication: choose co-founders and early employees with care, align ownership with control, and plan distribution as seriously as the product.
+Implication: startup survival needs aligned ownership, control, and distribution equal to product quality.
 
 ## The seven questions
 
@@ -90,7 +90,7 @@ Thiel ends his business analysis with seven questions every company must answer.
 
 His test case is the clean-technology boom of the late 2000s. Companies such as the solar-panel maker Solyndra, which went bankrupt in 2011 despite a federal loan guarantee, and the electric-car network Better Place answered few or none of the questions well. Tesla, by contrast, answered all seven.
 
-Implication: before committing to a venture, answer the seven questions honestly. A company that cannot answer most of them is unlikely to survive however attractive its market sounds.
+Implication: Thiel's seven questions screen out markets that sound big but lack secrets, timing, or distribution.
 
 ## Limits
 

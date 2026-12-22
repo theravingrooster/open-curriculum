@@ -19,7 +19,7 @@ Brunello Rosa is the chief executive and head of research of Rosa & Roubini Asso
 
 Its argument begins with geopolitics. The era of the Washington Consensus, when American-led globalization seemed unchallenged, has given way to a bipolar world, with China's rise creating a rivalry fought over trade, resources, technology and money.
 
-Implication: read changes in the technology of money as moves in a geopolitical contest, not only as technical upgrades.
+Implication: payment rails are geopolitical leverage, not neutral tech.
 
 ## The new era of money
 
@@ -31,7 +31,7 @@ Dozens of central banks have studied or tested digital currencies. China has gon
 
 The mechanism is that whoever controls the infrastructure of payments gains influence over the transactions that pass through it, so the design of digital money is also a question of power.
 
-Implication: when a country builds new payment infrastructure, ask who will control it and who will be able to see and stop the transactions it carries.
+Implication: new payment rails confer surveillance and veto power on their operator.
 
 ## Smart money
 
@@ -43,7 +43,7 @@ The authors acknowledge the privacy debate but argue that, for the West, it is n
 
 The mechanism is that money which carries rules gives its issuer a degree of control over economic life that cash never allowed.
 
-Implication: judge any proposal for programmable money by who sets the rules and what limits are placed on their power to change them.
+Implication: programmable money concentrates rule-setting power unless bounded.
 
 ## Digital de-dollarization
 
@@ -53,7 +53,7 @@ Western coverage of the digital yuan, the authors argue, focused on its use as a
 
 The mechanism is that sanctions and financial pressure work only as long as other countries need the dollar, and alternatives reduce that need.
 
-Implication: watch which countries settle trade outside the dollar and through what systems, since that is where the dollar's power will erode first, if it erodes.
+Implication: non-dollar settlement channels are the leading edge of reserve-currency erosion.
 
 ## What the West should do
 
@@ -63,7 +63,7 @@ In their view, the West needs a deliberate strategy for digital money, rather th
 
 The mechanism is that standards in technology tend to be set by whoever builds and deploys first, and the countries that adopt a system become dependent on it.
 
-Implication: in a contest over infrastructure, waiting to see what others build can mean living with what they built.
+Implication: infrastructure contests are path-dependent; late movers inherit others' rails and standards.
 
 ## Limits
 

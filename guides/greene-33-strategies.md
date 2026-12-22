@@ -19,7 +19,7 @@ Strategy, in Greene's account, is the alternative: a habit of seeing a situation
 
 He presents each strategy as a principle with a reversal, the conditions in which it fails or its opposite applies, so that the book is a set of tools rather than a single doctrine.
 
-Implication: treat recurring conflicts at work and in public life as strategic problems to be planned, rather than as emotional events to be endured.
+Implication: recurring conflicts behave like campaigns with aims and logistics, not moods to weather.
 
 ## Self-directed war
 
@@ -29,7 +29,7 @@ The polarity strategy holds that clarity comes from identifying opponents: knowi
 
 The mechanism is that most strategic failures begin in the mind, with confusion about goals, attachment to old methods, panic or a lack of urgency.
 
-Implication: before engaging any opponent, settle your own aims, discard methods that worked under different conditions and remove easy routes of retreat.
+Implication: unclear aims and escape hatches weaken campaigns before contact.
 
 ## Organizational war
 
@@ -39,7 +39,7 @@ Greene argues that a group needs a single, clear chain of command, because commi
 
 The mechanism is that speed and adaptability come from decentralized execution, while coherence comes from unified direction and shared purpose.
 
-Implication: give one person clear authority over the goal, give teams freedom over the means and connect the work to a purpose people believe in.
+Implication: unified command with decentralized means sustains morale better than committee goals.
 
 ## Defensive war
 
@@ -59,7 +59,7 @@ The strategies that follow include: know your enemy, the intelligence strategy; 
 
 The part ends with three strategies about finishing: maneuver them into weakness, the ripening-for-the-sickle strategy; negotiate while advancing, the diplomatic-war strategy; and know how to end things, the exit strategy. Greene argues that a war ended badly, with resentment or loose ends, plants the next one.
 
-Implication: before starting any campaign, define what winning looks like and how it will end, and aim at what the opponent depends on most.
+Implication: campaigns need terminal definitions and pressure on the opponent's critical dependency.
 
 ## Unconventional war
 

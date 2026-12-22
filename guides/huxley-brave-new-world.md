@@ -31,7 +31,7 @@ Natural birth, parenthood and family have become obscene. "Mother" is a dirty wo
 
 The mechanism is that inequality is made invisible by being built in. Nobody in the World State resents their caste, because each caste has been designed to want exactly the life it is given.
 
-Implication: be wary of any system that shapes people's desires to fit their circumstances instead of shaping circumstances to fit people. Contentment that has been engineered says nothing about whether a life is good.
+Implication: engineered contentment measures compliance, not welfare, in Huxley's state.
 
 ## Conditioning instead of force
 

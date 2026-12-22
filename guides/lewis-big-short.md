@@ -19,7 +19,7 @@ Its raw material was subprime mortgages, loans to borrowers with weak credit, of
 
 Synthetic CDOs, built entirely from credit default swaps rather than actual loans, multiplied the bets beyond the mortgages that existed.
 
-Implication: when a security is assembled from parts that are individually risky, ask what happens to all the parts at once in a downturn, not what each does on average.
+Implication: correlated defaults kill structured products in downturns despite benign averages.
 
 ## Gaming the ratings
 
@@ -29,7 +29,7 @@ The agencies were paid by the banks that issued the bonds, and the banks' trader
 
 The mechanism is that a rating system paid by those it rates, using models those it rates can study, invites optimization against the model rather than honest assessment.
 
-Implication: treat a rating or certification as evidence about the rater's model, and ask who pays for it and whether the rated party can game it.
+Implication: ratings encode rater incentives and gameable models, not independent truth.
 
 ## The outsiders
 

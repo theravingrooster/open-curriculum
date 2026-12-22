@@ -15,7 +15,7 @@ Time and distance are defined operationally by regular natural or atomic motions
 
 Feynman reviews how each unit is anchored to a repeatable phenomenon rather than to an innate property of space. Once c and the second are fixed, wavelengths of spectral lines and radar echoes to planets become rulers. Stellar distances that cannot be paced off directly follow from geometry at astronomical baseline and from brightness arguments when parallax is too small.
 
-Implication: treat any reported cosmic or microscopic length as a chain of comparisons back to a clock and a defined speed, and check where that chain is weakest.
+Implication: any reported length is a chain of comparisons to a clock and defined speed; error concentrates at the weakest link.
 
 ## Official text
 

@@ -19,7 +19,7 @@ Garry Ridge joined WD-40 Company in 1987 to run its business in Australia, moved
 
 Ridge had earlier written *Helping People Win at Work* (2009) with Blanchard, describing WD-40's approach to performance reviews.
 
-Implication: look for the leadership practices that depend on consistency and humility rather than brilliance, since those are the ones anyone can adopt.
+Implication: repeatable leadership habits beat unattainable genius myths.
 
 ## Learning moments
 
@@ -31,7 +31,7 @@ The book connects this to psychological safety: people learn and contribute full
 
 The mechanism is that information about mistakes is valuable only if it travels, and it travels only when telling it is safe.
 
-Implication: when someone reports a mistake, respond in a way that makes the next person more willing to report one, and ask what the organization can learn.
+Implication: blame-heavy responses suppress the next error report; psychological safety determines error visibility.
 
 ## I don't know
 

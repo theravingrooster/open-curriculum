@@ -19,7 +19,7 @@ He places this selection process inside the same environment that hosts ordinary
 
 The mechanism is that resources concentrate on the small number of students judged likely to produce large outcomes, while the formal academic structure continues for everyone else. The concentration is visible in funding, access, and social attention rather than in official policy statements.
 
-Implication: when evaluating an elite institution’s output, measure the distribution of capital and attention across its students, not the average experience.
+Implication: elite institutions concentrate capital and attention in a thin slice of graduates; the average experience understates that skew.
 
 ## The tip
 
@@ -39,7 +39,7 @@ The university’s eventual panel report, released in 2023, found no evidence th
 
 The mechanism is that an institution under scrutiny can simultaneously open a formal process, limit the scope of that process, and maintain public statements of confidence in the subject while the process runs. The formal finding can then address a narrower question than the one the original reporting raised.
 
-Implication: when an organization investigates one of its own leaders, the terms of the investigation and the composition of the investigators are part of the record, not only the final conclusion.
+Implication: internal investigations are shaped by mandate and membership, not only findings.
 
 ## The parallel track
 

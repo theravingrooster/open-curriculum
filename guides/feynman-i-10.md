@@ -17,7 +17,7 @@ Feynman derives conservation from the third law and applies it to rockets: gas s
 
 For collisions he writes momentum before and after contact; violent contact forces do not appear in the total balance because they are third-law pairs between the bodies.
 
-Implication: separate center-of-mass translation, set by externals, from motion about the center; rocket and collision problems reduce to conserving p_total and its components.
+Implication: externals drive center-of-mass motion; internal motion about the center decouples in rockets and collisions when p_total is conserved.
 
 ## Official text
 

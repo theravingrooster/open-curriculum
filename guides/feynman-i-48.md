@@ -22,7 +22,7 @@ Oscilloscope traces of two slightly mistuned oscillators show the envelope drift
 
 Radio engineers use the same beat note when aligning local oscillators before demodulation.
 
-Implication: measure small frequency differences by timing the beat period T_beat ≈ 1/|f₁ − f₂| instead of counting fast oscillations directly.
+Implication: beat period T_beat ≈ 1/|f₁ − f₂| resolves small frequency differences without counting each fast oscillation.
 
 ## Official text
 

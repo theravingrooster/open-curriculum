@@ -16,7 +16,7 @@ Feynman states the integral form of Ampère's law and applies it to the standard
 
 He notes that the differential form is ∇×B = μ₀ J. The absence of magnetic monopoles is expressed by ∇·B = 0. These two equations, together with the electrostatic equations, complete the static Maxwell equations.
 
-Implication: when currents have cylindrical or planar symmetry, draw an Amperian loop on which B is constant and read the field from the enclosed current.
+Implication: cylindrical or planar symmetry makes B constant on an Amperian loop, fixing B from enclosed current.
 
 ## Official text
 

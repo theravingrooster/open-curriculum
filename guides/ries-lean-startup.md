@@ -22,7 +22,7 @@ His own founding mistake is the book's starting case. IMVU spent months building
 
 The lesson Ries draws is that the measure of a startup's progress is not output but validated learning: knowledge about customers demonstrated by real behavior, not opinion.
 
-Implication: judge the progress of any new venture by what it has proved about customers, not by how much it has built.
+Implication: validated learning about customers beats shipped features as progress metric.
 
 ## The minimum viable product
 
@@ -32,7 +32,7 @@ The tool for testing them is the minimum viable product, which Ries defines as t
 
 Other forms include the concierge minimum viable product, in which founders deliver the service by hand to a first customer, as Food on the Table did with its meal-planning service, and the Wizard of Oz test, in which people secretly perform what customers believe is automated, as the question-answering service Aardvark did.
 
-Implication: before building, identify the assumption most likely to sink the plan, and find the cheapest way to test it with real customers.
+Implication: riskiest assumptions need cheapest customer tests before build.
 
 ## Build-Measure-Learn and innovation accounting
 
@@ -44,7 +44,7 @@ The obstacle is vanity metrics, such as total sign-ups or cumulative revenue, wh
 
 His example is Grockit, an online test-preparation company that had been adding features while its gross numbers rose. When it switched to cohort analysis and split tests, comparing versions of the product on separate groups of users, it found that many features made no difference to customer behavior.
 
-Implication: measure the behavior of successive cohorts of customers, not totals, and test each change against a control group.
+Implication: cohort and control metrics reveal product changes; totals hide regression.
 
 ## Pivot or persevere
 
@@ -56,7 +56,7 @@ His case is Votizen, which began as a social network for verified voters. Its fi
 
 The mechanism is that innovation accounting makes the decision possible. Without actionable metrics, a team cannot tell whether a strategy is failing slowly or about to work, and the usual response is to persevere too long.
 
-Implication: schedule regular decisions on whether to pivot or persevere, and base them on cohort data, not on hope.
+Implication: pivot-or-persevere calls need scheduled cohort evidence, not hope.
 
 ## Small batches and engines of growth
 
@@ -64,7 +64,7 @@ Ries borrows from lean manufacturing the case for small batches. His illustratio
 
 He identifies three engines of growth, each with its own measure. The sticky engine depends on retaining customers: growth is the rate of new customers minus the rate of those lost. The viral engine depends on customers bringing in others: growth becomes self-sustaining when each customer brings in more than one new one. The paid engine depends on revenue: the value of a customer over their lifetime must exceed the cost of acquiring them.
 
-Implication: identify which engine your business runs on, and focus measurement on its one key number.
+Implication: each startup engine has one metric that matters; measuring everything obscures it.
 
 ## The adaptive organization
 
@@ -72,7 +72,7 @@ To keep learning fast as a company grows, Ries adapts Toyota's Five Whys: when s
 
 He argues that large companies can use the same methods if leaders protect experimental teams. His example is Intuit's SnapTax, which let users file simple tax returns by photographing a wage statement with a phone. A small team built it inside the company with senior management's protection, and it was downloaded about 350,000 times in its first three weeks after the national launch.
 
-Implication: when a problem recurs, trace it to its root cause and fix the system rather than the individual, and give experimental teams inside established organizations the autonomy of a startup.
+Implication: recurring failures usually indicate system design; internal startup autonomy is Ries's fix inside large firms.
 
 ## Limits
 

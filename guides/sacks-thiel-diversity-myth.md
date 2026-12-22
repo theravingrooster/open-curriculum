@@ -19,7 +19,7 @@ The authors argue that the change was not a broadening of the reading list but a
 
 Their evidence is largely their own experience: course readings, the *Stanford Daily*, the notes they took in classes and the student controversies they covered as journalists. They cite courses such as a history seminar on Black hair as culture and history. One replacement text they discuss is Aimé Césaire's *A Tempest*, a rewriting of Shakespeare in which Caliban becomes a revolutionary hero and Prospero an imperialist; a later chapter is titled "Caliban's Kingdom."
 
-Implication: when an institution changes what it teaches, ask whether the purpose of the teaching has changed as well as its content.
+Implication: curriculum shifts often repurpose education from inquiry to socialization.
 
 ## The diversity myth
 
@@ -29,7 +29,7 @@ In their account, the first part of the book traces how this view spread through
 
 The mechanism, as they argue it, is that an ideology which holds that every belief reflects the believer's group identity leaves no room for argument on the merits. Disagreement is reinterpreted as a symptom of privilege or prejudice.
 
-Implication: test claims of diversity by asking whether people with opposing views can state them without penalty.
+Implication: diversity without viewpoint tolerance is demographic packaging only.
 
 ## Victims and witch hunts
 
@@ -41,7 +41,7 @@ Among the episodes from the period is one at Ujamaa, a residence for Black stude
 
 The book also defends at length a law student, Keith Rabois, who in 1992 shouted homophobic abuse outside the campus residence of a lecturer, saying he wanted to test the limits of the speech rules. The university did not discipline him under its code, and he left to finish law school elsewhere.
 
-Implication: when an institution rewards accusation, expect accusations to multiply, and judge each one on its specific facts.
+Implication: accusation incentives multiply complaints; facts still decide individual cases.
 
 ## Speech codes
 

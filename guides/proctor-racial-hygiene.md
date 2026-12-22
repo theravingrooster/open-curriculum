@@ -25,7 +25,7 @@ In July 1933 the new regime passed the Law for the Prevention of Genetically Dis
 
 The numbers were large. Estimates from the period include roughly 200,000 sterilizations for feeblemindedness alone, with additional tens of thousands in the other categories. The law was not a secret police measure. It was published, debated in medical journals, and administered as ordinary public health.
 
-Implication: when a medical procedure is authorized by statute and performed by licensed doctors, the fact that it is medical does not decide whether it is justified.
+Implication: legal medical status did not justify Nazi racial hygiene procedures.
 
 ## Lives not worth living
 

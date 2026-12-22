@@ -16,7 +16,7 @@ Feynman starts from Newton's law with Hooke's law and obtains the differential e
 
 He traces the motion on an energy diagram: at maximum displacement kinetic energy vanishes; at the center potential energy vanishes. The independence of period from amplitude is emphasized as non-obvious yet exact for this force law. He notes that atomic vibrations and crystal phonons are harmonic oscillators to first approximation.
 
-Implication: before adding friction or periodic driving, solve for ω₀ from the local force law near equilibrium; that frequency dominates transient and resonance behavior in the following chapters.
+Implication: ω₀ from the local force law near equilibrium dominates transients and resonance once friction and drive arrive.
 
 ## Official text
 

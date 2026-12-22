@@ -20,7 +20,7 @@ His examples include Albert Einstein, who at five was fascinated by a compass wh
 
 The mechanism is motivation. The years of practice mastery requires are bearable only if the work engages a deep personal interest; people who choose careers for money or status run out of energy. Greene also describes paths back after a false start: the boxing trainer Freddie Roach letting go of a fighting career to find his strength in training, and Buckminster Fuller finding his way after business failure.
 
-Implication: the subjects that held attention as a child without anyone requiring it are the ones to look for, and work that connects to them is the work to choose.
+Implication: childhood obsession without external reward marks the life's work in Greene's mastery path.
 
 ## The ideal apprenticeship
 
@@ -32,7 +32,7 @@ His model is Charles Darwin, unsure of his direction and under pressure from his
 
 The strategies Greene draws from other apprentices include valuing learning over money, from Benjamin Franklin's apprenticeship at his brother's print shop; reverting to a feeling of inferiority, from the linguist Daniel Everett; trusting the process; moving toward resistance and pain; and apprenticing yourself in failure, from Henry Ford, whose first two car companies failed.
 
-Implication: in the first years of any career, positions are chosen by what they will teach, and slow, boring practice is the price of skill.
+Implication: apprenticeship phase trades exciting roles for learning and repetition.
 
 ## The mentor dynamic
 
@@ -66,7 +66,7 @@ He also recommends allowing for serendipity: widening the field of search so tha
 
 The mechanism is that expertise brings habits of thought that eventually close off new possibilities. The creative master keeps the knowledge while loosening the habits.
 
-Implication: when a field is known well, its accepted categories are deliberately questioned, and long periods without an answer are tolerated instead of settling on the first solution.
+Implication: mastery phase needs tolerated uncertainty and challenged categories, not quick closure.
 
 ## Fusing the intuitive with the rational
 

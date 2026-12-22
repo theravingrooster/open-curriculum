@@ -20,7 +20,7 @@ Greene names six biases through which emotion distorts thinking: confirmation, c
 
 The mechanism is that emotion arrives first and reasoning is recruited afterward to justify it. Because the process feels like thinking, people rarely notice it. The rational self is not a fixed trait but a capacity built by noticing one's own emotional reactions and delaying action until they subside.
 
-Implication: before a consequential decision, the emotion attached to it is identified, and the question is what would be decided if it were absent. A feeling of certainty, especially in a group or after a sudden gain or loss, is a warning.
+Implication: emotion and post-win certainty distort consequential calls; absent-emotion judgment is the counterfactual standard.
 
 ## Narcissism and defensiveness
 
@@ -30,7 +30,7 @@ The law of defensiveness follows. People resist being persuaded because it threa
 
 The mechanism is that self-love is a constant, so it can be turned into a tool. Attention directed at another person's feelings becomes empathy, and empathy shows what will persuade them.
 
-Implication: when agreement is needed, find what the other person believes about themselves and frame the request so that agreeing confirms it. Argument that threatens their self-image hardens resistance.
+Implication: agreements travel along self-image; attacks on identity harden resistance.
 
 ## Reading people
 
@@ -42,7 +42,7 @@ Greene catalogues toxic types whose patterns warn of trouble, among them the hyp
 
 The mechanism is that people can manage their words but not their habits. Under pressure, the habitual response reappears, and a person's history is the best predictor of it.
 
-Implication: judge people, especially before hiring or partnering, by what they have repeatedly done, particularly under stress, and give less weight to what they say or how they present.
+Implication: repeated conduct under stress predicts partners better than presentation.
 
 ## Desire and shortsightedness
 
@@ -52,7 +52,7 @@ The law of shortsightedness holds that people see what is immediately in front o
 
 The mechanism is that immediate signals, such as rising prices, the success of others or the fear of missing out, are vivid. Longer-term consequences are abstract, and the mind weights the vivid. Newton's intelligence did not protect him.
 
-Implication: urgency to act is a reason to step back and ask how the situation will look in a year. Any decision whose main reason is that others are profiting is worth distrusting. To keep others' interest, leave something unsaid and do not be too available.
+Implication: urgency and herd profit are distortion cues; mystery and scarcity sustain interest in Greene's account.
 
 ## The dark side
 
@@ -76,7 +76,7 @@ The law of aimlessness holds that people without a purpose drift and fill the ga
 
 The mechanism common to all three is that a person's outer life follows inner orientation. A defensive attitude, a suppressed side of the personality or an absent purpose each narrows what a person can do.
 
-Implication: before trying to change circumstances, the attitude toward them is examined. The inclinations shown since childhood are the ones to organize work around.
+Implication: enduring inclinations outlast circumstance tweaks; work design must fit temperament.
 
 ## Groups and leaders
 

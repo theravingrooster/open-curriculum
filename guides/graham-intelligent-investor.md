@@ -19,7 +19,7 @@ Each part of the definition does work. Thorough analysis excludes buying on tips
 
 Graham does not condemn speculation outright. He condemns speculation that is mistaken for investment: buying a popular stock at a high price in the belief that it is safe. The mechanism of loss, in his account, is usually not a bad company but a good company bought at too high a price, by someone who thought they were investing.
 
-Implication: before buying, the question is whether the decision rests on analysis of what is received for the money or on expectations about where the price will go. The second is speculation and should be sized accordingly.
+Implication: investment analyzes value received; speculation sizes bets on price moves.
 
 ## The defensive and the enterprising investor
 
@@ -39,7 +39,7 @@ Within the stock portion, he recommends dollar-cost averaging, putting the same 
 
 The mechanism is that both rules remove judgment from the moments when judgment is worst. Rebalancing forces selling after rises and buying after falls; regular investment buys more shares when prices are low.
 
-Implication: set a target mix in advance and a rule for rebalancing it, and follow the rule especially when it feels wrong.
+Implication: preset allocation rules bite hardest when fear or greed says to ignore them.
 
 ## Mr. Market
 

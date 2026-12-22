@@ -19,7 +19,7 @@ From this Klein built the recognition-primed decision model. An experienced pers
 
 The model has three variations. In the simplest, the situation is recognized and the typical action is taken. In the second, the situation is unclear, so the effort goes into diagnosing it, and once it is diagnosed the action follows. In the third, the situation is clear but the action is doubtful, so the person imagines carrying it out to see whether it will work.
 
-Implication: in fast-moving situations, the useful question is not "what are my options?" but "what kind of situation is this, and what would I expect to see if I am right?"
+Implication: Klein's experts pattern-match situation types and expectations, not option lists.
 
 ## The power of intuition
 
@@ -29,7 +29,7 @@ The lieutenant credited a sixth sense. Klein's reconstruction showed something m
 
 The mechanism is that experience builds a store of patterns, including what a situation normally looks, sounds and feels like. The sense that something is wrong is the pattern failing to match.
 
-Implication: when an experienced person says a situation feels wrong, treat it as data. Ask which expectation is being violated, and what the explanation might be.
+Implication: expert unease marks a violated expectation worth diagnosing.
 
 ## The power to see the invisible
 
@@ -45,7 +45,7 @@ To evaluate a single option, experts imagine it being carried out, step by step,
 
 Klein's case is a rescue. A woman had fallen or jumped from a highway overpass and landed, semiconscious, on the metal struts of a highway sign. The lieutenant in charge sent a crew below to block traffic, then considered how to lift her off. He imagined using a Kingsley harness, which snaps onto the shoulders and thighs, and rejected it: fitting it would mean lifting her to a sitting position on a narrow strut, where she could fall. He imagined a ladder belt instead, which needed her lifted only an inch or two to buckle it, and chose that. He had evaluated both options, but one at a time, by running each through in his head.
 
-Implication: before committing to a plan, run it through in imagination from start to finish, in concrete detail, and look for the step where it fails. The plan that survives the simulation is usually good enough to act on.
+Implication: mental simulation finds break steps before reality does.
 
 ## The first option is usually good
 
@@ -61,7 +61,7 @@ Klein does not reject formal decision analysis, in which options are listed, cri
 
 The danger he names is hyperrationality: applying analytic procedures where they do not fit, discarding the knowledge of experienced people because it cannot be written as a formula. Analysis breaks a situation into parts and loses the patterns that experts use; it is also slow, and in a fire, a battle or an emergency room, the situation changes before the analysis is done.
 
-Implication: use formal comparison for decisions that are slow, contested, novel or combinatorially complex, and trust trained intuition, checked by simulation, in fast, familiar ones.
+Implication: slow novel decisions need formal comparison; fast familiar ones rely on trained intuition plus simulation checks.
 
 ## Limits
 

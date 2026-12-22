@@ -20,7 +20,7 @@ The principle shapes everything else in the book. Buffett and Charlie Munger thi
 
 The mechanism is alignment. Managers who think of themselves as partners act like owners, with their own money at stake, rather than as employees who benefit from growth for its own sake.
 
-Implication: as an investor, the question is whether a company's managers treat shareholders as partners, in how they report, pay themselves and use the company's capital. As a manager, report to owners what one would want to know in their place.
+Implication: Buffett's partnership standard judges reporting, pay, and capital use; managers should disclose what owners would want.
 
 ## Mr. Market
 
@@ -30,7 +30,7 @@ The same reasoning drives Buffett's best-known line, from his 1986 letter: "we s
 
 The mechanism is that market prices reflect emotion as well as value. An investor who judges by value can use the emotion of others rather than share it.
 
-Implication: the business, not the stock price, is the measure of how an investment is doing. Periods of widespread fear are times to look for bargains, and widespread enthusiasm is a reason for caution.
+Implication: Buffett measures holdings by business performance; crowd fear and enthusiasm move prices, not intrinsic value.
 
 ## Intrinsic value
 
@@ -70,7 +70,7 @@ On share repurchases, he takes the same owner's view. In 1984 he wrote that when
 
 The mechanism is that the effect of any capital decision depends on price relative to value, not on the action itself.
 
-Implication: read beyond reported earnings to the costs they exclude, and judge buybacks and acquisitions by whether the price paid is below what is received.
+Implication: reported earnings omit costs Buffett tracks; buybacks and deals deserve scrutiny against economic value received, not accounting headlines.
 
 ## Limits
 

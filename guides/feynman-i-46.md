@@ -20,7 +20,7 @@ He notes that biology runs chemical cycles far from equilibrium by maintaining g
 
 If the pawl were stiffened to ignore thermal jostling, it would also fail to lock against backward motion driven by the same fluctuations it was meant to block.
 
-Implication: reject schemes that claim to harvest kT at uniform temperature; check whether the device secretly maintains a temperature gradient or adds entropy elsewhere.
+Implication: uniform-temperature kT harvesters fail unless a hidden gradient or external entropy source does the work.
 
 ## Official text
 

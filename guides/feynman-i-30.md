@@ -16,7 +16,7 @@ Feynman treats diffraction as interference with infinitely many paths. He rederi
 
 He describes the diffraction of starlight through a telescope aperture: the image of a point source is a disk surrounded by rings (Airy pattern), not a point, and close double stars merge when separated less than roughly λ/D radians. He emphasizes that every optical instrument trades aperture against wavelength for resolution. The chapter connects back to Fermat's principle as an approximation that fails when spreading is essential.
 
-Implication: estimate angular resolution or spectral line width with λ divided by the characteristic width of the aperture; when that ratio is not small, draw the full interference sum.
+Implication: angular resolution and linewidth scale as λ over aperture width; large ratios require the full interference sum, not the small-angle shortcut.
 
 ## Official text
 

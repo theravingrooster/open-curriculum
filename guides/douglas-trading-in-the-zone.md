@@ -20,7 +20,7 @@ Douglas's starting point is that traders first relied on fundamental analysis, t
 
 He explains why trading is psychologically harder than most work. The market offers unlimited freedom, with no external rules, boundaries or schedule. The same freedom that attracts people makes them resist creating the rules they need, so they act on impulse. The remedy is to build an internal mental structure and to take responsibility, accepting at the deepest level that the trader, not the market, is responsible for the results.
 
-Implication: when results are inconsistent, examine your own decisions and rules before blaming the market or your method.
+Implication: inconsistent results usually trace to violated personal rules, not to a broken market.
 
 ## The market's perspective
 
@@ -30,7 +30,7 @@ He formalizes this as five fundamental truths. Anything can happen. You don't ne
 
 The mechanism is that a trader who believes a particular outcome must happen will treat a loss as an error and resist it, while one who accepts that anything can happen treats each loss as an expected part of the distribution.
 
-Implication: before a trade, the outcome is unknown. Judgment belongs on whether the method was followed, not on whether the trade won.
+Implication: each trade's outcome is unknown ex ante; edge lives in process adherence, not in any single result.
 
 ## Thinking in probabilities
 
@@ -40,7 +40,7 @@ Traders, he argues, should think the same way. An edge, whether a chart pattern 
 
 The mechanism is that treating each trade as one of a series removes the emotional weight from any single outcome, so that a loss carries no meaning beyond its place in the sample.
 
-Implication: evaluate a trading method over a large sample of trades, and size each trade so that no single result matters much.
+Implication: method quality appears only across many trades; sizing must make any single outcome economically insignificant.
 
 ## The four fears
 
@@ -68,7 +68,7 @@ Douglas condenses the book into seven principles of consistency, introduced with
 
 His exercise for installing them, "Learning to Trade an Edge Like a Casino," asks the reader to choose one edge with fixed rules for entry, stop and exit in a liquid market, and to trade a sample of at least twenty occurrences exactly as defined, accepting in advance that all twenty could lose. The purpose is not to make money but to build the belief in probabilities and sample size through experience.
 
-Implication: test any trading method mechanically over a defined sample before trusting your judgment with it, and follow the rules exactly so the result reflects the method, not your emotions.
+Implication: mechanical samples test the method apart from discretion; emotional override contaminates the evidence.
 
 ## Limits
 

@@ -15,7 +15,7 @@ The physical world is a few kinds of particles moving in space-time under a smal
 
 Feynman compares nature to chess: we deduce rules from patterns and find that some rules fail in new corners of the board. Like charges repel and unlike charges attract, yet macroscopic objects are neutral until friction separates charge. Fields replace action at a distance: a charge disturbs the electromagnetic field, and waves in that field unify radio, light, and gamma rays on one frequency spectrum.
 
-Implication: when a phenomenon looks like a separate science, ask which amalgamation already links it to particles, fields, and conservation laws.
+Implication: separate sciences are human partitions; particles, fields, and conservation laws already link most phenomena.
 
 ## Official text
 

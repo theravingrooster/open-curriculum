@@ -35,7 +35,7 @@ The mechanism is hyperventilation. Rapid deep breathing lowers carbon dioxide in
 
 The same mechanism is the source of its main danger: lowered carbon dioxide removes the urge to breathe, and a practitioner can lose consciousness during the hold without warning.
 
-Implication: practice the breathing only sitting or lying down in a safe place, never in or near water, in a bath, or while driving.
+Implication: hyperventilation protocols risk blackout; safe practice excludes water and driving contexts.
 
 ## Cold
 
@@ -45,7 +45,7 @@ The program is gradual. The practitioner takes a normal warm shower and ends it 
 
 The mechanism Hof describes is adaptation: the body's shock response to cold diminishes with repeated exposure, and the practitioner learns to stay calm in it. The gradual increase is what makes the adaptation possible without overwhelming the body.
 
-Implication: start small and increase slowly. The value of the practice lies in regular, tolerable exposure, not in dramatic plunges.
+Implication: cold exposure benefits accrue from regular tolerable doses, not heroic plunges.
 
 ## The mind
 
@@ -57,7 +57,7 @@ The book's later chapters, including "Freeing Our Ancestral Burden," "Beyond the
 
 The mechanism is habit. A practice continued daily for months has effects that one attempted occasionally does not.
 
-Implication: when and how to practice is decided in advance. The method is judged only after weeks of regular practice, not after a single session.
+Implication: Hof's protocol needs scheduled regular sessions; single trials misjudge a cumulative method.
 
 ## The science
 

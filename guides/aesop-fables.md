@@ -22,7 +22,7 @@ The fables were part of ancient education and conversation. Plato reports that S
 
 Their form is simple. Animals stand for human types: the cunning fox, the proud lion, the vain crow. A brief situation leads to a sharp turn, and the lesson follows.
 
-Implication: read the fables as a store of folk wisdom about human behavior, shaped by many tellers rather than one author.
+Implication: the fables are a store of folk wisdom about human behavior, shaped by many tellers rather than one author.
 
 ## Slow and steady
 
@@ -32,7 +32,7 @@ In another, an ant works all summer storing grain while a grasshopper sings. Whe
 
 The mechanism is that consistent effort accumulates, while overconfidence and pleasure taken now leave a person exposed later.
 
-Implication: do not rely on talent or a head start. Steady work and preparation for hard times win more often than brilliance.
+Implication: steady work and preparation for hard times win more often than talent or a head start alone.
 
 ## Sour grapes
 
@@ -44,7 +44,7 @@ In another, a crow sits in a tree with a piece of cheese. A fox praises her beau
 
 The mechanism is that people deceive themselves to avoid admitting failure, and are deceived by others through their vanity.
 
-Implication: when something is dismissed after failing to get it, the question is whether the judgment changed or only pride was protected. People who praise deserve particular care.
+Implication: sour-grapes dismissal protects pride; flattery exploits vanity in the paired fables.
 
 ## The boy who cried wolf
 
@@ -54,7 +54,7 @@ The lesson usually attached is that a liar will not be believed even when tellin
 
 The mechanism is that credibility is built and spent over time, and each false alarm uses some of it up.
 
-Implication: protect your credibility as an asset. Once others learn to discount your warnings, they will discount the one that matters.
+Implication: credibility is built and spent over time; once others learn to discount warnings, they discount the one that matters.
 
 ## The goose that laid golden eggs
 
@@ -64,7 +64,7 @@ In another fable, a dog carrying a piece of meat crosses a stream and sees his r
 
 The mechanism is that greed for more, faster, leads people to destroy or abandon what is producing steady value.
 
-Implication: protect the source of a steady return. Trying to extract everything at once can destroy it.
+Implication: greed for more faster destroys steady producers; killing the goose ends the golden eggs.
 
 ## The north wind and the sun
 

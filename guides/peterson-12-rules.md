@@ -18,7 +18,7 @@ Peterson describes experience as movement between order and chaos. Order is the 
 
 His clinical frame is that patients often seek either total control or total escape. Both are ways to avoid the anxiety of the border. The twelve rules are instructions for tolerating that anxiety long enough to grow skill and character.
 
-Implication: when life feels either deadeningly repetitive or overwhelming, diagnose which pole is dominant and move toward the border—take on a measured challenge if stuck in order, or tighten routine if drowning in chaos.
+Implication: health sits on the border between order and chaos; deadening repetition signals too much order, fragmentation signals too much chaos, and growth requires tolerating the anxiety of the edge.
 
 ## Stand up straight with your shoulders back
 
@@ -26,7 +26,7 @@ Rule 1 uses lobster hierarchy as a biological metaphor. Lobsters defeated in fig
 
 He is not claiming that posture solves clinical depression by itself. He argues that embodied conduct is a lever people neglect when they wait for external conditions to change first.
 
-Implication: begin difficult days with fixed somatic routine—sleep, food, posture, one completed task—before evaluating whether the world is fair.
+Implication: embodied conduct feeds back into serotonin and confidence; physical presence changes internal state before external conditions change.
 
 ## Clean your room before you reform the world
 
@@ -34,7 +34,7 @@ Rule 6 states the responsibility sequence explicitly: stop the self-sabotage wit
 
 The mechanism is cognitive as well as moral. Each corrected local failure shrinks the gap between self-image and reality, so the person can see larger problems accurately. Grand ideological narratives, in his account, often function as excuses that postpone the first fixable step.
 
-Implication: list avoidable harms you still choose this week; address those before engaging in debate about societal guilt.
+Implication: grand external theories often postpone fixable local failures; each corrected self-sabotage shrinks the gap between self-image and reality.
 
 ## Meaning rather than expedience
 
@@ -42,7 +42,7 @@ Rule 7 contrasts meaning with expedience. Expedience trades the future for the p
 
 Peterson links this to Rule 8 on truth. Deception compounds: each lie requires another, and the self that chooses comfort over honesty becomes unable to know what would actually help.
 
-Implication: when choosing between an easy gain and a harder path aligned with stated values, treat the easy gain as a loan against meaning, not a free optimization.
+Implication: expedience trades the future for the present; an easy gain taken against stated values is a loan against meaning, not a free optimization.
 
 ## Truth and precise speech
 
@@ -50,7 +50,7 @@ Rule 8 urges telling the truth, or at least refusing to lie, because lies corrup
 
 He extends the point to ideology. Twentieth-century atrocities, in his telling, required ordinary people to adopt simplified moral categories and to defer judgment to groups. Truth at the individual scale is a counterweight to collective intoxication.
 
-Implication: in conflict, rewrite complaints until they state a falsifiable fact and a requested change; reject slogans that replace your own observation.
+Implication: sloppy language escalates conflict; accurate naming forces confrontable problems instead of vague grievance.
 
 ## Myth as compressed experience
 
@@ -58,7 +58,7 @@ Several chapters interpret Genesis and world myths as maps of psychological real
 
 The mechanism he claims is that stories encode repeated patterns—envy, parental failure, tyranny—that outlive any single culture. Engaging them clarifies personal motives that pure rationalism misses.
 
-Implication: treat myths and religious texts, if you use them, as mirrors for inspecting envy, resentment, and cowardice in your own conduct, not as substitutes for empirical claims.
+Implication: myths encode repeated psychological patterns—envy, parental failure, tyranny—that survive any single culture; read psychologically they clarify motives pure rationalism misses.
 
 ## Assume the person you are listening to knows something
 
@@ -66,11 +66,11 @@ Rule 9 instructs readers to treat conversational partners as if they might know 
 
 The mechanism is exploratory dialogue: summarize the other person's view until they say you have it right, then state your disagreement precisely. The rule pairs with Rule 10's precision in speech; together they oppose the cheap certainty of ideology and the avoidance of hard conversations.
 
-Implication: enter disagreements with the goal of extracting the strongest version of the other position before arguing, especially when the relationship must continue after the talk.
+Implication: serious questioning surfaces a partner's model of the world; dismissing them as ignorant forecloses data needed to navigate shared institutions.
 
 Rule 4 targets chronic self-contempt disguised as realism. Peterson argues that stacking your life against another person's highlight reel breeds resentment that becomes ideological fuel. The alternative metric is incremental repair: slightly less dishonest, slightly more responsible than last month.
 
-Implication: track personal progress on obligations you have actually accepted, not on rankings that excuse inaction.
+Implication: comparing against another person's highlight reel breeds resentment that becomes ideological fuel; the viable metric is incremental repair of accepted obligations.
 
 ## Limits
 

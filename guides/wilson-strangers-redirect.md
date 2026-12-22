@@ -27,7 +27,7 @@ Because the adaptive unconscious cannot be observed, conscious self-knowledge is
 
 The mechanism of error is that the conscious story and the unconscious processes are separate systems. A person's sincere self-description can contradict their behavior, which follows the unconscious. When people fail to know themselves, Wilson argues, it is usually because they have constructed a plausible narrative that is out of touch with their adaptive unconscious, not because a hidden truth is being repressed.
 
-Implication: when self-description and the record of behavior disagree, the record is trusted.
+Implication: Wilson and Dubner privilege observed behavior over self-report in redirect programs.
 
 ## Thinking too much about reasons
 
@@ -53,7 +53,7 @@ His central case is a study he ran with first-year college students who were wor
 
 The book's other cases follow the same logic. In values affirmation, students write briefly about a value that matters to them before a test. The Teen Outreach Program has teenagers do community service and discuss it, which changes how they see themselves.
 
-Implication: when someone draws a damaging conclusion from an early setback, intervene on the interpretation, early, with evidence that the setback is common and temporary.
+Implication: early setbacks get permanent stories; reframing with base-rate evidence changes trajectories.
 
 ## Programs that backfire
 
@@ -63,7 +63,7 @@ The mechanism is that these programs push an interpretation from outside, at the
 
 His alternative for painful events is expressive writing: wait until there is some distance from the event, then write about it for 15 minutes on each of four consecutive days. Writing helps people make sense of the event, reinterpreting it from a detached point of view.
 
-Implication: before adopting an intervention because it sounds right, ask for a randomized evaluation. If none exists, run one.
+Implication: plausible programs without randomized trials remain unproven; Wilson and Dubner treat absence of trial evidence as the decisive gap.
 
 ## Limits
 

@@ -18,7 +18,7 @@ The mechanism is local elasticity: compressibility sets how much pressure change
 
 He contrasts longitudinal gas motion with transverse waves on a string so the reader keeps track of which variable oscillates along the propagation direction in each medium.
 
-Implication: estimate sound travel time over distance L as L/c using measured P and ρ, and recognize pressure waves as the archetype of field propagation.
+Implication: sound travel time over L is L/c from measured P and ρ; pressure waves exemplify propagating fields.
 
 ## Official text
 

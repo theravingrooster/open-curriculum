@@ -10,7 +10,7 @@ Energy is a single conserved numerical quantity that can change form but not tot
 - Reversible weight-lifting machines set how high one weight can be raised for a given fall of another; impossible perpetual motion would violate the conservation count.
 - The same energy principle replaces many separate lever-and-pulley rules, including inclined planes and virtual-work balances on bars.
 
-## Mother Idea
+## Conservation of energy
 
 The child with indestructible blocks finds a constant total even when blocks sit in a locked toy box, dirty bath water, or a visiting friend's pocket; each new hiding place adds a calculable term to the sum. Physics has no blocks, only formulas for gravitational energy, motion, heat, and the rest. Feynman insists we have no intuitive image of energy in little lumps, only the fact that the arithmetic always closes.
 

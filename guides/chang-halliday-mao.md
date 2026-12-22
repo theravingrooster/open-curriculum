@@ -19,7 +19,7 @@ Its opening sentence states the thesis: Mao, who for decades held absolute power
 
 The authors present the figure as the cumulative toll of famine, purges, labor camps and political campaigns. It is not broken down into a verifiable count; critics regard it as an estimate whose basis is not fully explained.
 
-Implication: when assessing a ruler's record, ask how many deaths followed from decisions the ruler made or could have stopped, not only how many were ordered directly.
+Implication: a ruler's death toll includes famine and purges enabled by policy, not only executions the ruler personally ordered.
 
 ## A character formed early
 
@@ -41,7 +41,7 @@ Their most specific challenge concerns the Battle of Luding Bridge, celebrated a
 
 The mechanism, in their account, is propaganda: the Party built its legitimacy on a heroic origin story, and the story was shaped to serve Mao.
 
-Implication: treat the founding stories of any regime with suspicion, especially those that serve the leader who controls how they are told.
+Implication: founding myths serve the storyteller in power; controlled narrative is evidence of political interest, not neutral history.
 
 ## Stalin and the war with Japan
 
@@ -53,7 +53,7 @@ They also argue that Mao preferred to let the Nationalists bear the burden of fi
 
 The mechanism, in their account, is that Mao and the Communist Party served Soviet strategic interests in exchange for the support that made their victory possible.
 
-Implication: in civil conflicts, ask who is funding and directing each side, because foreign interests can shape decisions presented as domestic.
+Implication: foreign money and direction often animate 'domestic' civil wars.
 
 ## The famine and the superpower program
 
@@ -63,7 +63,7 @@ Their central argument is that the famine was not merely the result of mistaken 
 
 They use as a chapter heading a remark Mao made at a party meeting in Wuchang in November 1958: that with so many projects under way, half of China might well have to die. Critics have argued that in context the remark warned against overwork rather than accepting mass death.
 
-Implication: when a government's priorities are revealed by what it exports or spends during a crisis, those choices say more about its aims than its stated policies.
+Implication: crisis spending and exports reveal government aims clearer than rhetoric.
 
 ## Limits
 

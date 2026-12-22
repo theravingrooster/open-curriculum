@@ -21,7 +21,7 @@ His most striking claim concerns competitors. Ask intelligent questions of five 
 
 The mechanism is that people who compete with or depend on a company know its real strengths and weaknesses better than its published reports reveal, and are often willing to discuss them.
 
-Implication: before investing in a business, talk to the people who buy from it, sell to it and compete with it, and weight what they say above the company's own account.
+Implication: buyers, sellers, and competitors speak more candidly than management; Fisher weights their accounts above the company story.
 
 ## The fifteen points
 
@@ -31,7 +31,7 @@ The others cover research effectiveness; the sales organization; profit margins 
 
 Fisher does not require a company to pass every test. It can fall short on a few and still be an outstanding investment. But integrity is absolute: a company that fails the fifteenth point should be rejected whatever its other merits.
 
-Implication: evaluate a company on the qualities that sustain growth over many years, and treat any doubt about management's honesty as disqualifying.
+Implication: multi-year growth quality matters; management honesty doubts disqualify the name.
 
 ## When to buy
 
@@ -41,7 +41,7 @@ His example is the start-up of a new plant, which often brings unexpected costs 
 
 The mechanism is that the market overreacts to short-term disappointments in companies whose long-term strength is intact, so temporary bad news creates entry points.
 
-Implication: keep a list of outstanding companies, and buy when a temporary, solvable problem depresses their price, not when a forecast says the market will rise.
+Implication: outstanding companies bought on temporary solvable problems beat market-timing buys.
 
 ## When to sell
 
@@ -51,7 +51,7 @@ Selling because the price has risen, or because the market seems likely to fall,
 
 The mechanism is that the gains from an outstanding company come from many years of compounding growth. Selling to lock in a gain, or to avoid a decline, risks missing far larger gains and replacing the company with a weaker one.
 
-Implication: write down why each holding was bought, and sell only when one of those reasons is no longer true, not because the price has moved.
+Implication: sell triggers are violated investment premises, not price motion alone.
 
 ## Dividends
 
@@ -59,7 +59,7 @@ In a chapter titled "The Hullabaloo about Dividends," Fisher argues that dividen
 
 His reasoning is that earnings retained by an excellent management and reinvested at high rates of return usually do more for shareholders than the same earnings paid out. He adds that over five to ten years, low-yielding growth stocks have tended to end up paying more in dividends than high-yielding stocks, because their earnings grow.
 
-Implication: do not choose stocks for their current yield. Ask instead whether management can reinvest earnings at high returns.
+Implication: dividend yield misleads when management can reinvest earnings at high returns.
 
 ## Ten don'ts
 
@@ -67,7 +67,7 @@ Fisher closes with two chapters of warnings. Don't buy into promotional companie
 
 Don't overstress diversification. Owning many companies you know little about is riskier, Fisher argues, than owning a few you know well. Don't be afraid of buying on a war scare. Don't forget your Gilbert and Sullivan: past price ranges and old per-share figures have nothing to do with the case. Don't fail to consider time as well as price in buying true growth stocks. And don't follow the crowd.
 
-Implication: concentrate on a small number of companies understood thoroughly, ignore irrelevant statistics and market fashions, and do not let small price differences keep an outstanding company out of the portfolio.
+Implication: Fisher concentrates in deeply known names; marginal price noise should not block quality entries.
 
 ## Limits
 

@@ -41,7 +41,7 @@ Their discretion protects Jekyll for a long time. They suspect something shamefu
 
 The mechanism is that a society that values respectability above all will protect its members' secrets, because exposing one threatens everyone's.
 
-Implication: when everyone in a circle avoids a question, ask what the silence is protecting.
+Implication: collective silence marks a protected secret in gothic social circles.
 
 ## The growth of Hyde
 

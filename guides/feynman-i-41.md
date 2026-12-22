@@ -20,7 +20,7 @@ Historical measurements of Brownian displacement with microscopes supplied one o
 
 The same random-walk scaling explains why diffusing fronts broaden slowly compared with molecular speeds, because direction randomizes at each collision rather than persisting in a straight line.
 
-Implication: treat slow spreading of large particles in a fluid as evidence of molecular kicks, and use measured diffusion to infer molecular-scale constants such as Avogadro’s number.
+Implication: slow diffusion of large particles evidences molecular kicks; measured D links macroscopic spreading to molecular constants including Avogadro’s number.
 
 ## Official text
 

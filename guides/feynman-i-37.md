@@ -18,7 +18,7 @@ He stresses that closing one hole removes the oscillatory terms; opening both wh
 
 He repeats the comparison until the listener admits that neither classical particles nor classical waves alone survive contact with the electron data.
 
-Implication: interpret two-slit data by asking whether the experimental arrangement keeps the paths indistinguishable; a which-path measurement is not a passive label but changes the physics.
+Implication: two-slit fringes require indistinguishable paths; which-path information destroys interference because it changes the available alternatives.
 
 ## Official text
 

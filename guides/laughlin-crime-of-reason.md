@@ -18,7 +18,7 @@ Robert B. Laughlin is a physicist at Stanford University who shared the 1998 Nob
 
 *The Crime of Reason*, published by Basic Books in 2008, is a different kind of book: a short, polemical essay of under 200 pages for general readers. Its subject is not physics but the law and economics of knowledge, and its title refers to the idea that some intellectual activities are becoming antisocial or illegal.
 
-Implication: read it as a scientist's warning about the conditions for discovery, not as a legal treatise.
+Implication: Laughlin frames discovery conditions, not courtroom doctrine.
 
 ## Secrets of state
 
@@ -30,7 +30,7 @@ For Laughlin, the danger is that this logic spreads. Once some knowledge is trea
 
 The mechanism is that a security regime designed to control a few weapons secrets tends to expand, because more knowledge can always be described as potentially dangerous.
 
-Implication: when a field of knowledge is placed beyond public discussion for security reasons, ask how far the restriction extends and who decides its limits.
+Implication: security classification expands until insiders set the boundary.
 
 ## Knowledge as property
 
@@ -40,7 +40,7 @@ As a result, a person who independently works out a useful idea may find that so
 
 The mechanism is that when information becomes a valuable asset, its owners have strong incentives to extend and enforce their rights over it, steadily shrinking the public domain.
 
-Implication: before building on an idea, who may already own it is checked, and how much of what is known is free to use is considered.
+Implication: patent thickets can block research before science begins.
 
 ## Breaking the locks
 
@@ -50,7 +50,7 @@ Laughlin argues that this turns certain kinds of technical understanding, such a
 
 The mechanism is that laws written to protect content end up restricting knowledge about the tools that protect it.
 
-Implication: notice when the law treats understanding how a system works as equivalent to misusing it.
+Implication: anti-circumvention law conflates understanding with misuse.
 
 ## A new dark age
 

@@ -16,7 +16,7 @@ Feynman builds on least time to trace rays through spherical mirrors and thin le
 
 He discusses magnification as the ratio of image and object angles subtended from the lens, and notes sign conventions that track whether images are real or virtual. The human eye is introduced as a lens whose focal length is adjusted by the cornea and crystalline lens. Spherical aberration and chromatic aberration are named as limits of the ray picture.
 
-Implication: design or analyze an optical system by applying Snell's law and the mirror equation at each surface in order, checking only paraxial rays unless aberrations matter.
+Implication: sequential Snell and mirror equations trace paraxial rays; aberrations appear when paraxial approximations fail.
 
 ## Official text
 

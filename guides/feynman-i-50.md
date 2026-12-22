@@ -22,7 +22,7 @@ Square-wave-like disturbances on a string contain strong odd harmonics; smoothin
 
 Recording engineers rely on the same decomposition when equalizing separate frequency bands that correspond to harmonic peaks in a steady tone.
 
-Implication: predict which overtones a forced periodic system will radiate by decomposing the drive into harmonics that satisfy boundary conditions.
+Implication: radiated overtones are drive harmonics that satisfy boundary conditions.
 
 ## Official text
 
