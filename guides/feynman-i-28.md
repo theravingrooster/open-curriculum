@@ -1,25 +1,28 @@
 ## Thesis
 
-Accelerating charges radiate electromagnetic waves; the field falls as 1/r.
+Accelerating charges radiate electromagnetic energy; the fields of a moving charge retard by r/c, and radiation from an oscillating dipole explains how antennas and atoms emit light.
 
 ## The main ideas
 
-- Accelerating charges radiate electromagnetic waves; the field falls as 1/r.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- Maxwell's equations imply waves; an accelerating charge is a source that drains energy into the field.
+- The Larmor formula gives power radiated by a non-relativistic point charge proportional to (acceleration)².
+- A sinusoidally driven dipole radiates at the drive frequency with pattern and polarization fixed by the axis of motion.
+- Receiving antennas couple to the same fields; a resonant length captures energy at a chosen wavelength.
+- Light from atoms is dipole radiation from accelerating charge during electronic transitions.
 
-## The argument
+## Electromagnetic radiation
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman connects the earlier wave solutions in Volume II preview to measurable emission. He describes how a current in an antenna launches propagating E and B fields whose energy flux is given by the Poynting vector. The dipole radiator pattern has nulls along the oscillation axis and maximum transverse intensity.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+He qualitatively derives why acceleration is required: a charge moving at constant velocity carries a field that translates rigidly without sending energy to infinity. Jerk the charge and a kink in the field propagates outward at c. The retarded time t − r/c appears in the field of a fast-moving charge. He stresses that the optical chapters that follow treat the same waves at the level of superposition and interference.
+
+Implication: estimate radiated power by identifying the acceleration of charges; for antennas, match length to half a wavelength of the driven current for efficient dipole radiation.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 28: Electromagnetic radiation](https://www.feynmanlectures.caltech.edu/I_28.html).
+Read the full chapter at [Volume I, Chapter 28: Electromagnetic radiation](https://www.feynmanlectures.caltech.edu/I_28.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-27]] — previous chapter.
-- [[feynman-i-29]] — next chapter.
+- [[feynman-i-27]] — rays as the short-wavelength limit of these waves.
+- [[feynman-ii-20]] — plane-wave solutions of Maxwell's equations in free space.

@@ -1,25 +1,28 @@
 ## Thesis
 
-The radiation pattern of a fast-moving charge is beamed forward.
+When a charge moves at relativistic speed, its radiation pattern concentrates into a narrow forward cone and the observed frequency shifts because of the Doppler effect; both follow from the retarded Liénard-Wiechert fields.
 
 ## The main ideas
 
-- The radiation pattern of a fast-moving charge is beamed forward.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- A charge at rest radiates symmetrically; at high v radiation crowds into directions nearly perpendicular to v in the lab frame.
+- Synchrotron radiation from electrons bent in a storage ring is beamed forward with high power at X-ray energies.
+- The relativistic Doppler formula f′ = f√((1 + β cos θ)/(1 − β cos θ)) raises frequency in the forward direction.
+- The aberration of light means a moving observer sees star fields compressed toward the direction of motion.
+- Radiation reaction grows in importance as v approaches c and acceleration is large.
 
-## The argument
+## Relativistic effects in radiation
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman describes the "searchlight" beaming of radiation from a fast charge spiraling in a magnetic field, emphasizing that the solid angle into which power is sent shrinks as 1/γ². Observers in that cone see a pulse of short duration, hence high harmonic content, explaining bright X-rays from synchrotrons.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+The relativistic Doppler shift for light follows from invariance of wavefront phase along world lines; f′ is fixed by emission and reception times in the observer frame, not by a classical headlight picture.
+
+Implication: for radiating charges with v comparable to c, use the retarded field solution and transform angles and frequencies to the observer frame; isotropic non-relativistic patterns are misleading.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 34: Relativistic effects in radiation](https://www.feynmanlectures.caltech.edu/I_34.html).
+Read the full chapter at [Volume I, Chapter 34: Relativistic effects in radiation](https://www.feynmanlectures.caltech.edu/I_34.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-33]] — previous chapter.
-- [[feynman-i-35]] — next chapter.
+- [[feynman-i-33]] — polarization of the beamed synchrotron fields.
+- [[feynman-i-16]] — relativistic energy-momentum of the radiating charges.
