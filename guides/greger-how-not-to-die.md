@@ -34,7 +34,7 @@ Putting medical care on the list is the pointed move. Every treatment carries it
 
 Nutrition labels bury the decision under numbers. Greger cuts it to three colors. Green is unprocessed plant food: vegetables, fruits, legumes, whole grains, nuts and seeds. Yellow is processed plant food, such as refined flour or oils, along with unprocessed animal food. Red is ultra-processed plant food and processed animal food, such as processed meat. Eat mostly green, go easy on yellow, avoid red.
 
-Two questions produce the color: did it come from a plant, and what was done to it afterward? Processing tends to strip out fiber and nutrients and add salt, sugar and fat. Animal foods, processed meat above all, carry the disease risks Greger documents. Asking both questions at once catches a dodge that either one alone would miss. A food can be made entirely from plants and still be red, so a vegan label on the box settles nothing.
+Two facts produce the color: whether it came from a plant, and what was done to it afterward. Processing tends to strip out fiber and nutrients and add salt, sugar and fat. Animal foods, processed meat above all, carry the disease risks Greger documents. Asking both questions at once catches a dodge that either one alone would miss. A food can be made entirely from plants and still be red, so a vegan label on the box settles nothing.
 
 There are no calories or nutrients to count, which matters because people quit systems that demand arithmetic at every meal. The cost is precision. Yellow puts refined flour and a piece of unprocessed animal food in the same bin, and they are not the same food.
 

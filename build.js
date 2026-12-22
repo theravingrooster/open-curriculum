@@ -308,7 +308,7 @@ function truncateDescription(s, max = 160) {
 }
 
 const OG_IMAGE = `${SITE_URL}/assets/og-card.png`;
-const OG_IMAGE_ALT = 'The Open Curriculum — 100 Core Books, 9 Tracks, and Free Science Curriculum';
+const OG_IMAGE_ALT = 'The Open Curriculum — 102 Core Books, 9 Tracks, and Free Science Curriculum';
 
 function seoMeta({ title, description, canonicalPath, ogType = 'website', noindex = false }) {
   const desc = esc(truncateDescription(description));
@@ -1128,8 +1128,8 @@ const searchKindCounts = searchIndexItems.reduce((acc, item) => {
   acc[item.kind] = (acc[item.kind] || 0) + 1;
   return acc;
 }, {});
-if (searchIndexItems.length !== 265) errors.push(`search index: expected 265 items, found ${searchIndexItems.length}`);
-if ((searchKindCounts.BOOK || 0) !== 100) errors.push(`search index: expected 100 BOOK items, found ${searchKindCounts.BOOK || 0}`);
+if (searchIndexItems.length !== 267) errors.push(`search index: expected 267 items, found ${searchIndexItems.length}`);
+if ((searchKindCounts.BOOK || 0) !== 102) errors.push(`search index: expected 102 BOOK items, found ${searchKindCounts.BOOK || 0}`);
 if ((searchKindCounts.PHYSICS || 0) !== 118) errors.push(`search index: expected 118 PHYSICS items, found ${searchKindCounts.PHYSICS || 0}`);
 if ((searchKindCounts.BIOLOGY || 0) !== 47) errors.push(`search index: expected 47 BIOLOGY items, found ${searchKindCounts.BIOLOGY || 0}`);
 for (const item of searchIndexItems) {

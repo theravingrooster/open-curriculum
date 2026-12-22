@@ -149,7 +149,7 @@ def draw_card() -> Image.Image:
 
     eyebrow = "// THE OPEN CURRICULUM"
     headline = "The establishment syllabus is broken."
-    subhead = "100 primary books · 115 Feynman Physics lectures · 47 OpenStax Biology chapters · $0 tuition."
+    subhead = "102 primary books · 115 Feynman Physics lectures · 47 OpenStax Biology chapters · $0 tuition."
 
     y = INSET + 48
     draw.text((content_left, y), eyebrow, font=mono, fill=ACCENT)
