@@ -100,11 +100,57 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'
 bookTracks.forEach((t, i) => { t.numeral = ROMAN[i] || String(i + 1); t.label = `Track ${t.numeral}`; });
 tracks.filter((t) => t.id === FEYNMAN_TRACK).forEach((t) => { t.numeral = 'X'; t.label = 'Track X'; });
 
+const SITE = 'The Open Curriculum';
+const SITE_URL = 'https://open-curriculum-mu.vercel.app';
+
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;')
   .replace(/</g, '&lt;')
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
+
+function truncateDescription(s, max = 160) {
+  const t = String(s).replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  const last = cut.lastIndexOf(' ');
+  return `${(last > 90 ? cut.slice(0, last) : cut).trimEnd()}…`;
+}
+
+function seoMeta({ title, description, canonicalPath, ogType = 'website', noindex = false }) {
+  const desc = esc(truncateDescription(description));
+  const ogTitle = esc(title);
+  let out = `\n  <meta name="description" content="${desc}" />`;
+  if (noindex) out += `\n  <meta name="robots" content="noindex" />`;
+  if (canonicalPath) {
+    const url = esc(`${SITE_URL}${canonicalPath}`);
+    out += `\n  <link rel="canonical" href="${url}" />`;
+    out += `\n  <meta property="og:site_name" content="${esc(SITE)}" />`;
+    out += `\n  <meta property="og:type" content="${ogType}" />`;
+    out += `\n  <meta property="og:title" content="${ogTitle}" />`;
+    out += `\n  <meta property="og:description" content="${desc}" />`;
+    out += `\n  <meta property="og:url" content="${url}" />`;
+    out += `\n  <meta name="twitter:card" content="summary" />`;
+    out += `\n  <meta name="twitter:title" content="${ogTitle}" />`;
+    out += `\n  <meta name="twitter:description" content="${desc}" />`;
+  } else {
+    out += `\n  <meta property="og:site_name" content="${esc(SITE)}" />`;
+    out += `\n  <meta property="og:type" content="website" />`;
+    out += `\n  <meta property="og:title" content="${ogTitle}" />`;
+    out += `\n  <meta property="og:description" content="${desc}" />`;
+    out += `\n  <meta name="twitter:card" content="summary" />`;
+    out += `\n  <meta name="twitter:title" content="${ogTitle}" />`;
+    out += `\n  <meta name="twitter:description" content="${desc}" />`;
+  }
+  return out;
+}
+
+function footerHtml(inner = '') {
+  const credits = '<a href="/credits">Credits</a>';
+  if (!inner) return `<span>The Open Curriculum</span>\n      ${credits}`;
+  return `${inner}\n      ${credits}`;
+}
+
 const guideHref = (b) => `/readings/${b.slug}`;
 const trackHref = (t) => (t.id === FEYNMAN_TRACK ? '/science' : `/tracks/${t.id}`);
 
@@ -195,9 +241,21 @@ const NAV = [
   ['mission', 'Mission', '/mission'],
 ];
 
-function layout({ title, body, prefix = '', active = '', head = '', footer = '' }) {
+function layout({
+  title,
+  body,
+  prefix = '',
+  active = '',
+  head = '',
+  footer = '',
+  description = '',
+  canonicalPath,
+  ogType = 'website',
+  noindex = false,
+}) {
   const nav = NAV.map(([id, label, href]) =>
     `        <a${id === active ? ' class="active"' : ''} href="${href}">${label}</a>`).join('\n');
+  const seoHead = seoMeta({ title, description, canonicalPath, ogType, noindex });
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -205,7 +263,7 @@ function layout({ title, body, prefix = '', active = '', head = '', footer = '' 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg" />
   <link rel="apple-touch-icon" href="${prefix}favicon.svg" />
-  <title>${esc(title)}</title>
+  <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet" />
@@ -225,7 +283,7 @@ ${body.trim()}
 
   <footer class="site">
     <div class="wrap">
-      ${footer || '<span>The Open Curriculum</span>'}
+      ${footerHtml(footer)}
     </div>
   </footer>
 </body>
@@ -233,7 +291,6 @@ ${body.trim()}
 `;
 }
 
-const SITE = 'The Open Curriculum';
 const pages = new Map();
 
 const trackCards = `<div class="tracks home-tracks">
@@ -382,15 +439,26 @@ const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.te
 
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — Real knowledge, no diploma required`, active: 'home',
-    head: '\n  <script src="tracks.js" defer></script>\n  <script src="marquee.js" defer></script>' },
-  { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission' },
+    head: '\n  <script src="tracks.js" defer></script>\n  <script src="marquee.js" defer></script>',
+    description: '93 books across 9 tracks, plus 115 Feynman chapter guides—distilled to claims, evidence, and where arguments break.',
+    canonicalPath: '/' },
+  { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
+    description: 'The best education in the world is free. How The Open Curriculum compresses great books into ordered guides you can read without a diploma.',
+    canonicalPath: '/mission' },
 ];
 for (const p of STATIC_PAGES) {
   if (!fs.existsSync(path.join(ROOT, 'pages', p.src))) continue;
   let head = p.head || '';
   let body = fill(read(`pages/${p.src}`));
   if (p.src === 'index.html') head += PROGRESS_SCRIPT;
-  pages.set(p.src, layout({ title: p.title, active: p.active, head, body }));
+  pages.set(p.src, layout({
+    title: p.title,
+    active: p.active,
+    head,
+    body,
+    description: p.description,
+    canonicalPath: p.canonicalPath,
+  }));
 }
 
 // ---------- science curriculum (data-driven) ----------
@@ -471,6 +539,8 @@ pages.set('science.html', layout({
   title: `Science — The Feynman Lectures — ${SITE}`,
   active: 'science',
   head: PROGRESS_SCRIPT,
+  description: `Free chapter-by-chapter guides to all ${feynmanChapters.length} lectures in the Feynman Lectures on Physics, with study routes and links to the official Caltech text.`,
+  canonicalPath: '/science',
   body: `
   <div class="hero">
     <div class="wrap">
@@ -511,6 +581,8 @@ pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
   head: '\n  <script src="library.js" defer></script>' + PROGRESS_SCRIPT,
+  description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides. Published reading guides are linked; drafts are listed without a page yet.`,
+  canonicalPath: '/library',
   body: `
   <div class="hero">
     <div class="wrap">
@@ -580,6 +652,8 @@ bookTracks.forEach((t, i) => {
     prefix: '../',
     active: 'library',
     head: PROGRESS_SCRIPT_NESTED,
+    description: t.description,
+    canonicalPath: `/tracks/${t.id}`,
     body: `
   <div class="hero">
     <div class="wrap">
@@ -604,39 +678,14 @@ ${list.filter((b) => b.level === lv).map((b) => '          ' + bookItem(b)).join
   }));
 });
 
-// ---------- topics ----------
-
-pages.set('topics.html', layout({
-  title: `Topics — ${SITE}`,
-  active: 'topics',
-  body: `
-  <div class="hero">
-    <div class="wrap">
-      <p class="kicker">Browse by topic</p>
-      <h1>Tracks are doors. Topics are rooms.</h1>
-      <p class="lede">The tracks set the sequence. These shelves cut across them, for clusters that are real but should not get their own track.</p>
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap topics">
-${(data.topics || []).map((tp) => `      <div class="topic" id="${tp.id}">
-        <h3>${esc(tp.name)}</h3>
-        <p class="desc">${esc(tp.description)}</p>
-        <ul class="readings">
-${books.filter((b) => (b.topics || []).includes(tp.id)).map((b) => '          ' + bookItem(b)).join('\n')}
-        </ul>
-      </div>`).join('\n')}
-    </div>
-  </section>`,
-}));
-
 // ---------- credits ----------
 
 const credited = authors.filter((a) => a.portrait && a.credit);
 const placeholders = authors.filter((a) => !a.portrait);
 pages.set('credits.html', layout({
   title: `Credits — ${SITE}`,
+  description: 'Portrait, typeface, and software attribution for The Open Curriculum.',
+  canonicalPath: '/credits',
   body: `
   <article class="reading wrap">
     <p class="kicker">Credits</p>
@@ -671,6 +720,25 @@ function stripMdHeading(s) {
     .replace(/\*([^*\n]+)\*/g, '$1')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .trim();
+}
+
+function guideMetaDescription(src, b) {
+  const tracksOf = b.tracks.map((id) => trackById.get(id)).filter(Boolean);
+  const fiction = tracksOf.some((t) => t.guide === 'fiction');
+  const leadHeading = fiction ? 'Premise' : 'Thesis';
+  const blocks = src.replace(/\r/g, '').trim().split(/\n\s*\n/);
+  for (const block of blocks) {
+    if (block.startsWith(`## ${leadHeading}`)) {
+      const lines = block.split('\n').slice(1).filter((l) => l.trim() && !l.startsWith('- '));
+      if (lines.length) return truncateDescription(stripMdHeading(lines.join(' ')));
+    }
+  }
+  for (const block of blocks) {
+    if (block.startsWith('## ') || block.startsWith('- ')) continue;
+    const text = stripMdHeading(block.replace(/\n/g, ' '));
+    if (text) return truncateDescription(text);
+  }
+  return truncateDescription(`${b.title} by ${b.author} (${b.year}). A reading guide from The Open Curriculum.`);
 }
 
 function headingSlug(text, used) {
@@ -767,6 +835,9 @@ books.filter(isPublished).forEach((b) => {
     prefix: '../',
     active: feynman ? 'science' : 'library',
     head: PROGRESS_SCRIPT_NESTED,
+    description: guideMetaDescription(src, b),
+    canonicalPath: `/readings/${b.slug}`,
+    ogType: 'article',
     body: `
   <article class="reading wrap" data-reading-page="${esc(b.slug)}">
     <p class="kicker">${kicker}</p>
@@ -784,6 +855,21 @@ ${guideNavHtml(prev, next)}
   </article>`,
   }));
 });
+
+pages.set('404.html', layout({
+  title: `Page not found — ${SITE}`,
+  description: 'This page is not on The Open Curriculum.',
+  noindex: true,
+  body: `
+  <div class="hero hero-compact">
+    <div class="wrap">
+      <p class="kicker">404</p>
+      <h1>Page not found.</h1>
+      <p class="lede">That URL is not part of this site.</p>
+      <p class="not-found-links"><a href="/">Home</a> · <a href="/library">Library</a> · <a href="/science">Science</a></p>
+    </div>
+  </div>`,
+}));
 
 // ---------- write ----------
 
@@ -807,5 +893,28 @@ for (const dir of ['public', 'assets']) {
   if (!fs.existsSync(path.join(ROOT, dir))) continue;
   fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir === 'public' ? '' : dir), { recursive: true });
 }
+
+const sitemapPaths = [
+  '/',
+  '/library',
+  '/science',
+  '/mission',
+  '/credits',
+  ...bookTracks.map((t) => `/tracks/${t.id}`),
+  ...books.filter(isPublished).map((b) => `/readings/${b.slug}`),
+];
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${sitemapPaths.map((p) => `  <url><loc>${SITE_URL}${p}</loc></url>`).join('\n')}
+</urlset>
+`;
+fs.writeFileSync(path.join(OUT, 'sitemap.xml'), sitemap);
+
+const robots = `User-agent: *
+Allow: /
+
+Sitemap: ${SITE_URL}/sitemap.xml
+`;
+fs.writeFileSync(path.join(OUT, 'robots.txt'), robots);
 
 console.log(`Built ${pages.size} pages to dist/`);
