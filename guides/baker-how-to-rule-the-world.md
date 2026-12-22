@@ -13,13 +13,9 @@ Stanford University functions less as a school than as a business that selects a
 
 ## The product
 
-Theo Baker arrived at Stanford in 2022 as a seventeen-year-old intending to study computer science. He describes the university as having an annual budget larger than that of 116 countries and nearly twice that of Harvard or Yale. In his account, the institution’s output is not primarily graduates but a filtered set of students marked for roles in technology and finance. Some of these students, he writes, receive early offers of funding before they have a company, invitations to private events, and attention from existing investors.
+Theo Baker arrived at Stanford in 2022 as a seventeen-year-old intending to study computer science. He describes the university as having an annual budget larger than that of 116 countries and nearly twice that of Harvard or Yale. In his account, the institution’s output is not primarily graduates but a filtered set of students marked for roles in technology and finance. Some of these students receive early offers of funding before they have a company, invitations to private events, and attention from existing investors.
 
-He places this selection process inside the same environment that hosts ordinary undergraduate life. The book records both the formal curriculum and the parallel set of activities—hackathons, clubs with substantial budgets, and informal recruiting—that operate alongside it. Baker presents the parallel track as the more decisive one for the students it reaches.
-
-The mechanism is that resources concentrate on the small number of students judged likely to produce large outcomes, while the formal academic structure continues for everyone else. The concentration is visible in funding, access, and social attention rather than in official policy statements.
-
-Implication: elite institutions concentrate capital and attention in a thin slice of graduates; the average experience understates that skew.
+He places this selection process inside the same environment that hosts ordinary undergraduate life. The book records both the formal curriculum and the parallel set of activities—hackathons, clubs with substantial budgets, and informal recruiting—that operate alongside it. Baker presents the parallel track as the more decisive one for the students it reaches. Resources concentrate on the small number of students judged likely to produce large outcomes, while the formal academic structure continues for everyone else. The concentration shows up in funding, access and social attention rather than in official policy statements. Elite institutions concentrate capital and attention in a thin slice of graduates; the average experience understates that skew.
 
 ## The tip
 
@@ -27,9 +23,7 @@ Baker joined The Stanford Daily shortly after arriving, initially to honor a gra
 
 Baker took the comments to forensic image analysts, including Elisabeth Bik, who examined the figures and identified alterations that, in her assessment, suggested an intent to mislead. The first Daily story on the matter appeared in November 2022. Within a day the university’s board announced its own investigation. Baker continued reporting, eventually covering roughly a dozen papers, including a 2009 Nature paper on Alzheimer’s research that former Genentech colleagues told him had been the subject of an internal review finding fabricated data.
 
-The mechanism is that specialized scientific discussion sites can contain unresolved questions about high-profile papers for years; a reporter who treats those questions as leads and obtains independent expert review can convert them into a published record.
-
-Implication: published scientific claims that have not been independently re-examined remain open to later scrutiny, regardless of the author’s current position.
+Specialized scientific discussion sites can contain unresolved questions about high-profile papers for years. A reporter who treats those questions as leads and obtains independent expert review can convert them into a published record. Published scientific claims that have not been independently re-examined remain open to later scrutiny, regardless of the author’s current position.
 
 ## The response
 
@@ -37,27 +31,19 @@ After the first story, Baker received legal correspondence from an attorney repr
 
 The university’s eventual panel report, released in 2023, found no evidence that Tessier-Lavigne had personally manipulated data. It did find that he had failed to correct mistakes in the scientific record on multiple occasions after being made aware of problems, and that labs he supervised had produced papers containing manipulated images. Tessier-Lavigne resigned as president in July 2023. Several papers were later retracted or corrected. Months afterward he raised approximately $1 billion for a new company.
 
-The mechanism is that an institution under scrutiny can simultaneously open a formal process, limit the scope of that process, and maintain public statements of confidence in the subject while the process runs. The formal finding can then address a narrower question than the one the original reporting raised.
-
-Implication: internal investigations are shaped by mandate and membership, not only findings.
+An institution under scrutiny can simultaneously open a formal process, limit the scope of that process, and maintain public statements of confidence in the subject while the process runs. The formal finding can then address a narrower question than the one the original reporting raised. Internal investigations are shaped by mandate and membership, not only findings.
 
 ## The parallel track
 
 Baker describes a second set of activities at Stanford that run alongside classes. These include a student organization whose end-of-year event he helped fund with university money, resulting in a yacht rental, and informal recruiting in which venture capitalists identify undergraduates before those students have formed companies. He records being approached for a class or group called “How to Rule the World,” presented as a selective opportunity for students judged to have high agency.
 
-He also reports on a student who lived in university housing for an extended period without being enrolled, an episode the administration knew about and did not promptly resolve. Baker treats these as instances of the same pattern: rules applied unevenly once a person is inside a preferred category.
-
-The mechanism is that access to capital and to institutional tolerance can be granted on the basis of perceived future value rather than on current compliance with stated rules. Once granted, that access is difficult to withdraw without also withdrawing the expected return.
-
-Implication: in environments where a small number of participants are expected to generate outsized returns, the enforcement of ordinary rules becomes selective.
+He also reports on a student who lived in university housing for an extended period without being enrolled, an episode the administration knew about and did not promptly resolve. Baker treats these as instances of the same pattern: rules applied unevenly once a person is inside a preferred category. Access to capital and to institutional tolerance can be granted on the basis of perceived future value rather than on current compliance with stated rules. Once granted, that access is difficult to withdraw without also withdrawing the expected return. In environments where a small number of participants are expected to generate outsized returns, the enforcement of ordinary rules becomes selective.
 
 ## The cost
 
 Baker records that the reporting consumed most of his time during the academic year. He describes falling behind in coursework, the end of a relationship, and a medical emergency at a student event after he took oxycodone. He also notes that some observers attributed his access to sources to his parents’ positions in journalism rather than to the work itself. The book states that the work consisted of repeated interviews, document review, and follow-up with sources who required anonymity.
 
-The mechanism is that sustained investigation of a sitting institutional leader requires resources the investigator does not control—time, legal support, and continued access to the institution—while the subject of the investigation retains those resources by default.
-
-Implication: the feasibility of internal reporting depends on whether the reporter can absorb the opportunity cost for longer than the institution can delay a response.
+Sustained investigation of a sitting institutional leader requires resources the investigator does not control—time, legal support, and continued access to the institution—while the subject of the investigation retains those resources by default. The feasibility of internal reporting depends on whether the reporter can absorb the opportunity cost for longer than the institution can delay a response.
 
 ## Limits
 

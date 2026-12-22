@@ -12,65 +12,41 @@ War is a matter of life and death for a state and must be approached through car
 - Know the enemy and know yourself, and use spies to learn what cannot be seen.
 - Long wars exhaust the state. Speed and economy matter more than brilliance.
 
-## The text and its author
-
-*The Art of War* is a short Chinese treatise in thirteen chapters, traditionally attributed to Sun Wu, known as Sun Tzu or Master Sun, a general said to have served the state of Wu around the end of the sixth century BCE. The historian Sima Qian, writing about four centuries later, tells the story that the king of Wu tested Sun Tzu by asking him to drill the palace women. When they laughed at his orders a second time, after he had explained them, Sun Tzu had the king's two favorite concubines, who led them, executed, and the rest obeyed perfectly.
-
-Many scholars believe the text took shape later, during the Warring States period, and may combine the work of several hands. A copy written on bamboo slips, found in a tomb at Yinqueshan in 1972, shows it was circulating by the second century BCE. Lionel Giles's English translation of 1910 remains widely read.
-
-Implication: Sun Tzu compiles strategic tradition, not a single campaign diary.
-
 ## Calculation before battle
 
-The book opens with the claim that war is of vital importance to the state, a matter of life and death, and must be studied thoroughly. Sun Tzu sets out five constant factors to weigh before any campaign: the moral law, meaning whether the people are united with their ruler; heaven, meaning weather and seasons; earth, meaning terrain and distance; the commander's qualities; and method and discipline.
+War is of vital importance to the state: a matter of life and death. So it must be studied thoroughly before anyone marches. Sun Tzu sets out five constant factors to weigh in advance: the moral law, meaning whether the people are united with their ruler; heaven, meaning weather and seasons; earth, meaning terrain and distance; the commander's qualities; and method and discipline.
 
-A general who compares their own side with the enemy's on each factor, in the temple before the war begins, can predict who will win. The side that makes more calculations, Sun Tzu says, wins; the side that makes fewer loses.
-
-The mechanism is that most outcomes are decided by conditions that exist before the fighting starts, so the decisive work is done in assessment, not on the battlefield.
-
-Implication: unfavorable strategic comparisons counsel against opening a contest.
+A general who compares their own side with the enemy's on each factor, in the temple before the war begins, can predict who will win. The side that makes more calculations wins; the side that makes fewer loses. Most outcomes are already decided by conditions that exist before the fighting starts, so the decisive work is assessment, not the battlefield. Courage after a bad comparison does not repair the math. If the strategic comparison is unfavorable, do not open the contest.
 
 ## Winning without fighting
 
-Sun Tzu argues that to fight and win every battle is not the highest skill. The supreme excellence consists in breaking the enemy's resistance without fighting. The best policy is to attack the enemy's strategy, then its alliances, then its army in the field; the worst is to besiege walled cities.
+Fighting and winning every battle is not the highest skill. The supreme excellence is breaking the enemy's resistance without fighting. Best policy: attack the enemy's strategy, then its alliances, then its army in the field. Worst: besiege walled cities.
 
-He is equally concerned with cost. An army in the field drains the state's treasury and exhausts its people, and there is no instance of a country benefiting from prolonged warfare. He has heard of clumsy haste in war, but never of cleverness joined to long delay: a quick war, even clumsily fought, is better than a long one.
-
-The mechanism is that fighting destroys resources on both sides, so the victor who wins by maneuver keeps what the victor who wins by battle loses.
-
-Implication: Sun Tzu prioritizes defeating plans cheaply; expected wins still carry prolonged-war costs.
+Cost matters as much as glory. An army in the field drains the treasury and exhausts the people, and there is no instance of a country benefiting from prolonged warfare. Sun Tzu has heard of clumsy haste in war, but never of cleverness joined to long delay: a quick war, even clumsily fought, beats a long clever one. Fighting destroys resources on both sides, so the victor who wins by maneuver keeps what the victor who wins by battle loses. Brilliance that burns the state's capacity is still a loss. Defeat plans cheaply. An expected win still carries prolonged-war costs if you let the fight drag.
 
 ## Deception
 
-"All warfare is based on deception," Sun Tzu writes. When able to attack, appear unable; when near, appear far away; when far, appear near. Offer bait to lure the enemy; feign disorder and strike; if the enemy is strong, evade; if your opponent is hot-tempered, seek to irritate them.
+"All warfare is based on deception," Sun Tzu writes. When able to attack, appear unable; when near, appear far away; when far, appear near. Offer bait to lure the enemy; feign disorder and strike; if the enemy is strong, evade; if your opponent is hot-tempered, irritate them.
 
-The aim is to make the enemy misjudge where, when and how you will act, so that the enemy prepares in the wrong place and is caught unready.
-
-The mechanism is that an opponent can defend only against what they anticipate, so controlling their perception controls where they are weak.
-
-Implication: in competition, what is revealed of intentions is a choice. The opponent is assumed to do the same.
+The aim is to make the enemy misjudge where, when and how you will act, so they prepare in the wrong place and get caught unready. An opponent can defend only against what they anticipate, so controlling their perception controls where they are weak. Transparency toward a rival is not virtue; it is free intelligence. In any competition, what you reveal of your intentions is a choice. Assume the other side is making the same choice.
 
 ## Shape and energy
 
-Sun Tzu advises that good fighters first make themselves invulnerable and then wait for an opportunity to defeat the enemy. Invulnerability depends on oneself; the opportunity is provided by the enemy.
+Good fighters first make themselves invulnerable, then wait for a chance to defeat the enemy. Invulnerability depends on oneself; the opportunity is provided by the enemy.
 
-He compares military tactics to water. Water flows away from high places and toward low ones; so an army should avoid what is strong and strike at what is weak. Just as water has no constant shape, an army should have no fixed form, adapting to the enemy and the ground.
-
-He distinguishes direct and indirect forces: the direct engages the enemy, the indirect wins the victory. Their combinations, like musical notes or colors, are endless.
-
-The mechanism is that strength concentrated against weakness wins at little cost, while strength thrown against strength wastes itself.
-
-Implication: one's own position is secured first. Then where the opponent is weakest is looked for, rather than meeting them where they are prepared.
+Military tactics behave like water. Water flows away from high places and toward low ones; so an army should avoid what is strong and strike at what is weak. Just as water has no constant shape, an army should have no fixed form, adapting to the enemy and the ground. Direct forces engage the enemy; indirect forces win the victory. Their combinations, like musical notes or colors, are endless. Strength concentrated against weakness wins at little cost; strength thrown against strength wastes itself. Secure your own position first. Then look for where the opponent is weakest, rather than meeting them where they are prepared.
 
 ## Knowing the enemy
 
-"If you know the enemy and know yourself, you need not fear the result of a hundred battles," Sun Tzu writes. If you know yourself but not the enemy, for every victory you will suffer a defeat. If you know neither, you will lose every battle.
+"If you know the enemy and know yourself, you need not fear the result of a hundred battles," Sun Tzu writes. Know yourself but not the enemy, and for every victory you will suffer a defeat. Know neither, and you lose every battle.
 
-Knowledge of the enemy, he argues, cannot be obtained from spirits, inferred from past experience or worked out by calculation. It must come from people. The final chapter describes five kinds of spies, including local inhabitants, officials within the enemy's camp and enemy spies turned to one's own side, and says that no one in the army should be more richly rewarded or more closely trusted.
+Knowledge of the enemy cannot come from spirits, past experience or pure calculation. It must come from people. The final chapter describes five kinds of spies, including local inhabitants, officials within the enemy's camp and enemy spies turned to one's own side, and says that no one in the army should be more richly rewarded or more closely trusted. The side with better information can apply every other principle; the side without it is guessing. Calculation, deception and striking weakness all fail if the inputs are wrong. Learn what the opponent actually intends and can do. Do not let pride stop you from paying for that knowledge.
 
-The mechanism is that the side with better information can apply all the other principles; the side without it is guessing.
+## The text as tradition
 
-Implication: what the opponent actually intends and can do is learned. Pride does not stop payment for that knowledge.
+*The Art of War* is a short Chinese treatise in thirteen chapters, traditionally attributed to Sun Wu, known as Sun Tzu or Master Sun, a general said to have served the state of Wu around the end of the sixth century BCE. Sima Qian, writing about four centuries later, tells that the king of Wu tested him by asking him to drill the palace women. When they laughed at his orders a second time, after he had explained them, Sun Tzu had the king's two favorite concubines, who led them, executed, and the rest obeyed.
+
+Many scholars believe the text took shape later, during the Warring States period, and may combine several hands. A copy on bamboo slips found in a tomb at Yinqueshan in 1972 shows it was circulating by the second century BCE. Lionel Giles's English translation of 1910 remains widely read. Read it as compiled strategic tradition, not as one campaign diary.
 
 ## Limits
 

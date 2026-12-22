@@ -13,45 +13,31 @@ The multiculturalism that took hold at Stanford in the late 1980s and early 1990
 
 ## The end of Western Culture
 
-David Sacks and Peter Thiel, both recent Stanford graduates and editors of the conservative student newspaper the *Stanford Review*, which Thiel had co-founded in 1987, begin with the university's freshman requirement in Western Culture. In January 1987, about 500 students marched with the civil-rights leader Jesse Jackson, and some chanted for Western culture to go, though Jackson told the rally the aim was to expand it. In March 1988 the Faculty Senate voted 39 to 4 to replace the requirement with a new course sequence, Cultures, Ideas and Values, which began in 1989 and added works by women, minorities and non-Western authors.
+David Sacks and Peter Thiel, then recent Stanford graduates and editors of the conservative student newspaper the *Stanford Review*, which Thiel had co-founded in 1987, start with the university's freshman requirement in Western Culture. In January 1987, about 500 students marched with the civil-rights leader Jesse Jackson, and some chanted for Western culture to go, though Jackson told the rally the aim was to expand it. In March 1988 the Faculty Senate voted 39 to 4 to replace the requirement with a new course sequence, Cultures, Ideas and Values, which began in 1989 and added works by women, minorities and non-Western authors.
 
-The authors argue that the change was not a broadening of the reading list but a change of purpose. The old requirement aimed to transmit a tradition; the new one, in their reading, aimed to engineer social change on campus according to the doctrines of multiculturalism.
-
-Their evidence is largely their own experience: course readings, the *Stanford Daily*, the notes they took in classes and the student controversies they covered as journalists. They cite courses such as a history seminar on Black hair as culture and history. One replacement text they discuss is Aimé Césaire's *A Tempest*, a rewriting of Shakespeare in which Caliban becomes a revolutionary hero and Prospero an imperialist; a later chapter is titled "Caliban's Kingdom."
-
-Implication: curriculum shifts often repurpose education from inquiry to socialization.
+The change was not a broader reading list. It was a change of purpose. Keep the same classrooms and swap the aim, and you still get a different institution. The old requirement aimed to transmit a tradition; the new one, in their reading, aimed to engineer social change on campus according to the doctrines of multiculturalism. Their evidence is largely their own experience: course readings, the *Stanford Daily*, class notes and the student controversies they covered as journalists. They cite courses such as a history seminar on Black hair as culture and history. One replacement text they discuss is Aimé Césaire's *A Tempest*, a rewriting of Shakespeare in which Caliban becomes a revolutionary hero and Prospero an imperialist; a later chapter is titled "Caliban's Kingdom." Curriculum shifts often repurpose education from inquiry to socialization.
 
 ## The diversity myth
 
-The book's title states its central claim. Stanford's leaders described the new requirement and campus policies as promoting diversity. The authors argue that diversity of skin color, sex and ethnic origin was promoted at the expense of diversity of ideas: students and faculty were expected to share one view of history and society, and those who dissented were treated as bigots.
+The title states the central claim. Stanford's leaders described the new requirement and campus policies as promoting diversity. The authors argue that diversity of skin color, sex and ethnic origin was promoted at the expense of diversity of ideas: students and faculty were expected to share one view of history and society, and those who dissented were treated as bigots.
 
-In their account, the first part of the book traces how this view spread through the academy: moral relativism, which held that no culture could be judged superior to another; courses that presented Westerners chiefly as oppressors; and what they describe as an attempt to engineer students' souls, shaping their beliefs and identities rather than training their minds. They also link it to grade inflation, which they see as part of the same reluctance to judge.
-
-The mechanism, as they argue it, is that an ideology which holds that every belief reflects the believer's group identity leaves no room for argument on the merits. Disagreement is reinterpreted as a symptom of privilege or prejudice.
-
-Implication: diversity without viewpoint tolerance is demographic packaging only.
+In their account, this view spread through the academy via moral relativism, which held that no culture could be judged superior to another; courses that presented Westerners chiefly as oppressors; and what they describe as an attempt to engineer students' souls, shaping beliefs and identities rather than training minds. They also link it to grade inflation, which they see as part of the same reluctance to judge. An ideology that holds every belief to reflect the believer's group identity leaves no room for argument on the merits. Disagreement gets reinterpreted as a symptom of privilege or prejudice, so the debate ends before evidence is weighed. Diversity without viewpoint tolerance is demographic packaging only.
 
 ## Victims and witch hunts
 
-The second part of the book treats multiculturalism as a social, political and cultural phenomenon. Its chapters describe stages of oppression, a hierarchy of groups ranked by their claims to victimhood, and a chapter titled "Welcome to Salem," on accusations of racism, sexism and homophobia.
+The second part of the book treats multiculturalism as a social, political and cultural phenomenon: stages of oppression, a hierarchy of groups ranked by claims to victimhood, and a chapter titled "Welcome to Salem," on accusations of racism, sexism and homophobia.
 
-The argument is that a culture organized around victimhood must find victimizers. Status comes from belonging to an oppressed group or from denouncing oppressors, which rewards accusation and makes ordinary incidents into evidence of systemic bigotry.
+A culture organized around victimhood must find victimizers. Status comes from belonging to an oppressed group or from denouncing oppressors, which rewards accusation and turns ordinary incidents into evidence of systemic bigotry.
 
 Among the episodes from the period is one at Ujamaa, a residence for Black students, in October 1988. After an argument with a Black student about race and music, two white students defaced a concert poster of Beethoven with caricatured features and posted it outside his room; one later called it satirical humor. Together with a party flyer defaced with a racial slur a few weeks later, the episode led President Donald Kennedy to order a full investigation, which in turn led to new rules on campus speech.
 
-The book also defends at length a law student, Keith Rabois, who in 1992 shouted homophobic abuse outside the campus residence of a lecturer, saying he wanted to test the limits of the speech rules. The university did not discipline him under its code, and he left to finish law school elsewhere.
-
-Implication: accusation incentives multiply complaints; facts still decide individual cases.
+The book also defends at length a law student, Keith Rabois, who in 1992 shouted homophobic abuse outside the campus residence of a lecturer, saying he wanted to test the limits of the speech rules. The university did not discipline him under its code, and he left to finish law school elsewhere. Accusation incentives multiply complaints; facts still decide individual cases.
 
 ## Speech codes
 
-The enforcement of the orthodoxy, in the authors' account, came through rules. In 1990 Stanford adopted the Grey Interpretation of its Fundamental Standard, written by the law professor Thomas Grey, a speech code that prohibited harassment by personal vilification: speech intended to insult or stigmatize an individual or a small number of individuals on the basis of characteristics such as sex, race, religion, sexual orientation or national and ethnic origin.
+Enforcement of the orthodoxy, in the authors' account, came through rules. In 1990 Stanford adopted the Grey Interpretation of its Fundamental Standard, written by the law professor Thomas Grey, a speech code that prohibited harassment by personal vilification: speech intended to insult or stigmatize an individual or a small number of individuals on the basis of characteristics such as sex, race, religion, sexual orientation or national and ethnic origin.
 
-The authors present the code as an instrument of the conformity they describe: a rule that, by defining certain speech as harassment, could be used against opinions that dissented from the campus consensus.
-
-A court agreed that the code went too far. In February 1995, the year the book appeared, a California superior court struck it down in *Corry v. Stanford*, a suit brought by ten students, under a state law extending free-speech protections to students at private universities, and Stanford's president, Gerhard Casper, chose not to appeal.
-
-Implication: rules against offensive speech should be judged by how they could be used against dissent, not only by the intentions of those who wrote them.
+By defining certain speech as harassment, the code could be used against opinions that dissented from the campus consensus. Intentions do not bound how a rule is later applied. A court agreed that it went too far. In February 1995, the year the book appeared, a California superior court struck it down in *Corry v. Stanford*, a suit brought by ten students, under a state law extending free-speech protections to students at private universities, and Stanford's president, Gerhard Casper, chose not to appeal. Rules against offensive speech should be judged by how they could be used against dissent, not only by the intentions of those who wrote them.
 
 ## Limits
 
