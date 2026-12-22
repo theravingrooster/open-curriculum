@@ -1,19 +1,21 @@
 ## Thesis
 
-Physics is the study of the rules of the game, and the rules are few.
+The physical world is a few kinds of particles moving in space-time under a small set of interactions and conservation laws, and most of what we see is those simple rules applied at enormous scale.
 
 ## The main ideas
 
-- The basic laws are simple; the complexity of the world comes from the combinations of the simple parts.
-- There are only a few kinds of particles and a few kinds of forces.
-- The laws are not yet complete; we do not know all the rules.
-- The method is to guess the rules and test them by experiment.
+- Understanding means knowing the rules of the game; we learn them by observation, reason, and experiment, not by cataloguing every phenomenon.
+- Before quantum mechanics the stage was Euclidean space and time with particles, inertia, inverse-square gravitation, and electrical charges that create fields.
+- Heat, pressure, wind, and sound on the seashore are already consequences of atoms in motion and their collisions.
+- Quantum mechanics merges particles and fields, forbids definite simultaneous position and momentum, and makes only statistical predictions in many situations.
+- Quantum electrodynamics accounts for ordinary chemistry and electromagnetism; nuclear physics adds mesons and baryons whose strong interactions are still not fully understood.
+- Conservation laws such as energy, momentum, and charge constrain motion even when the full path is too complex to calculate.
 
-## Basic physics
+## The chess game
 
-Feynman lists the things that are known and the things that are not. The known rules cover the behavior of atoms, the forces between them, and the conservation laws. The unknown rules include the nature of the forces at very short distances and the origin of the masses of the particles.
+Feynman compares nature to chess: we deduce rules from patterns and find that some rules fail in new corners of the board. Like charges repel and unlike charges attract, yet macroscopic objects are neutral until friction separates charge. Fields replace action at a distance: a charge disturbs the electromagnetic field, and waves in that field unify radio, light, and gamma rays on one frequency spectrum.
 
-The mechanism is that a small set of simple rules, applied to a large number of particles, produces the variety of the observed world. The implication is that understanding the rules is more powerful than cataloguing the phenomena.
+Implication: when a phenomenon looks like a separate science, ask which amalgamation already links it to particles, fields, and conservation laws.
 
 ## Official text
 
@@ -21,6 +23,5 @@ Read the full chapter at [Volume I, Chapter 2: Basic physics](https://www.feynma
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-01]] — previous chapter.
-- [[feynman-i-03]] — next chapter.
+- [[feynman-i-01]] — atoms in motion as the concrete picture behind the particle stage.
+- [[feynman-i-04]] — energy as a conserved quantity that survives even when the rules of motion are messy.
