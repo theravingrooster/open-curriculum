@@ -59,6 +59,8 @@ for (const file of files) {
     const [pathPart, frag] = ref.split('#');
     const clean = decodeURIComponent(pathPart.split('?')[0]);
     const rel = path.relative(ROOT, file);
+    // Vercel Web Analytics is served at runtime, not from dist/.
+    if (clean === '/_vercel/insights/script.js') continue;
 
     // Internal page links should be extensionless (assets like styles.css are fine).
     if (ext === '.html' && /\.html(?:$|[?#])/i.test(raw) && !/\.(?:css|js|svg|png|jpg|jpeg|gif|webp|ico)(?:$|[?#])/i.test(raw)) {
