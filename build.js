@@ -272,31 +272,29 @@ function truncateDescription(s, max = 160) {
   return `${(last > 90 ? cut.slice(0, last) : cut).trimEnd()}…`;
 }
 
+const OG_IMAGE = `${SITE_URL}/assets/og-card.png`;
+const OG_IMAGE_ALT = 'The Open Curriculum — 100 Core Books, 9 Tracks, and Free Science Curriculum';
+
 function seoMeta({ title, description, canonicalPath, ogType = 'website', noindex = false }) {
   const desc = esc(truncateDescription(description));
   const ogTitle = esc(title);
+  const url = esc(`${SITE_URL}${canonicalPath || '/'}`);
   let out = `\n  <meta name="description" content="${desc}" />`;
   if (noindex) out += `\n  <meta name="robots" content="noindex" />`;
-  if (canonicalPath) {
-    const url = esc(`${SITE_URL}${canonicalPath}`);
-    out += `\n  <link rel="canonical" href="${url}" />`;
-    out += `\n  <meta property="og:site_name" content="${esc(SITE)}" />`;
-    out += `\n  <meta property="og:type" content="${ogType}" />`;
-    out += `\n  <meta property="og:title" content="${ogTitle}" />`;
-    out += `\n  <meta property="og:description" content="${desc}" />`;
-    out += `\n  <meta property="og:url" content="${url}" />`;
-    out += `\n  <meta name="twitter:card" content="summary" />`;
-    out += `\n  <meta name="twitter:title" content="${ogTitle}" />`;
-    out += `\n  <meta name="twitter:description" content="${desc}" />`;
-  } else {
-    out += `\n  <meta property="og:site_name" content="${esc(SITE)}" />`;
-    out += `\n  <meta property="og:type" content="website" />`;
-    out += `\n  <meta property="og:title" content="${ogTitle}" />`;
-    out += `\n  <meta property="og:description" content="${desc}" />`;
-    out += `\n  <meta name="twitter:card" content="summary" />`;
-    out += `\n  <meta name="twitter:title" content="${ogTitle}" />`;
-    out += `\n  <meta name="twitter:description" content="${desc}" />`;
-  }
+  if (canonicalPath) out += `\n  <link rel="canonical" href="${url}" />`;
+  out += `\n  <meta property="og:site_name" content="${esc(SITE)}" />`;
+  out += `\n  <meta property="og:type" content="${ogType}" />`;
+  out += `\n  <meta property="og:title" content="${ogTitle}" />`;
+  out += `\n  <meta property="og:description" content="${desc}" />`;
+  out += `\n  <meta property="og:url" content="${url}" />`;
+  out += `\n  <meta property="og:image" content="${esc(OG_IMAGE)}" />`;
+  out += `\n  <meta property="og:image:width" content="1200" />`;
+  out += `\n  <meta property="og:image:height" content="630" />`;
+  out += `\n  <meta property="og:image:alt" content="${esc(OG_IMAGE_ALT)}" />`;
+  out += `\n  <meta name="twitter:card" content="summary_large_image" />`;
+  out += `\n  <meta name="twitter:title" content="${ogTitle}" />`;
+  out += `\n  <meta name="twitter:description" content="${desc}" />`;
+  out += `\n  <meta name="twitter:image" content="${esc(OG_IMAGE)}" />`;
   return out;
 }
 
@@ -503,6 +501,7 @@ ${body.trim()}
       ${footerHtml(footer)}
     </div>
   </footer>
+  <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
 `;
@@ -1624,6 +1623,7 @@ ${guideNavHtml(prev, next)}
 pages.set('404.html', layout({
   title: `Page not found — ${SITE}`,
   description: 'This page is not on The Open Curriculum.',
+  canonicalPath: '/404',
   noindex: true,
   body: `
   <div class="hero hero-compact">
