@@ -116,7 +116,7 @@
     },
     {
       "slug": "munger-almanack",
-      "title": "Poor Charlie\u2019s Almanack",
+      "title": "Poor Charlie’s Almanack",
       "author": "Charlie Munger (ed. Peter D. Kaufman)",
       "year": 2005,
       "tracks": [
@@ -130,9 +130,9 @@
     },
     {
       "slug": "parrish-mental-models",
-      "title": "The Great Mental Models, Vols. 1\u20134",
+      "title": "The Great Mental Models, Vols. 1–4",
       "author": "Shane Parrish, Rhiannon Beaubien and Rosie Leizrowice",
-      "year": "2019\u20132024",
+      "year": "2019–2024",
       "tracks": [
         "mind"
       ],
@@ -153,8 +153,7 @@
       "topics": [
         "influence"
       ],
-      "status": "published",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "greene-human-nature",
@@ -190,8 +189,7 @@
       ],
       "level": 3,
       "topics": [],
-      "status": "published",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "noise",
@@ -203,14 +201,13 @@
       ],
       "level": 3,
       "topics": [],
-      "status": "published",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "wilson-strangers-redirect",
       "title": "Strangers to Ourselves + Redirect",
       "author": "Timothy D. Wilson",
-      "year": "2002\u20132011",
+      "year": "2002–2011",
       "tracks": [
         "mind"
       ],
@@ -222,7 +219,7 @@
       "slug": "taleb-incerto",
       "title": "The Black Swan + Antifragile + Skin in the Game + The Bed of Procrustes",
       "author": "Nassim Nicholas Taleb",
-      "year": "2007\u20132018",
+      "year": "2007–2018",
       "tracks": [
         "mind"
       ],
@@ -240,8 +237,7 @@
       ],
       "level": 4,
       "topics": [],
-      "status": "published",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "popper-conjectures",
@@ -253,8 +249,7 @@
       ],
       "level": 4,
       "topics": [],
-      "status": "published",
-      "hidden": true
+      "status": "published"
     },
     {
       "slug": "kuhn-structure",
@@ -405,7 +400,7 @@
     {
       "slug": "lefevre-reminiscences",
       "title": "Reminiscences of a Stock Operator",
-      "author": "Edwin Lef\u00e8vre",
+      "author": "Edwin Lefèvre",
       "year": 1923,
       "tracks": [
         "market"
@@ -420,7 +415,7 @@
       "slug": "schwager-market-wizards",
       "title": "Market Wizards + The New Market Wizards + Stock Market Wizards + Hedge Fund Market Wizards + Unknown Market Wizards + Market Wizards: The Next Generation",
       "author": "Jack D. Schwager",
-      "year": "1989\u20132026",
+      "year": "1989–2026",
       "tracks": [
         "market"
       ],
@@ -460,7 +455,7 @@
       "slug": "spitznagel-safe-haven",
       "title": "Safe Haven + The Dao of Capital",
       "author": "Mark Spitznagel",
-      "year": "2013\u20132021",
+      "year": "2013–2021",
       "tracks": [
         "market"
       ],
@@ -472,7 +467,7 @@
       "slug": "gawande-better-complications",
       "title": "Better + Complications",
       "author": "Atul Gawande",
-      "year": "2002\u20132007",
+      "year": "2002–2007",
       "tracks": [
         "body"
       ],
@@ -531,7 +526,7 @@
     {
       "slug": "machiavelli-prince",
       "title": "The Prince",
-      "author": "Niccol\u00f2 Machiavelli",
+      "author": "Niccolò Machiavelli",
       "year": 1532,
       "tracks": [
         "state"
@@ -1161,6 +1156,30 @@
       "status": "published"
     },
     {
+      "slug": "baker-how-to-rule-the-world",
+      "title": "How to Rule the World",
+      "author": "Theo Baker",
+      "year": 2026,
+      "tracks": [
+        "state"
+      ],
+      "level": 2,
+      "topics": [],
+      "status": "published"
+    },
+    {
+      "slug": "ang-chinas-gilded-age",
+      "title": "China's Gilded Age",
+      "author": "Yuen Yuen Ang",
+      "year": 2020,
+      "tracks": [
+        "state"
+      ],
+      "level": 3,
+      "topics": [],
+      "status": "published"
+    },
+    {
       "slug": "proctor-nazi-war-on-cancer",
       "title": "The Nazi War on Cancer",
       "author": "Robert N. Proctor",
@@ -1236,7 +1255,7 @@
       "slug": "gospel-of-thomas",
       "title": "The Gospel of Thomas",
       "author": "Attributed to Didymos Judas Thomas; trans. Thomas O. Lambdin",
-      "year": "c. 1st\u20132nd century CE",
+      "year": "c. 1st–2nd century CE",
       "tracks": [
         "self"
       ],
@@ -2712,7 +2731,7 @@
     },
     {
       "slug": "feynman-iii-21",
-      "title": "III-21: The Schr\u00f6dinger equation in a classical context",
+      "title": "III-21: The Schrödinger equation in a classical context",
       "author": "Richard P. Feynman, Robert B. Leighton and Matthew Sands",
       "year": 1965,
       "tracks": [

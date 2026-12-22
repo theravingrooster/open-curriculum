@@ -62,7 +62,7 @@ Implication: the feasibility of internal reporting depends on whether the report
 ## Limits
 
 - The university’s panel concluded that Tessier-Lavigne did not personally manipulate data; the book’s strongest documented claim is failure to correct known problems, not personal fabrication.
-- Some reviewers have argued that the book’s account of student culture generalizes from a small number of highly visible cases and understates the experience of students outside the recruiting track.
+- The book’s account of student culture rests on a small number of highly visible cases and understates the experience of students outside the recruiting track.
 - The book is a memoir as well as a report; passages about Baker’s personal life and family are not independently documented in the same way as the research allegations.
 
 ## Related

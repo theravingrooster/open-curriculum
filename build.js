@@ -331,7 +331,7 @@ const pages = new Map();
 
 const trackCards = `<div class="tracks home-tracks">
 ${bookTracks.map((t) => {
-  // Volume overview pages live under Science; exclude them so card totals match the 93 core books.
+  // Volume overview pages live under Science; exclude them so card totals match the core books.
   const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
   const slugs = publishedSlugsInTrack(t.id).join(',');
   return `        <a class="track" href="${trackHref(t)}" data-track-slugs="${slugs}">
@@ -477,7 +477,7 @@ const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.te
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — Real knowledge, no diploma required`, active: 'home',
     head: `\n  <script src="${assetHref('tracks.js')}" defer></script>\n  <script src="${assetHref('marquee.js')}" defer></script>`,
-    description: '93 books across 9 tracks, plus 115 Feynman chapter guides—distilled to claims, evidence, and where arguments break.',
+    description: `${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides—distilled to claims, evidence, and where arguments break.`,
     canonicalPath: '/' },
   { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
     description: 'The best education in the world is free. How The Open Curriculum compresses great books into ordered guides you can read without a diploma.',
