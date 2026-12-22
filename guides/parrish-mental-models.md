@@ -20,7 +20,7 @@ The circle of competence, from Warren Buffett and Charlie Munger, is the area wh
 
 First principles thinking separates what is known to be true from what is assumed, using Socratic questioning or repeated "why" questions. The book's case is the medical belief that bacteria could not survive in the stomach, so ulcers were blamed on stress, until Robin Warren and Barry Marshall showed that the bacterium *Helicobacter pylori* caused most of them. Thought experiments extend the method to tests that cannot be run, from Einstein's reasoning about relativity to John Rawls's veil of ignorance.
 
-Implication: before relying on a model, a report or one's own judgment, the questions are what it was built for, whether the problem is inside the circle of competence, and which constraints are facts rather than habits.
+Implication: models apply only inside their design problem and competence circle; habit masquerades as constraint.
 
 ## Consequences, odds and inversion
 
@@ -30,7 +30,7 @@ Inversion, from the mathematician Carl Jacobi's advice to "invert, always invert
 
 Two razors close the volume. Occam's razor prefers the explanation with fewer assumptions; Vera Rubin's measurements of galaxy rotation made unseen dark matter the simplest account of the data. Hanlon's razor holds that error explains more than malice. Vasili Arkhipov, an officer aboard a Soviet submarine in the Cuban Missile Crisis, refused to approve a nuclear torpedo launch when practice depth charges were taken for an attack.
 
-Implication: for any decision, ask "and then what?" at least twice, write down what would make it fail, and check whether a simpler explanation fits before acting on a sinister one.
+Implication: second-order consequences and failure lists catch plans early; simpler explanations beat sinister ones when evidence is thin.
 
 ## Forces and reactions
 
@@ -38,7 +38,7 @@ The second volume, *Physics, Chemistry and Biology* (2019), borrows from the har
 
 From chemistry, activation energy is the energy needed to start a reaction: a match must be struck, and a fire needs paper and kindling before it can burn logs. A catalyst speeds a reaction without being consumed by it. The Black Death acted as one on European society: by killing so many workers, it created a labour shortage that raised wages. Alloying combines elements into a material with properties neither has alone, as in partnerships such as Steve Jobs and Steve Wozniak at Apple.
 
-Implication: to start a change, identify the activation energy it needs and supply it; to sustain one, build momentum and point it in a direction. Look for combinations of people or skills that produce what neither could alone.
+Implication: changes need upfront activation energy then momentum; complementary teams outperform solo skills.
 
 ## Life's rules
 
@@ -68,7 +68,7 @@ Randomness produces patterns people mistake for design. During the German bombin
 
 Multiplying by zero means a single failure can cancel every strength: a restaurant with excellent service and atmosphere fails if the food is bad. Surface area is how much contact a system has with the outside: circus families that trained only their own children copied each generation from the last, until circus education opened to other disciplines. Global and local maxima distinguish the best result available from the best nearby one: reaching a higher peak can require going downhill first.
 
-Implication: before investing effort in strengths, find the zero that would cancel them; treat streaks and outliers as likely to regress; and when stuck at a local peak, accept a temporary step down to reach a higher one.
+Implication: strengths vanish if a single weak link fails; streaks regress; higher peaks may need a local step down.
 
 ## Economics and art
 
@@ -78,7 +78,7 @@ Debt brings resources forward from the future, for good or ill. Japan's Meiji go
 
 The art models are about reaching people. Audience: the lawyer Clarence Darrow had his clients Leopold and Loeb plead guilty, so that he argued before a judge rather than a jury and could address the judge and public opinion together. Setting: David Byrne argues that music is shaped by the spaces it is written for, from outdoor rhythms to cathedral acoustics to arena rock.
 
-Implication: before pricing, persuading or presenting anything, ask what is scarce, who the audience really is, and what setting the message has to work in.
+Implication: scarcity, audience, and setting set price and persuasion power.
 
 ## Limits
 

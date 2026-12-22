@@ -20,7 +20,7 @@ Leibniz never published it, and he did not give it its title. It first appeared 
 
 The *Monadology* is extremely compressed. Many of its claims summarize arguments Leibniz made at greater length elsewhere, especially in his *Theodicy* (1710), so it reads less as a sustained argument than as a map of an entire system.
 
-Implication: read it slowly, as a set of linked theses, and look to Leibniz's longer works for the arguments behind them.
+Implication: the Monadology is compressed; longer works carry the proofs.
 
 ## Monads
 
@@ -50,7 +50,7 @@ From this he concludes that perception must belong to simple substances rather t
 
 The argument anticipates a question philosophers of mind still debate: how physical processes in the brain could give rise to experience. Its interpreters disagree about whether it shows that matter cannot think, or only that we cannot see how it could.
 
-Implication: when an explanation describes only how parts move, ask whether it has explained experience or only described its physical correlates.
+Implication: mechanical accounts of motion leave consciousness unexplained in Leibniz's frame.
 
 ## Two great principles
 
@@ -60,7 +60,7 @@ These correspond to two kinds of truth. Truths of reasoning, like those of mathe
 
 Applying the principle of sufficient reason to the whole series of contingent things, Leibniz argues that its ultimate reason must lie outside the series, in a necessary being that contains the reason for its own existence. That being is God.
 
-Implication: whenever something could have been otherwise, ask why it is as it is. The demand for a reason is the engine of both science and Leibniz's theology.
+Implication: Leibniz's principle of sufficient reason drives both theology and scientific explanation.
 
 ## Harmony and the best world
 

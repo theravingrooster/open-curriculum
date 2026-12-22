@@ -16,7 +16,7 @@ Feynman states the two combination rules and applies them to a sequence of scree
 
 He emphasizes that the rules are not derived from anything deeper in this approach; they are the starting point. All later calculations are applications of these rules.
 
-Implication: to find the probability of a process, list the indistinguishable ways it can occur, assign an amplitude to each, add the amplitudes, and square the result.
+Implication: process probability is the squared modulus of the sum of amplitudes over indistinguishable paths.
 
 ## Official text
 

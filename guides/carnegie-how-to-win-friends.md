@@ -19,7 +19,7 @@ The mechanism is self-justification. Carnegie's first example is "Two Gun" Crowl
 
 His historical case is Abraham Lincoln after Gettysburg. When General George Meade failed to attack Lee's trapped army and let it escape across the Potomac, Lincoln wrote him a bitterly critical letter, then never sent it; it was found among his papers after his death. Carnegie also quotes Benjamin Franklin's resolution: "I will speak ill of no man ... and speak all the good I know of everybody."
 
-Implication: before criticizing, assume the other person has reasons that seem good to them. The angry letter can be written, then not sent.
+Implication: criticism lands harder when it ignores the other person's self-justifying reasons; delay converts impulse into diplomacy.
 
 ## The desire to be important
 
@@ -31,7 +31,7 @@ The principle is to give honest and sincere appreciation. Carnegie distinguishes
 
 The same insight drives his principle to arouse in the other person an eager want: to talk about what they want rather than what you want, because that is the only thing that moves them.
 
-Implication: when cooperation is needed, start with what is genuinely valued in the other person's work, and frame the request in terms of what they want.
+Implication: cooperation follows appreciation first; requests framed in the other person's wants travel farther than naked demands.
 
 ## Interest in others
 
@@ -43,7 +43,7 @@ Theodore Roosevelt, Carnegie reports, prepared for any visitor by staying up the
 
 Names receive a principle of their own: a person's name is, to that person, the sweetest and most important sound in any language. Andrew Carnegie, as a boy, got friends to feed a litter of rabbits by promising to name the rabbits after them, and later named a steel works after the president of a railroad he wanted as a customer. Jim Farley, who helped elect Franklin Roosevelt in 1932, claimed to know 50,000 people by their first names.
 
-Implication: in any meeting, aim to learn about the other person rather than to impress them, and remember and use their name.
+Implication: Carnegie treats genuine curiosity and remembered names as the social mechanism of influence.
 
 ## You can't win an argument
 
@@ -53,7 +53,7 @@ Carnegie's conclusion is that the only way to get the best of an argument is to 
 
 The related principles follow: show respect for the other person's opinions and never tell them they are wrong; if you are wrong, admit it quickly and emphatically. Franklin, Carnegie notes, trained himself out of contradicting people by dropping words like "certainly" and "undoubtedly" for phrases such as "I conceive" or "I apprehend," which left others room to agree.
 
-Implication: when disagreeing, the question is whether winning the point is worth the relationship. Where it matters, state the view tentatively and leave the other person a way to change their mind without losing face.
+Implication: Carnegie prices relational capital against argumentative victory; face-saving paths preserve ties.
 
 ## The way to agreement
 
@@ -63,7 +63,7 @@ The mechanism, as Carnegie describes it, is commitment. Once a person has said n
 
 His final principle in this part is to throw down a challenge. Schwab, managing a mill whose workers were missing their output targets, asked the day shift how many heats they had made, chalked a large "6" on the floor and left. The night shift saw it, rubbed it out and wrote "7"; the next morning the day shift wrote "10." The mill soon led the plant.
 
-Implication: build a case through questions the other person can agree with, and let competition or challenge do the work that orders cannot.
+Implication: agreements assembled through yes-questions and friendly competition replace orders that trigger resistance.
 
 ## Changing people without resentment
 
@@ -73,7 +73,7 @@ Carnegie's principle for encouraging improvement is to praise the slightest impr
 
 The mechanism, consistent through the book, is that people resist direct pressure that threatens their sense of importance and cooperate with requests that respect it.
 
-Implication: when correcting someone, start with what is going well, frame the problem as easy to fix, and attribute to them the standard that is hoped for.
+Implication: corrections stick when praise precedes them, the fix is framed as easy, and the standard is attributed to the person corrected.
 
 ## Limits
 

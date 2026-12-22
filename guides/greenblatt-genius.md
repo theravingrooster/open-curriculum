@@ -19,7 +19,7 @@ The research method is reading: following corporate news in the *Wall Street Jou
 
 The mechanism is that institutions face constraints that individuals do not: size limits, mandates restricting what they may own, and too little time to study small or unusual situations. Where they are forced or inclined to sell, prices can fall below value.
 
-Implication: look for situations where the sellers are selling for reasons that have nothing to do with value, and read the filings that explain them.
+Implication: forced sellers disconnected from value create special-situation discounts.
 
 ## Spinoffs
 
@@ -29,7 +29,7 @@ He cites a Penn State study covering 25 years to 1988, which found that spinoffs
 
 His main example is Marriott's 1993 split into Marriott International, which kept the hotel management business, and Host Marriott, which took the hotel properties and most of the debt. Host Marriott looked unwanted, but Marriott's finance chief, who designed the plan, went with it, and about 20 percent of its stock was set aside for management and employee incentives. Host Marriott roughly tripled in the four months after the spinoff.
 
-Implication: watch for announced spinoffs and study them after they begin trading, especially in the months when institutional selling depresses the price.
+Implication: spinoff orphans trade cheap while index funds mechanically sell.
 
 ## Follow the insiders
 
@@ -39,7 +39,7 @@ The best situations, he argues, combine three features: institutions do not want
 
 The same logic runs through the book. Corporate events are designed by people with incentives, and reading those incentives in the filings shows whether the event is likely to favor shareholders.
 
-Implication: before investing in any corporate event, find out who designed it, what they stand to gain and whether their gain depends on yours.
+Implication: event architects profit paths that may not align with outside holders.
 
 ## Partial spinoffs, rights and mergers
 
@@ -47,7 +47,7 @@ Related events create related opportunities. In 1993, Sears spun off its brokera
 
 Risk arbitrage, betting on announced mergers, is less attractive for individuals. Greenblatt compares it to running around the house with scissors: the gains are small and the occasional failed deal produces large losses. Bankruptcies and restructurings can produce bargains in the new securities issued afterward, such as Charter Medical, which traded at just over $7 a few months after emerging from bankruptcy while comparable companies suggested a value of about $15.
 
-Implication: in each corporate event, work out what the pieces are worth separately, and be wary of strategies where a single failure erases many small gains.
+Implication: corporate-event value is sum-of-parts; strategies that stack small gains behind one failure point collapse asymmetrically.
 
 ## Leverage built in
 

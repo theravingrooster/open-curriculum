@@ -41,7 +41,7 @@ His relationships are equally hollow. He is engaged to a woman, Evelyn, whom he 
 
 The mechanism is flattening. When consumer opinions, social ambitions and atrocities are all registered in the same voice, nothing has more weight than anything else, and moral distinction disappears.
 
-Implication: when everything is given the same weight, the ability to see that some things matter more than others has been lost. That ability is a moral capacity.
+Implication: Bateman's flattening of moral weight is itself the moral injury in American Psycho.
 
 ## Violence that nobody sees
 

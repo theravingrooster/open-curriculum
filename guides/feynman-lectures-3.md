@@ -22,7 +22,7 @@ It opens with the two-slit experiment, which Feynman describes as a phenomenon "
 
 Feynman does not try to explain the mystery away. He says no one knows how nature does this, and that the task is to describe accurately what happens. He contrasts the experiment with bullets (which produce two peaks) and with water waves (which produce an interference pattern) and shows that electrons fit neither description.
 
-Implication: when the evidence contradicts every familiar picture, describe it accurately rather than forcing it into a picture that does not fit. The two-slit experiment is the clearest such case in physics.
+Implication: quantum evidence resists classical pictures; accurate description precedes interpretation.
 
 ## Amplitudes
 
@@ -52,7 +52,7 @@ He introduces the Hamiltonian matrix, which governs that change. If the amplitud
 
 The mechanism is that the logic of quantum mechanics is clearest in the simplest systems, where it is not obscured by the mathematics of waves in space. Once the rules for amplitudes and the Hamiltonian are understood for two states, the extension to more states is mainly technical.
 
-Implication: when learning a difficult subject, start with the simplest case that shows its essential logic, and add complications afterward. Two-state systems are that simplest case for quantum mechanics.
+Implication: two-state systems carry quantum logic with minimal complication; harder cases build from there.
 
 ## The ammonia maser
 

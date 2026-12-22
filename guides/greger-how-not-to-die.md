@@ -20,7 +20,7 @@ His motivation is his grandmother, Frances Greger. At 65 she had end-stage heart
 
 The mechanism he proposes is that the same dietary pattern, rich in fiber, plants and unprocessed foods, and low in processed meat and refined foods, lowers the shared risk factors behind most chronic disease: high blood pressure, high cholesterol, inflammation and excess weight.
 
-Implication: treat diet as the first intervention for chronic disease risk, not the last, and judge it by its effect on measurable risk factors such as blood pressure and cholesterol.
+Implication: diet shifts measurable cardiovascular risk factors before drugs enter the story.
 
 ## Fifteen ways not to die
 
@@ -42,7 +42,7 @@ The rule is to maximize green, minimize yellow and avoid red. The system is deli
 
 The mechanism is that processing tends to remove fiber and nutrients and add salt, sugar and fat, while animal foods, especially processed meat, carry the risks Greger documents in the first half of the book. Ranking foods by both dimensions at once gives a single scale.
 
-Implication: when choosing a meal or a grocery item, ask how processed it is and whether it is a plant or an animal food. Move each choice one step toward the unprocessed plant end instead of attempting a complete change at once.
+Implication: each meal sits on a plant–animal and processed–whole spectrum; small shifts compound.
 
 ## The Daily Dozen
 
@@ -52,7 +52,7 @@ The checklist turns the traffic light into specific targets, each a food group t
 
 The book's appendix adds supplements, chief among them vitamin B12, which plants do not reliably provide. A fully plant-based diet cannot meet the body's B12 needs without a supplement or fortified foods.
 
-Implication: use a checklist rather than willpower. Ticking off servings each day makes the diet concrete, and missing categories show where it is falling short.
+Implication: daily serving checklists make intake visible; missing categories reveal gaps willpower hides.
 
 ## Limits
 

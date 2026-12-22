@@ -42,7 +42,7 @@ Hawking describes the particles that make up matter and the four forces that act
 
 The mechanism is that relativity governs the very large and quantum mechanics the very small, and the two theories are incompatible. Where both matter, at the big bang and inside black holes, neither alone is enough.
 
-Implication: when two well-tested theories conflict, the place where they meet is where the next discovery is likely to be found.
+Implication: theory conflicts mark discovery frontiers in Hawking's account.
 
 ## Black holes ain't so black
 

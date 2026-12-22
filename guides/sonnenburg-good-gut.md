@@ -21,7 +21,7 @@ Their central claim is that this community is in trouble. Three features of mode
 
 The mechanism is that the three pressures compound: antibiotics kill microbes directly, sterile surroundings reduce exposure to new ones, and low-fiber diets starve those that remain.
 
-Implication: treat the gut microbiota as something to maintain, like any other organ, and treat practices that deplete it as having costs, even when they have no immediate symptoms.
+Implication: microbiota depletion carries delayed costs like other organ damage.
 
 ## Trillions of mouths to feed
 
@@ -31,7 +31,7 @@ The authors report that the average American eats a measly 15 grams of dietary f
 
 The mechanism is fermentation. When gut bacteria break down fiber, they produce molecules that are absorbed into the bloodstream and act on tissues throughout the body, including the immune system. A diet low in MACs therefore affects not only the microbes but everything that depends on what they produce.
 
-Implication: count fiber, not just calories or protein. Aim for many different plant foods, since different microbes depend on different kinds of fiber, and shift from refined to whole foods.
+Implication: microbial diversity tracks varied plant fiber, not calories alone.
 
 ## Assembling the community
 
@@ -43,7 +43,7 @@ The community also trains the immune system. Early exposure to a wide range of m
 
 The mechanism is calibration: an immune system that develops amid diverse microbes learns to respond in proportion, while one deprived of that exposure is more prone to overreact, as in allergies and autoimmune conditions.
 
-Implication: weigh the cost of each antibiotic course against its benefit, especially for children, and do not treat every exposure to dirt or animals as a risk to be eliminated.
+Implication: antibiotics carry microbiota costs; sterile childhood environments trade infection risk for diversity loss.
 
 ## A gut feeling
 
@@ -53,7 +53,7 @@ On the brain, they describe studies in which altering the gut microbes of mice c
 
 The mechanism they propose is the gut-brain axis: microbial products and signals reach the nervous system through the bloodstream and nerves, so changes in the gut can register as changes in mood and behavior.
 
-Implication: treat these findings as hypotheses about people rather than established facts, while recognizing that a diet good for the microbiota is also good on other grounds.
+Implication: rodent microbiome results are hypotheses for humans; plant-rich diets help on other evidence too.
 
 ## Managing your internal fermentation
 

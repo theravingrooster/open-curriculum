@@ -19,7 +19,7 @@ He lost about $1.6 million, including other people's money as well as his own. I
 
 The book, written with Brendan Moynihan and first published in 1994, tells this story in its first part and draws the lessons in its second. Paul later worked as a senior executive in energy trading at Dean Witter and died in 2001.
 
-Implication: success and expertise do not protect against a loss driven by refusing to admit a mistake. If anything, past success makes the refusal more likely.
+Implication: expertise raises the cost of admitting error; refusal to exit losing trades follows.
 
 ## Study losing, not winning
 
@@ -29,7 +29,7 @@ Losses, by contrast, have only a few causes. Investors lose money either because
 
 The mechanism is that avoiding the shared causes of loss is achievable for anyone, while copying a particular winner's method depends on circumstances that cannot be reproduced. Paul and Moynihan argue that learning how not to lose comes before learning how to make money.
 
-Implication: when studying markets, more time is spent on why positions fail than on why famous investors succeeded. The focus is on the psychological failures that override good analysis.
+Implication: Paul learns from failure mechanics more than success stories because psychology overrides analysis.
 
 ## Internal and external losses
 
@@ -59,7 +59,7 @@ This produces two predictable errors. Traders take profits too quickly, to lock 
 
 The authors also distinguish among kinds of market participation, investing, trading, speculating, betting and gambling, and argue that losses often come from confusing one activity with another.
 
-Implication: before entering a position, what would prove it wrong and the exit point are decided, written down, and followed regardless of how one feels about being right.
+Implication: predefined invalidation points beat narrative self-justification in trading.
 
 ## Limits
 

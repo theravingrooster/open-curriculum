@@ -19,7 +19,7 @@ She joined, she writes, believing Facebook could do enormous good. The book trac
 
 Her portrait of them is personal. She describes Zuckerberg refusing to meet New Zealand's prime minister, John Key, even when Key was standing in front of him, and makes allegations of inappropriate behavior by Sandberg and Kaplan, which Meta has called false.
 
-Implication: judge the power of a technology company not only by its products but by the judgment and accountability of the few people who control it.
+Implication: concentrated tech control makes product quality insufficient as a power metric.
 
 ## China
 
@@ -29,7 +29,7 @@ In April 2025 she testified before a Senate subcommittee chaired by Josh Hawley 
 
 The mechanism, as she describes it, is that a company driven by growth will treat the values it professes at home as negotiable abroad when a large market is at stake.
 
-Implication: when a company says it stands for openness or free expression, check what it was willing to trade away to enter markets that reject those values.
+Implication: market entry deals trade stated values for access.
 
 ## Myanmar
 
@@ -39,7 +39,7 @@ United Nations investigators said in 2018 that Facebook played a role in spreadi
 
 The mechanism is that a company that expands into a country faster than it builds the knowledge and staff to understand it cannot see the harm its product is doing there.
 
-Implication: a platform's responsibility grows with its reach. Ask whether a company has the people and understanding to manage the effects of its product in every place it operates.
+Implication: global platforms inherit harms they lack staff and local knowledge to manage; scale outruns responsibility.
 
 ## Elections and teenagers
 
@@ -49,7 +49,7 @@ She also describes a leaked 2017 document showing that Facebook offered advertis
 
 The mechanism is that an advertising business optimizes for what sells, and emotional vulnerability sells. Without limits imposed from outside, the incentive is to exploit it.
 
-Implication: assume that a free product funded by advertising is measuring its users' weaknesses, and judge its claims of care accordingly.
+Implication: ad-funded free products monetize user weakness; care claims face that incentive structure.
 
 ## The response
 

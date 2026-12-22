@@ -32,7 +32,7 @@ To find that purpose, he must free himself from others' expectations. In the cha
 
 The mechanism is that a man who takes his direction from others never discovers his own, and one who subordinates his purpose to his relationship eventually resents the relationship.
 
-Implication: identify your purpose and give it priority, and examine which of your choices are driven by the expectations of parents, partners or family rather than by your own deepest aims.
+Implication: purpose collapses when choices track family expectation instead of chosen aim; misplaced priority is the mechanism Deida attacks.
 
 ## Your real edge
 
@@ -60,7 +60,7 @@ Deida describes a model of development in three stages. In the first stage, men 
 
 In the third stage, partners choose polarity freely rather than having it imposed, and each gives their deepest gift; Deida calls this intimate communion. The model, which he set out earlier in *Intimate Communion* (1995), is a sequence of individual and relational growth, not of historical progress alone.
 
-Implication: equality and independence need not be abandoned to recover passion. The aim is to choose polarity consciously, on top of the freedom the second stage won.
+Implication: Deida's third stage adds chosen polarity without surrendering prior independence.
 
 ## Dealing with women
 
@@ -70,7 +70,7 @@ He advises against suggesting that a woman fix her own emotional problem by anal
 
 The ideal is a man who unites heart and spine. Deida rejects both the macho jerk, all spine and no heart, and the sensitive and caring wimp, all heart and no spine.
 
-Implication: when a partner is upset, attend to the feeling being expressed rather than the literal content of each sentence, and hold steady rather than either withdrawing or giving way.
+Implication: Deida reads partner upset as emotional signal; steady presence matters more than literal debate.
 
 ## Body practices
 
@@ -78,7 +78,7 @@ The later parts of the book turn to physical and sexual practice. Deida teaches 
 
 The final part, on the yoga of intimacy, treats sex itself as a spiritual practice, a way for both partners to open beyond their individual selves.
 
-Implication: treat sexual energy as something to be cultivated and directed rather than simply discharged, and approach intimacy as a practice that can deepen over time.
+Implication: sexual energy is directional in Deida's model; discharge without cultivation produces shallow intimacy.
 
 ## Limits
 

@@ -15,7 +15,7 @@ When many independent random events contribute to an outcome, averages become pr
 
 Feynman introduces probability as the language for partial information, not as a force that steers individual atoms. He imagines counting hits in bins and watching the distribution narrow around the expected fraction as N increases. Large deviations from the mean become rare in the same proportion, which is why a thermometer reading is steady while a single molecule's speed is not. That pattern is what later allows heat, pressure, and diffusion to be computed from molecular chaos.
 
-Implication: separate what must be true of one microscopic event from what a measurement over Avogadro-scale counts will show; thermodynamics lives in the second category.
+Implication: single-particle truth and Avogadro-scale measurements answer different questions; thermodynamics belongs to the aggregate.
 
 ## Official text
 

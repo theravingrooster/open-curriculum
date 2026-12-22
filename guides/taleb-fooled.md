@@ -18,7 +18,7 @@ His case: an eccentric, bored tycoon offers $10 million to play Russian roulette
 
 He calls the tool for thinking this way a Monte Carlo engine: generate many possible sample paths of a strategy and look at the whole distribution, not the single path reality produced. In life the other five chambers are never shown, so the reasoning has to supply them.
 
-Implication: before crediting a person or a strategy for a result, ask what the same decisions would have produced across the other plausible histories, and weigh the worst of them, not the average.
+Implication: alternative histories weigh worst cases, not averages, before crediting success.
 
 ## Survivorship bias
 
@@ -26,7 +26,7 @@ A population of people taking random bets will throw up some who look like geniu
 
 The mechanism is that success is sampled from the survivors and failures leave no trace. The fewer the losers anyone counts, the more the winners' records look like skill. Taleb argues that the question to ask about a record is not how good it is but how many people started out and how likely a record this good would be among them by chance.
 
-Implication: a track record is evidence only in proportion to the number of people who took similar bets and failed. Before paying for a manager, a founder's advice or a strategy, the size of the starting population not seen is estimated.
+Implication: a track record is evidence only in proportion to how many similar bets failed unseen.
 
 ## Frequency is not expectation
 
@@ -34,7 +34,7 @@ The probability of being right and the size of the payoff when right are separat
 
 The same asymmetry separates Nero Tulip, the book's careful trader, from John, a high-yield bond trader who earned far more than Nero for years with a strategy that won often and in small amounts. In the summer of 1998 John lost everything. A strategy that wins small and often while carrying a rare large loss produces a smooth record that looks like skill until the loss arrives. The record of such a strategy is least informative exactly when it looks best.
 
-Implication: evaluate any bet, trade or policy by its payoff in each outcome times the probability of that outcome, and distrust strategies whose record is smooth because their losses are rare.
+Implication: smooth records with rare huge losses hide negative skew; multiply payoff by probability before trusting them.
 
 ## Scale and noise
 
@@ -42,7 +42,7 @@ Over short intervals, variance swamps return, so frequent observation mostly sho
 
 The mechanism is that return grows in proportion to time while volatility grows only with its square root. Because losses hurt more than equal gains please, the dentist who checks every minute ends each day drained by a portfolio that is working. The same arithmetic applies to news: the more frequently information arrives, the higher the share of it that is noise, and the more a journalist must supply a cause for each random move.
 
-Implication: set the review interval for any strategy to match the horizon over which it is expected to show a result. Daily figures for a strategy meant to pay off over years are information about noise, and acting on them turns noise into trades.
+Implication: review intervals must match strategy horizon; daily noise becomes trades when horizons mismatch.
 
 ## The problem of induction
 
@@ -50,7 +50,7 @@ No number of observations can confirm a general claim, but a single observation 
 
 Traders who reason from "it has never happened" are exposed to the event that has not happened yet. Victor Niederhoffer, an accomplished speculator, blew up in 1997 selling puts on the stock index, a strategy that paid steadily as long as the market did not do something it had not done in his experience. Carlos, the book's emerging-market bond trader, made about $80 million over several years by buying dips, then lost about $300 million in the summer of 1998, mostly in Russian bonds, when a dip did not recover.
 
-Implication: for any position, identify the event that would break it and ask whether it is survivable, whether or not it has ever happened. A strategy that is ruined by a single unprecedented event will eventually meet one.
+Implication: strategies die on first unprecedented breaks; survivability matters more than a smooth past record.
 
 ## Probability blindness
 
@@ -58,7 +58,7 @@ Humans are poor intuitive statisticians, including those trained in statistics. 
 
 The error is neglecting the base rate: the rarity of the disease dominates the test's accuracy, and intuition ignores it. The same blindness makes people treat a vivid rare risk as common and a boring common one as rare.
 
-Implication: when a signal suggests a rare condition, whether a disease, a fraud or a star employee, start from how rare the condition is and work out the false-positive count before believing the signal.
+Implication: rare-condition signals generate false positives at scale; base rates must enter before beliefs update.
 
 ## Solon's warning
 

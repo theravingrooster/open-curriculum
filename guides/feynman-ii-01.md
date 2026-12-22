@@ -20,7 +20,7 @@ He compares the enormous ratio of electrical to gravitational force with the eve
 
 Static cling and lightning are reminders that small charge imbalances, not complete neutralization failure, already produce forces large enough to move everyday objects.
 
-Implication: classify forces between small charged bodies as electrical unless currents and magnetism are explicitly included; expect radiation when charges accelerate.
+Implication: small-body forces default to electrical; acceleration of charges produces radiation.
 
 ## Official text
 

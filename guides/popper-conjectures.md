@@ -28,7 +28,7 @@ Einstein's theory differed in the risk it took. It predicted that light from dis
 
 From the contrast Popper drew his conclusions. Confirmations should count only when they result from risky predictions, ones that, without the theory, we would have expected to fail. Every good scientific theory is a prohibition: it forbids certain things to happen, and the more it forbids, the better it is. "A theory which is not refutable by any conceivable event is non-scientific." Irrefutability is not a virtue of a theory, as people often think, but a vice. Every genuine test of a theory is an attempt to falsify it, and the criterion of a theory's scientific status is its falsifiability, or testability.
 
-Implication: to test a plan, a model or a belief, state in advance what outcome would count against it. A prediction that could not have failed provides no evidence.
+Implication: unfalsifiable predictions carry no evidential weight; pre-stated refuters enable testing.
 
 ## The conventionalist stratagem
 
@@ -38,7 +38,7 @@ Popper's judgment is that this rescued the theory from refutation only at the pr
 
 The mechanism is that there is always some way to explain away a failure. Each such adjustment protects the theory and reduces what it says, until it forbids nothing.
 
-Implication: when a forecast or strategy fails and its defenders explain why the failure does not count, check whether the revised version still forbids anything. A theory that survives every failure by being reinterpreted is no longer being tested.
+Implication: post-hoc rescue removes falsifiers; unrevised theories stop being tested.
 
 ## Induction is a myth
 
@@ -48,7 +48,7 @@ His demonstration is a lecture he gave to physics students in Vienna. He told th
 
 The mechanism is that a theory cannot be built from observations, because observations cannot be made without a theory to direct them. The theory comes first, as a guess, and observation's job is to test it.
 
-Implication: begin an inquiry with an explicit hypothesis and design observations to test it. Gathering data without a question to answer produces material that cannot settle anything.
+Implication: hypothesis-led observation settles questions; data without hypotheses does not.
 
 ## No ultimate sources of knowledge
 
@@ -58,7 +58,7 @@ He proposes replacing the question with another: how can we hope to detect and e
 
 The mechanism is that demanding authoritative sources leads to dogmatism, because any source treated as authoritative is shielded from criticism. Treating every source as fallible keeps every claim open to correction.
 
-Implication: evaluate a claim by how it holds up against attempts to refute it, not by who made it. Build institutions and teams in which criticism of any idea, including the leader's, is expected.
+Implication: knowledge grows through attempted refutation and institutionalized criticism.
 
 ## The tradition of criticism
 
@@ -68,7 +68,7 @@ The ideas were bold. Anaximander held that the earth hangs unsupported in space,
 
 In "Towards a Rational Theory of Tradition," Popper adds that criticism does not mean rejecting tradition. We have to know and understand a tradition before we can criticize it, and progress comes from correcting traditions, not from starting over.
 
-Implication: judge a school of thought, a profession or an organization by whether it allows its founding ideas to be criticized. One that preserves them unchanged has stopped learning.
+Implication: uncriticizable founding dogma ends learning in a field.
 
 ## Piecemeal reform
 

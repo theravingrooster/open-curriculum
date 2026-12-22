@@ -23,7 +23,7 @@ The book's first part, "A Very Sick Girl," traces the illness through a timeline
 
 The account matters to the argument because it establishes the stakes. Slater presents dry fasting not as a first choice but as what she turned to after exhausting everything else, and her willingness to accept its risks follows from how little she felt she had left to lose.
 
-Implication: read the book as the record of a last resort, chosen by a patient for whom standard treatment had failed, and judge its recommendations in that light.
+Implication: the fasting memoir is last-resort testimony, not population evidence.
 
 ## Dry fasting in Siberia
 
@@ -43,7 +43,7 @@ Slater reports that she recovered completely. Her memory returned, and she went 
 
 The mechanism she credits is the fasting itself, as Filonov explains it: with outside food and water removed, the body turns to clearing what is damaged or infected. She presents her recovery as a test of that idea in the case she knew best, her own.
 
-Implication: take the recovery as a reason to ask whether supervised fasting deserves clinical study for chronic illness, not as evidence that it works; one patient's improvement cannot show what caused it.
+Implication: single-patient recovery motivates trials; it does not prove causation.
 
 ## The body is the doctor
 

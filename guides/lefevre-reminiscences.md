@@ -29,7 +29,7 @@ He later puts it in his own words: it never was his thinking that made the big m
 
 Prices, he argues, move along the line of least resistance. A trader should wait until the market shows which way that line runs, then trade in its direction, adding to the position as the market confirms it. But he qualifies the practice of pyramiding: a speculator ought not to buy a full position all at once, and should add only as the trade proves itself, not persistently and regardless of what the market is doing.
 
-Implication: once a position is clearly working, the hardest and most important task is to keep it. Let the market's direction, not the urge to act, decide when to trade.
+Implication: Livermore's edge is sitting winners; impulse trading exits trends early.
 
 ## Cut losses, never average down
 
@@ -39,7 +39,7 @@ Most people do the opposite. They take small profits quickly, for the pleasure o
 
 The mechanism is psychological. Hope keeps a trader in a losing position, and fear pushes him out of a winning one; both lead to small gains and large losses.
 
-Implication: decide in advance the point at which a position is wrong, sell when it is reached, and resist the urge to take profits early on positions that are working.
+Implication: predefined stop-outs prevent narrative drift; early profit-taking truncates winners.
 
 ## Other people's judgment
 

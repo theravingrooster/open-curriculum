@@ -16,7 +16,7 @@ Feynman connects the earlier wave solutions in Volume II preview to measurable e
 
 He qualitatively derives why acceleration is required: a charge moving at constant velocity carries a field that translates rigidly without sending energy to infinity. Jerk the charge and a kink in the field propagates outward at c. The retarded time t − r/c appears in the field of a fast-moving charge. He stresses that the optical chapters that follow treat the same waves at the level of superposition and interference.
 
-Implication: estimate radiated power by identifying the acceleration of charges; for antennas, match length to half a wavelength of the driven current for efficient dipole radiation.
+Implication: radiated power tracks charge acceleration; half-wave dipoles couple efficiently to the driven current wavelength.
 
 ## Official text
 

@@ -20,7 +20,7 @@ From this follows his central rule of judgment: "Power is a game—this cannot b
 
 Each of the 48 laws is presented in the same structure: a judgment stating the law; a transgression, a historical case of someone who broke it; an observance, a case of someone who followed it; keys to power, Greene's analysis; an image, a short emblem of the law; an authority, a quotation from a figure such as Sun Tzu or Baltasar Gracián; and a reversal, explaining when the law does not apply.
 
-Implication: in any organization, moves are read by their effects. A colleague's intentions, however good, do not change what their actions do to a position.
+Implication: organizational politics judges actions by effects, not stated intentions.
 
 ## Never outshine the master
 
@@ -30,7 +30,7 @@ The mechanism is insecurity. Those in power want to feel superior, and a subordi
 
 The law fits a broader theme in the book: power is held through the feelings of those above you, so a talent that threatens them is a liability unless it is presented as theirs.
 
-Implication: when rising, superiors are made to look good and allowed to take credit for the best ideas. Gifts are displayed where they cannot be read as competition with the person who controls advancement.
+Implication: Greene's court politics survive by crediting patrons and hiding rivalry signals.
 
 ## Conceal your intentions and say little
 
@@ -50,7 +50,7 @@ Greene's case for Law 6 is P. T. Barnum, who built his American Museum by manufa
 
 The mechanism is visibility. In a crowded field, what is noticed gains the power to be chosen, and the person or product that people talk about outweighs one that is better but unseen.
 
-Implication: reputation is a primary asset. When attention is needed, create something people want to look at. Being overlooked is a cost, not a safe position.
+Implication: reputation attracts attention; invisibility carries opportunity cost in competitive arenas.
 
 ## Win through actions, not argument
 
@@ -58,7 +58,7 @@ Law 9 holds that winning an argument usually loses the war: people resent being 
 
 The mechanism is ego. Argument puts the other person's self-image at stake, so they dig in. Demonstration, or the appearance of accommodation, lets them feel respected while the outcome goes your way.
 
-Implication: when someone objects to your work, look for a way to let them feel heard without giving up what matters. Show results instead of arguing about them.
+Implication: objections soften when critics feel heard; demonstrated results outlast argument.
 
 ## Interest, not mercy
 
@@ -68,7 +68,7 @@ Greene's case for Law 12 is the con man Victor Lustig, who took $50,000 from Al 
 
 The mechanism is that people respond to their own interests and weaknesses, not to abstract claims of justice or debt.
 
-Implication: when something is needed, frame it around what the other person gains. Before negotiating, find out what they most want or fear.
+Implication: negotiation leverage sits in the other party's wants and fears, not in one's own demand.
 
 ## Crush, withdraw, re-create
 

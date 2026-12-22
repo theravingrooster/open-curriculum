@@ -20,7 +20,7 @@ He contrasts mean free paths at low pressure with continuum viscosity so the rea
 
 Oil diffusion pumps and simple effusion through a small hole are worked as flux problems where the kinetic collision picture fixes how many molecules per second cross an aperture at a given temperature.
 
-Implication: diagnose vacuum systems and drying rates by estimating mean free path and whether flow is collision-dominated or ballistic.
+Implication: mean free path separates collision-dominated from ballistic flow; vacuum performance and drying rates follow from which regime dominates.
 
 ## Official text
 

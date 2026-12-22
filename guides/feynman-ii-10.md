@@ -16,7 +16,7 @@ Feynman treats a dielectric as a collection of molecules that acquire induced di
 
 For linear materials the reduction is summarized by a single number, κ. The capacitance of a parallel-plate capacitor filled with dielectric rises by κ; the energy stored for a given charge falls by the same factor.
 
-Implication: when a dielectric fills the space between capacitor plates, the field for a given free charge is reduced by κ, and the capacitance is increased by κ.
+Implication: dielectric constant κ scales down field and scales up capacitance for fixed free charge.
 
 ## Official text
 

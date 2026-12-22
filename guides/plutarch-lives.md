@@ -19,7 +19,7 @@ He sets out his method at the opening of his life of Alexander: he is writing li
 
 He is open about his priorities. In the life of Nicias, he declines to compete with Thucydides's account of the Athenian expedition to Sicily and collects instead the lesser-known details that reveal Nicias's character. In the life of Solon, he admits that some reject Solon's famous meeting with the Lydian king Croesus on grounds of chronology, but keeps it because it is well attested and fits Solon's character too well to discard.
 
-Implication: to understand a person, look at small, unguarded choices as well as public achievements.
+Implication: Plutarch reads character in small private choices, not public monuments alone.
 
 ## History as a mirror
 
@@ -39,7 +39,7 @@ Solon, the Athenian lawgiver, cancelled debts and reformed the constitution. Plu
 
 The mechanism common to both is that institutions reflect the character and judgment of those who design them, and endure when they shape the habits of citizens.
 
-Implication: judge a life or an enterprise by how it ends and what it leaves behind, not by its wealth at its peak.
+Implication: Plutarch weights terminal legacy over peak fortune.
 
 ## The gifts that destroy
 
@@ -49,7 +49,7 @@ Alcibiades is Plutarch's study in brilliance without principle. Charming, talent
 
 Nicias, by contrast, was cautious and pious. Commanding the Athenian army at Syracuse, he delayed its retreat because of an eclipse of the moon, which he and his seers took as an omen. The delay led to the destruction of the army.
 
-Implication: ask of any talented leader what their strengths might lead them to do under pressure. Ambition, adaptability and caution each have a characteristic way of failing.
+Implication: virtues become vices under pressure in characteristic ways for each temperament.
 
 ## Alexander
 
@@ -69,7 +69,7 @@ Caesar's life is full of the signs of character Plutarch looks for. Captured by 
 
 The mechanism is precedent. Each man broke a rule the last had bent, and the Republic's norms gave way.
 
-Implication: watch for the first breach of a norm that holds an institution together, because later breaches build on it.
+Implication: institutions unravel from the first tolerated norm breach.
 
 ## Limits
 

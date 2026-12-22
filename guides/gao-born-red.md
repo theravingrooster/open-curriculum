@@ -18,7 +18,7 @@ His memoir, written while he was a graduate student at Stanford and published in
 
 The book reconstructs those years from his diary. The historian Gail Hershatter noted that it never abandons the voice of someone on the edge of childhood.
 
-Implication: to understand how a society turns on itself, look at the experience of ordinary participants, not only the decisions of leaders.
+Implication: mass political violence is legible through ordinary participants' experience, not leader chronologies alone.
 
 ## Making revolution
 
@@ -28,7 +28,7 @@ The reviewer Lucian Pye, writing in the *China Quarterly*, described the book as
 
 The mechanism the book shows is that adolescents, given license from the highest authority to attack every lesser authority, experienced the campaign as a liberation and an adventure as much as a political cause. The adults who might have restrained them were the first targets.
 
-Implication: when legitimate authority is suddenly removed and the young are given power over their elders, expect cruelty to be committed by people who think of themselves as idealists and rebels.
+Implication: Gao's Cultural Revolution shows idealist youth power producing cruelty toward elders.
 
 ## Factions
 
@@ -38,7 +38,7 @@ The rivalry escalated. The school and then the town became armed camps, with the
 
 The mechanism is that once groups define themselves by their opposition to each other, each act of violence justifies the next, and members who hesitate risk being treated as traitors.
 
-Implication: in any conflict between factions, watch for the point at which defeating the other side has replaced the stated goal, because escalation tends to follow.
+Implication: factional conflicts escalate once defeating rivals replaces the original aim.
 
 ## Father and son
 

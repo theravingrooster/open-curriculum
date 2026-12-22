@@ -20,7 +20,7 @@ Cooking and chemistry examples show the same law for solutes in liquids, where m
 
 A drop of ink in still water spreads with a width growing like √(2Dt), a measurable check that the microscopic random walk and the macroscopic diffusion constant describe one process at different scales.
 
-Implication: estimate how long a leak or chemical trace takes to reach detectable concentration at distance L using scale L²/D, not molecular speed alone.
+Implication: diffusive arrival time at distance L scales as L²/D, not as L divided by molecular speed.
 
 ## Official text
 

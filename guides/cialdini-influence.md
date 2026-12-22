@@ -26,7 +26,7 @@ People feel obliged to repay what another person has given them, even when the g
 
 The rule also covers concessions, which produces the rejection-then-retreat technique. Cialdini's team asked students to spend two hours a week for at least two years as counsellors to juvenile delinquents. Everyone refused. The team then asked for a smaller favour: chaperoning a group of delinquents on a day trip to the zoo. Fifty percent agreed, against 17% of students who were asked about the zoo trip directly. The retreat from the large request felt like a concession that had to be matched.
 
-Implication: an unsolicited gift or a sudden concession is a request in disguise. Judge the offer on its merits, and treat a free sample or a lowered price as a tactic, not a favour to be repaid.
+Implication: reciprocity tricks convert gifts and concessions into future compliance.
 
 ## Commitment and consistency
 
@@ -50,7 +50,7 @@ People say yes more readily to those they like, and liking can be produced delib
 
 The mechanism is that liking is a quick proxy for trust, and it transfers to whatever the liked person is attached to. That is why sellers stress shared backgrounds, why compliments work even when people know they are flattery, and why brands pay for association with things people already like.
 
-Implication: when a salesperson or negotiator becomes unusually likable very quickly, separate the feelings about the person from the judgment of the deal.
+Implication: rapid likability is a tactic; affection for the person and merit of the deal are separate variables.
 
 ## Authority
 
@@ -58,7 +58,7 @@ People defer to authority, and to symbols of it such as titles, uniforms and exp
 
 Stanley Milgram's experiments are Cialdini's central evidence: about two-thirds of ordinary participants continued to the maximum 450-volt shock on a supposed learner, because a man in a lab coat told them to. The hospital study by Hofling and colleagues is closer to everyday life. A caller claiming to be an unknown doctor phoned ward nurses and ordered them to give an excessive dose of an unauthorized drug, "Astroten." Of 22 nurses, 21 were stopped on the way to the patient's bed, about to comply.
 
-Implication: when someone invokes authority, ask two questions: is this person actually an expert, and how truthful are they likely to be here. A title or uniform answers neither.
+Implication: titles and uniforms do not establish expertise or honesty; authority cues work even when the bearer lacks both.
 
 ## Scarcity
 

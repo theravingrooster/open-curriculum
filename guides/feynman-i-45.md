@@ -20,7 +20,7 @@ Adiabatic steps illustrate how expanding gas cools without external heat flow, c
 
 Real automobiles and power plants operate far below Carnot efficiency because finite temperature differences, friction, and rapid combustion inject entropy beyond the ideal reversible cycle.
 
-Implication: compare proposed heat engines to 1 − T_c/T_h before attributing shortfalls to poor materials alone; irreversibility in the cycle sets a separate ceiling.
+Implication: Carnot efficiency 1 − T_c/T_h caps heat engines; irreversibility sets a separate ceiling beyond material limits.
 
 ## Official text
 

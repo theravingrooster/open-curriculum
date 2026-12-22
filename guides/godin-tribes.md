@@ -30,7 +30,7 @@ He describes most organizations as factories, built to produce predictable outpu
 
 The mechanism is that change cannot be ordered. People join a change because they believe in it, which requires a leader with a vision, not a manager with authority.
 
-Implication: when the work involves creating something new, waiting for authority to be granted is the wrong step. The work is to persuade people to join.
+Implication: new work in Godin's frame starts by recruiting believers, not by waiting for permission.
 
 ## Sheepwalking
 
@@ -40,7 +40,7 @@ Against the sheepwalker he sets the heretic, the person who challenges the accep
 
 He distinguishes faith from religion. Faith is belief in an idea; religion is the set of rules and practices that grows up around it, in companies as well as churches. Religion can protect faith, but it can also block change. Heretics challenge the religion while keeping the faith.
 
-Implication: the question is whether the rules followed at work still serve the purpose they were created for. Those that do not are worth challenging.
+Implication: tribal rules persist past their purpose; obsolete rules deserve challenge in Godin's lens.
 
 ## Fear of criticism
 

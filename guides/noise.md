@@ -29,7 +29,7 @@ Before seeing results, executives were asked how much two randomly chosen profes
 
 The mechanism is that professionals rarely see each other's judgments of the same case. Each underwriter works alone, gets little feedback on whether a premium was right, and assumes colleagues would reach roughly the same figure. Since no one compares, the scatter stays invisible, and its cost, in policies priced too low or business lost by pricing too high, is never attributed to it.
 
-Implication: an organization that relies on expert judgment should run its own audit before assuming its experts agree. The size of the disagreement is an empirical question, and the answer is usually large.
+Implication: expert disagreement is larger than assumed; noise audits quantify it before decisions rely on consensus.
 
 ## Noise in the courts
 
@@ -55,7 +55,7 @@ Groups are often expected to cancel individual errors. The authors argue that di
 
 Two mechanisms produce this. In an informational cascade, people who speak later defer to those who spoke earlier, so the first opinions in a meeting carry more weight than their merits warrant. In group polarization, deliberation pushes a group toward a more extreme version of the position its members initially leaned toward. Both make a group's conclusion depend on accidents of who spoke first and how confidently.
 
-Implication: before a group discusses a judgment, have each member record their own estimate independently. Aggregate those first, then discuss.
+Implication: independent estimates before discussion reduce noise inflation from social influence.
 
 ## Objective ignorance and simple models
 

@@ -19,7 +19,7 @@ Karen Hao studied mechanical engineering at MIT before turning to journalism. As
 
 Hao argues that the comparison to empire is structural. Like the colonial empires, AI companies lay claim to resources that are not theirs, including data, land, energy and water; they exploit large amounts of labor; and they monopolize the production of knowledge by drawing in talent and research.
 
-Implication: judge an AI company by what it takes and from whom, not only by what its products can do.
+Implication: AI scale depends on who supplies data, compute, and labor; capability alone does not fund growth.
 
 ## From nonprofit to empire
 
@@ -31,7 +31,7 @@ The demand for scale, Hao argues, drove many of the harms she documents, pushing
 
 The mechanism is that a strategy built on scale turns every constraint, from data to electricity, into something to be acquired, and the costs of acquiring it fall on others.
 
-Implication: when a company's strategy depends on scale, ask who pays for each resource it needs to grow.
+Implication: scale strategies externalize costs onto suppliers, users, or regions unless someone else pays each input.
 
 ## The firing
 
@@ -51,7 +51,7 @@ The two camps argue fiercely, but Hao finds that they share an assumption: that 
 
 The mechanism is that an argument conducted entirely within one belief leaves that belief unquestioned, so the debate over how to build the technology crowds out the question of whether, and on whose terms.
 
-Implication: when insiders debate the speed of a technology, ask what assumptions both sides share and who is left out of the decision.
+Implication: insider speed debates share hidden assumptions and exclude affected parties.
 
 ## The hidden labor
 
@@ -63,7 +63,7 @@ Her earlier reporting followed data labelers in Venezuela, where economic collap
 
 The mechanism is that companies whose products appear automatic rely on hidden human labor, and they buy it where workers have the fewest alternatives.
 
-Implication: when a technology seems to work by itself, look for the people doing the work behind it and the terms they work on.
+Implication: apparent automation still rests on hidden human labor and contract terms.
 
 ## Water and land
 
@@ -73,7 +73,7 @@ In Uruguay, during a severe drought in 2023, when Montevideo's tap water became 
 
 The mechanism is that the physical demands of large AI models are met in places with cheap land and power and weak bargaining positions, often in the Global South.
 
-Implication: ask where a technology's physical infrastructure is built and what local communities give up for it.
+Implication: data centers and fabs impose local environmental and political costs invisible in product demos.
 
 ## Limits
 

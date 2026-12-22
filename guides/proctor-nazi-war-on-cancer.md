@@ -17,7 +17,7 @@ Robert N. Proctor is a historian of science at Stanford University, known for hi
 
 The book's argument is uncomfortable. Nazi Germany, best known for racial persecution and genocide, also pursued cancer research and public health measures that were, in several respects, ahead of those of other nations. Proctor insists that he is not trying to soften the regime's crimes, and that modern anti-smoking campaigns do not have fascist roots. His point is that the two sides of Nazi medicine came from the same place.
 
-Implication: do not assume that a regime's scientific achievements and its moral character must match.
+Implication: Nazi cancer research and moral horror coexist without mutual validation.
 
 ## The tobacco research
 
@@ -27,7 +27,7 @@ In 1939, Franz Hermann Müller in Cologne published what is described as the fir
 
 The mechanism is that research directed and funded by the state, for ideological reasons, can still produce valid findings if its methods are sound.
 
-Implication: judge a scientific finding by its methods and evidence, not by the motives of those who funded it.
+Implication: funding motives do not replace methodological scrutiny.
 
 ## The war on tobacco
 
@@ -39,7 +39,7 @@ Its effects were limited, and cigarettes were still handed out to soldiers and o
 
 The mechanism is that sound public health goals can be pursued through an ideology that values individuals only as parts of a collective body.
 
-Implication: when a public health campaign succeeds or fails, look at the reasons given for it, as well as the evidence behind it.
+Implication: campaign rationales and empirical evidence diverge often in public health history.
 
 ## Occupational cancer
 
@@ -69,7 +69,7 @@ Proctor shows that the regime's health benefits were reserved for those it consi
 
 The mechanism is that a vision of collective health that values people only as parts of a racial whole can justify both care and murder, depending on which side of the line a person falls.
 
-Implication: ask whom a health policy is designed to protect, and whom its logic might exclude.
+Implication: health policy logic includes and excludes populations by design.
 
 ## Limits
 

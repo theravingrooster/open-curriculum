@@ -22,7 +22,7 @@ Horns on brass instruments gradually change diameter to approach the outside imp
 
 An open end partially reflects because the string or air column impedance differs from the surrounding medium, not because the boundary adds a separate force law.
 
-Implication: design couplers between media by matching ρc (or analog quantities) instead of treating reflection as an unexplained partial bounce.
+Implication: reflection at interfaces follows impedance mismatch; matching ρc (or analogs) sets transmission.
 
 ## Official text
 

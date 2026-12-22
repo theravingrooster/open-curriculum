@@ -21,7 +21,7 @@ Hallowell, a psychiatrist who has written widely on clinical ADHD, names two eve
 
 He argues that modern knowledge work defaults to F-state: email, messaging, and back-to-back meetings keep attention in reactive mode. Because the culture rewards visible busyness, people interpret F-state symptoms as personal failure rather than as a predictable response to load.
 
-Implication: treat irritability, forgetfulness, and scatter as capacity alarms first. Before self-criticism, inventory whether the day was designed for C-state or for interruption.
+Implication: irritability, forgetfulness, and scatter signal attention capacity running out before they signal character failure. F-state follows when the day is built for interruption rather than calm focus.
 
 ## Attention deficit trait versus ADHD
 
@@ -29,7 +29,7 @@ Clinical ADHD is neurodevelopmental, present from childhood, and persists across
 
 His estimate that a majority of knowledge workers show trait patterns is qualitative, drawn from decades of outpatient practice rather than population surveys. The distinction matters clinically: trait responds to environmental redesign; ADHD often requires medication and structured treatment even when environments improve.
 
-Implication: if attention problems began in adulthood alongside a sharp rise in commitments, test whether a month of aggressive subtraction restores function before assuming a lifelong diagnosis.
+Implication: adult-onset attention collapse alongside a sharp rise in commitments fits attention deficit trait rather than lifelong ADHD; function often returns when load drops.
 
 ## Open loops and working memory
 
@@ -37,7 +37,7 @@ Hallowell models attention as a finite working-memory budget. Every unfinished t
 
 He ties the mechanism to the prefrontal cortex's executive functions: set shifting, sustained attention, and impulse control all degrade under load. Sleep deprivation and negative emotion amplify the effect, pushing people from C-state toward F-state faster.
 
-Implication: count open loops honestly—physical clutter, inbox depth, and "mental tabs." Close or delegate until the count fits a small number before adding new projects.
+Implication: each open loop—clutter, inbox depth, half-finished tasks—occupies working memory until slots are full and the brain scans reactively. Beyond a small number of concurrent commitments, performance fragments.
 
 ## Gemmelsmerch and screensucking
 
@@ -45,7 +45,7 @@ Gemmelsmerch names the low-grade distractors Hallowell sees patients underestima
 
 Labor-saving technology enters the same argument. When each errand takes less time, people schedule more errands. The net load rises because the limiting resource is attention, not clock minutes.
 
-Implication: batch small interruptions into fixed windows and delete gemmelsmerch sources (notifications, idle browser tabs) before negotiating bigger schedule changes.
+Implication: gemmelsmerch interruptions accumulate because each event feels too small to matter; the day becomes a chain of partial attentions unless low-grade distractors are removed at the source.
 
 ## Subtraction as treatment
 
@@ -53,7 +53,7 @@ Hallowell's prescriptions are deliberately uncreative: decide what matters most,
 
 "Do what matters most" is the spine. He reports that patients who regain C-state describe the same shift: fewer promises, firmer noes, and technology treated as off by default outside chosen windows. The book functions as a vocabulary for noticing the slide into F-state early enough to reverse it.
 
-Implication: schedule the highest-value block before accepting meetings, and treat every new commitment as something that must displace an existing one, not add beside it.
+Implication: recovery depends on cancellation and protecting what matters first, not finer multitasking. A new commitment that does not displace an old one adds load to an already saturated attention budget.
 
 ## Rhythm, play, and the positive environment
 
@@ -61,17 +61,17 @@ Hallowell pairs subtraction with affirmative structure. Rhythm means predictable
 
 Screensucking at night receives special attention: blue-lit scrolling before bed fragments sleep, which next day collapses inhibition and pushes people into F-state with fewer external triggers. His fix is boring but consistent: charge phones outside the bedroom, replace the last hour with conversation or reading, and accept short-term boredom as the price of morning C-state.
 
-Implication: defend sleep and play as operational requirements for attention, not as luxury to schedule after burnout appears.
+Implication: sleep, play, and rhythm refill the executive systems F-state depletes; treating them as rewards after burnout arrives leaves recovery too late to protect working memory.
 
 Hallowell also warns against "pseudo-rest"—television or social feeds that keep the cortex stimulated. He recommends activities with low cognitive load and some embodiment: walking, cooking, music, or uninterrupted conversation.
 
-Implication: when exhausted, choose rest that does not feed gemmelsmerch; a quiet walk beats another screen.
+Implication: pseudo-rest on screens keeps the cortex stimulated; exhaustion deepens when rest still feeds gemmelsmerch rather than lowering cognitive load.
 
 ## Ineffective multitasking and the myth of the superworker
 
 Hallowell attacks the badge of honor around doing three things at once. Laboratory studies he cites show switching costs measurable in seconds that compound across an afternoon; clinical patients describe finishing the day with many tasks touched and none completed. He distinguishes effective delegation—handing off whole outcomes to trusted people—from splintered attention that keeps every obligation on your mental stack.
 
-Implication: split the day into lanes with single-task windows; refuse simultaneous email, calls, and document editing unless the work truly demands it.
+Implication: multitasking is rapid switching with measurable cost, not parallel processing; simultaneous email, calls, and document work leave many tasks touched and none completed.
 
 ## Limits
 

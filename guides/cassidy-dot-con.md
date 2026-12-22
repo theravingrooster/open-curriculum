@@ -29,7 +29,7 @@ His symbols are the analysts. Mary Meeker of Morgan Stanley, whose 1996 internet
 
 The mechanism is that analysts' pay and prestige depended on the banking business their enthusiasm helped win, so their incentives ran against telling investors to sell.
 
-Implication: before acting on expert advice, find out how the expert is paid and whether the advice serves that interest.
+Implication: expert advice tracks payers' interests; the fee structure is part of the forecast, not background noise.
 
 ## The IPO machine
 
@@ -49,7 +49,7 @@ The Fed raised rates through 1999 and 2000, and in the book's account helped pri
 
 The mechanism is that a central bank that declines to lean against an asset bubble, and eases credit when markets are shaken, signals to investors that the boom is protected.
 
-Implication: do not assume that the authorities will prevent a bubble, or that their confidence in a new economy is a reason to buy.
+Implication: regulators and cheerleaders often arrive late to bubbles; official confidence in a new economy is not a substitute for cash-flow analysis.
 
 ## The crash
 

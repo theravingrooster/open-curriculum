@@ -19,7 +19,7 @@ Mike Wilson was a reporter at the *St. Petersburg Times* when he wrote the book,
 
 Publishers Weekly found that Wilson did a solid job of puncturing the myths surrounding Ellison, who was known for embellishing his own story.
 
-Implication: when a founder's personal legend is central to a company's image, check it against the accounts of people who worked with them.
+Implication: founder mythologies diverge from employee accounts when image-building dominates history.
 
 ## Founding Oracle
 
@@ -31,7 +31,7 @@ The key idea was not theirs. IBM researchers, building on E. F. Codd's relationa
 
 The mechanism is that a large company's research can be commercialized faster by a small, hungry one, which then sells it back to the market the large company should have owned.
 
-Implication: watch for valuable ideas that large institutions publish but are slow to sell, and remember that being first to market can matter more than inventing.
+Implication: incumbents publish and stall ideas; execution speed often beats invention priority in software markets.
 
 ## Selling the future
 
@@ -41,7 +41,7 @@ Wilson presents Ellison as a brilliant salesman and marketer, competitive to an 
 
 The mechanism is that in a new market, the company that persuades customers first can win even with a weaker product, because customers commit to a platform and rarely switch.
 
-Implication: in a new market, expect the most aggressive seller to win early, but judge it by whether its product eventually catches up with its promises.
+Implication: early markets reward aggression; long-run winners must close the product gap behind promises.
 
 ## The 1990 crisis
 
@@ -51,13 +51,13 @@ Oracle recovered by changing how it was run. Jeff Henley became chief financial 
 
 The mechanism is that incentives that reward bookings over real revenue invite people to stretch the rules, and a culture that celebrates winning at any cost will not stop them.
 
-Implication: when a company's growth depends on aggressive sales targets, look closely at how and when it recognizes revenue.
+Implication: aggressive sales cultures inflate revenue recognition timing; accounting choices track quota pressure.
 
 ## Limits
 
-- It ends in 1997. The book predates the dot-com boom and bust and everything Oracle and Ellison did afterward, so it describes the company's adolescence rather than its mature form.
-- Its sources lean against Ellison. It relies heavily on former employees and rivals, and its skeptical tone may undersell Oracle's genuine technical achievements.
-- It is a personality study. The title's joke sets the frame, and readers looking for a business or technical history of the database industry will find less of one.
+- The narrative stops in 1997, before the dot-com cycle, the PeopleSoft and Sun acquisitions, cloud databases and Ellison's later roles. Oracle's mature business model and Ellison's net-worth peak lie outside the book's evidence.
+- Wilson's sourcing skews toward disgruntled former executives and competitors; Oracle's relational engine and later enterprise stack receive less technical credit than a neutral industry history would give.
+- The book does not use Oracle's internal books and records. Its account of the 1990 revenue restatement follows public filings and interviews, not auditor workpapers, so motives are attributed rather than proved.
 
 ## Related
 

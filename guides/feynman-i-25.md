@@ -16,7 +16,7 @@ Feynman reviews the oscillator chain of the preceding lectures and states the su
 
 He revisits electrical circuits as analog computers: the same equation that governs a mass-spring-damper governs series L, R, C. Impedance diagrams replace energy diagrams. The chapter closes Volume I's mechanics-and-oscillators block before optics begins: the reader should recognize the resonance peak, transient decay, and complex amplitude as reusable tools.
 
-Implication: faced with a new linear device, identify its normal modes and impedances at each ω; the steady response to any periodic input follows by summing those modal responses with Fourier coefficients.
+Implication: normal modes and impedances at each ω determine the steady response; periodic inputs decompose into modal sums.
 
 ## Official text
 

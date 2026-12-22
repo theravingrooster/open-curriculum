@@ -39,7 +39,7 @@ His business example is Henry Ford, whom he calls the roundabout entrepreneur: F
 
 He traces the same logic through the Austrian school more broadly, from Carl Menger to Ludwig von Mises, and through Frédéric Bastiat's distinction between the seen and the unseen effects of economic decisions.
 
-Implication: favor investments, in businesses and in your own capabilities, that build productive capacity over those that maximize this year's output.
+Implication: Austrian capital theory ranks productive capacity above current output maximization.
 
 ## Distortion
 
@@ -49,7 +49,7 @@ To measure the distortion, he borrows from forestry. The nineteenth-century fore
 
 When the index is high, his strategy is tail hedging, protection against crashes, which he calls Austrian Investing I and describes as really central bank hedging.
 
-Implication: when market values run far above the underlying net worth of the businesses, increase protection rather than exposure.
+Implication: Spitznagel allocates more crash protection when equity prices detach from underlying net worth.
 
 ## Arithmetic and geometric returns
 
@@ -59,7 +59,7 @@ The two diverge because large losses hurt compound returns more than equal gains
 
 The mechanism, related to what Nassim Taleb, who wrote the foreword, calls non-ergodicity, is that an individual living through one sequence of outcomes does not receive the average of all possible outcomes.
 
-Implication: judge every investment by its effect on the compound growth of your whole portfolio, and give large losses far more weight than their probability alone suggests.
+Implication: compound growth punishes large losses harder than low-probability estimates admit.
 
 ## Safe havens
 
@@ -69,7 +69,7 @@ Testing them, he finds that most popular havens fail. Treasury bonds protect, bu
 
 The mechanism is that a small, cheap position that pays off many times over in a crash removes the large loss that drags down compound returns.
 
-Implication: test any hedge by asking whether the whole portfolio grows faster with it than without it, after its cost, not whether it feels safe.
+Implication: hedges earn their place by raising compound growth after cost, not by comfort.
 
 ## Limits
 

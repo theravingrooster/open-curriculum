@@ -18,7 +18,7 @@ He relates momentum to spatial frequency in the wave picture, so a narrow packet
 
 The chapter closes the loop to matter waves: λ = h/p sets the angular spread when a beam passes through an opening, and the minimum momentum uncertainty is on the order of ℏ/Δx whenever a particle is prepared inside a region of width Δx.
 
-Implication: estimate momentum uncertainty from geometry whenever a particle passes through an aperture of size Δx; design experiments by tracking whether amplitudes can still add.
+Implication: aperture size Δx sets momentum spread by geometry; interference survives only while amplitudes from indistinguishable paths still add.
 
 ## Official text
 

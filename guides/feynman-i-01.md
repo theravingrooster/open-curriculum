@@ -18,13 +18,13 @@ He then shows what follows. In a solid the atoms are locked in place by the attr
 
 The mechanism is that a single correct picture of the underlying particles accounts for an enormous range of everyday phenomena that otherwise look unrelated. Once the picture is accepted, pressure, temperature, phase changes, and chemical reactions become consequences rather than separate facts.
 
-Implication: when trying to understand a complex subject, look for the one underlying idea from which the most else follows.
+Implication: complex fields often reduce to one underlying idea from which the most else follows; physics anchors that habit on the atomic hypothesis.
 
 ## The method
 
 The same chapter states the method. The test of all knowledge is experiment. Experiment is the sole judge of scientific truth, but it does not hand over the laws. Those must be guessed, with imagination, and then tested against further experiment. The atomic hypothesis itself was a guess that survived.
 
-Implication: treat a proposed law as a guess that has not yet been contradicted by experiment, not as a revealed truth.
+Implication: physical laws remain guesses until experiment contradicts them; they are not revealed truths.
 
 ## Official text
 

@@ -16,7 +16,7 @@ Feynman introduces optics through the sand-and-water lifeguard who minimizes tim
 
 For curved mirrors and lenses, neighboring ray paths must have nearly equal travel time so wave crests meet in phase at the focus. Rays are paths of stationary optical time; wave optics in later chapters explains why.
 
-Implication: to predict how a mirror or lens steers light, write the travel time as a function of path parameters and find where its derivative vanishes; the resulting angles are the observable laws.
+Implication: mirrors and lenses steer light where travel time is stationary; vanishing derivatives of path time yield the observable angle laws.
 
 ## Official text
 

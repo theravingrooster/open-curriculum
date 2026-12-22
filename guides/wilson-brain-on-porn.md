@@ -22,7 +22,7 @@ His central claim is that the internet created an unprecedented experiment. For 
 
 His evidence draws on neuroscience research on addiction and on the self-reports of men who described problems they attributed to pornography and their improvement after giving it up.
 
-Implication: when a technology changes the supply of a natural reward dramatically, ask whether the brain's responses, evolved for scarcity, still serve the person.
+Implication: dramatic increases in reward supply outrun brains evolved for scarcity; the mismatch drives compulsive use in Wilson's account.
 
 ## Supernormal stimuli
 
@@ -32,7 +32,7 @@ He argues that internet pornography is a supernormal stimulus of this kind. It o
 
 The mechanism is that a reward system tuned for natural levels of stimulation responds even more strongly to exaggerated versions, which can make the natural version seem dull.
 
-Implication: be wary of products engineered to exceed the natural rewards our instincts evolved for, since they may displace the real thing.
+Implication: supernormal stimuli exceed evolved reward calibrations and can displace real relationships and activities.
 
 ## The reward circuit
 
@@ -42,7 +42,7 @@ Wilson argues that repeated overstimulation can change the brain in ways that re
 
 The mechanism, in his view, is that the brain adapts to overstimulation by reducing its responsiveness, so the user needs more to feel the same.
 
-Implication: if a habit requires steadily more intense stimulation to satisfy, treat that as a warning sign, whatever the habit is.
+Implication: escalating stimulation requirement signals tolerance growth common across compulsive habits.
 
 ## Sexual problems
 
@@ -66,7 +66,7 @@ These accounts come from self-selected men who chose to quit and chose to report
 
 The mechanism, in his account, is that removing the supernormal stimulus allows the brain to readjust to ordinary levels of reward.
 
-Implication: when a habit seems to be harming, a complete break for a set period can show more about its effects than moderation can.
+Implication: abstinence trials reveal dependence more clearly than moderated use because small doses maintain reinforcement.
 
 ## The scientific dispute
 
@@ -76,7 +76,7 @@ Critics reject the addiction model. A 2014 review by David Ley, Nicole Prause an
 
 Neither the American DSM-5 nor the World Health Organization's ICD-11 recognizes pornography addiction as a diagnosis, though ICD-11 includes a broader compulsive sexual behavior disorder.
 
-Implication: treat the addiction framework as one contested hypothesis, and distinguish distress caused by use from distress caused by guilt about it.
+Implication: the addiction label is contested; guilt and withdrawal both generate distress and are hard to separate without controlled study.
 
 ## Limits
 

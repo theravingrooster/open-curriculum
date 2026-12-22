@@ -16,7 +16,7 @@ Feynman works the three standard cases. A uniformly charged spherical shell prod
 
 He then shows how the same results follow from the differential form once the boundary conditions are imposed. The point is that the integral form and the differential form are the same statement; the integral form is usually the faster route when symmetry is present.
 
-Implication: identify the symmetry first. If a Gaussian surface can be drawn on which the normal component of E is constant, the field is known as soon as the enclosed charge is known.
+Implication: constant normal E on a Gaussian surface fixes the field once enclosed charge is known.
 
 ## Official text
 

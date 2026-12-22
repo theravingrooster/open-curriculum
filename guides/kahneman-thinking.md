@@ -18,7 +18,7 @@ The bat-and-ball problem shows the pattern: a bat and ball cost $1.10, and the b
 
 The main way System 1 handles hard questions is substitution: it answers an easier, related question. Asked how happy they are with their life, people report their current mood. In a study of German students, asking "How happy are you?" first and then "How many dates did you have last month?" produced a correlation near zero. Reversing the order made the correlation about as high as correlations between psychological measures get, because the dating question had become the answer to the happiness one.
 
-Implication: when an answer arrives instantly to a hard question, identify which easier question it actually answers before acting on it.
+Implication: fast answers usually substitute an easy question for the hard one.
 
 ## What you see is all there is
 
@@ -26,7 +26,7 @@ Kahneman's name for System 1's central habit is WYSIATI: it builds the best stor
 
 WYSIATI explains several of the book's other effects. The halo effect, in which one known trait colors the judgment of all others, works because early information sets the story that later information is fitted into. Overconfidence follows directly: people with little information have little to contradict their conclusions.
 
-Implication: before a decision, the information wanted and not had is listed. A conclusion that feels certain on thin evidence is a sign of WYSIATI, not of a strong case.
+Implication: thin-evidence certainty signals WYSIATI, not a finished case.
 
 ## Anchoring
 
@@ -34,7 +34,7 @@ Any number considered before an estimate pulls the estimate toward it, even when
 
 The evidence: Kahneman and Tversky rigged a wheel of fortune to stop at 10 or 65, then asked people what percentage of African nations were UN members. Average estimates were 25% and 45%. German judges with an average of more than 15 years on the bench rolled dice loaded to show 3 or 9, then sentenced a shoplifter in a hypothetical case: those who rolled 9 gave 8 months on average, those who rolled 3 gave 5.
 
-Implication: in a negotiation, the first number sets the range, so make the first offer or explicitly reject theirs as a reference. Treat any number seen before an estimate, including an asking price, as contamination.
+Implication: anchoring moves ranges toward first numbers; pre-estimate figures contaminate judgment.
 
 ## Regression to the mean
 
@@ -42,7 +42,7 @@ Extreme performances tend to be followed by less extreme ones, because any outco
 
 Intuitive forecasts ignore regression: they are as extreme as the evidence. Kahneman's correction is to start from the average outcome and move toward the intuitive prediction only in proportion to how well the evidence correlates with the result.
 
-Implication: after an unusually good or bad quarter, hire or intervention, expect a move back toward the average and do not credit or blame the most recent action for it.
+Implication: after unusually good or bad quarters, hires, or interventions, outcomes regress toward the mean; attributing the rebound to the last action mistakes luck for causation.
 
 ## The illusion of validity and the case for formulas
 
@@ -50,7 +50,7 @@ Confidence in a judgment is no evidence of its accuracy. In the Israeli army Kah
 
 Kahneman draws on Paul Meehl, whose 1954 review of 20 studies found that simple statistical rules predicted outcomes better than trained clinicians. Of roughly 200 later comparisons, about 60% favor the algorithms and the rest are ties. Formulas win because experts try to be clever, weigh cues inconsistently, and give different answers to the same case on different days. When Kahneman redesigned army interviews, he had interviewers score six traits from 1 to 5 in fixed order, then close their eyes and give an overall intuitive score. That final intuition, disciplined by the structured scores, predicted as well as the sum of the six.
 
-Implication: for repeated judgments such as hiring, credit or triage, write down the few factors that matter, score them separately, and combine them mechanically before letting intuition in.
+Implication: mechanical factor scoring cuts noise in repeated judgments; intuition enters only after structured scores.
 
 ## The planning fallacy and the outside view
 
@@ -58,7 +58,7 @@ Plans and forecasts are built from the specifics of the case in hand, the inside
 
 The base rate was known to the team's own expert and changed nothing, so Kahneman concludes the outside view has to be imposed as a procedure. He endorses Gary Klein's premortem: before committing, the team imagines that the project has failed a year later and writes a brief history of the failure.
 
-Implication: for any estimate of cost or time, first ask what happened to similar projects and anchor on that number, then adjust for what is specific to this case.
+Implication: reference-class forecasting anchors cost and time estimates; case-specific adjustments are secondary.
 
 ## Prospect theory and loss aversion
 

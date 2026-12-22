@@ -20,7 +20,7 @@ Worked examples include the field of a point source and a vortex line so the ope
 
 The Laplacian of 1/r vanishes away from the origin, showing how singular sources hide inside seemingly empty divergence or curl statements that appear only after integrating over a small shell.
 
-Implication: classify a vector field problem by whether sources (divergence) or vortices (curl) are present before choosing scalar potentials or vector potentials.
+Implication: divergence signals sources and curl signals vortices; the choice between scalar and vector potentials follows.
 
 ## Official text
 

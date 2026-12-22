@@ -29,7 +29,7 @@ His interest is less in the famous than in how ordinary men and women negotiated
 
 The mechanism is that private behavior changes first, among people who feel isolated in their desires, until they discover that many others share them.
 
-Implication: when a moral standard seems universal, ask how many people privately depart from it.
+Implication: public moral uniformity masks private departure.
 
 ## Hefner and Playboy
 
@@ -39,7 +39,7 @@ Hefner's success made sex a respectable mass-market product and helped shift wha
 
 The mechanism is that a commercial product, by making something taboo appear normal and aspirational, can change attitudes faster than argument.
 
-Implication: watch how businesses package behaviors that were once considered shameful, since commerce often changes norms before law or opinion does.
+Implication: markets commercialize taboos and shift norms ahead of law.
 
 ## Sex and the law
 
@@ -69,7 +69,7 @@ His participation became a central part of the story around the book. Critics at
 
 The mechanism is that immersion lets a reporter see what subjects would never describe in an interview, but it also makes the reporter a participant with interests of their own.
 
-Implication: when a writer reports from inside a world, ask how being part of it shaped what the writer chose to see and tell.
+Implication: embedded reporters trade access for selective vision.
 
 ## Limits
 

@@ -16,7 +16,7 @@ Feynman introduces A so that the two magnetostatic equations are automatically s
 
 The gauge freedom is noted. Adding ∇ψ to A leaves B unchanged. The Coulomb gauge is the convenient choice for magnetostatics.
 
-Implication: when the geometry is awkward for B, compute A first and then take its curl. The circulation of A gives the flux directly.
+Implication: vector potential A simplifies awkward B geometries; B is the curl of A.
 
 ## Official text
 

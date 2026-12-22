@@ -22,7 +22,7 @@ The consequence is that a buyer of a short-dated out-of-the-money call needs thr
 
 The seller's position changes the other way: a large premium received, and a liability that shrinks only slowly while the stock and volatility can move against it.
 
-Implication: before buying any option, how long the view needs to play out is decided, and an expiration is chosen that does not require it to happen faster.
+Implication: option expirations must cover the thesis horizon or time decay overrides the view.
 
 ## Surrogate and replacement therapy
 
@@ -32,7 +32,7 @@ The requirements are strict. Delta must be high, time value a small part of the 
 
 Replacement therapy applies the same idea to shares already held: sell the stock, buy the deep call and invest the freed cash. The test is arithmetic. Time value paid, plus dividends given up, plus commissions, minus interest earned on the freed cash, is the price of capping the loss.
 
-Implication: before substituting a call for shares, that net cost is computed over the actual horizon. If it is small, the call is a hedge that frees capital; if the call is heavy with time value, it is a wasting asset bought in place of a real one.
+Implication: LEAPS versus stock compares all-in cost over the hold period; heavy time value is rent, not ownership.
 
 ## Writing LEAPS against shares and cash
 
@@ -54,7 +54,7 @@ A married put, shares and a put bought together, has the same payoff as a call. 
 
 Roth's point is that these are not separate strategies but rearrangements of two rights, linked by put-call parity, the relationship that makes long stock plus a put equivalent to a call, adjusted for interest and dividends. When two structures have the same payoff, the one to hold is the cheaper after dividends, interest and bid-ask spreads.
 
-Implication: when a position has been designed, its equivalents are found and their costs compared before choosing which to hold.
+Implication: Roth compares synthetic equivalents by all-in cost before choosing structure.
 
 ## Time is of the essence
 
@@ -64,7 +64,7 @@ The structure has a failure mode that a covered call on shares does not. Shares 
 
 Two rules follow. Keep the short strike far enough above the market that the position remains bullish rather than a ratio in disguise. And stop selling short calls once the LEAPS itself has become a short-dated option, at which point both legs run on the same fast clock.
 
-Implication: before writing a short call against a LEAPS, check that its strike is above the long call's break-even, and set the date at which the program ends.
+Implication: covered-call programs need strike above LEAPS break-even and a defined end date.
 
 ## Reducing and repairing
 
@@ -74,7 +74,7 @@ Repair is the unhappy case. The stock has fallen and the investor does not want 
 
 The same distinction governs averaging down. Buying more on a decline is rational if the reason for owning the stock is intact and only the price has changed; it enlarges a mistake if the reason has broken. Writing the purchase schedule before the decline is what separates the two.
 
-Implication: when a position goes wrong, decide first whether the thesis survives. Repair or average down only if it does.
+Implication: averaging down without a surviving thesis deepens losses on a dead idea.
 
 ## The worksheet
 
@@ -84,7 +84,7 @@ What makes the choice operational is a worksheet completed before the order: the
 
 The mechanism is discipline. A two-year position reviewed only at expiration becomes a short-dated option bought too early.
 
-Implication: write the exit conditions and the roll date before entering any options position, and review the position as its sensitivities change.
+Implication: predefined exits and roll dates prevent options positions from drifting with Greeks.
 
 ## Limits
 

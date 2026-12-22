@@ -28,7 +28,7 @@ Lynch sorts companies into six categories, because each behaves differently and 
 
 The mechanism is that a stock's prospects, risks and right selling point depend on its category. Holding a stalwart for tenbagger returns, or a cyclical as if it were a stalwart, leads to disappointment.
 
-Implication: before buying, the category a company is in is decided, and expectations and selling rules are set to match.
+Implication: Lynch's buckets set different upside and sell rules; miscategorization misprices upside.
 
 ## The perfect stock and the ones to avoid
 
@@ -38,7 +38,7 @@ The opposite is the stock to avoid: "If I could avoid a single stock, it would b
 
 The mechanism is attention. Stocks that nobody is watching can be underpriced; stocks that everybody is watching rarely are.
 
-Implication: be suspicious of the stocks everyone is talking about, and look harder at the boring ones nobody mentions.
+Implication: Lynch finds edge in neglected boring names; crowded stories are picked over.
 
 ## The two-minute drill
 
@@ -58,7 +58,7 @@ He refines the rule for dividends: add the dividend yield to the growth rate and
 
 The mechanism is that a company's value follows its earnings over time, so a fast-growing company deserves a higher multiple than a slow one, but only up to a point.
 
-Implication: never judge a price-earnings ratio on its own. Compare it with how fast the company's earnings are actually growing.
+Implication: P/E without growth rate misranks fast and slow earners.
 
 ## The cocktail party theory
 

@@ -18,7 +18,7 @@ War is a matter of life and death for a state and must be approached through car
 
 Many scholars believe the text took shape later, during the Warring States period, and may combine the work of several hands. A copy written on bamboo slips, found in a tomb at Yinqueshan in 1972, shows it was circulating by the second century BCE. Lionel Giles's English translation of 1910 remains widely read.
 
-Implication: read the book as a distilled tradition of strategic thought rather than as one general's memoir.
+Implication: Sun Tzu compiles strategic tradition, not a single campaign diary.
 
 ## Calculation before battle
 
@@ -28,7 +28,7 @@ A general who compares their own side with the enemy's on each factor, in the te
 
 The mechanism is that most outcomes are decided by conditions that exist before the fighting starts, so the decisive work is done in assessment, not on the battlefield.
 
-Implication: before any contest, the position is compared honestly against the opponent's on each factor that matters. The contest is not begun if the comparison is unfavorable.
+Implication: unfavorable strategic comparisons counsel against opening a contest.
 
 ## Winning without fighting
 
@@ -38,7 +38,7 @@ He is equally concerned with cost. An army in the field drains the state's treas
 
 The mechanism is that fighting destroys resources on both sides, so the victor who wins by maneuver keeps what the victor who wins by battle loses.
 
-Implication: in any conflict, ways to make the opponent's plan fail are looked for first, before a direct fight is contemplated. The cost of a long struggle is counted even if a win is expected.
+Implication: Sun Tzu prioritizes defeating plans cheaply; expected wins still carry prolonged-war costs.
 
 ## Deception
 

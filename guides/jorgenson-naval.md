@@ -18,7 +18,7 @@ Naval Ravikant is an entrepreneur and investor, a co-founder of the review site 
 
 Eric Jorgenson, a product strategist and writer, compiled Ravikant's tweets, podcasts, essays and interviews from about a decade into *The Almanack of Naval Ravikant*, published in 2020 with a foreword by Tim Ferriss. The book was released free online as well as in print and has sold more than a million copies. Jorgenson says it is not a how-to book but a collection of Ravikant's thinking, arranged in two parts: wealth and happiness.
 
-Implication: it is a collection of principles to test against experience, not a step-by-step plan.
+Implication: Naval's aphorisms are filters on experience, not a sequential manual.
 
 ## Wealth, not money or status
 
@@ -38,7 +38,7 @@ Such knowledge, he argues, is found by pursuing what you are genuinely curious a
 
 The mechanism is that knowledge rooted in your particular interests and abilities is scarce, and scarcity is what the market pays for.
 
-Implication: the work that comes naturally but seems hard to others is the place to build skills.
+Implication: Naval's leverage sits where personal ease meets others' struggle.
 
 ## Leverage and accountability
 
@@ -70,7 +70,7 @@ He discusses meditation and other practices for quieting the mind and attending 
 
 The mechanism is that happiness depends less on what one has than on the gap between what one has and what one wants, and that gap can be closed from either side.
 
-Implication: before pursuing a new goal, the dissatisfaction agreed to until it is reached is noticed, and the price is weighed.
+Implication: new goals trade present dissatisfaction for deferred satisfaction; the price is built in.
 
 ## Limits
 

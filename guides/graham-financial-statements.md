@@ -19,7 +19,7 @@ The book is organized as a tour of the statements. It takes the balance sheet it
 
 The mechanism is that statements record what has actually happened to a company's money, while prices and forecasts record what people expect. Expectations change quickly; the record changes slowly and is harder to fake.
 
-Implication: before judging a stock by its price or its prospects, read its statements for several years and form a view of what the business has actually done.
+Implication: multi-year statements reveal what a business did, not what its price implies.
 
 ## Working capital and the current ratio
 
@@ -29,7 +29,7 @@ The current ratio, current assets divided by current liabilities, is their main 
 
 The mechanism is that a company fails not when it is unprofitable but when it cannot pay what it owes as it falls due. Working capital is the buffer between operations and default.
 
-Implication: check a company's current position before anything else. A thin or shrinking margin of current assets over current liabilities is a warning, however good the earnings look.
+Implication: thin current-ratio margins warn of distress even when earnings look strong.
 
 ## Book value and its distortions
 
@@ -39,7 +39,7 @@ Net current asset value, current assets less all liabilities, is a stricter meas
 
 The mechanism is that balance sheet figures depend on accounting choices made by management. The reader must adjust them to see what the assets are really worth.
 
-Implication: never take book value at face value. Ask what the assets would fetch, and treat net current assets as the most conservative floor.
+Implication: liquidated asset value, not book labels, set conservative floors.
 
 ## Intangibles and earning power
 
@@ -57,7 +57,7 @@ For bonds and preferred stocks, the question is not growth but safety: whether t
 
 The mechanism is that coverage measures the cushion between earnings and obligations. The more variable a company's earnings, the larger the cushion it needs.
 
-Implication: before buying a company's bonds or preferred stock, check that its average earnings cover the fixed charges several times over, with a larger margin the less stable the business.
+Implication: bond safety needs earnings coverage of fixed charges scaled to business stability.
 
 ## Limits
 

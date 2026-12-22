@@ -31,7 +31,7 @@ Clay himself is not exempt. When Blair hits a coyote on the road, he watches it 
 
 The mechanism is saturation. People who have had every pleasure and stimulation available to them need ever more extreme experiences to feel anything, and lose the capacity to respond to suffering as suffering.
 
-Implication: be wary of a habit of treating others' suffering as something to watch. Repeated exposure without response dulls the capacity to respond at all.
+Implication: spectatorship of suffering dulls response; repeated watching without action erodes moral reflex.
 
 ## Julian
 

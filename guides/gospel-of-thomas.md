@@ -20,7 +20,7 @@ A complete copy in Coptic was found in 1945 near Nag Hammadi in Egypt, among a c
 
 Scholars debate its date, with proposals ranging from the mid-first century to the late second, and whether its sayings are independent of the canonical gospels. About half have parallels in Matthew, Mark and Luke.
 
-Implication: read it as a window into how some early Christians understood Jesus, as a teacher of wisdom rather than chiefly as the subject of a story.
+Implication: Thomas presents Jesus as wisdom teacher more than narrative protagonist.
 
 ## Seeking
 
@@ -30,7 +30,7 @@ The second describes the process. The seeker should keep seeking until finding; 
 
 The mechanism is that real understanding disrupts what a person thought they knew before it brings clarity, so the discomfort of seeking is a sign of progress rather than failure.
 
-Implication: when an idea unsettles, keep going rather than retreating. The trouble may be the passage to understanding.
+Implication: unsettling sayings in Thomas mark passages to understanding, not stops.
 
 ## The kingdom within and without
 
@@ -42,7 +42,7 @@ In this view, the kingdom is not a future event or a distant place but a present
 
 The mechanism is that what people expect to find in the future or elsewhere distracts them from what is already before them.
 
-Implication: before looking for meaning in some future change, the question is what is being missed in the present.
+Implication: future-reward language distracts from present insight in the sayings.
 
 ## Know yourself
 

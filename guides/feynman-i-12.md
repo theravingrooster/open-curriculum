@@ -17,7 +17,7 @@ Feynman catalogs dependences on r, v, and constants such as charge or spring sti
 
 He remarks that at atomic scales trajectories blur and forces at instants cease to be the right description; quantum amplitudes replace the classical force law.
 
-Implication: classify each force as conservative or not and note v-dependence before integrating F = ma; that decides whether potential-energy bookkeeping covers the whole motion.
+Implication: conservative versus velocity-dependent forces determine whether potential-energy bookkeeping covers the whole trajectory.
 
 ## Official text
 

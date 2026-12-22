@@ -16,7 +16,7 @@ Feynman introduces the method of images with the classic problem of a point char
 
 The uniqueness theorem guarantees that this is the only solution. Once the boundary condition is satisfied, no other potential can satisfy Laplace's equation in the same region. The same logic applies to a point charge outside a grounded sphere.
 
-Implication: when a conductor is present, look for a set of image charges that reproduce the required potential on the conductor. The uniqueness theorem then certifies the answer.
+Implication: image charges that satisfy conductor boundary conditions yield the unique electrostatic solution.
 
 ## Official text
 

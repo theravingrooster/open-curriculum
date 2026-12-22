@@ -16,7 +16,7 @@ Feynman summarizes experiments on color matching: an observer adjusts three ligh
 
 He distinguishes physiological facts from artistic conventions: magenta is a perceptual mixture even though it is not a single wavelength on the spectrum. He mentions color blindness tests and why red-green confusion is common. The chapter does not derive the optics of the eye in detail; it assumes spectra from the preceding radiation chapters and asks what the retina measures.
 
-Implication: to predict whether two lights look the same, compare their integrals against the three cone sensitivity curves, not wavelength by wavelength.
+Implication: metameric matches follow integrals over cone sensitivity curves, not wavelength-by-wavelength equality.
 
 ## Official text
 

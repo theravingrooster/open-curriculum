@@ -16,7 +16,7 @@ Feynman models an atom as a driven charge oscillator and computes the field it r
 
 Near a resonance ω₀ the phase shift changes rapidly, so n(ω) varies across the spectrum (dispersion), foreshadowing blue sky and sunset colors through frequency-dependent scattering.
 
-Implication: when n differs from unity or varies with ω, look for resonant bound charges whose delayed reradiation adds coherently in the direction of propagation.
+Implication: dispersion and n(ω)≠1 imply resonant bound charges whose delayed reradiation adds coherently along propagation.
 
 ## Official text
 

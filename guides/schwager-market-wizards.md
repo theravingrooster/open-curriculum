@@ -39,7 +39,7 @@ In the *Little Book*, Schwager makes two lessons of this: failure is not predict
 
 The mechanism is learning. Early losses are how traders discover what does not suit them, provided the losses are survivable.
 
-Implication: judge a trading approach over many trades, not the last few. Treat each loss as data about the method, and treat a refusal to take a loss as the real danger.
+Implication: edge appears over series; refusing losses destroys the method faster than losses do.
 
 ## Everybody gets what they want
 
@@ -49,7 +49,7 @@ The series repeatedly finds that psychology decides results. Seykota's chapter t
 
 The mechanism is that decisions driven by emotion serve the emotion, not the account. A trader who notices those impulses can choose not to act on them.
 
-Implication: before each trade, what is wanted from it besides profit is asked. If the answer is relief, excitement or proof that one was right, the size is reduced or the trade is not taken.
+Implication: trades sought for emotional relief are mis-sized by definition.
 
 ## The shape of an exceptional record
 
@@ -59,7 +59,7 @@ The later volumes extend the search to people with no public profile. *Unknown M
 
 The mechanism Schwager points to is that high returns alone can come from luck or leverage, but high returns with shallow drawdowns, sustained for years, are much harder to produce by chance. He uses risk-adjusted measures such as the Sortino ratio, which compares return with downside volatility, to rank them.
 
-Implication: when judging a trader, a fund or one's own results, the worst drawdown and the consistency of returns are examined, not only the average return.
+Implication: drawdown depth and return consistency matter more than average return for survival.
 
 ## Limits
 

@@ -20,7 +20,7 @@ His framework is organized around four Darwinian modules. Survival covers food a
 
 Saad later became a prominent public commentator, and his book *The Parasitic Mind* (2020) turned to political and cultural criticism.
 
-Implication: when explaining a purchase, which of the four drives it serves is the question.
+Implication: Saad's four-drive frame classifies purchases by survival, reproduction, kin, or status.
 
 ## Survival and appetite
 
@@ -40,7 +40,7 @@ His own research tested one version of the idea. In a 2009 study with John Vonga
 
 The mechanism is that goods which are expensive and visible work as signals precisely because they are costly, so only those with resources can display them.
 
-Implication: when a purchase seems wildly beyond its practical value, ask whom it is meant to impress.
+Implication: conspicuous waste signals status targets more than practical use.
 
 ## Hormones and spending
 
@@ -70,7 +70,7 @@ The subtitle's pornography points to one of his themes: products consumed mainly
 
 The mechanism is that markets select for content that appeals to evolved preferences, so what sells widely is evidence about human nature.
 
-Implication: when a type of story or product sells across many cultures, look for the universal human preference it satisfies.
+Implication: cross-cultural hits tap evolved preferences, not local fashion alone.
 
 ## Against the blank slate
 
@@ -80,7 +80,7 @@ Saad argues that consumers arrive with evolved preferences that advertising can 
 
 The mechanism is that a theory which treats preferences as purely learned cannot explain why the same preferences appear across cultures and even in other species.
 
-Implication: when explaining a consumer trend, look for the evolved preference beneath the cultural surface before assuming it was created by advertising.
+Implication: durable trends usually ride innate preferences; ads amplify rather than invent them.
 
 ## Limits
 

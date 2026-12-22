@@ -16,7 +16,7 @@ Feynman analyzes Polaroid sheets with a pile-of-plates model: long conducting st
 
 He shows how quarter-wave plates retard one linear component by 90° to convert linear to circular polarization, used in some optical instruments. Crystals such as calcite are described as having different binding along different axes, giving two indices and two refraction angles. The chapter ties scattering: light scattered through 90° from unpolarized incident light is linearly polarized.
 
-Implication: to predict intensity through polarizers or at a reflecting surface, resolve the field into components parallel and perpendicular to the plane of incidence and apply the corresponding transmission or Fresnel coefficients.
+Implication: polarizer and Fresnel intensities come from field components parallel and perpendicular to the plane of incidence, not from scalar sums.
 
 ## Official text
 

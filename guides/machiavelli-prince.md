@@ -20,7 +20,7 @@ His method is announced in chapter 15. Many writers, he says, have imagined repu
 
 The mechanism is that a ruler surrounded by people who are not good, and who acts as if they were, will be defeated by them.
 
-Implication: judge political and organizational strategies by their actual results, not by how they would work if everyone behaved well.
+Implication: Machiavelli scores strategies by outcomes under real vice, not ideal virtue.
 
 ## Virtù and fortune
 
@@ -80,7 +80,7 @@ A prince need not have the conventional virtues of mercy, faith, integrity, huma
 
 In chapter 19 the Roman emperor Septimius Severus illustrates the combination: a fierce lion and a cunning fox, feared and respected by all and not hated by the army.
 
-Implication: in competitive settings, expect others to break agreements that no longer serve them, and do not let a reputation for virtue depend on refusing to act.
+Implication: in competitive settings, partners abandon agreements when interests shift; a reputation for virtue cannot survive if it forbids necessary defense.
 
 ## Fortune
 

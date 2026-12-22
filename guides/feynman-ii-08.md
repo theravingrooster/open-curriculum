@@ -16,7 +16,7 @@ Feynman starts from the work done in bringing charges together and rewrites the 
 
 The localization is subtle. The integral of (ε₀/2)E² gives the right total energy, but one cannot point to a cubic centimeter and say that the energy in it is precisely that amount; different rearrangements of the same integral are possible. The total is unambiguous.
 
-Implication: when computing the force on a charged conductor, it is often easier to compute the change in field energy under a virtual displacement than to integrate the surface force directly.
+Implication: virtual work on field energy can replace direct surface integration for conductor forces.
 
 ## Official text
 

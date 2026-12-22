@@ -18,7 +18,7 @@ He then identifies temperature with the average energy per molecule that reprodu
 
 He notes that real gases deviate when molecules are dense enough to interact for extended periods, but the ideal law still anchors estimates for room-temperature air and explains why pressure rises when a sealed jar is heated.
 
-Implication: predict pressure or temperature changes in a dilute gas from changes in molecular speed or number density without invoking caloric fluids.
+Implication: pressure and temperature in a dilute gas track molecular speed and number density; caloric fluids add no explanatory power.
 
 ## Official text
 

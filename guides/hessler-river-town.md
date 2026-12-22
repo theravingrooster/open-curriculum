@@ -19,7 +19,7 @@ The book follows his gradual change of position. At first he is an object of cur
 
 The mechanism is that language is not only a means of communication but a means of belonging. Speaking Chinese let him enter conversations, friendships and arguments that were closed to him as a foreigner who needed an interpreter.
 
-Implication: to understand a place, its language is learned well enough to be wrong in it, and the stay is long enough for people to stop performing.
+Implication: place knowledge requires fluent enough language to err in it and a stay long enough for performance to drop; Hessler's method depends on both.
 
 ## Shakespeare with Chinese characteristics
 
@@ -29,7 +29,7 @@ Yet the students' responses were also inventive and personal. Asked to write abo
 
 The mechanism is that people absorb the frameworks they are taught and then use them creatively, combining official language with their own humor and culture.
 
-Implication: do not mistake the official vocabulary people use for the whole of what they think. Watch what they do with it.
+Implication: official vocabulary understates private belief; behavior with words reveals the gap.
 
 ## History in the classroom
 
@@ -49,7 +49,7 @@ The book records how this changed. As Hessler spoke more Chinese, became known i
 
 The mechanism is that much of the hostility was a response to strangeness rather than to the person. Familiarity, repeated contact and the ability to answer back in the local language reduced it.
 
-Implication: when one is the outsider, initial hostility is a reaction to strangeness. Patience and presence change it.
+Implication: Hessler's Fuling hostility eases with sustained presence, not argument.
 
 ## The marks of the revolution
 
@@ -59,7 +59,7 @@ These lives show a country in transition: families that had survived political c
 
 The mechanism is that the revolution's violence did not disappear when the policies changed; it remained in family memories, but people adapted and moved on with remarkable pragmatism.
 
-Implication: in a country that has lived through upheaval, expect ordinary people to carry its history privately while getting on with practical life.
+Implication: post-upheaval populations carry private historical weight under practical surfaces.
 
 ## The river and the dam
 
@@ -69,7 +69,7 @@ For Hessler, the dam stood for the scale and confidence of a state that could re
 
 The mechanism is that a state focused on growth and national strength treats the losses of particular places as acceptable costs.
 
-Implication: when judging a great development project, look for what it will erase as well as what it will build.
+Implication: development projects destroy communities and histories as well as creating infrastructure.
 
 ## Limits
 

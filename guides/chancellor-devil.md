@@ -18,7 +18,7 @@ His argument, in the description of *Kirkus Reviews*, is that speculation is com
 
 The mechanism is that the desire to get rich quickly, and the fear of missing out as others do, are permanent features of human nature. Whenever markets offer the chance, some people take it, and their success draws in others.
 
-Implication: assume that speculation will recur in any market where prices can rise quickly. The question is never whether a mania will come, but how to recognize one while it is happening.
+Implication: manias recur wherever prices can rise quickly; recognition during the boom, not prevention in advance, is the recurring problem.
 
 ## New eras
 
@@ -38,7 +38,7 @@ The pattern across these figures is that the same personality, bold, persuasive 
 
 The mechanism is that booms reward exactly the traits that later cause ruin: risk-taking, leverage and confidence in one's own exceptional judgment.
 
-Implication: be wary of the figures a boom celebrates. The qualities that make them successful in a rising market are the ones that magnify losses when it turns.
+Implication: boom heroes amplify losses on the way down because the traits that thrive in a rising market overextend in a falling one.
 
 ## Doubting efficient markets
 
@@ -48,7 +48,7 @@ His epilogue, "The Case of the Rogue Economists," turns to Long-Term Capital Man
 
 The mechanism is that markets are made of people, whose collective behavior can push prices far from value and keep them there longer than models or rational traders expect.
 
-Implication: do not assume that a price is right because a market set it, and do not trust a model that assumes markets behave the way they have recently behaved.
+Implication: market prices embed recent behavior; models fit to the latest regime misprice the turn.
 
 ## Regulation and its limits
 
@@ -56,7 +56,7 @@ Chancellor closes by describing speculation as an anarchic force. After each cra
 
 The mechanism is that regulation is written for the last crisis, while speculation moves to whatever is new and unregulated.
 
-Implication: do not rely on regulation to prevent the next mania. The protection that lasts is personal: recognizing the signs and refusing to join.
+Implication: regulation rarely prevents the next mania; the durable defense is recognizing speculative signs, not trusting new rules.
 
 ## Limits
 

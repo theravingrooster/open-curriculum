@@ -53,7 +53,7 @@ He has since built much of his public life around the idea, organizing endurance
 
 The mechanism is that people who seek out difficulty rather than avoiding it stop treating obstacles as reasons to stop.
 
-Implication: the relationship to difficulty can be changed. Seeking it out on purpose makes the hard things that cannot be avoided weigh less.
+Implication: chosen difficulty reframes unavoidable hardship in Itzler's arc with the SEAL.
 
 ## The SEAL
 
@@ -63,7 +63,7 @@ Itzler presents him as a figure of almost mythic toughness: intense, uncompromis
 
 The mechanism is that a person who has pushed through extreme hardship can serve as living proof that limits are further away than they seem.
 
-Implication: learn from people who have tested their limits, but recognize that their path, including its injuries, may not be one to copy whole.
+Implication: extreme performers demonstrate upper bounds, not default training plans.
 
 ## Limits
 

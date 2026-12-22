@@ -14,7 +14,7 @@ Mechanical motion is specified by position as a function of time, and velocity a
 
 The chapter defines the symbols that appear in every later example: differentiate position to get velocity, differentiate again for acceleration, and recognize that the operations run in reverse when recovering position from acceleration. Feynman notes that many motions look complicated only because x(t) is a nonlinear function, not because the definitions themselves are obscure.
 
-Implication: before invoking forces, write explicit functions for x(t), v(t), and a(t) so signs and components are clear when dynamics is added in the next chapter.
+Implication: kinematics fixes x(t), v(t), and a(t) before forces enter; ambiguous signs propagate through dynamics.
 
 ## Official text
 

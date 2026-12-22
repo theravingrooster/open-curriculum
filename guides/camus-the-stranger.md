@@ -21,7 +21,7 @@ Its narrator, Meursault, is a clerk in Algiers, then part of French-ruled Algeri
 
 Meursault is not cruel. He simply reports what he feels, which is often very little, and declines to claim feelings he does not have. When Marie asks whether he loves her, he says it doesn't mean anything but that he probably doesn't. When she asks him to marry her, he says it makes no difference to him, but he will if she wants.
 
-Implication: notice how much of ordinary life consists of saying what is expected rather than what is true.
+Implication: ordinary life runs on expected speech rather than truthful speech; Meursault's offense is refusing the script.
 
 ## The killing
 
@@ -45,7 +45,7 @@ Camus later summed up the novel, in a preface for an American edition, as the st
 
 The mechanism is that a court, like a society, needs a story that makes a crime intelligible, and when the accused will not supply one, it constructs one from the defendant's character.
 
-Implication: be wary when judgment of a person rests on whether they showed the expected emotions.
+Implication: courts and communities punish people who withhold expected grief; emotional display becomes evidence of guilt or innocence.
 
 ## The chaplain
 

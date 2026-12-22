@@ -42,7 +42,7 @@ His model of a better approach is anesthesiology, which from the 1970s studied i
 
 He also examines the opposite problem: doctors who decline. "Hank Goodman," a pseudonym, was an excellent orthopedic surgeon whose judgment deteriorated, partly through depression, until he was treating serious infections with pills instead of surgery. His colleagues were slow to act. The medical profession, Gawande argues, has weak mechanisms for confronting colleagues who are failing.
 
-Implication: when errors recur, redesign the process rather than blaming the person. And when a colleague's performance is declining, act early, because no one else will.
+Implication: recurring errors implicate process design; declining colleagues need early intervention because institutions defer.
 
 ## Mystery and uncertainty
 
@@ -52,7 +52,7 @@ In "The Case of the Red Leg," a young woman's swollen leg looks like an ordinary
 
 He laments the decline of the autopsy, which once revealed how often diagnoses were wrong. And in "Whose Body Is It, Anyway?" he argues that patients often want competence and kindness from their doctors more than the burden of making every decision themselves.
 
-Implication: treat medical decisions as judgments under uncertainty. Ask what the doctor does not know, as well as what they recommend.
+Implication: medical decisions carry irreducible uncertainty; ignorance on both sides shapes outcomes.
 
 ## Diligence
 
@@ -62,7 +62,7 @@ What worked, at the veterans' hospital in Pittsburgh, was an approach called pos
 
 The same theme runs through his account of American military surgery in Iraq and Afghanistan. About 10 percent of wounded soldiers died, compared with about 24 percent in Vietnam. Gawande examines how military surgeons achieved this, and presents it as an improvement in how care was organized rather than a technological breakthrough.
 
-Implication: before seeking a new technique, ask whether the simple, known practices are being done every time. Ask the people doing the work how to make them reliable.
+Implication: failures often trace to skipped basics, not missing gadgets; frontline workers see reliability gaps first.
 
 ## Measuring performance
 
@@ -70,7 +70,7 @@ Gawande argues that measurement drives improvement. In "The Score," he describes
 
 In "The Bell Curve," he examines centers treating cystic fibrosis, whose results were published by the national foundation. The results formed a bell curve. A respected center in Cincinnati turned out to be merely average. At the top was Warren Warwick's center in Minneapolis, whose patients survived to a median age of 47, against a national average of 33, because Warwick pursued every small improvement in lung function with relentless intensity.
 
-Implication: find out where your performance sits on the curve. Without honest measurement, every practitioner assumes they are above average.
+Implication: without measurement, practitioners cluster above the true median on skill curves.
 
 ## Ingenuity and the positive deviant
 
