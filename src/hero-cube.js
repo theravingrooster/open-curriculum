@@ -516,7 +516,7 @@ function start() {
     const w = window.innerWidth;
     const h = window.innerHeight;
     const wide = w >= 1100;
-    hero.layout(w, h, { heightFraction: wide ? 0.62 : 0.52, centerX: 0.5, centerY: 0.55 });
+    hero.layout(w, h, { heightFraction: wide ? 0.62 : 0.52, centerX: 0.5, centerY: wide ? 0.58 : 0.55 });
   };
   size();
   hero.render();

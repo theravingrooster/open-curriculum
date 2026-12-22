@@ -59,8 +59,60 @@ const trackHref = (t, prefix) => `${prefix}tracks/${t.id}.html`;
 function bookItem(b, prefix) {
   const inner = `<span class="title">${esc(b.title)}</span><span class="who">${esc(b.author)}</span>`;
   return isPublished(b)
-    ? `<li><a href="${guideHref(b, prefix)}">${inner}</a></li>`
+    ? `<li><a href="${guideHref(b, prefix)}" data-reading-slug="${esc(b.slug)}">${inner}</a></li>`
     : `<li><span class="row">${inner}</span></li>`;
+}
+
+function publishedSlugsInTrack(trackId) {
+  return booksInTrack(trackId).filter(isPublished).map((b) => b.slug);
+}
+
+function tagReadingLinks(html) {
+  return html.replace(/href="readings\/([a-z0-9-]+)\.html"/g, 'href="readings/$1.html" data-reading-slug="$1"');
+}
+
+const PROGRESS_SCRIPT = '\n  <script src="progress.js" defer></script>';
+const PROGRESS_SCRIPT_NESTED = '\n  <script src="../progress.js" defer></script>';
+
+const bookNavOverrides = new Map([
+  ['feynman-lectures-1', { next: 'feynman-i-01' }],
+  ['feynman-lectures-2', { prev: 'feynman-lectures-1', next: 'feynman-ii-01' }],
+  ['feynman-lectures-3', { prev: 'feynman-lectures-2', next: 'feynman-iii-01' }],
+  ['feynman-i-01', { prev: 'feynman-lectures-1' }],
+]);
+
+function readingNeighbors(b) {
+  const primary = trackById.get(b.tracks[0]);
+  const list = booksInTrack(primary.id).filter(isPublished);
+  const idx = list.findIndex((x) => x.slug === b.slug);
+  let prev = idx > 0 ? list[idx - 1] : null;
+  let next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+  const ov = bookNavOverrides.get(b.slug);
+  if (ov) {
+    if ('prev' in ov) prev = ov.prev ? bookBySlug.get(ov.prev) : null;
+    if ('next' in ov) next = ov.next ? bookBySlug.get(ov.next) : null;
+  }
+  return { prev, next, primary };
+}
+
+function readToggle(slug) {
+  return `<button type="button" class="read-toggle" data-reading-slug="${esc(slug)}" aria-pressed="false">Mark read</button>`;
+}
+
+function guideNavHtml(prev, next) {
+  const prevCell = prev
+    ? `<div class="guide-nav-cell guide-nav-prev"><span class="guide-nav-kicker">← Previous</span><a href="${prev.slug}.html">${esc(prev.title)}</a></div>`
+    : '<div class="guide-nav-cell guide-nav-prev"></div>';
+  const nextCell = next
+    ? `<div class="guide-nav-cell guide-nav-next"><span class="guide-nav-kicker">Next →</span><a href="${next.slug}.html">${esc(next.title)}</a></div>`
+    : '<div class="guide-nav-cell guide-nav-next"></div>';
+  return `
+    <nav class="guide-nav" aria-label="Continue reading">
+      <div class="guide-nav-grid">
+${prevCell}
+${nextCell}
+      </div>
+    </nav>`;
 }
 
 const NAV = [
@@ -111,11 +163,14 @@ const SITE = 'The Open Curriculum';
 const pages = new Map();
 
 const trackCards = `<div class="tracks">
-${tracks.map((t) => `        <a class="track" href="${trackHref(t, '')}">
+${tracks.map((t) => {
+  const slugs = publishedSlugsInTrack(t.id).join(',');
+  return `        <a class="track" href="${trackHref(t, '')}" data-track-slugs="${slugs}">
           <div class="n">${t.label}</div>
           <h3>${esc(t.name)}</h3>
           <p>${esc(t.description)}</p>
-        </a>`).join('\n')}
+        </a>`;
+}).join('\n')}
       </div>`;
 
 function splitAuthors(field) {
@@ -245,6 +300,8 @@ const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
   return vars[k];
 });
 
+const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.test(b.slug)).map((b) => b.slug).join(',');
+
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — Real knowledge, no diploma required`, active: 'home',
     head: '\n  <script src="tracks.js" defer></script>\n  <script src="marquee.js" defer></script>' },
@@ -253,7 +310,18 @@ const STATIC_PAGES = [
 ];
 for (const p of STATIC_PAGES) {
   if (!fs.existsSync(path.join(ROOT, 'pages', p.src))) continue;
-  pages.set(p.src, layout({ title: p.title, active: p.active, head: p.head || '', body: fill(read(`pages/${p.src}`)) }));
+  let head = p.head || '';
+  let body = fill(read(`pages/${p.src}`));
+  if (p.src === 'science.html') {
+    body = tagReadingLinks(body);
+    body = body.replace(
+      '<h1>The Feynman Lectures on Physics</h1>',
+      `<h1>The Feynman Lectures on Physics <span class="reading-progress-counter" data-track-slugs="${scienceReadingSlugs}"></span></h1>`,
+    );
+    head += PROGRESS_SCRIPT;
+  }
+  if (p.src === 'index.html') head += PROGRESS_SCRIPT;
+  pages.set(p.src, layout({ title: p.title, active: p.active, head, body }));
 }
 
 // ---------- library ----------
@@ -261,7 +329,7 @@ for (const p of STATIC_PAGES) {
 pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
-  head: '\n  <script src="library.js" defer></script>',
+  head: '\n  <script src="library.js" defer></script>' + PROGRESS_SCRIPT,
   body: `
   <div class="hero">
     <div class="wrap">
@@ -311,16 +379,18 @@ tracks.forEach((t, i) => {
   const prev = tracks[i - 1];
   const next = tracks[i + 1];
   const list = booksInTrack(t.id);
+  const trackSlugs = publishedSlugsInTrack(t.id).join(',');
   const levels = [...new Set(list.map((b) => b.level))];
   pages.set(`tracks/${t.id}.html`, layout({
     title: `${t.label} — ${t.name} — ${SITE}`,
     prefix: '../',
     active: 'library',
+    head: PROGRESS_SCRIPT_NESTED,
     body: `
   <div class="hero">
     <div class="wrap">
       <p class="kicker">${t.label}</p>
-      <h1>${esc(t.name)}</h1>
+      <h1>${esc(t.name)} <span class="reading-progress-counter" data-track-slugs="${trackSlugs}"></span></h1>
       <p class="lede">${esc(t.description)}</p>
     </div>
   </div>
@@ -401,15 +471,57 @@ function inline(s, ctx) {
     .replace(/(^|[^\*\w])\*([^\*\n]+)\*(?![\*\w])/g, '$1<em>$2</em>');
 }
 
+function stripMdHeading(s) {
+  return s
+    .replace(/\[\[([a-z0-9-]+)\]\]/g, (_, slug) => (bookBySlug.get(slug)?.title || slug))
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .trim();
+}
+
+function headingSlug(text, used) {
+  let base = text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'section';
+  let slug = base;
+  let n = 2;
+  while (used.has(slug)) slug = `${base}-${n++}`;
+  used.add(slug);
+  return slug;
+}
+
+function buildToc(toc) {
+  if (toc.length < 3) return '';
+  const items = toc.map(({ id, label }) => `        <li><a href="#${esc(id)}">${esc(label)}</a></li>`).join('\n');
+  return `
+    <nav class="guide-toc" aria-label="Contents">
+      <div class="guide-toc-kicker">Contents</div>
+      <ol class="guide-toc-list">
+${items}
+      </ol>
+    </nav>
+    <details class="guide-toc-mobile">
+      <summary>Contents</summary>
+      <ol class="guide-toc-list">
+${items}
+      </ol>
+    </details>`;
+}
+
 function markdown(src, ctx) {
   const out = [];
+  const toc = [];
+  const usedIds = new Set();
   const blocks = src.replace(/\r/g, '').trim().split(/\n\s*\n/);
   for (const block of blocks) {
     const lines = block.split('\n');
     if (lines[0].startsWith('### ')) {
-      out.push(`<h3>${inline(lines[0].slice(4), ctx)}</h3>`);
+      const plain = stripMdHeading(lines[0].slice(4));
+      const id = headingSlug(plain, usedIds);
+      out.push(`<h3 id="${id}">${inline(lines[0].slice(4), ctx)}</h3>`);
     } else if (lines[0].startsWith('## ')) {
-      out.push(`<h2>${inline(lines[0].slice(3), ctx)}</h2>`);
+      const plain = stripMdHeading(lines[0].slice(3));
+      const id = headingSlug(plain, usedIds);
+      out.push(`<h2 id="${id}">${inline(lines[0].slice(3), ctx)}</h2>`);
+      toc.push({ id, label: plain });
     } else if (lines.every((l) => l.startsWith('- '))) {
       out.push('<ul>');
       for (const l of lines) out.push(`<li>${inline(l.slice(2), ctx)}</li>`);
@@ -418,31 +530,35 @@ function markdown(src, ctx) {
       out.push(`<p>${inline(lines.join(' '), ctx)}</p>`);
     }
   }
-  return out.join('\n');
+  return { html: out.join('\n'), toc };
 }
 
 books.filter(isPublished).forEach((b) => {
   const src = read(b.guidePath);
-  const body = markdown(src, b.guidePath);
+  const { html: guideBody, toc } = markdown(src, b.guidePath);
+  const tocHtml = buildToc(toc);
   const tracksOf = b.tracks.map((id) => trackById.get(id));
-  const primary = tracksOf[0];
-  const list = booksInTrack(primary.id).filter(isPublished);
-  const idx = list.findIndex((x) => x.slug === b.slug);
-  const prev = list[idx - 1];
-  const next = list[idx + 1];
+  const { prev, next } = readingNeighbors(b);
   pages.set(`readings/${b.slug}.html`, layout({
     title: `${b.title} — ${SITE}`,
     prefix: '../',
     active: 'library',
+    head: PROGRESS_SCRIPT_NESTED,
     body: `
-  <article class="reading wrap">
+  <article class="reading wrap" data-reading-page="${esc(b.slug)}">
     <p class="kicker">${tracksOf.map((t) => `<a href="../tracks/${t.id}.html">${t.label} — ${esc(t.name)}</a>`).join(' · ')}</p>
     <h1>${esc(b.title)}</h1>
-    <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
-${body}
+    <div class="reading-meta">
+      <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
+      ${readToggle(b.slug)}
+    </div>
+${tocHtml}
+    <div class="guide-body">
+${guideBody}
+    </div>
+    ${readToggle(b.slug)}
+${guideNavHtml(prev, next)}
   </article>`,
-    footer: `${prev ? `<a href="${prev.slug}.html">← ${esc(prev.title)}</a>` : `<span>Start of ${esc(primary.name)}</span>`}
-      ${next ? `<a href="${next.slug}.html">Next: ${esc(next.title)} →</a>` : ''}`,
   }));
 });
 
