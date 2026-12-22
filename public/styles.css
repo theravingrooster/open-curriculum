@@ -339,7 +339,7 @@ h2 {
 }
 .marquee .author img,
 .marquee .initials { transition: filter 0.4s ease, color 0.3s ease, text-shadow 0.3s ease; }
-.hero-art ~ section .marquee .author:hover .name,
+.hero:has(.hero-art) ~ section .marquee .author:hover .name,
 .marquee .author:hover .name,
 .marquee .author:focus-within .name {
   color: var(--ink);
@@ -355,7 +355,8 @@ h2 {
   .marquee-set[aria-hidden="true"] { display: none; }
 }
 
-/* Home page background object. Fixed, behind everything, never takes part in layout. */
+/* Home page background object. On desktop: fixed behind the page. On mobile: in-flow
+   after the CTA so it does not sit under the headline. */
 .hero-art {
   position: fixed;
   inset: 0;
@@ -389,24 +390,18 @@ h2 {
     background-position: calc(50vw - 28.9vh) calc(55vh - 28.9vh);
   }
 }
-@media (max-width: 720px) {
-  .hero-art canvas { display: none; }
-  .hero-art, .hero-art--static {
-    --hero-opacity: 0.5;
-    opacity: var(--hero-opacity);
-    background: url("assets/hero-static.webp") no-repeat 50% 60% / min(100vw, 62vh) auto;
-  }
-}
 
-/* Home page text sits over the centred diamond: a soft dark halo behind each line keeps it
-   readable where it crosses a lit face. */
-.hero-art ~ .hero,
-.hero-art ~ section {
-  text-shadow: 0 0 2px #080808, 0 0 6px #080808, 0 0 14px rgba(8, 8, 8, 0.9), 0 0 28px rgba(8, 8, 8, 0.7);
+/* Home page text sits over the centred diamond on desktop: a soft dark halo behind each
+   line keeps it readable where it crosses a lit face. */
+@media (min-width: 721px) {
+  .hero:has(.hero-art),
+  .hero:has(.hero-art) ~ section {
+    text-shadow: 0 0 2px #080808, 0 0 6px #080808, 0 0 14px rgba(8, 8, 8, 0.9), 0 0 28px rgba(8, 8, 8, 0.7);
+  }
+  .hero:has(.hero-art) .btn:not(.ghost) { text-shadow: none; }
 }
-.hero-art ~ .hero .btn:not(.ghost) { text-shadow: none; }
 /* No rule under the home hero: it cut straight across the diamond. */
-.hero-art ~ .hero { border-bottom: 0; }
+.hero:has(.hero-art) { border-bottom: 0; }
 
 ul.credits { padding-left: 1.2rem; }
 ul.credits .title { font-weight: 600; }
@@ -650,11 +645,106 @@ footer.site .wrap {
   .points { grid-template-columns: 1fr; }
 }
 @media (max-width: 720px) {
-  nav a { margin-left: 0.65rem; }
-  .readings a, .readings .row, .toc-list a, .toc-list .row { grid-template-columns: 1fr; flex-direction: column; gap: 0.1rem; }
+  /* Compact single-row sticky header (~56–60px), brand + nav down to 360px. */
+  header.site {
+    padding: 1.05rem 0; /* with single-line brand/nav ≈ 56–60px total */
+    line-height: 1.15;
+  }
+  header.site .wrap {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    width: calc(100% - 32px);
+  }
+  .brand {
+    font-size: 0.84rem; /* ~15px */
+    gap: 0.35rem;
+    min-width: 0;
+    white-space: nowrap;
+    line-height: 1.15;
+  }
+  .brand-mark {
+    width: 1rem;
+    height: 1rem;
+  }
+  nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  nav a {
+    margin-left: 0;
+    font-size: 0.61rem; /* ~11px */
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+    line-height: 1.15;
+  }
+
+  /* Stack book rows so long author lines wrap instead of overflowing. */
+  .toc-list a,
+  .toc-list .row,
+  .readings a,
+  .readings .row {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    grid-template-columns: none;
+  }
+  .toc-list .who,
+  .readings .who {
+    white-space: normal;
+    overflow-wrap: break-word;
+    max-width: 100%;
+  }
+
   .two-col { grid-template-columns: 1fr; }
-  header.site .wrap { flex-direction: column; gap: 0.5rem; }
   .portrait-row { grid-template-columns: 1fr; }
+
+  /* Mobile hero: H1 → tagline → CTA → diamond → portraits, no overlap. */
+  .hero {
+    padding: 1.6rem 0 0.4rem;
+  }
+  .hero .tagline { margin-bottom: 1.1rem; }
+  .hero .actions { margin-top: 0; margin-bottom: 0; }
+  .hero-art,
+  .hero-art--static {
+    position: relative;
+    inset: auto;
+    z-index: auto;
+    width: 100%;
+    height: 190px;
+    margin: 22px 0 24px;
+    --hero-opacity: 0.7;
+    opacity: var(--hero-opacity);
+    background: url("assets/hero-static.webp") no-repeat center center;
+    background-size: contain;
+    transition: none;
+  }
+  .hero-art canvas { display: none; }
+
+  .home-instructors {
+    padding-top: 0.4rem;
+    padding-bottom: 1.6rem;
+  }
+  .marquee {
+    margin-top: 0;
+  }
+  .marquee-set {
+    /* Less hover headroom on touch; keep faces fully in view near the fold. */
+    padding: 28px 24px 18px 0;
+  }
+  .marquee .author { width: 120px; }
+  .marquee .author img,
+  .marquee .initials {
+    width: 120px;
+    height: 120px;
+  }
+  .marquee .name { font-size: 0.78rem; }
 }
 
 /* Library search */
