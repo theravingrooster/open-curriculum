@@ -547,23 +547,29 @@ h2 {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  /* Wireframe SVG shows immediately; WebGL fades in when ready. */
   opacity: var(--hero-opacity);
-  transition: opacity 1.2s ease;
+  /* Reserve the viewport plane so swapping SVG ↔ canvas never shifts layout (CLS = 0). */
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
 }
 .hero-art canvas {
   display: block;
   width: 100%;
   height: 100%;
+  /* Invisible until the first Three.js frame is painted, then fade in. */
   opacity: 0;
+  transition: opacity 220ms ease-out;
 }
 .hero-art--ready canvas {
   /* Dims as the page scrolls: set every frame from scroll position. */
   opacity: var(--hero-scroll-fade, 1);
 }
-.hero-art--ready .hero-fallback,
 .hero-art--static canvas { display: none; }
+/* Hidden during normal WebGL startup; shown only on error/timeout (.hero-art--static),
+   no-JS (<noscript>), or mobile (media query below). */
 .hero-fallback {
+  display: none;
   position: absolute;
   width: 58vh;
   height: 58vh;
@@ -571,8 +577,10 @@ h2 {
   max-height: min(58vh, 90vw);
   left: calc(74vw - 29vh);
   top: calc(55vh - 29vh);
-  display: block;
   background: #060606;
+}
+.hero-art--static .hero-fallback {
+  display: block;
 }
 @media (min-width: 1100px) {
   .hero-fallback {
@@ -1351,6 +1359,7 @@ article.reading h1 {
 .guide-dossier-item {
   display: inline-flex;
   align-items: center;
+  gap: 0.4em;
   padding: 0.2rem 0.7rem;
   border-right: 1px solid var(--rule-strong);
   white-space: nowrap;
@@ -1359,6 +1368,12 @@ article.reading h1 {
 .guide-dossier-item:last-child {
   border-right: 0;
   padding-right: 0;
+}
+.guide-dossier-key {
+  flex: 0 0 auto;
+}
+.guide-dossier-val {
+  flex: 0 0 auto;
 }
 .guide-dossier .read-toggle { margin: 0; }
 article.reading .guide-body h2,
@@ -1736,14 +1751,16 @@ footer.site a:hover {
     z-index: auto;
     width: 100%;
     height: 190px;
+    min-height: 190px;
     margin: 22px 0 24px;
     --hero-opacity: 0.85;
     opacity: var(--hero-opacity);
     background: #060606;
-    transition: none;
   }
   .hero-art canvas { display: none; }
+  /* Mobile always uses the static wireframe (no WebGL). */
   .hero-fallback {
+    display: block;
     position: absolute;
     inset: 0;
     width: 100%;

@@ -139,11 +139,36 @@ const TRACK_CODES = {
   imagination: 'IMG',
   feynman: 'FEY',
 };
+// Canonical shelf order matches the homepage 3-Act Curriculum Ledger (not curriculum.json order).
+const LEDGER_ACTS = [
+  {
+    kicker: 'PART I // REALITY & PERCEPTION',
+    trackIds: ['universe', 'mind', 'body'],
+  },
+  {
+    kicker: 'PART II // POWER, MARKETS & HISTORY',
+    trackIds: ['market', 'firm', 'state', 'past'],
+  },
+  {
+    kicker: 'PART III // JUDGMENT & MEANING',
+    trackIds: ['self', 'imagination'],
+  },
+];
+const SHELF_ORDER = LEDGER_ACTS.flatMap((act) => act.trackIds);
+const shelfRankById = new Map(SHELF_ORDER.map((id, i) => [id, i]));
+for (const id of SHELF_ORDER) {
+  if (!trackById.has(id)) errors.push(`ledger: unknown track "${id}"`);
+}
+for (const t of bookTracks) {
+  if (!shelfRankById.has(t.id)) errors.push(`track ${t.id}: missing from ledger shelf order`);
+}
+
 bookTracks.forEach((t, i) => {
   t.numeral = ROMAN[i] || String(i + 1);
   t.label = `Track ${t.numeral}`;
   t.code = TRACK_CODES[t.id] || t.id.slice(0, 3).toUpperCase();
-  t.shelfIndex = String(i + 1).padStart(2, '0');
+  const shelfRank = shelfRankById.has(t.id) ? shelfRankById.get(t.id) : i;
+  t.shelfIndex = String(shelfRank + 1).padStart(2, '0');
   t.shelfLabel = `SHELF ${t.shelfIndex}`;
   t.shelfTitle = `SHELF ${t.shelfIndex} // ${t.name.toUpperCase()}`;
   t.domain = t.name.replace(/^The\s+/i, '').toUpperCase();
@@ -157,6 +182,8 @@ tracks.filter((t) => t.id === FEYNMAN_TRACK).forEach((t) => {
   t.shelfTitle = 'SHELF FEY // FEYNMAN LECTURES';
   t.domain = 'SCIENCE';
 });
+const shelvesByRank = [...bookTracks].sort((a, b) =>
+  (shelfRankById.get(a.id) ?? 99) - (shelfRankById.get(b.id) ?? 99));
 
 // Deterministic call numbers from each book's primary track: MND-01 … IMG-NN;
 // Feynman chapters FEY-I.01 … (multi-track books keep the first track's shelf).
@@ -321,9 +348,11 @@ function guideDossierBar(b, minutes) {
   const call = b.callNo || '—';
   const shelf = b.shelfLabel || '—';
   const level = Number.isInteger(b.level) ? `LEVEL ${b.level}` : 'LEVEL —';
+  // Keep label and value in separate spans: .guide-dossier-item is inline-flex and
+  // collapses whitespace-only text nodes, which was rendering as "CALL NO.STA-08".
   return `<div class="guide-dossier">
       <div class="guide-dossier-meta" aria-label="Catalog">
-        <span class="guide-dossier-item"><span class="guide-dossier-key">CALL NO.</span> ${esc(call)}</span>
+        <span class="guide-dossier-item"><span class="guide-dossier-key">CALL NO.</span><span class="guide-dossier-val">${esc(call)}</span></span>
         <span class="guide-dossier-item">${esc(shelf)}</span>
         <span class="guide-dossier-item">${esc(level)}</span>
         <span class="guide-dossier-item">~${minutes} MIN READ</span>
@@ -425,42 +454,24 @@ const LEDGER_THESES = {
   imagination: 'Fiction that carries truths about power, freedom, and technology no argument can.',
 };
 
-const LEDGER_ACTS = [
-  {
-    kicker: 'PART I // REALITY & PERCEPTION',
-    trackIds: ['universe', 'mind', 'body'],
-  },
-  {
-    kicker: 'PART II // POWER, MARKETS & HISTORY',
-    trackIds: ['market', 'firm', 'state', 'past'],
-  },
-  {
-    kicker: 'PART III // JUDGMENT & MEANING',
-    trackIds: ['self', 'imagination'],
-  },
-];
-
 function flagshipBooks(trackId, n = 3) {
   return booksInTrack(trackId)
     .filter((b) => isPublished(b) && !VOLUME_OVERVIEW_SLUGS.has(b.slug))
     .slice(0, n);
 }
 
-let ledgerShelf = 0;
 const curriculumLedger = `<div class="curriculum-ledger">
 ${LEDGER_ACTS.map((act) => {
   const rows = act.trackIds.map((id) => {
     const t = trackById.get(id);
-    if (!t) { errors.push(`ledger: unknown track "${id}"`); return ''; }
-    ledgerShelf += 1;
-    const shelfNo = String(ledgerShelf).padStart(2, '0');
+    if (!t) return '';
     const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
     const starters = flagshipBooks(t.id, 3);
     const starterLinks = starters.map((b) =>
       `<a class="ledger-starter" href="${guideHref(b)}">${esc(b.title)}</a>`).join('<span class="ledger-starter-sep" aria-hidden="true">/</span>');
     const thesis = LEDGER_THESES[t.id] || t.description;
     return `        <article class="ledger-row">
-          <div class="ledger-shelf">SHELF ${shelfNo}</div>
+          <div class="ledger-shelf">${esc(t.shelfLabel)}</div>
           <div class="ledger-main">
             <h3 class="ledger-title"><a href="${trackHref(t)}">${esc(t.name)}</a></h3>
             <p class="ledger-thesis">${esc(thesis)}</p>
@@ -552,21 +563,23 @@ ${COUNTER_FACULTY.map((name) =>
 
 function libraryShelfBar() {
   const spines = [
-    ...bookTracks.map((t) => {
+    ...shelvesByRank.map((t) => {
       const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
-      return { id: t.id, code: t.code, count };
+      return { id: t.id, code: t.code, shelfIndex: t.shelfIndex, shelfLabel: t.shelfLabel, count };
     }),
     {
       id: FEYNMAN_TRACK,
       code: 'FEY',
+      shelfIndex: 'FEY',
+      shelfLabel: 'SHELF FEY',
       count: feynmanChapters.length,
     },
   ];
   return `<div class="shelf-bar" aria-label="Browse by shelf" data-shelf-bar>
 ${spines.map((s, i) => {
     const h = 72 + ((i * 17) % 36);
-    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px" aria-pressed="false">
-          <span class="shelf-spine-code">${esc(s.code)}</span>
+    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px" aria-pressed="false" title="${esc(s.shelfLabel)}">
+          <span class="shelf-spine-code">${esc(s.shelfIndex)}</span>
           <span class="shelf-spine-count">${s.count}</span>
         </button>`;
   }).join('\n')}
@@ -921,7 +934,7 @@ bookTracks.forEach((t, i) => {
     body: `
   <div class="hero">
     <div class="wrap">
-      <p class="kicker">${t.label}</p>
+      <p class="kicker">${esc(t.shelfTitle)}</p>
       <h1>${esc(t.name)} <span class="reading-progress-counter" data-track-slugs="${trackSlugs}"></span></h1>
       <p class="lede">${esc(t.description)}</p>
     </div>
