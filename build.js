@@ -1,12 +1,42 @@
 #!/usr/bin/env node
 // Builds the site into dist/ from data/curriculum.json, pages/, guides/ and public/.
 // No dependencies. Run: node build.js
+const crypto = require('crypto');
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
 const read = (p) => fs.readFileSync(path.join(ROOT, p), 'utf8');
+const readBuf = (p) => fs.readFileSync(path.join(ROOT, p));
+
+function contentHash(buf) {
+  return crypto.createHash('sha256').update(buf).digest('hex').slice(0, 8);
+}
+
+function hashedBasename(filename, content) {
+  const ext = path.extname(filename);
+  const base = path.basename(filename, ext);
+  return `${base}.${contentHash(content)}${ext}`;
+}
+
+// Content-hashed CSS/JS emitted into dist/ (referenced from HTML templates below).
+const hashedAssets = Object.fromEntries([
+  ['styles.css', 'public/styles.css'],
+  ['progress.js', 'public/progress.js'],
+  ['library.js', 'public/library.js'],
+  ['marquee.js', 'public/marquee.js'],
+  ['tracks.js', 'public/tracks.js'],
+  ['hero-cube.js', 'assets/js/hero-cube.js'],
+].map(([key, srcRel]) => {
+  const content = readBuf(srcRel);
+  return [key, { srcRel, content, name: hashedBasename(key, content) }];
+}));
+
+function assetHref(key, prefix = '') {
+  if (key === 'hero-cube.js') return `${prefix}assets/js/${hashedAssets[key].name}`;
+  return `${prefix}${hashedAssets[key].name}`;
+}
 
 const data = JSON.parse(read('data/curriculum.json'));
 const scienceRoutes = JSON.parse(read('data/science-routes.json'));
@@ -190,8 +220,8 @@ function tagReadingLinks(html) {
   return html.replace(/href="readings\/([a-z0-9-]+)\.html"/g, 'href="readings/$1.html" data-reading-slug="$1"');
 }
 
-const PROGRESS_SCRIPT = '\n  <script src="progress.js" defer></script>';
-const PROGRESS_SCRIPT_NESTED = '\n  <script src="../progress.js" defer></script>';
+const PROGRESS_SCRIPT = `\n  <script src="${assetHref('progress.js')}" defer></script>`;
+const PROGRESS_SCRIPT_NESTED = `\n  <script src="${assetHref('progress.js', '../')}" defer></script>`;
 
 const bookNavOverrides = new Map([
   ['feynman-lectures-1', { next: 'feynman-i-01' }],
@@ -253,8 +283,11 @@ function layout({
   ogType = 'website',
   noindex = false,
 }) {
-  const nav = NAV.map(([id, label, href]) =>
-    `        <a${id === active ? ' class="active"' : ''} href="${href}">${label}</a>`).join('\n');
+  const nav = NAV.map(([id, label, href]) => {
+    const isActive = id === active;
+    const attrs = isActive ? ' class="active" aria-current="page"' : '';
+    return `        <a${attrs} href="${href}">${label}</a>`;
+  }).join('\n');
   const seoHead = seoMeta({ title, description, canonicalPath, ogType, noindex });
   return `<!DOCTYPE html>
 <html lang="en">
@@ -266,10 +299,11 @@ function layout({
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="${prefix}styles.css" />${head}
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,360..700;1,8..60,360..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="${assetHref('styles.css', prefix)}" />${head}
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
       <a class="brand" href="/"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
@@ -279,7 +313,9 @@ ${nav}
     </div>
   </header>
 
+  <main id="main-content">
 ${body.trim()}
+  </main>
 
   <footer class="site">
     <div class="wrap">
@@ -429,6 +465,7 @@ const vars = {
   book_count: String(coreBooks.length),
   guide_count: String(books.filter(isPublished).length),
   feynman_count: String(feynmanChapters.length),
+  hero_cube_js: assetHref('hero-cube.js'),
 };
 const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
   if (!(k in vars)) { errors.push(`unknown placeholder ${m}`); return m; }
@@ -439,7 +476,7 @@ const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.te
 
 const STATIC_PAGES = [
   { src: 'index.html', title: `${SITE} — Real knowledge, no diploma required`, active: 'home',
-    head: '\n  <script src="tracks.js" defer></script>\n  <script src="marquee.js" defer></script>',
+    head: `\n  <script src="${assetHref('tracks.js')}" defer></script>\n  <script src="${assetHref('marquee.js')}" defer></script>`,
     description: '93 books across 9 tracks, plus 115 Feynman chapter guides—distilled to claims, evidence, and where arguments break.',
     canonicalPath: '/' },
   { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
@@ -580,7 +617,7 @@ ${scienceVolumes}
 pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
-  head: '\n  <script src="library.js" defer></script>' + PROGRESS_SCRIPT,
+  head: `\n  <script src="${assetHref('library.js')}" defer></script>` + PROGRESS_SCRIPT,
   description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides. Published reading guides are linked; drafts are listed without a page yet.`,
   canonicalPath: '/library',
   body: `
@@ -666,7 +703,7 @@ bookTracks.forEach((t, i) => {
   <section>
     <div class="wrap topics">
 ${levels.map((lv) => `      <div class="topic">
-        <h3>Level ${lv}</h3>
+        <h2>Level ${lv}</h2>
         <ul class="readings">
 ${list.filter((b) => b.level === lv).map((b) => '          ' + bookItem(b)).join('\n')}
         </ul>
@@ -888,11 +925,32 @@ for (const [rel, html] of pages) {
   fs.writeFileSync(dest, html);
 }
 
-// Copy public/ and assets/
-for (const dir of ['public', 'assets']) {
-  if (!fs.existsSync(path.join(ROOT, dir))) continue;
-  fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir === 'public' ? '' : dir), { recursive: true });
+// Emit content-hashed CSS/JS, then copy remaining public/ and assets/ files.
+for (const [key, asset] of Object.entries(hashedAssets)) {
+  const destDir = key === 'hero-cube.js' ? path.join(OUT, 'assets', 'js') : OUT;
+  fs.mkdirSync(destDir, { recursive: true });
+  fs.writeFileSync(path.join(destDir, asset.name), asset.content);
 }
+
+const hashedPublic = new Set(['styles.css', 'progress.js', 'library.js', 'marquee.js', 'tracks.js']);
+for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
+  if (hashedPublic.has(name)) continue;
+  fs.cpSync(path.join(ROOT, 'public', name), path.join(OUT, name), { recursive: true });
+}
+
+function copyAssets(srcDir, destDir) {
+  fs.mkdirSync(destDir, { recursive: true });
+  for (const entry of fs.readdirSync(srcDir, { withFileTypes: true })) {
+    const from = path.join(srcDir, entry.name);
+    const to = path.join(destDir, entry.name);
+    // Skip unused reference stills and the unhashed hero bundle (emitted hashed above).
+    if (entry.name === 'hero-reference.png') continue;
+    if (entry.name === 'hero-cube.js' && path.basename(srcDir) === 'js') continue;
+    if (entry.isDirectory()) copyAssets(from, to);
+    else fs.copyFileSync(from, to);
+  }
+}
+if (fs.existsSync(path.join(ROOT, 'assets'))) copyAssets(path.join(ROOT, 'assets'), path.join(OUT, 'assets'));
 
 const sitemapPaths = [
   '/',

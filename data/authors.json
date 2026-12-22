@@ -73,40 +73,12 @@
       "quote": "One gains by losing and loses by gaining.",
       "quoteSource": "Laozi, as used in The Dao of Capital"
     },
-    "Thucydides": {
-      "portrait": "assets/portraits/thucydides.webp",
-      "credit": null,
-      "quote": "The strong do what they can and the weak suffer what they must.",
-      "quoteSource": "History of the Peloponnesian War, 5.89 (tr. Richard Crawley)",
-      "quoteBook": "thucydides"
-    },
     "Niccolò Machiavelli": {
       "portrait": "assets/portraits/niccolo-machiavelli.webp",
       "credit": null,
       "quote": "It is much safer to be feared than loved, when, of the two, either must be dispensed with.",
       "quoteSource": "The Prince, ch. 17 (tr. W. K. Marriott)",
       "quoteBook": "machiavelli-prince"
-    },
-    "Marcus Aurelius": {
-      "portrait": "assets/portraits/marcus-aurelius.webp",
-      "credit": null,
-      "quote": "The impediment to action advances action. What stands in the way becomes the way.",
-      "quoteSource": "Meditations, 5.20 (tr. Gregory Hays)",
-      "quoteBook": "meditations"
-    },
-    "Seneca": {
-      "portrait": "assets/portraits/seneca.webp",
-      "credit": null,
-      "quote": "There are more things, Lucilius, likely to frighten us than there are to crush us; we suffer more often in imagination than in reality.",
-      "quoteSource": "Letters, 13 (tr. Richard M. Gummere)",
-      "quoteBook": "seneca-letters"
-    },
-    "Miyamoto Musashi": {
-      "portrait": "assets/portraits/miyamoto-musashi.webp",
-      "credit": null,
-      "quote": "Do nothing which is of no use.",
-      "quoteSource": "The Book of Five Rings",
-      "quoteBook": "musashi-five-rings"
     }
   }
 }
