@@ -1,25 +1,30 @@
 ## Thesis
 
-Pressure and temperature arise from the average kinetic energy of molecules.
+Gas pressure and temperature are macroscopic averages of enormous numbers of molecular collisions; the ideal gas law PV = NkT follows from counting wall impacts and equating average molecular kinetic energy to kT per degree of freedom.
 
 ## The main ideas
 
-- Pressure and temperature arise from the average kinetic energy of molecules.
-- The chapter is part of Volume I of *The Feynman Lectures on Physics*.
-- The full text is free to read at the official site.
+- A gas is ~10²² molecules per cubic centimeter, each moving at hundreds of meters per second.
+- Pressure on a wall equals the momentum delivered per second per unit area by elastic rebounds.
+- The derivation gives P V = (2/3) N ⟨½ m v²⟩, linking pressure to mean kinetic energy.
+- Temperature is defined so that average translational kinetic energy is (3/2) kT for a monatomic gas.
+- Combining the relations yields PV = NkT, the ideal gas law, independent of molecular identity.
 
-## The argument
+## Kinetic theory of gases
 
-Feynman develops the idea by starting from a concrete situation and extracting the general rule. The mechanism is stated directly, then illustrated with a specific case or calculation. The implication is that the same rule applies beyond the example.
+Feynman imagines a box of hard spheres bouncing off walls and derives pressure from momentum transfer per collision times the flux of molecules. Because speeds vary, he uses averages; the factor 2/3 appears from resolving random motion into three directions.
 
-Implication: use the rule to analyze a new situation of the same type, rather than treating the example as a special case.
+He then identifies temperature with the average energy per molecule that reproduces observed gas laws. The mechanism is pure mechanics plus statistics: no new forces beyond collisions, yet heat and pressure emerge as bookkeeping over 10²² particles.
+
+He notes that real gases deviate when molecules are dense enough to interact for extended periods, but the ideal law still anchors estimates for room-temperature air and explains why pressure rises when a sealed jar is heated.
+
+Implication: predict pressure or temperature changes in a dilute gas from changes in molecular speed or number density without invoking caloric fluids.
 
 ## Official text
 
-Read the full chapter, with figures and equations, at [Volume I, Chapter 39: The kinetic theory of gases](https://www.feynmanlectures.caltech.edu/I_39.html).
+Read the full chapter at [Volume I, Chapter 39: The kinetic theory of gases](https://www.feynmanlectures.caltech.edu/I_39.html).
 
 ## Related
 
-- [[feynman-lectures-1]] — the volume guide.
-- [[feynman-i-38]] — previous chapter.
-- [[feynman-i-40]] — next chapter.
+- [[feynman-i-01]] — atomic picture of pressure, heat, and phases introduced qualitatively.
+- [[feynman-i-40]] — statistical weight of states beyond the hard-sphere collision model.
