@@ -1,65 +1,65 @@
 ## Thesis
 
-After years of late-stage Lyme disease that no conventional or alternative treatment relieved, Slater recovered through supervised dry fasting, going without food and water, in Siberia, and she argues that fasting lets the body clear damaged and infected cells in a way that could help others with chronic illness.
+Michelle Slater says that supervised dry fasting in Siberia, with no food and no water, ended the late-stage Lyme disease that every other treatment had failed to touch, and she argues that it worked because a fasting body clears out its own damaged and infected cells, which could help others with chronic illness.
 
 Strength of evidence: tradition and practice-based. The book is a single patient's account and a practitioner's protocol; there are no controlled trials of dry fasting for Lyme disease, and prolonged dry fasting carries serious medical risks.
 
 ## The main ideas
 
-- Slater, a literature scholar, was disabled for years by late-stage Lyme disease that every treatment she tried failed to relieve.
-- She found Dr. Sergey Filonov, a Siberian physician who treats chronic illness with dry fasting: no food and no water.
-- Under his supervision she built up from 36 hours to a nine-day dry fast, and later fasted again on her own.
-- Filonov's theory is that inflammation drives chronic illness, and that in a fast the body consumes its own damaged and infected cells.
-- She reports a complete recovery and argues the practice deserves attention from Western medicine.
-- The book includes a protocol, but reviewers judged dry fasting dangerous without close medical supervision.
+- Late-stage Lyme disease disabled Slater for years, and neither conventional nor alternative treatment relieved it.
+- She turned to Dr. Sergey Filonov, a Siberian physician who treats chronic illness with dry fasting: no food, no water.
+- Under his supervision she built up from 36 hours to nine days. She later fasted again at home, on her own.
+- Filonov's theory is that inflammation drives chronic illness and that a fasting body consumes its own damaged and infected cells.
+- Slater reports a complete recovery and wants Western medicine to take the practice seriously.
+- One recovery is a reason to run a trial. It is not a reason to stop drinking water at home, and reviewers judged the practice dangerous without close medical supervision.
 
-## A very sick patient
+## The last resort
 
-Michelle Slater, who holds a PhD in French literature from Johns Hopkins, describes years of late-stage Lyme disease, a tick-borne bacterial infection. Her symptoms were extreme chronic fatigue, brain fog and joint pain, severe enough that she could no longer teach, read or drive.
+People do not fly to Siberia to stop drinking water because the evidence is good. They do it because everything with better evidence has already failed them.
 
-She tried, in the publisher's words, every known treatment, from aggressive conventional medicine to holistic remedies, and none worked. The second chapter is titled "The Alternative Was Assisted Suicide": she had reached the point of considering ending her life.
+That was Slater's position. She holds a PhD in French literature from Johns Hopkins, and late-stage Lyme disease, a tick-borne bacterial infection, took away the abilities that work depends on. Extreme chronic fatigue, brain fog and joint pain left her unable to teach, read or drive. In the publisher's words, she tried every known treatment, from aggressive conventional medicine to holistic remedies. None worked. She reached the point of considering ending her life, and one chapter title says so outright: "The Alternative Was Assisted Suicide."
 
-The book's first part, "A Very Sick Girl," traces the illness through a timeline of vignettes and ends, after a chapter titled "Convincing D," with her decision to travel to Siberia.
+Her tolerance for risk follows directly. When you believe the other option is death, a dangerous and unproven treatment looks like a cheap bet, because you have little left to lose. That reasoning was coherent for her. It does not transfer to a reader with a milder illness, a working treatment or an untried option, because that reader has far more to lose from the same gamble.
 
-The account matters to the argument because it establishes the stakes. Slater presents dry fasting not as a first choice but as what she turned to after exhausting everything else, and her willingness to accept its risks follows from how little she felt she had left to lose.
-
-Implication: the fasting memoir is last-resort testimony, not population evidence.
+So read the account as last-resort testimony. It tells you what desperation makes reasonable. It cannot tell you how often the bet pays, because the people who took it and lost are not in the book.
 
 ## Dry fasting in Siberia
 
-Slater learned about dry fasting from an article, and found Dr. Sergey Ivanovich Filonov, who treats patients with it in Siberia and wrote the book's foreword. A dry fast excludes all food and all liquids, including water.
+A dry fast excludes all food and all liquid, water included. Slater read about it in an article, then found Dr. Sergey Ivanovich Filonov, who treats patients this way in Siberia and wrote the book's foreword.
 
-Her treatment began with 36 hours without food or water. Each fast after that was longer, until she completed a dry fast of nine consecutive days, the subject of the chapter "My Nine-Day Dry Fast under the Siberian Sun." She spent about two months in Siberia under Filonov's supervision. After returning home she completed another round on her own.
+He did not start her at the deep end. The first fast was 36 hours. Each one after that ran longer, until she completed nine consecutive days without food or water. She spent about two months in Siberia under his supervision, and the book records his lectures along with the fasts. The end of a fast counted as part of the treatment too: eating resumed gradually, a period she describes as recovering from "natural surgery."
 
-The middle part of the book, "Starving to Heal," also records Filonov's lectures and his outlook, summarized in a chapter title: "The Body Is the Doctor." She describes the period after a fast, when eating resumes gradually, as recovering from "natural surgery."
+The gradual build and the doctor are the entire safety case. Each fast tested whether she could handle a longer one, and someone trained was watching her through the fast and through the return to food. Remove either and you have a different and far more dangerous act, because a person going without water is badly placed to judge their own condition.
 
-The mechanism, in the book's account, is supervision and gradual extension. Each fast is longer than the last, and the doctor monitors the patient through it and through the return to food.
-
-Implication: the protocol Slater followed was gradual and medically supervised throughout; the book offers no basis for attempting a prolonged dry fast without that supervision.
+Slater then went home and completed another round alone. That is the detail most likely to be copied and the one with the least behind it. She had two months of supervised practice first; a reader holding the book has none. Nothing in her story supports attempting a prolonged dry fast without a physician present.
 
 ## Recovery
 
-Slater reports that she recovered completely. Her memory returned, and she went back to the work the illness had taken from her, research and writing, and to physical activity, hiking and running. The book's epilogue and its title's subtitle, *My Radical Recovery from Late-Stage Lyme Disease and How It Could Help Others*, present the outcome as the reason for writing: a treatment that worked for her, she argues, should be known to others with chronic illness who have run out of options.
+Slater says she recovered completely. Her memory came back. She returned to the research and writing that the illness had taken from her, and to hiking and running. For someone who could not read or drive, that is a total reversal, and she wrote the book because of it. The subtitle makes the pitch: *My Radical Recovery from Late-Stage Lyme Disease and How It Could Help Others*.
 
-The mechanism she credits is the fasting itself, as Filonov explains it: with outside food and water removed, the body turns to clearing what is damaged or infected. She presents her recovery as a test of that idea in the case she knew best, her own.
+She credits the fasting itself. On Filonov's explanation, once outside food and water stop, the body turns to clearing whatever is damaged or infected. She treats her own case as the test of that idea, since it is the case she knows best.
 
-Implication: single-patient recovery motivates trials; it does not prove causation.
+It is also the only case she offers, and she has no version of herself who skipped the fasts. Over the same period she had time, a new doctor, a new place and strong reasons to hope. Any of these might have mattered, or none. Her recovery alone cannot sort them out.
+
+There is a filter on the story as well. Patients who recover write books, while patients who get nothing from a treatment move on, and patients it harms may not be able to write at all. A dramatic recovery therefore deserves a specific response: ask how many people tried the same thing and what happened to the rest. If nobody has counted, you have a hypothesis worth testing and no odds to act on.
 
 ## The body is the doctor
 
-Filonov's theory is that inflammation drives chronic and autoimmune illness, and that fasting removes its causes. During a fast, the body, deprived of outside food, consumes its own damaged and infected cells. The cellular process is autophagy, literally self-eating, and Slater connects Filonov's practice to the work of Yoshinori Ohsumi, who won the 2016 Nobel Prize in Physiology or Medicine for discovering how autophagy works.
+Filonov's theory fits in one phrase: "The Body Is the Doctor." Inflammation drives chronic and autoimmune illness, he argues, and fasting removes its causes. Cut off outside food and the body has to live off itself, so it starts with the damaged and infected cells.
 
-The third part of the book, "The Science of Fasting," develops the argument. One chapter calls autophagy the fountain of youth within. Another, "The Challenge of Autophagy in a Chemical World," discusses how modern environments burden the body. A guide to dry fasting follows. Appendices give a fasting protocol, medications used during dry fasting and recipes for eating afterward.
+There is real biology nearby. Cells do break down and recycle their own parts in a process called autophagy, literally self-eating. Slater ties Filonov's practice to Yoshinori Ohsumi, who won the 2016 Nobel Prize in Physiology or Medicine for discovering how autophagy works. She calls it the fountain of youth within, and argues that a modern environment full of chemicals burdens the body.
 
-The book's argument for wider use rests on this mechanism. If fasting triggers the body's own repair, Slater argues, it should be studied and offered for chronic illness, where Western medicine has treated fasting mainly as a tool against aging rather than as a cure.
+Her case for wider use rests on this. If fasting triggers the body's own repair, it should be studied and offered to people with chronic illness. Western medicine, she argues, has treated fasting mainly as a tool against aging rather than as a cure.
 
-Implication: autophagy is a real and well-studied process, but its existence does not show that prolonged dry fasting treats any particular disease; that requires trials that have not been done.
+The chain breaks between the process and the treatment. Ohsumi's prize was for showing how cells recycle themselves. It was not for showing that nine days without water clears a Lyme infection, and borrowing the prize does not close that gap. The missing step is a trial.
+
+The book nonetheless goes past calling for research. It includes a guide to dry fasting, a protocol, a list of medications used during the fast and recipes for eating afterward. The reader who follows them bears the full cost if the theory is wrong.
 
 ## Limits
 
-- *Library Journal* found the book well written and organized but judged that it gives instructions for a dangerous practice that should not be attempted as self-help, and called providing them irresponsible. Depriving the body of water for long periods risks dehydration, kidney strain and electrolyte imbalance, and almost all research on dry fasting covers the twelve to sixteen hours of a Ramadan fast, not days.
-- The evidence is one patient's recovery. There are no controlled trials of fasting, dry or otherwise, for Lyme disease, and a single recovery cannot separate the effect of the fast from the natural course of the illness.
-- Persistent Lyme symptoms are contested. The Infectious Diseases Society of America finds no reliable evidence of chronic infection with the Lyme bacterium after standard treatment, though some 10 to 20 percent of treated patients have lasting symptoms, termed post-treatment Lyme disease syndrome.
+- The instructions are the most dangerous part. *Library Journal* found the book well written and organized but judged that it teaches a dangerous practice that should not be attempted as self-help, and called providing the instructions irresponsible. Going without water for long periods risks dehydration, kidney strain and electrolyte imbalance. Almost all research on dry fasting covers the twelve to sixteen hours of a Ramadan fast, not days.
+- The evidence is one patient. There are no controlled trials of fasting, dry or otherwise, for Lyme disease, and a single recovery cannot separate the effect of the fast from the natural course of the illness.
+- The diagnosis itself is contested. The Infectious Diseases Society of America finds no reliable evidence of chronic infection with the Lyme bacterium after standard treatment. The suffering is not in dispute: some 10 to 20 percent of treated patients have lasting symptoms, termed post-treatment Lyme disease syndrome. But if no infection remains, a theory about consuming infected cells is aimed at the wrong target.
 
 ## Related
 
