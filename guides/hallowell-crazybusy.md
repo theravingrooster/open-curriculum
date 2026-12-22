@@ -1,23 +1,86 @@
-# CrazyBusy
-Edward M. Hallowell (2006)
+## Thesis
 
-Modern life produces a culturally induced attention-deficit state. The condition is manageable by deliberate choice of what to protect and what to cancel.
+Sustained overload and interruption produce a reversible attention-collapse state in adults that mimics clinical attention deficit, and recovery depends on subtracting commitments and protecting calm focus rather than optimizing the same overcrowded schedule.
 
-Key concepts: F-state · C-state · attention deficit trait · gemmelsmerch
+Strength of evidence: mixed. Hallowell's F-state and attention deficit trait rest on clinical observation and neuropsychology; the specific ten-principle program is practice-based rather than validated in large randomized trials.
 
-## Overview
+## The main ideas
 
-Hallowell, a psychiatrist who has written extensively on clinical ADHD, argues that a large fraction of working adults now exhibit a reversible version of the same pattern. He calls the reversible form **F-state**: frantic, frenzied, forgetful, frustrated, furious. In F-state, working memory collapses, people make more errors, and ordinary social friction escalates. The opposite is **C-state**: calm, clear, concentrated, curious, courteous. Multitasking and constant interruption drive people into F-state; the frontal systems that would otherwise prioritize and inhibit are overwhelmed. The same environment that produces the state also makes it feel normal, so people treat the symptoms as a personal failure rather than a predictable response to load.
+- F-state (frantic, frenzied, forgetful, frustrated, furious) is what overload feels like; C-state (calm, clear, concentrated, curious, courteous) is what attention needs.
+- Attention deficit trait is an environmentally induced pattern distinct from lifelong ADHD.
+- Each open loop consumes working memory; beyond capacity the brain scans reactively.
+- Gemmelsmerch is Hallowell's label for small interruptions that never feel decisive but accumulate.
+- Screensucking is passive screen use that displaces chosen work without rest.
+- Labor-saving devices shorten tasks but increase task count, so total load rises.
+- Recovery is cancellation and scheduling what matters first, not finer multitasking.
+- Delegation and a courteous team environment reduce the emotional noise that shrinks working-memory capacity.
 
-The practical distinction is between clinical ADHD, which is lifelong and present from childhood, and the **attention deficit trait** that appears in adults under sustained overload. Hallowell estimates the trait affects a majority of knowledge workers. The mechanism is straightforward: each additional open loop (email, message, unfinished task) consumes working memory. When the number of open loops exceeds capacity, the brain defaults to reactive scanning. Labor-saving devices accelerate the process. By reducing the time required for any single action they increase the number of actions that can be started, so total load rises. Hallowell labels the ubiquitous low-grade distractors **gemmelsmerch**—the small interruptions that never feel decisive but steadily erode the C-state.
+## F-state and C-state
 
-The implication is that recovery requires subtraction, not better time management inside the existing load. Hallowell's operational rules are to decide what matters most and schedule it first, to cancel activities that do not serve that decision, and to treat technology as a tool that can be turned off. The ten principles he lists (do what matters most, create a positive emotional environment, find rhythm, invest time for return, avoid screensucking, delegate, slow down, avoid ineffective multitasking, play) are applications of the same subtraction. The book is useful as a diagnostic frame more than as a novel technique; the C-state / F-state distinction lets a person notice the transition and interrupt it before the day is lost.
+Hallowell, a psychiatrist who has written widely on clinical ADHD, names two everyday modes. In F-state, working memory fragments, errors multiply, patience shortens, and social friction escalates because the frontal systems that prioritize and inhibit are saturated. In C-state, the same person can plan, listen, and finish work. The shift is not character; it is capacity.
+
+He argues that modern knowledge work defaults to F-state: email, messaging, and back-to-back meetings keep attention in reactive mode. Because the culture rewards visible busyness, people interpret F-state symptoms as personal failure rather than as a predictable response to load.
+
+Implication: treat irritability, forgetfulness, and scatter as capacity alarms first. Before self-criticism, inventory whether the day was designed for C-state or for interruption.
+
+## Attention deficit trait versus ADHD
+
+Clinical ADHD is neurodevelopmental, present from childhood, and persists across environments. Hallowell's attention deficit trait appears in adults who were not impaired as children but who collapse under sustained multitasking, sleep debt, and informational noise. The outward behaviors overlap—distractibility, procrastination, impulsive speech—but the trait lifts when load drops.
+
+His estimate that a majority of knowledge workers show trait patterns is qualitative, drawn from decades of outpatient practice rather than population surveys. The distinction matters clinically: trait responds to environmental redesign; ADHD often requires medication and structured treatment even when environments improve.
+
+Implication: if attention problems began in adulthood alongside a sharp rise in commitments, test whether a month of aggressive subtraction restores function before assuming a lifelong diagnosis.
+
+## Open loops and working memory
+
+Hallowell models attention as a finite working-memory budget. Every unfinished task, unread message, and vague worry occupies a slot. When slots are full, the brain defaults to scanning whatever stimulus is loudest. Multitasking, in his account, is not parallel processing; it is rapid switching that taxes inhibition and leaves trails of half-done work.
+
+He ties the mechanism to the prefrontal cortex's executive functions: set shifting, sustained attention, and impulse control all degrade under load. Sleep deprivation and negative emotion amplify the effect, pushing people from C-state toward F-state faster.
+
+Implication: count open loops honestly—physical clutter, inbox depth, and "mental tabs." Close or delegate until the count fits a small number before adding new projects.
+
+## Gemmelsmerch and screensucking
+
+Gemmelsmerch names the low-grade distractors Hallowell sees patients underestimate: the chirp of a phone, a quick news check, a colleague's "got a minute." Each event feels too small to matter, yet the day becomes a chain of partial attentions. Screensucking is his term for sitting in front of a screen without choosing an activity—scrolling, half-watching, refreshing— which neither rests the brain nor advances work.
+
+Labor-saving technology enters the same argument. When each errand takes less time, people schedule more errands. The net load rises because the limiting resource is attention, not clock minutes.
+
+Implication: batch small interruptions into fixed windows and delete gemmelsmerch sources (notifications, idle browser tabs) before negotiating bigger schedule changes.
+
+## Subtraction as treatment
+
+Hallowell's prescriptions are deliberately uncreative: decide what matters most, put it in the calendar first, and cancel what does not serve that choice. His list of principles—positive emotional environment, rhythm, invest time where return is real, delegate, slow down, play—are variations on protecting C-state rather than skills to cram into F-state.
+
+"Do what matters most" is the spine. He reports that patients who regain C-state describe the same shift: fewer promises, firmer noes, and technology treated as off by default outside chosen windows. The book functions as a vocabulary for noticing the slide into F-state early enough to reverse it.
+
+Implication: schedule the highest-value block before accepting meetings, and treat every new commitment as something that must displace an existing one, not add beside it.
+
+## Rhythm, play, and the positive environment
+
+Hallowell pairs subtraction with affirmative structure. Rhythm means predictable sleep, meal, and work blocks so the nervous system knows when to expect demand. Play and genuine social contact are not rewards after work; they are inputs that refill the attention systems F-state depletes. He reports couples and teams recovering faster when leaders model courtesy and humor in meetings, because emotional tone acts like a multiplier on working-memory capacity.
+
+Screensucking at night receives special attention: blue-lit scrolling before bed fragments sleep, which next day collapses inhibition and pushes people into F-state with fewer external triggers. His fix is boring but consistent: charge phones outside the bedroom, replace the last hour with conversation or reading, and accept short-term boredom as the price of morning C-state.
+
+Implication: defend sleep and play as operational requirements for attention, not as luxury to schedule after burnout appears.
+
+Hallowell also warns against "pseudo-rest"—television or social feeds that keep the cortex stimulated. He recommends activities with low cognitive load and some embodiment: walking, cooking, music, or uninterrupted conversation.
+
+Implication: when exhausted, choose rest that does not feed gemmelsmerch; a quiet walk beats another screen.
+
+## Ineffective multitasking and the myth of the superworker
+
+Hallowell attacks the badge of honor around doing three things at once. Laboratory studies he cites show switching costs measurable in seconds that compound across an afternoon; clinical patients describe finishing the day with many tasks touched and none completed. He distinguishes effective delegation—handing off whole outcomes to trusted people—from splintered attention that keeps every obligation on your mental stack.
+
+Implication: split the day into lanes with single-task windows; refuse simultaneous email, calls, and document editing unless the work truly demands it.
 
 ## Limits
 
-The evidence is clinical observation and case material rather than controlled trials of the specific protocols. The claim that the modern workplace is "ADD-ogenic" is plausible but not quantified. Some of the language ("culturally induced ADD") blurs the line between a trait that responds to environment and a neurodevelopmental condition that does not. Readers with clinical ADHD will still need the separate diagnostic and treatment literature.
+- The attention deficit trait category is useful clinically but is not a standard DSM diagnosis; prevalence claims are not backed by epidemiological studies, and the boundary with mild ADHD can blur in practice.
+- Interventions are sensible life-design advice, not protocols tested against control groups; Hallowell cites cases, not effect sizes.
+- Subtraction alone does not address serious mood disorders, trauma, or full ADHD that needs medication; readers with childhood-onset impairment still need specialist assessment.
 
 ## Related
 
-- [[kahneman-thinking]] — System 1 / System 2 provides a complementary account of why overload produces shallow, error-prone decisions.
-- Cal Newport, *Deep Work* — a later treatment of the same attention problem focused on protecting long blocks of focused time.
+- [[kahneman-thinking]] — System 2's laziness under load complements Hallowell's picture of reactive scanning when working memory is full.
+- [[wilson-strangers-redirect]] — research on how little introspective access people have to the causes of their distraction and mood.
+- [[waitzkin-art-of-learning]] — deliberate practice as a way to rebuild depth after a schedule fragment by interruption.
