@@ -1,0 +1,111 @@
+{
+  "routes": [
+    {
+      "id": "core",
+      "name": "Core path",
+      "kicker": "Start here",
+      "blurb": "These chapters carry the ideas that most change how someone sees the physical world. Read them in order.",
+      "chapters": [
+        "feynman-i-01",
+        "feynman-i-02",
+        "feynman-i-03",
+        "feynman-i-04",
+        "feynman-i-07",
+        "feynman-i-09",
+        "feynman-i-15",
+        "feynman-i-26",
+        "feynman-i-37",
+        "feynman-i-52",
+        "feynman-ii-01",
+        "feynman-ii-18",
+        "feynman-iii-01",
+        "feynman-iii-03"
+      ]
+    },
+    {
+      "id": "mechanics",
+      "name": "Mechanics & Relativity",
+      "kicker": "Route",
+      "blurb": "Motion, force, energy, and special relativity from Volume I, with the principle of least action from Volume II.",
+      "chapters": [
+        "feynman-i-04",
+        "feynman-i-07",
+        "feynman-i-08",
+        "feynman-i-09",
+        "feynman-i-10",
+        "feynman-i-12",
+        "feynman-i-13",
+        "feynman-i-14",
+        "feynman-i-15",
+        "feynman-i-16",
+        "feynman-i-17",
+        "feynman-i-18",
+        "feynman-i-21",
+        "feynman-ii-19"
+      ]
+    },
+    {
+      "id": "electromagnetism",
+      "name": "Electromagnetism",
+      "kicker": "Route",
+      "blurb": "Fields, induction, and Maxwell’s equations from Volume II.",
+      "chapters": [
+        "feynman-ii-01",
+        "feynman-ii-02",
+        "feynman-ii-03",
+        "feynman-ii-04",
+        "feynman-ii-05",
+        "feynman-ii-13",
+        "feynman-ii-15",
+        "feynman-ii-16",
+        "feynman-ii-17",
+        "feynman-ii-18",
+        "feynman-ii-20",
+        "feynman-ii-25"
+      ]
+    },
+    {
+      "id": "quantum",
+      "name": "Quantum Mechanics",
+      "kicker": "Route",
+      "blurb": "Amplitudes, spin, and the hydrogen atom from Volume III.",
+      "chapters": [
+        "feynman-iii-01",
+        "feynman-iii-02",
+        "feynman-iii-03",
+        "feynman-iii-04",
+        "feynman-iii-05",
+        "feynman-iii-06",
+        "feynman-iii-07",
+        "feynman-iii-08",
+        "feynman-iii-17",
+        "feynman-iii-18",
+        "feynman-iii-19",
+        "feynman-iii-21"
+      ]
+    }
+  ],
+  "volumes": [
+    {
+      "id": "vol-i",
+      "roman": "I",
+      "slugPrefix": "feynman-i-",
+      "title": "Mainly Mechanics, Radiation, and Heat",
+      "overview": "feynman-lectures-1"
+    },
+    {
+      "id": "vol-ii",
+      "roman": "II",
+      "slugPrefix": "feynman-ii-",
+      "title": "Mainly Electromagnetism and Matter",
+      "overview": "feynman-lectures-2"
+    },
+    {
+      "id": "vol-iii",
+      "roman": "III",
+      "slugPrefix": "feynman-iii-",
+      "title": "Quantum Mechanics",
+      "overview": "feynman-lectures-3"
+    }
+  ]
+}

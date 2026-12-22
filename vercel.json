@@ -98,6 +98,16 @@
       "source": "/tracks/character.html",
       "destination": "/tracks/self",
       "permanent": true
+    },
+    {
+      "source": "/tracks/feynman",
+      "destination": "/science",
+      "permanent": true
+    },
+    {
+      "source": "/tracks/feynman.html",
+      "destination": "/science",
+      "permanent": true
     }
   ]
 }
