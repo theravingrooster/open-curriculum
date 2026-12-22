@@ -141,12 +141,14 @@ nav a.active { color: var(--accent); }
 }
 
 .hero-home .hero-copy {
+  /* Keep the shared .wrap axis (max-width + side inset) so hero copy
+     lines up with the kicker, bookcase, and schematic below. */
   position: relative;
   z-index: 1;
-  max-width: 40rem;
-  margin: 0;
+  width: min(1080px, calc(100% - 2.4rem));
+  max-width: none;
+  margin: 0 auto;
   padding-top: 1.6rem;
-  width: auto;
   text-align: left;
 }
 
@@ -207,7 +209,8 @@ h1 {
   font-size: clamp(2.35rem, 5.2vw, 4.2rem);
   line-height: 0.98;
   letter-spacing: -0.03em;
-  max-width: 12ch;
+  /* Full wrap width: ~2–3 lines on desktop, not a narrow left column. */
+  max-width: none;
   margin-bottom: 0.85rem;
 }
 
@@ -1975,9 +1978,7 @@ footer.site a:hover {
   }
   .hero-home { padding-bottom: 0.85rem; }
   .hero-home .hero-copy {
-    width: auto;
-    max-width: none;
-    margin: 0;
+    /* Preserve .wrap horizontal inset on mobile (do not flush to x=0). */
     padding-top: 0.85rem;
   }
   .hero-kicker-bar {
