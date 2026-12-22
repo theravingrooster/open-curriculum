@@ -5,8 +5,10 @@
 
   var tablist = root.querySelector('[data-science-tabs]');
   var tabs = Array.prototype.slice.call(root.querySelectorAll('[data-science-tab]'));
-  var panels = Array.prototype.slice.call(root.querySelectorAll('[data-science-pillar]'));
-  if (!tablist || !tabs.length || !panels.length) return;
+  var panels = ['panel-physics', 'panel-biology'].map(function (id) {
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if (!tablist || !tabs.length || panels.length !== 2) return;
 
   var PHYSICS_HASHES = {
     physics: true,
