@@ -15,7 +15,7 @@ Stanford runs less like a school than like a business that picks and trains a th
 
 Theo Baker showed up at Stanford in 2022 at seventeen to study computer science. He describes a university whose annual budget tops 116 countries and nearly doubles Harvard or Yale. In his telling, the main output is not "graduates" in the catalog sense—it is a filtered set of students tagged for tech and finance. Some get funding offers before they have a company, invites to private events, and attention from investors who already won.
 
-That selection runs inside ordinary undergrad life. Formal classes continue for everyone; alongside them sit hackathons, clubs with real budgets, and informal recruiting. For the students it reaches, Baker says the parallel track decides more than the syllabus. Capital, access and attention pile onto the few judged likely to produce outsized outcomes. Official policy rarely says that out loud. Follow the money and the invitations, not the mission statement. The average campus experience hides the skew: elite schools concentrate firepower in a thin slice and then let the brochure talk about everyone else.
+That selection runs inside ordinary undergrad life. Formal classes continue for everyone; alongside them sit hackathons, clubs with real budgets, and informal recruiting. For the students it reaches, Baker says the parallel track decides more than the syllabus. Capital, access and attention pile onto the few judged likely to produce outsized outcomes. Official policy rarely says that out loud. Follow the money and the invitations, not the mission statement. The average campus experience hides the skew: elite schools concentrate firepower in a thin slice and then let the brochure talk about everyone else. A budget larger than 116 countries does not buy equal attention. It buys a filter.
 
 ## The tip
 
@@ -23,7 +23,7 @@ Baker joined The Stanford Daily soon after arriving, partly to honor a grandfath
 
 Baker took the comments to forensic image analysts, including Elisabeth Bik. She found alterations that, in her view, looked meant to mislead. The first Daily story ran in November 2022. Within a day the board announced its own investigation. Baker kept going—roughly a dozen papers—including a 2009 *Nature* Alzheimer's paper that former Genentech colleagues told him had already been the subject of an internal review finding fabricated data.
 
-PubPeer-style forums can hold unresolved questions about famous papers for years while nothing happens. The comments sit in public; the institution acts only when the comments become a story. Treat those questions as leads, get independent experts, and you can turn quiet doubt into a public record. A published claim that nobody has independently re-checked stays open to later scrutiny—title and prestige do not seal it.
+PubPeer-style forums can hold unresolved questions about famous papers for years while nothing happens. The comments sit in public; the institution acts only when the comments become a story. Treat those questions as leads, get independent experts, and you can turn quiet doubt into a public record. A published claim that nobody has independently re-checked stays open to later scrutiny—title and prestige do not seal it. The president's office did not make the old image problems go away. It just delayed the day they became a story.
 
 ## The response
 
@@ -31,7 +31,7 @@ After the first story, a lawyer for Tessier-Lavigne wrote that the allegations w
 
 The panel report in 2023 found no evidence Tessier-Lavigne personally manipulated data. It did find he failed to correct known problems in the scientific record on multiple occasions after being told, and that labs he supervised produced papers with manipulated images. He resigned as president in July 2023. Several papers were later retracted or corrected. Months later he raised about $1 billion for a new company. The presidency ended; the fundraising network did not. Offices are temporary; capital relationships often are not.
 
-Watch what an institution under fire actually does: open a formal process, narrow its scope, keep saying it stands behind the subject while the clock runs. Denial first, process second, narrowed finding third—that sequence protects the brand while looking serious. The final finding can answer a smaller question than the reporting asked. Internal investigations are shaped by mandate and membership before they are shaped by truth.
+Watch what an institution under fire actually does: open a formal process, narrow its scope, keep saying it stands behind the subject while the clock runs. Denial first, process second, narrowed finding third—that sequence protects the brand while looking serious. The final finding can answer a smaller question than the reporting asked. Internal investigations are shaped by mandate and membership before they are shaped by truth. An $18 million stake on the oversight committee is not a rumor. It is a conflict sitting in the process itself.
 
 ## The parallel track
 
