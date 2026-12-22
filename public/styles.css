@@ -480,33 +480,97 @@ ul.credits .title { font-weight: 600; }
 @media (max-width: 599px) {
   .tracks.home-tracks { grid-template-columns: 1fr; }
 }
-/* Library filter: compact track cards as toggle buttons. The selected one keeps the glow. */
-.library-filter { padding: 2rem 0 0.4rem; }
-.library-list { padding-top: 1.6rem; }
-.track.filter-box {
-  font: inherit;
-  text-align: left;
-  cursor: pointer;
-  padding: 0.85rem 1.1rem 0.9rem;
+/* Library filter: compact horizontal chip bar. */
+.library-filter { padding: 1.1rem 0 0.2rem; }
+.library-list { padding-top: 1rem; }
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
 }
-.filter-box .n { display: block; }
-.filter-box .name {
-  display: block;
-  margin-top: 0.3rem;
-  font-family: var(--serif);
-  font-size: 1.12rem;
+.filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  min-width: 0;
+}
+.filter-chip {
+  appearance: none;
+  margin: 0;
+  padding: 0.38rem 0.78rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
   font-weight: 600;
-  color: var(--ink);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  color: var(--ink-soft);
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
 }
-.track.filter-box.is-active {
-  background: var(--card-hover);
-  border-color: rgba(255, 255, 255, 0.45);
-  box-shadow:
-    0 0 0 1px rgba(255, 255, 255, 0.14),
-    0 0 22px rgba(255, 255, 255, 0.3),
-    0 0 64px rgba(255, 255, 255, 0.14);
+.filter-chip:hover,
+.filter-chip:focus-visible {
+  color: var(--ink);
+  border-color: #3a3a3a;
+  outline: none;
+}
+.filter-chip.is-active {
+  color: var(--ink);
+  background: #161616;
+  border-color: #4a4a4a;
+}
+.filter-chip.filter-toggle {
+  display: none;
+  align-items: center;
+}
+.filter-bar.is-searching .filter-toggle {
+  display: inline-flex;
+}
+.filter-bar.is-collapsed .filter-chips { display: none; }
+.library-status {
+  margin-top: 0.85rem;
+  min-height: 1.35rem;
+}
+.library-count {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}
+.library-empty {
+  margin-top: 0.85rem;
+  padding: 1rem 1.1rem;
+  background: var(--card);
+  border: 1px solid var(--rule);
+}
+.library-empty p {
+  margin: 0 0 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+.library-reset {
+  font-size: 0.85rem;
+  padding: 0.45rem 0.9rem;
 }
 .toc-track[hidden] { display: none; }
+.toc-list li[hidden] { display: none; }
+
+@media (max-width: 720px) {
+  .filter-chips {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    padding-bottom: 0.15rem;
+    margin-inline: -0.15rem;
+    padding-inline: 0.15rem;
+  }
+}
 
 @media (max-width: 720px) {
   .track:not(.home-tracks .track) { flex-basis: 100%; }
