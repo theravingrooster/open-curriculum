@@ -1,13 +1,12 @@
-  <div class="hero-art" aria-hidden="true"><canvas></canvas></div>
-
   <div class="hero">
     <div class="wrap">
       <h1>Real knowledge, no diploma required.</h1>
-      <p class="tagline">A leveraged education for the driven.</p>
+      <p class="tagline">93 books across 9 tracks, plus the 115-chapter Feynman Lectures—distilled to claims, evidence, and where arguments break.</p>
       <div class="actions">
-        <a class="btn" href="library.html">Open the library</a>
+        <a class="btn" href="/library">Open the library</a>
       </div>
     </div>
+    <div class="hero-art" aria-hidden="true"><canvas></canvas></div>
   </div>
 
   <section class="home-instructors">
@@ -16,38 +15,42 @@
     </div>
   </section>
 
-  <section class="home-mission" style="padding-top:0">
-    <div class="wrap">
-      <div class="tracks">
-        <a class="track mission-card" href="mission.html">
-          <h2>The Mission</h2>
-          <p>Real-world knowledge, curated by a Stanford alum, free for everyone. <span class="more">Read the mission →</span></p>
-        </a>
-        <a class="track mission-card" href="science.html">
-          <h2>Free Science Curriculum</h2>
-          <p>The full Feynman Lectures on Physics, free online, turned into a self-study path with core, mechanics, electromagnetism, and quantum routes. <span class="more">Open the science curriculum →</span></p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="home-included" style="padding-top:0">
-    <div class="wrap">
-      <div class="tracks">
-        <a class="track mission-card" href="library.html">
-          <h2>What’s Included</h2>
-          <p>{{track_count}} tracks, {{book_count}} books in reading order, and {{guide_count}} guides so far. Each guide gives the book’s central claim, its main ideas with the author’s evidence, and where the argument breaks. <span class="more">Browse the library →</span></p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
+  <section class="home-tracks-section" style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
-        <h2>Tracks</h2>
+        <h2>9 Tracks</h2>
       </div>
       {{track_cards}}
+    </div>
+  </section>
+
+  <section class="home-science-band" style="padding-top:0">
+    <div class="wrap">
+      <div class="science-band">
+        <div class="science-band-copy">
+          <p class="science-band-kicker">Free Science Curriculum</p>
+          <h2>The Feynman Lectures on Physics</h2>
+          <p>All 3 volumes and 115 chapter guides from Caltech’s free online edition, with Core, Mechanics, Electromagnetism, and Quantum study routes.</p>
+          <p class="science-band-routes">Core · Mechanics · Electromagnetism · Quantum</p>
+        </div>
+        <div class="science-band-cta">
+          <p class="science-band-meta">115 chapter guides · 3 volumes</p>
+          <a class="science-band-link" href="/science">Open the science curriculum →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-mission-strip">
+    <div class="wrap mission-strip">
+      <div class="mission-strip-copy">
+        <p>The best education in the world is free. Every guide states the book’s central claim, the author’s evidence, and where the argument breaks.</p>
+        <a href="/mission">Read the mission →</a>
+      </div>
+      <div class="mission-strip-meta">
+        <p>93 books · 115 Feynman chapters · Free forever</p>
+        <a href="/library">Browse the library →</a>
+      </div>
     </div>
   </section>
 
