@@ -1,4 +1,4 @@
-// Home page background: a cream octahedron, centred on the page, that turns as the page scrolls
+// Home page background: an obsidian octahedron, anchored right on wide screens, that turns as the page scrolls
 // and breaks apart into fragments as you scroll down (and reassembles as you scroll back up).
 // Thin grey strings join each fragment to its nearest neighbours, like a network of nodes; they
 // stretch as the pieces drift apart and shorten again as they come back together.
@@ -7,6 +7,7 @@
 import {
   WebGLRenderer, Scene, PerspectiveCamera, Mesh, Group, MeshPhysicalMaterial, PMREMGenerator, BufferGeometry, Float32BufferAttribute,
   DirectionalLight, HemisphereLight, NoToneMapping, SRGBColorSpace, Vector3, PlaneGeometry, MeshBasicMaterial, Color,
+  EdgesGeometry, Vector2,
 } from 'three';
 import { LineSegments2 } from 'three/examples/jsm/lines/LineSegments2.js';
 import { LineSegmentsGeometry } from 'three/examples/jsm/lines/LineSegmentsGeometry.js';
@@ -14,13 +15,16 @@ import { LineMaterial } from 'three/examples/jsm/lines/LineMaterial.js';
 
 const DIAMOND_HALF_HEIGHT = 1.1;
 const DIAMOND_ASPECT = 1.4;         // height / width
-const EDGE_RADIUS = 0.04;          // radius of the rounded edges and tips (0 = knife-sharp)
+const EDGE_RADIUS = 0.003;         // near knife-sharp facets (architectural obsidian, not soft glass)
 const FRAGMENTS = 56;             // number of pieces the diamond breaks into
 const FRAGMENT_SEED = 7;           // fixed, so the pieces are the same on every visit
 const STRING_NEIGHBOURS = 3;       // each piece is strung to this many of its nearest pieces
-// Grey, not black: black strings would vanish against the near-black page.
-const STRING_COLOR = 0x9a9893;
-const STRING_OPACITY = 0.75;
+// Muted chalk grey on #060606 — visible when fragments separate, not neon.
+const STRING_COLOR = 0x5c5a56;
+const STRING_OPACITY = 0.65;
+const CHALK_EDGE_COLOR = 0xf4f4f2;
+const VERMILION_EDGE_COLOR = 0xe63b2e;
+const FACET_EDGE_WIDTH = 2;        // device pixels; layout() scales for DPR
 // Width in device pixels. Plain WebGL lines are always 1 device pixel, so these are drawn as
 // screen-space quads (three's LineSegments2) to make them thicker.
 const STRING_WIDTH = 4;
@@ -30,10 +34,12 @@ const CAMERA_AZIMUTH = 42 * Math.PI / 180;
 const START_ANGLE = CAMERA_AZIMUTH;
 const CAMERA_ELEVATION = 19 * Math.PI / 180; // slightly above
 const CAMERA_DISTANCE = 5.2;
-// Frosted-glass finish.
-const FROST_COLOR = 0xeeece6;
-const FROST_ROUGHNESS = 0.65;
-const FROST_REFLECTION = 1.25;
+// Obsidian facet finish (matte-dark with tight specular, no crypto glow).
+const OBSIDIAN_COLOR = 0x131313;
+const OBSIDIAN_ROUGHNESS = 0.42;
+const OBSIDIAN_METALNESS = 0.12;
+const OBSIDIAN_ENV_INTENSITY = 0.9;
+const CUT_FACE_COLOR = 0x0c0c0c;
 
 // An elongated octahedron with softened edges: flat faces joined by narrow rounded bevels.
 // Built as the octahedron shrunk inward by `radius`, then grown back by a sphere of that radius
@@ -128,6 +134,32 @@ function softOctahedron(halfWidth, halfHeight, radius, segments = 8) {
   geo.setAttribute('position', new Float32BufferAttribute(pos, 3));
   geo.setAttribute('normal', new Float32BufferAttribute(nor, 3));
   return geo;
+}
+
+// Chalk wireframe over facet creases; optional vermilion ridges on the intact diamond only.
+function facetWireframe(surfaceGeo, halfWidth, halfHeight, chalkMat, vermilionMat, { highlight = false } = {}) {
+  const group = new Group();
+  const edges = new EdgesGeometry(surfaceGeo, 12);
+  const chalkGeo = new LineSegmentsGeometry();
+  chalkGeo.setPositions(edges.attributes.position.array);
+  const chalk = new LineSegments2(chalkGeo, chalkMat);
+  chalk.frustumCulled = false;
+  group.add(chalk);
+
+  if (highlight && vermilionMat) {
+    const h = halfHeight;
+    const a = halfWidth;
+    const ridge = new Float32Array([
+      0, h, 0, a, 0, 0,
+      0, h, 0, 0, 0, a,
+    ]);
+    const vermGeo = new LineSegmentsGeometry();
+    vermGeo.setPositions(ridge);
+    const verm = new LineSegments2(vermGeo, vermilionMat);
+    verm.frustumCulled = false;
+    group.add(verm);
+  }
+  return group;
 }
 
 // ---------- fracture ----------
@@ -326,11 +358,11 @@ function studio() {
     m.lookAt(0, 0, 0);
     env.add(m);
   };
-  panel(4, 3, 6, 5, 6, 4);     // key softbox, upper right front
-  panel(2, 5, 3, -6, 3, 2);    // tall strip, left
-  panel(5, 1, 2.5, 0, 8, -3);  // overhead strip, behind
-  panel(3, 2, 1.5, 4, -2, -6); // low kicker, back right
-  panel(2, 2, 1, -3, -5, 5);   // faint fill, below front
+  panel(4, 3, 2.2, 5, 6, 4);     // key softbox, upper right front (dim for obsidian)
+  panel(2, 5, 1.1, -6, 3, 2);    // tall strip, left
+  panel(5, 1, 0.9, 0, 8, -3);  // overhead strip, behind
+  panel(3, 2, 0.65, 4, -2, -6); // low kicker, back right
+  panel(2, 2, 0.45, -3, -5, 5);   // faint fill, below front
   return env;
 }
 
@@ -350,18 +382,15 @@ export function createHeroScene(canvas) {
   scene.environment = pmrem.fromScene(studio(), 0.02).texture;
   pmrem.dispose();
 
-  // Diamond: elongated octahedron with softened edges in frosted glass: a cool off-white with a
-  // rough surface (so reflections stay soft) and a velvety sheen at grazing angles. It is opaque:
-  // with any transparency, the fragments' hidden inner faces and the intact diamond kept behind
-  // them during the first cracks show through and add up to flat white patches.
+  // Diamond: elongated octahedron with knife-sharp obsidian facets; opaque so fracture innards
+  // do not stack into flat patches behind opening cracks.
   const material = new MeshPhysicalMaterial({
-    color: FROST_COLOR,
-    roughness: FROST_ROUGHNESS,
-    metalness: 0,
-    sheen: 1,
-    sheenColor: 0xffffff,
-    sheenRoughness: 0.8,
-    envMapIntensity: FROST_REFLECTION,
+    color: OBSIDIAN_COLOR,
+    roughness: OBSIDIAN_ROUGHNESS,
+    metalness: OBSIDIAN_METALNESS,
+    clearcoat: 0.12,
+    clearcoatRoughness: 0.55,
+    envMapIntensity: OBSIDIAN_ENV_INTENSITY,
   });
   // The whole assembly turns around the vertical axis; the pieces inside it never rotate on
   // their own, so every fragment keeps the same orientation as it drifts outward.
@@ -375,13 +404,36 @@ export function createHeroScene(canvas) {
   // (pushed back slightly in the depth test): it fills the pixel-wide gaps where three pieces
   // meet with exactly the same surface, and then shrinks away inside the pieces as the cracks
   // open, so there is never a moment where one version is swapped for the other.
+  const stringMaterial = new LineMaterial({ color: STRING_COLOR, linewidth: STRING_WIDTH, transparent: true, opacity: 0, depthWrite: false });
+  const chalkEdgeMaterial = new LineMaterial({
+    color: CHALK_EDGE_COLOR,
+    linewidth: FACET_EDGE_WIDTH,
+    transparent: true,
+    opacity: 0.92,
+    depthTest: true,
+    depthWrite: false,
+  });
+  const vermilionEdgeMaterial = new LineMaterial({
+    color: VERMILION_EDGE_COLOR,
+    linewidth: FACET_EDGE_WIDTH,
+    transparent: true,
+    opacity: 0.88,
+    depthTest: true,
+    depthWrite: false,
+  });
+  const lineMaterials = [stringMaterial, chalkEdgeMaterial, vermilionEdgeMaterial];
+
   const wholeMaterial = material.clone();
   wholeMaterial.polygonOffset = true;
   wholeMaterial.polygonOffsetFactor = 1;
   wholeMaterial.polygonOffsetUnits = 1;
   const whole = new Mesh(softGeo, wholeMaterial);
+  const halfW = DIAMOND_HALF_HEIGHT / DIAMOND_ASPECT;
+  whole.add(facetWireframe(softGeo, halfW, DIAMOND_HALF_HEIGHT, chalkEdgeMaterial, vermilionEdgeMaterial, { highlight: true }));
   assembly.add(whole);
   const cutMaterial = material.clone();
+  cutMaterial.color.set(CUT_FACE_COLOR);
+  cutMaterial.roughness = 0.72;
   cutMaterial.polygonOffset = true;
   cutMaterial.polygonOffsetFactor = 4;
   cutMaterial.polygonOffsetUnits = 16;
@@ -397,6 +449,7 @@ export function createHeroScene(canvas) {
       .map((p) => {
         const mesh = new Mesh(p.geo, [material, cutMaterial]);
         mesh.position.copy(p.centre);
+        mesh.add(facetWireframe(p.geo, halfW, DIAMOND_HALF_HEIGHT, chalkEdgeMaterial, null));
         shards.add(mesh);
         return { mesh, centre: p.centre, offset: p.offset };
       });
@@ -417,8 +470,7 @@ export function createHeroScene(canvas) {
     strings.frustumCulled = false; // its bounds change every frame
     shards.add(strings);
   };
-  // linewidth is in CSS pixels; layout() divides by the pixel ratio to get STRING_WIDTH device pixels.
-  const stringMaterial = new LineMaterial({ color: STRING_COLOR, linewidth: STRING_WIDTH, transparent: true, opacity: 0, depthWrite: false });
+  // linewidth is in CSS pixels; layout() divides by the pixel ratio to get device-pixel widths.
   let links = [];
   let strings = null;
   let explosion = 0;
@@ -463,14 +515,18 @@ export function createHeroScene(canvas) {
   const fill = new DirectionalLight(0xdfe6f0, 0.45);
   fill.position.copy(right).multiplyScalar(-4).addScaledVector(up, -2).addScaledVector(viewDir, 2);
   scene.add(fill);
-  scene.add(new HemisphereLight(0xffffff, 0x3a342c, 0.55));
+  scene.add(new HemisphereLight(0x8a8884, 0x060606, 0.42));
 
   // heightFraction: share of the viewport height the diamond fills.
   // centerX / centerY: where its centre sits, as a share of the viewport.
   function layout(width, height, { heightFraction = 0.7, centerX = 0.5, centerY = 0.5 } = {}) {
     const dpr = Math.min(window.devicePixelRatio || 1, 2);
     renderer.setPixelRatio(dpr);
+    const lineRes = new Vector2(width * dpr, height * dpr);
     stringMaterial.linewidth = STRING_WIDTH / dpr;
+    chalkEdgeMaterial.linewidth = FACET_EDGE_WIDTH / dpr;
+    vermilionEdgeMaterial.linewidth = FACET_EDGE_WIDTH / dpr;
+    for (const mat of lineMaterials) mat.resolution.copy(lineRes);
     renderer.setSize(width, height, false);
     const projected = 2.3; // approx. screen height of the diamond, in world units
     camera.fov = (2 * Math.atan(projected / (2 * heightFraction * CAMERA_DISTANCE)) * 180) / Math.PI;
@@ -516,7 +572,13 @@ function start() {
     const w = window.innerWidth;
     const h = window.innerHeight;
     const wide = w >= 1100;
-    hero.layout(w, h, { heightFraction: wide ? 0.62 : 0.52, centerX: 0.5, centerY: wide ? 0.58 : 0.55 });
+    const desktop = w >= 900;
+    const centerX = wide ? 0.76 : desktop ? 0.64 : 0.5;
+    hero.layout(w, h, {
+      heightFraction: wide ? 0.6 : 0.52,
+      centerX,
+      centerY: wide ? 0.56 : 0.55,
+    });
   };
   size();
   hero.render();

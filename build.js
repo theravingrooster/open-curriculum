@@ -127,8 +127,57 @@ for (const vol of scienceRoutes.volumes || []) {
 }
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
-bookTracks.forEach((t, i) => { t.numeral = ROMAN[i] || String(i + 1); t.label = `Track ${t.numeral}`; });
-tracks.filter((t) => t.id === FEYNMAN_TRACK).forEach((t) => { t.numeral = 'X'; t.label = 'Track X'; });
+const TRACK_CODES = {
+  mind: 'MND',
+  market: 'MKT',
+  firm: 'FRM',
+  body: 'BDY',
+  state: 'STA',
+  past: 'PST',
+  self: 'SLF',
+  universe: 'UNI',
+  imagination: 'IMG',
+  feynman: 'FEY',
+};
+bookTracks.forEach((t, i) => {
+  t.numeral = ROMAN[i] || String(i + 1);
+  t.label = `Track ${t.numeral}`;
+  t.code = TRACK_CODES[t.id] || t.id.slice(0, 3).toUpperCase();
+  t.shelfIndex = String(i + 1).padStart(2, '0');
+  t.shelfLabel = `SHELF ${t.shelfIndex}`;
+  t.shelfTitle = `SHELF ${t.shelfIndex} // ${t.name.toUpperCase()}`;
+  t.domain = t.name.replace(/^The\s+/i, '').toUpperCase();
+});
+tracks.filter((t) => t.id === FEYNMAN_TRACK).forEach((t) => {
+  t.numeral = 'X';
+  t.label = 'Track X';
+  t.code = 'FEY';
+  t.shelfIndex = 'FEY';
+  t.shelfLabel = 'SHELF FEY';
+  t.shelfTitle = 'SHELF FEY // FEYNMAN LECTURES';
+  t.domain = 'SCIENCE';
+});
+
+// Deterministic call numbers from each book's primary track: MND-01 … IMG-NN;
+// Feynman chapters FEY-I.01 … (multi-track books keep the first track's shelf).
+for (const t of bookTracks) {
+  const list = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug) && b.tracks[0] === t.id);
+  list.forEach((b, i) => {
+    b.callNo = `${t.code}-${String(i + 1).padStart(2, '0')}`;
+    b.shelfLabel = t.shelfLabel;
+    b.catalogTrack = t;
+  });
+}
+for (const b of booksInTrack(FEYNMAN_TRACK)) {
+  if (b.tracks[0] !== FEYNMAN_TRACK) continue;
+  const chapter = parseFeynmanChapter(b.slug);
+  const overview = parseFeynmanVolumeOverview(b.slug);
+  if (chapter) b.callNo = `FEY-${chapter.roman}.${String(chapter.num).padStart(2, '0')}`;
+  else if (overview) b.callNo = `FEY-${overview.roman}.00`;
+  else b.callNo = `FEY-${String(b.level).padStart(2, '0')}`;
+  b.shelfLabel = 'SHELF FEY';
+  b.catalogTrack = trackById.get(FEYNMAN_TRACK);
+}
 
 const SITE = 'The Open Curriculum';
 const SITE_URL = 'https://open-curriculum-mu.vercel.app';
@@ -205,11 +254,30 @@ function bookSearchMeta(b) {
 
 function bookItem(b) {
   const meta = bookSearchMeta(b);
-  const attrs = ` data-title="${esc(b.title)}" data-author="${esc(b.author)}" data-track-names="${esc(meta.trackNames)}" data-topics="${esc(meta.topicNames)}"`;
-  const inner = `<span class="title">${esc(b.title)}</span><span class="who">${esc(b.author)}</span>`;
+  const call = b.callNo ? `<span class="call-no">${esc(b.callNo)}</span>` : '';
+  const attrs = ` data-title="${esc(b.title)}" data-author="${esc(b.author)}" data-track-names="${esc(meta.trackNames)}" data-topics="${esc(meta.topicNames)}"${b.callNo ? ` data-call-no="${esc(b.callNo)}"` : ''}`;
+  const inner = `${call}<span class="title">${esc(b.title)}</span><span class="who">${esc(b.author)}</span>`;
   return isPublished(b)
     ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}">${inner}</a></li>`
     : `<li${attrs}><span class="row">${inner}</span></li>`;
+}
+
+function estimateReadMinutes(src) {
+  const words = String(src).replace(/[#*[\]()`_>-]/g, ' ').split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
+function wrapLimitsSection(html) {
+  const re = /<h2 id="(limits|where-it-falls-short)">/i;
+  const match = html.match(re);
+  if (!match) return html;
+  const start = match.index;
+  const afterOpen = html.indexOf('>', start) + 1;
+  const nextH2 = html.indexOf('<h2 ', afterOpen);
+  const end = nextH2 === -1 ? html.length : nextH2;
+  const section = html.slice(start, end);
+  const wrapped = `<section class="guide-limits"><div class="guide-limits-kicker">// WHERE THE ARGUMENT BREAKS</div>\n${section}</section>`;
+  return html.slice(0, start) + wrapped + html.slice(end);
 }
 
 function publishedSlugsInTrack(trackId) {
@@ -247,6 +315,24 @@ function readingNeighbors(b) {
 
 function readToggle(slug) {
   return `<button type="button" class="read-toggle" data-reading-slug="${esc(slug)}" aria-pressed="false">Mark read</button>`;
+}
+
+function guideDossierBar(b, minutes) {
+  const call = b.callNo || '—';
+  const shelf = b.shelfLabel || '—';
+  const level = Number.isInteger(b.level) ? `LEVEL ${b.level}` : 'LEVEL —';
+  return `<div class="guide-dossier">
+      <div class="guide-dossier-meta" aria-label="Catalog">
+        <span class="guide-dossier-item"><span class="guide-dossier-key">CALL NO.</span> ${esc(call)}</span>
+        <span class="guide-dossier-sep" aria-hidden="true">·</span>
+        <span class="guide-dossier-item">${esc(shelf)}</span>
+        <span class="guide-dossier-sep" aria-hidden="true">·</span>
+        <span class="guide-dossier-item">${esc(level)}</span>
+        <span class="guide-dossier-sep" aria-hidden="true">·</span>
+        <span class="guide-dossier-item">~${minutes} MIN READ</span>
+      </div>
+      ${readToggle(b.slug)}
+    </div>`;
 }
 
 function guideNavHtml(prev, next) {
@@ -299,7 +385,7 @@ function layout({
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,360..700;1,8..60,360..700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,360..700;1,8..60,360..700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="${assetHref('styles.css', prefix)}" />${head}
 </head>
 <body>
@@ -335,7 +421,8 @@ ${bookTracks.map((t) => {
   const count = booksInTrack(t.id).filter((b) => !VOLUME_OVERVIEW_SLUGS.has(b.slug)).length;
   const slugs = publishedSlugsInTrack(t.id).join(',');
   return `        <a class="track" href="${trackHref(t)}" data-track-slugs="${slugs}">
-          <div class="n">${t.label}</div>
+          <div class="n">${esc(t.shelfTitle)}</div>
+          <div class="track-call">${esc(t.shelfIndex)} // ${esc(t.code)}</div>
           <h3>${esc(t.name)}</h3>
           <p>${esc(t.description)}</p>
           <span class="track-count">${count} book${count === 1 ? '' : 's'}</span>
@@ -402,6 +489,12 @@ function initials(name) {
   return words.length === 1 ? words[0][0] : words[0][0] + words[words.length - 1][0];
 }
 
+function authorDomain(a) {
+  const trackId = a.books[0] && a.books[0].tracks[0];
+  const t = trackById.get(trackId);
+  return t ? t.domain : 'ARCHIVE';
+}
+
 function authorItem(a, prefix, copy) {
   const face = a.portrait
     ? `<img src="${prefix}${a.portrait}" alt="" width="173" height="173" loading="lazy" decoding="async" />`
@@ -409,7 +502,8 @@ function authorItem(a, prefix, copy) {
   const quote = a.quote
     ? `<span class="quote"><q>${esc(a.quote)}</q>${a.quoteSource ? `<cite>${esc(a.quoteSource)}</cite>` : ''}</span>`
     : '';
-  const inner = `${quote}${face}<span class="name">${esc(a.name)}</span>`;
+  const label = `<span class="name">${esc(a.name.toUpperCase())} // ${esc(authorDomain(a))}</span>`;
+  const inner = `${quote}${face}${label}`;
   if (!a.guide) return `<li class="author">${inner}</li>`;
   return `<li class="author"><a href="${guideHref(a.guide)}"${copy ? ' tabindex="-1"' : ''}>${inner}</a></li>`;
 }
@@ -475,12 +569,12 @@ const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
 const scienceReadingSlugs = books.filter((b) => isPublished(b) && /^feynman-/.test(b.slug)).map((b) => b.slug).join(',');
 
 const STATIC_PAGES = [
-  { src: 'index.html', title: `${SITE} — Real knowledge, no diploma required`, active: 'home',
+  { src: 'index.html', title: `${SITE} — The establishment syllabus is broken`, active: 'home',
     head: `\n  <script src="${assetHref('tracks.js')}" defer></script>\n  <script src="${assetHref('marquee.js')}" defer></script>`,
-    description: `${coreBooks.length} books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides—distilled to claims, evidence, and where arguments break.`,
+    description: `Universities sell credentials for compliance. ${coreBooks.length} primary books across ${bookTracks.length} tracks, plus ${feynmanChapters.length} Feynman chapter guides—stripped to claims, evidence, and where every argument breaks.`,
     canonicalPath: '/' },
   { src: 'mission.html', title: `Mission — ${SITE}`, active: 'mission',
-    description: 'The best education in the world is free. How The Open Curriculum compresses great books into ordered guides you can read without a diploma.',
+    description: 'The best education in the world is free. Nobody told you because no one profits from it. The age of waiting for a syllabus is over.',
     canonicalPath: '/mission' },
 ];
 for (const p of STATIC_PAGES) {
@@ -730,7 +824,7 @@ pages.set('credits.html', layout({
     <ul>
 ${credited.map((a) => `      <li><strong>${esc(a.name)}</strong> — portrait by ${esc(a.credit.creator)}, <a href="${a.credit.licenseUrl}" rel="license noopener">${esc(a.credit.license)}</a>, <a href="${a.credit.source}" rel="noopener">source</a>.</li>`).join('\n')}
       <li>The home page background is rendered with <a href="https://threejs.org/" rel="noopener">Three.js</a>, © Three.js Authors, <a href="https://github.com/mrdoob/three.js/blob/dev/LICENSE" rel="license noopener">MIT License</a>.</li>
-      <li>Type is Source Serif 4 and Source Sans 3 by Adobe, <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
+      <li>Type is Space Grotesk by Florian Karsten, IBM Plex Mono by IBM, and Source Serif 4 by Adobe, all under the <a href="https://openfontlicense.org/" rel="license noopener">SIL Open Font License</a>, served by Google Fonts.</li>
     </ul>
   </article>`,
 }));
@@ -856,11 +950,14 @@ function feynmanGuideMeta(b) {
 
 books.filter(isPublished).forEach((b) => {
   const src = read(b.guidePath);
-  const { html: guideBody, toc } = markdown(src, b.guidePath);
+  const { html: rawGuideBody, toc } = markdown(src, b.guidePath);
+  const guideBody = wrapLimitsSection(rawGuideBody);
   const tocHtml = buildToc(toc);
   const tracksOf = b.tracks.map((id) => trackById.get(id));
   const feynman = feynmanGuideMeta(b);
   const { prev, next } = readingNeighbors(b);
+  const minutes = estimateReadMinutes(src);
+  const dossier = guideDossierBar(b, minutes);
   const kicker = feynman
     ? `<a href="/science">Science Curriculum</a> · <a href="/science#${feynman.sectionId}">Volume ${feynman.roman}</a>`
     : tracksOf.map((t) => `<a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a>`).join(' · ');
@@ -876,13 +973,13 @@ books.filter(isPublished).forEach((b) => {
     canonicalPath: `/readings/${b.slug}`,
     ogType: 'article',
     body: `
-  <article class="reading wrap" data-reading-page="${esc(b.slug)}">
+  <article class="reading guide wrap" data-reading-page="${esc(b.slug)}">
     <p class="kicker">${kicker}</p>
     <h1>${esc(b.title)}</h1>
     <div class="reading-meta">
       <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
-      ${readToggle(b.slug)}
     </div>${volumeLink}
+    ${dossier}
 ${tocHtml}
     <div class="guide-body">
 ${guideBody}

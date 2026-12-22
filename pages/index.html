@@ -1,9 +1,13 @@
-  <div class="hero">
-    <div class="wrap">
-      <h1>Real knowledge, no diploma required.</h1>
-      <p class="tagline">{{book_count}} books across {{track_count}} tracks, plus the {{feynman_count}}-chapter Feynman Lectures—distilled to claims, evidence, and where arguments break.</p>
+  <div class="hero hero-home">
+    <div class="hero-kicker-bar">
+      <div class="wrap">{{book_count}} BOOKS · {{feynman_count}} FEYNMAN LECTURES · $0 TUITION · NO GATEKEEPERS</div>
+    </div>
+    <div class="wrap hero-copy">
+      <h1>The establishment syllabus is broken.</h1>
+      <p class="tagline">Universities sell credentials for compliance. Welcome to the new age of self-directed education: {{book_count}} primary books across {{track_count}} tracks, plus the full Feynman Lectures—stripped to claims, evidence, and where every argument breaks.</p>
       <div class="actions">
-        <a class="btn" href="/library">Open the library</a>
+        <a class="btn" href="/library">ENTER THE LIBRARY →</a>
+        <a class="btn ghost" href="/mission">READ THE MANIFESTO</a>
       </div>
     </div>
     <div class="hero-art" aria-hidden="true"><canvas></canvas></div>
@@ -15,26 +19,47 @@
     </div>
   </section>
 
-  <section class="home-tracks-section" style="padding-top:0">
+  <section class="home-manifesto">
+    <div class="wrap manifesto-strip">
+      <div class="manifesto-point">
+        <div class="manifesto-index">01</div>
+        <h3>Credentials aren't competence.</h3>
+        <p>School rewards repeating the expected answer; real education tests what survives contact with reality.</p>
+      </div>
+      <div class="manifesto-point">
+        <div class="manifesto-index">02</div>
+        <h3>Read the originators, not the gatekeepers.</h3>
+        <p>Every track goes straight to the primary books on power, markets, science, medicine, and mind—including heterodox works institutions avoid.</p>
+      </div>
+      <div class="manifesto-point">
+        <div class="manifesto-index">03</div>
+        <h3>Know where every idea breaks.</h3>
+        <p>No sacred cows: every guide states the evidence and its failure modes so you think for yourself.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-tracks-section">
     <div class="wrap">
       <div class="section-head">
+        <p class="section-kicker">PRIMARY SOURCES // NO GATEKEEPERS</p>
         <h2>9 Tracks</h2>
       </div>
       {{track_cards}}
     </div>
   </section>
 
-  <section class="home-science-band" style="padding-top:0">
+  <section class="home-science-band">
     <div class="wrap">
       <div class="science-band">
         <div class="science-band-copy">
-          <p class="science-band-kicker">Free Science Curriculum</p>
+          <p class="science-band-kicker">FREE SCIENCE CURRICULUM // CALTECH EDITION</p>
           <h2>The Feynman Lectures on Physics</h2>
-          <p>All 3 volumes and 115 chapter guides from Caltech’s free online edition, with Core, Mechanics, Electromagnetism, and Quantum study routes.</p>
+          <p>Three volumes and {{feynman_count}} chapter guides from Caltech’s free online edition—no tuition, no watered-down textbooks, four direct study routes.</p>
           <p class="science-band-routes">Core · Mechanics · Electromagnetism · Quantum</p>
         </div>
         <div class="science-band-cta">
-          <p class="science-band-meta">115 chapter guides · 3 volumes</p>
+          <p class="science-band-meta">{{feynman_count}} chapter guides · 3 volumes</p>
           <a class="science-band-link" href="/science">Open the science curriculum →</a>
         </div>
       </div>
@@ -42,15 +67,20 @@
   </section>
 
   <section class="home-mission-strip">
-    <div class="wrap mission-strip">
-      <div class="mission-strip-copy">
-        <p>The best education in the world is free. Every guide states the book’s central claim, the author’s evidence, and where the argument breaks.</p>
-        <a href="/mission">Read the mission →</a>
+    <div class="wrap manifesto-band">
+      <p class="manifesto-band-kicker">// THE THESIS</p>
+      <h2>The best education in the world is free. Nobody told you because no one profits from it.</h2>
+      <div class="manifesto-contrast">
+        <div class="manifesto-contrast-col">
+          <div class="manifesto-contrast-label">THE ESTABLISHMENT</div>
+          <p>Optimizes for obedience, consensus, and credentials. Trains you to repeat the expected answer and forget it after the exam.</p>
+        </div>
+        <div class="manifesto-contrast-col">
+          <div class="manifesto-contrast-label">SELF-DIRECTED MASTERY</div>
+          <p>Goes straight to the originators across power, markets, science, medicine, and mind—testing every claim against evidence and where it breaks.</p>
+        </div>
       </div>
-      <div class="mission-strip-meta">
-        <p>{{book_count}} books · {{feynman_count}} Feynman chapters · Free forever</p>
-        <a href="/library">Browse the library →</a>
-      </div>
+      <a class="btn" href="/mission">READ THE FULL MANIFESTO →</a>
     </div>
   </section>
 
