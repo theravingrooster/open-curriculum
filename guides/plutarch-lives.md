@@ -7,19 +7,17 @@ Character, more than circumstance, decides the course of a public life, and it s
 - Biography is not history. A phrase or a jest can reveal more of a person's character than a battle.
 - Lives are a mirror: their purpose is to improve the reader's own conduct by example and warning.
 - Great political achievements often depend on a single founder's character, as with Sparta's and Athens's lawgivers.
-- The same gifts that make a statesman great, ambition, adaptability or confidence, can destroy him and his city.
+- The same gifts that make a statesman great—ambition, adaptability or confidence—can destroy him and his city.
 - The Roman Republic fell through the ambition of individuals who each broke its rules a little further than the last.
 - Fortune humbles the prosperous. No one should be called happy while their life is still unfinished.
 
 ## Lives, not histories
 
-Plutarch, a Greek writer and priest at Delphi who lived from about 46 to after 119 CE, wrote biographies of Greek and Roman statesmen and generals, usually in pairs, one Greek matched with one Roman. The Oxford World's Classics editions, translated by Robin Waterfield, select nine Greek lives, from Lycurgus to Alexander, and eight Roman ones, from Cato the Elder to Antony.
+Plutarch wrote biographies of Greek and Roman statesmen and generals, usually in pairs, one Greek matched with one Roman. The Oxford World's Classics editions, translated by Robin Waterfield, select nine Greek lives, from Lycurgus to Alexander, and eight Roman ones, from Cato the Elder to Antony.
 
-He sets out his method at the opening of his life of Alexander: he is writing lives, not histories, and in the most famous deeds there is not always a revelation of virtue or vice; a small thing like a phrase or a jest often shows character better than battles in which thousands die. He leaves the great campaigns to historians and concentrates on the signs of the soul.
+He states his method at the opening of his life of Alexander: he is writing lives, not histories. Famous deeds do not always reveal virtue or vice. A small thing—a phrase, a jest—often shows character better than battles in which thousands die. He leaves the great campaigns to historians and concentrates on the signs of the soul.
 
-He is open about his priorities. In the life of Nicias, he declines to compete with Thucydides's account of the Athenian expedition to Sicily and collects instead the lesser-known details that reveal Nicias's character. In the life of Solon, he admits that some reject Solon's famous meeting with the Lydian king Croesus on grounds of chronology, but keeps it because it is well attested and fits Solon's character too well to discard.
-
-Implication: Plutarch reads character in small private choices, not public monuments alone.
+He is open about the tradeoffs. In the life of Nicias, he declines to compete with Thucydides's account of the Athenian expedition to Sicily and collects instead the lesser-known details that reveal Nicias's character. In the life of Solon, he admits that some reject Solon's famous meeting with the Lydian king Croesus on grounds of chronology, but keeps it because it is well attested and fits Solon's character too well to discard. Public monuments flatter. Private choices tell you who someone is. Read character there first.
 
 ## History as a mirror
 
@@ -27,9 +25,7 @@ Plutarch states his purpose in the life of Aemilius Paullus: he began writing li
 
 In the life of Pericles he explains why virtue, unlike other admirable things, inspires imitation. We may admire a perfume or a purple dye without wanting to be a perfumer or dyer; no well-born young man, seeing the statue of Zeus at Olympia, longs to be its sculptor. But virtuous action, simply described, produces both admiration for the deed and a desire to imitate the doer.
 
-The pairing of lives serves the same purpose. Setting a Greek beside a Roman, Plutarch compares them, and most pairs end with a formal comparison weighing which man showed greater virtue in which respect.
-
-Implication: the lives of others are a way of examining one's own conduct, asking which of their choices would be imitated and which avoided.
+The pairing of lives serves the same purpose. Setting a Greek beside a Roman, Plutarch compares them, and most pairs end with a formal comparison weighing which man showed greater virtue in which respect. The point of other people's lives is not entertainment. It is a working inventory of choices you would copy and choices you would refuse.
 
 ## Lawgivers
 
@@ -37,29 +33,21 @@ The Greek volume opens with two founders whose character shaped their cities. Ly
 
 Solon, the Athenian lawgiver, cancelled debts and reformed the constitution. Plutarch's best-known story about him is his meeting with Croesus, the fabulously rich king of Lydia, who asked who was the happiest of men. Solon named an obscure Athenian, Tellus, who had lived decently, seen his children grow up and died honorably in battle. He explained that human life is subject to chance, and that happiness could only be judged once a life was complete. Croesus, Plutarch relates, later lost his kingdom.
 
-The mechanism common to both is that institutions reflect the character and judgment of those who design them, and endure when they shape the habits of citizens.
-
-Implication: Plutarch weights terminal legacy over peak fortune.
+Institutions are not abstract machines. They reflect the character and judgment of the people who design them, and they endure when they reshape citizens' habits. Peak fortune is a bad scoreboard. Terminal legacy is the one Plutarch weights.
 
 ## The gifts that destroy
 
 The Athenian lives show how a statesman's strengths become his undoing. Themistocles built the Athenian navy and won the battle of Salamis against Persia, but his ambition and self-promotion led to his ostracism, and he ended his life in exile under the Persian king, where, Plutarch says, he took poison rather than lead a Persian army against Greece. Pericles, who led Athens at its height, rebuilt the Acropolis and governed through his authority with the people, died in the plague early in the war with Sparta, and Athens lacked his restraint afterward.
 
-Alcibiades is Plutarch's study in brilliance without principle. Charming, talented and adaptable, he changed his manners to suit wherever he was, Spartan austerity in Sparta, luxury in Ionia, and Plutarch compares him to a chameleon. He switched sides repeatedly, from Athens to Sparta to Persia and back, and was trusted by none of them for long.
+Alcibiades is Plutarch's study in brilliance without principle. Charming, talented and adaptable, he changed his manners to suit wherever he was—Spartan austerity in Sparta, luxury in Ionia—and Plutarch compares him to a chameleon. He switched sides repeatedly, from Athens to Sparta to Persia and back, and was trusted by none of them for long.
 
-Nicias, by contrast, was cautious and pious. Commanding the Athenian army at Syracuse, he delayed its retreat because of an eclipse of the moon, which he and his seers took as an omen. The delay led to the destruction of the army.
-
-Implication: virtues become vices under pressure in characteristic ways for each temperament.
+Nicias, by contrast, was cautious and pious. Commanding the Athenian army at Syracuse, he delayed its retreat because of an eclipse of the moon, which he and his seers took as an omen. The delay led to the destruction of the army. Under pressure, each temperament fails in its own characteristic way. Ambition becomes self-promotion. Adaptability becomes treachery. Caution becomes paralysis. Watch which failure mode matches the gift you prize in yourself.
 
 ## Alexander
 
 The Greek volume ends with Alexander the Great, whose life Plutarch fills with the small revealing episodes his method calls for. As a boy, Alexander tamed the horse Bucephalus, which no one else could ride, by noticing that it was afraid of its own shadow and turning it toward the sun; his father, Philip, told him to seek a kingdom worthy of himself, since Macedonia was too small. He met the philosopher Diogenes, who asked only that he stand out of his sunlight, and said that if he were not Alexander he would wish to be Diogenes.
 
-Plutarch also records his decline. Late in his campaigns, after a drunken quarrel, Alexander killed Cleitus, an old companion who had once saved his life in battle, and was overwhelmed by remorse. Plutarch shows a man whose self-control and generosity gave way, as his power grew, to anger and suspicion.
-
-The mechanism is that unchecked power and success erode the restraint that made a person admirable.
-
-Implication: the moment when success removes the checks on a person's temper and judgment, including one's own, is watched for.
+Plutarch also records his decline. Late in his campaigns, after a drunken quarrel, Alexander killed Cleitus, an old companion who had once saved his life in battle, and was overwhelmed by remorse. Self-control and generosity gave way, as power grew, to anger and suspicion. Unchecked success removes the external checks that once restrained temper and judgment. The dangerous moment is not the first setback. It is the stretch when nothing and no one can still say no—including to you.
 
 ## The fall of the Republic
 
@@ -67,9 +55,7 @@ The Roman volume traces, life by life, how the Roman Republic came apart. Cato t
 
 Caesar's life is full of the signs of character Plutarch looks for. Captured by pirates as a young man, he joked that he would crucify them, then did. Reading about Alexander in Spain, he wept that he had achieved nothing at an age when Alexander had conquered much of the world. Crossing the Rubicon into Italy with his army, he said, in Greek, let the die be cast. Antony's life ends the volume with his love for Cleopatra, whose arrival on a gilded barge on the river Cydnus Plutarch describes.
 
-The mechanism is precedent. Each man broke a rule the last had bent, and the Republic's norms gave way.
-
-Implication: institutions unravel from the first tolerated norm breach.
+The engine is precedent. Each man broke a rule the last had bent, and the Republic's norms gave way. Institutions do not collapse from one spectacular crime. They unravel from the first breach everyone decides to tolerate.
 
 ## Limits
 
