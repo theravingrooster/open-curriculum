@@ -61,5 +61,4 @@ The precautionary principle, in the form Deutsch attacks, tries to avoid every i
 
 - [[popper-conjectures]] — the conjecture-and-criticism account of knowledge that Deutsch extends.
 - [[kuhn-structure]] — the rival picture in which scientific communities defend a paradigm instead of seeking hard-to-vary explanations.
-- [[taleb-incerto]] — a harder view of rare ruin, where missing knowledge is not the only reason plans fail.
 - [[laughlin-different-universe]] — a physicist's argument that useful laws often sit above the fundamental theory Deutsch treats as the base of explanation.
