@@ -1,24 +1,25 @@
-// Shrink each front-cover title until the full wording fits the cover.
+// Shrink each front-cover title and author until the full wording fits the cover.
 (function () {
   var MIN_PX = 5.5;
 
-  function fitTitle(title) {
-    title.style.fontSize = '';
-    var size = parseFloat(window.getComputedStyle(title).fontSize) || 15.5;
+  function overflows(el) {
+    return el.scrollHeight - el.clientHeight > 1 || el.scrollWidth - el.clientWidth > 1;
+  }
+
+  function fitText(el) {
+    el.style.fontSize = '';
+    var size = parseFloat(window.getComputedStyle(el).fontSize) || 15.5;
     var guard = 0;
-    while (guard < 48 && size > MIN_PX) {
-      var overflowY = title.scrollHeight - title.clientHeight > 1;
-      var overflowX = title.scrollWidth - title.clientWidth > 1;
-      if (!overflowY && !overflowX) break;
+    while (guard < 48 && size > MIN_PX && overflows(el)) {
       size -= 0.35;
-      title.style.fontSize = size + 'px';
+      el.style.fontSize = size + 'px';
       guard += 1;
     }
   }
 
   function fitAll() {
-    var titles = document.querySelectorAll('.book-cover-title');
-    for (var i = 0; i < titles.length; i++) fitTitle(titles[i]);
+    var nodes = document.querySelectorAll('.book-cover-title, .book-cover-author');
+    for (var i = 0; i < nodes.length; i++) fitText(nodes[i]);
   }
 
   function start() {

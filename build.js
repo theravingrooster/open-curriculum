@@ -352,6 +352,18 @@ function bookItem(b) {
     : `<li${attrs}><span class="row">${inner}</span></li>`;
 }
 
+// Cover bylines show the first-named author only. Coauthors become "et al.";
+// editor, translator, and pseudonym notes stay off the cover. Guides keep the full credit.
+function coverAuthor(field) {
+  const cleaned = String(field || '')
+    .replace(/\s*\((?:ed\.|trans\.|as)\s[^)]*\)/gi, '')
+    .replace(/\s*;\s*trans\.\s*.+$/i, '')
+    .trim();
+  const names = splitAuthors(cleaned);
+  if (names.length > 1) return `${names[0]} et al.`;
+  return names[0] || cleaned;
+}
+
 function bookCoverFace(b, t) {
   const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
   const trackName = String(t.name).toUpperCase();
@@ -361,7 +373,7 @@ function bookCoverFace(b, t) {
     html: `<span class="book-cover-edge" aria-hidden="true"></span>
               <span class="book-cover-track">${esc(trackName)}</span>
               <span class="book-cover-title">${esc(b.title)}</span>
-              <span class="book-cover-author">${esc(b.author)}</span>
+              <span class="book-cover-author">${esc(coverAuthor(b.author))}</span>
               <span class="book-cover-read" aria-hidden="true"></span>`,
   };
 }
@@ -579,7 +591,7 @@ function layout({
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="/"><img class="brand-mark" src="${faviconHref()}" alt="" />The Open Curriculum</a>
+      <a class="brand" href="/" aria-label="The Open Curriculum"><img class="brand-mark" src="${faviconHref()}" alt="" /><span class="brand-name">The Open Curriculum</span></a>
       <nav>
 ${nav}
         <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`/${searchIndexName}`)}">
