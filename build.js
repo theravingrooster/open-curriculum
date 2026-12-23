@@ -29,6 +29,7 @@ const hashedAssets = Object.fromEntries([
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
   ['search.js', 'public/search.js'],
+  ['study.js', 'public/study.js'],
 ].map(([key, srcRel]) => {
   const content = readBuf(srcRel);
   return [key, { srcRel, content, name: hashedBasename(key, content) }];
@@ -41,6 +42,8 @@ function assetHref(key, prefix = '') {
 const data = JSON.parse(read('data/curriculum.json'));
 const scienceResourcesData = JSON.parse(read('data/science-resources.json'));
 const readingPathsData = JSON.parse(read('data/reading-paths.json'));
+const testYourselfData = JSON.parse(read('data/test-yourself.json'));
+const readAgainstData = JSON.parse(read('data/read-against.json'));
 const errors = [];
 const warnings = [];
 
@@ -84,6 +87,72 @@ const booksInTrack = (id) => books.filter((b) => b.tracks.includes(id)).sort(byL
 
 const bookTracks = tracks;
 const coreBooks = books;
+
+const BANNED_STUDY_WORDS = [
+  'explores', 'delves', 'journey', 'powerful', 'timeless', 'game-changer',
+  "at its core", "ultimately", "in today's world", "it's important to note",
+];
+
+function studyCopyError(label, text) {
+  const s = String(text || '');
+  if (!s.trim()) return `${label}: empty text`;
+  if (/!/.test(s)) return `${label}: exclamation point`;
+  if (/\*\*/.test(s) || /<\/?strong>/i.test(s)) return `${label}: bold`;
+  const lower = s.toLowerCase();
+  for (const w of BANNED_STUDY_WORDS) {
+    if (lower.includes(w)) return `${label}: banned word "${w}"`;
+  }
+  return null;
+}
+
+const testYourselfBySlug = testYourselfData.guides && typeof testYourselfData.guides === 'object'
+  ? testYourselfData.guides
+  : {};
+const readAgainstBySlug = readAgainstData.pairings && typeof readAgainstData.pairings === 'object'
+  ? readAgainstData.pairings
+  : {};
+
+for (const b of coreBooks.filter(isPublished)) {
+  const items = testYourselfBySlug[b.slug];
+  if (!Array.isArray(items) || items.length !== 3) {
+    errors.push(`data/test-yourself.json: ${b.slug}: expected 3 questions, found ${Array.isArray(items) ? items.length : 0}`);
+    continue;
+  }
+  items.forEach((item, i) => {
+    if (!item || typeof item.q !== 'string' || typeof item.a !== 'string') {
+      errors.push(`data/test-yourself.json: ${b.slug}: question ${i + 1} needs q and a`);
+      return;
+    }
+    const qErr = studyCopyError(`data/test-yourself.json: ${b.slug} q${i + 1}`, item.q);
+    const aErr = studyCopyError(`data/test-yourself.json: ${b.slug} a${i + 1}`, item.a);
+    if (qErr) errors.push(qErr);
+    if (aErr) errors.push(aErr);
+  });
+}
+for (const slug of Object.keys(testYourselfBySlug)) {
+  const b = bookBySlug.get(slug);
+  if (!b || b.hidden) errors.push(`data/test-yourself.json: unknown or hidden book "${slug}"`);
+}
+
+for (const [slug, pairing] of Object.entries(readAgainstBySlug)) {
+  const b = bookBySlug.get(slug);
+  if (!b || b.hidden) {
+    errors.push(`data/read-against.json: unknown or hidden book "${slug}"`);
+    continue;
+  }
+  if (!pairing || typeof pairing !== 'object') {
+    errors.push(`data/read-against.json: ${slug}: pairing must be an object`);
+    continue;
+  }
+  const against = pairing.against;
+  const line = pairing.line;
+  const other = bookBySlug.get(against);
+  if (!against || !other || other.hidden) errors.push(`data/read-against.json: ${slug}: unknown opposing book "${against}"`);
+  else if (!isPublished(other)) errors.push(`data/read-against.json: ${slug}: "${against}" is not published`);
+  if (against === slug) errors.push(`data/read-against.json: ${slug}: cannot pair a guide with itself`);
+  const lineErr = studyCopyError(`data/read-against.json: ${slug}`, line);
+  if (lineErr) errors.push(lineErr);
+}
 
 const scienceResources = Array.isArray(scienceResourcesData.resources) ? scienceResourcesData.resources : [];
 if (scienceResources.length !== 10) errors.push(`data/science-resources.json: expected 10 resources, found ${scienceResources.length}`);
@@ -297,6 +366,7 @@ function tagReadingLinks(html) {
 
 const PROGRESS_SCRIPT = `\n  <script src="${assetHref('progress.js')}" defer></script>`;
 const PROGRESS_SCRIPT_NESTED = `\n  <script src="${assetHref('progress.js', '../')}" defer></script>`;
+const STUDY_SCRIPT_NESTED = `\n  <script src="${assetHref('study.js', '../')}" defer></script>`;
 
 function readingNeighbors(b) {
   const primary = trackById.get(b.tracks[0]);
@@ -309,6 +379,71 @@ function readingNeighbors(b) {
 
 function readToggle(slug) {
   return `<button type="button" class="read-toggle" data-reading-slug="${esc(slug)}" aria-pressed="false">Mark read</button>`;
+}
+
+function noteToggle() {
+  return `<button type="button" class="note-toggle" data-note-toggle aria-expanded="false" aria-controls="guide-note">Add note</button>`;
+}
+
+function studyActions(slug) {
+  return `<div class="guide-study-actions">${readToggle(slug)}${noteToggle()}</div>`;
+}
+
+function testYourselfHtml(slug) {
+  const items = testYourselfBySlug[slug];
+  if (!Array.isArray(items) || items.length !== 3) return '';
+  const rows = items.map((item, i) => {
+    const qid = `test-q-${i + 1}`;
+    const aid = `test-a-${i + 1}`;
+    return `      <div class="test-yourself-item">
+        <button type="button" class="test-yourself-q" id="${qid}" aria-expanded="false" aria-controls="${aid}">${esc(item.q)}</button>
+        <p class="test-yourself-a" id="${aid}" hidden>${esc(item.a)}</p>
+      </div>`;
+  }).join('\n');
+  return `
+    <details class="test-yourself">
+      <summary>TEST YOURSELF</summary>
+      <div class="test-yourself-list">
+${rows}
+      </div>
+    </details>`;
+}
+
+function readAgainstHtml(slug) {
+  const pairing = readAgainstBySlug[slug];
+  if (!pairing) return '';
+  const other = bookBySlug.get(pairing.against);
+  if (!other || !isPublished(other) || other.hidden) return '';
+  const cloth = trackCloth(other.tracks[0]);
+  return `
+    <div class="read-against">
+      <p class="read-against-kicker">READ AGAINST</p>
+      <p class="read-against-row">${trackSwatchHtml(cloth)}<a href="${guideHref(other)}" data-reading-slug="${esc(other.slug)}">${esc(other.title)}</a></p>
+      <p class="read-against-line">${esc(pairing.line)}</p>
+    </div>`;
+}
+
+function guideNoteHtml(slug) {
+  return `
+    <div class="guide-note" data-guide-note>
+      <label class="sr-only" for="guide-note">Note</label>
+      <textarea id="guide-note" class="guide-note-field" data-note-field data-reading-slug="${esc(slug)}" rows="6" hidden></textarea>
+    </div>`;
+}
+
+function studyIoHtml() {
+  return `
+    <p class="study-io">
+      <button type="button" class="study-io-link" data-study-export>Export</button>
+      <span class="study-io-sep" aria-hidden="true">·</span>
+      <button type="button" class="study-io-link" data-study-import>Import</button>
+      <input type="file" class="sr-only" data-study-import-file accept=".json,.md,application/json,text/markdown,text/plain" />
+    </p>
+    <p class="study-io-formats" data-study-export-formats hidden>
+      <button type="button" class="study-io-link" data-study-export-json>JSON</button>
+      <span class="study-io-sep" aria-hidden="true">·</span>
+      <button type="button" class="study-io-link" data-study-export-md>Markdown</button>
+    </p>`;
 }
 
 function trackCloth(trackId) {
@@ -334,7 +469,7 @@ function guideDossierBar(b, minutes) {
         <span class="guide-dossier-item">${esc(level)}</span>
         <span class="guide-dossier-item">~${minutes} MIN READ</span>
       </div>
-      ${readToggle(b.slug)}
+      ${studyActions(b.slug)}
     </div>`;
 }
 
@@ -1508,7 +1643,7 @@ books.filter(isPublished).forEach((b) => {
     title: `${b.title} — ${SITE}`,
     prefix: '../',
     active: 'library',
-    head: PROGRESS_SCRIPT_NESTED,
+    head: PROGRESS_SCRIPT_NESTED + STUDY_SCRIPT_NESTED,
     description: guideMetaDescription(src, b),
     canonicalPath: `/readings/${b.slug}`,
     ogType: 'article',
@@ -1524,7 +1659,11 @@ ${tocHtml}
     <div class="guide-body">
 ${guideBody}
     </div>
-    ${readToggle(b.slug)}
+${readAgainstHtml(b.slug)}
+${testYourselfHtml(b.slug)}
+    ${studyActions(b.slug)}
+${guideNoteHtml(b.slug)}
+${studyIoHtml()}
 ${guideNavHtml(prev, next)}
     <nav class="path-strip" data-path-strip data-reading-slug="${esc(b.slug)}" data-paths-src="/${pathsManifestName}" hidden aria-label="Reading path"></nav>
   </article>`,
@@ -1574,7 +1713,7 @@ fs.writeFileSync(path.join(OUT, pathsManifestName), pathsManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'search.js',
+  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'search.js', 'study.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
   if (hashedPublic.has(name)) continue;
