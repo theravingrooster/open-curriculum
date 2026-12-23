@@ -26,7 +26,7 @@ const hashedAssets = Object.fromEntries([
   ['progress.js', 'public/progress.js'],
   ['library.js', 'public/library.js'],
   ['spine-wall.js', 'public/spine-wall.js'],
-  ['cover-fit.js', 'public/cover-fit.js'],
+  ['spine-fit.js', 'public/spine-fit.js'],
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
   ['hero-graph.js', 'public/hero-graph.js'],
@@ -352,43 +352,74 @@ function bookItem(b) {
     : `<li${attrs}><span class="row">${inner}</span></li>`;
 }
 
-// Cover bylines show the first-named author only. Coauthors become "et al.";
-// editor, translator, and pseudonym notes stay off the cover. Guides keep the full credit.
-function coverAuthor(field) {
+function hashStr(s) {
+  let h = 2166136261;
+  const str = String(s || '');
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+// Spine feet show the first-named author's surname. Editor, translator, and
+// attribution notes stay on the guide. The Gospel of Thomas keeps the full
+// traditional name rather than a Western last-token surname.
+function spineSurname(field) {
   const cleaned = String(field || '')
+    .replace(/^Attributed to\s+/i, '')
     .replace(/\s*\((?:ed\.|trans\.|as)\s[^)]*\)/gi, '')
     .replace(/\s*;\s*trans\.\s*.+$/i, '')
     .trim();
   const names = splitAuthors(cleaned);
-  if (names.length > 1) return `${names[0]} et al.`;
-  return names[0] || cleaned;
+  const first = (names[0] || cleaned).trim();
+  if (!first) return '';
+  if (/^Didymos Judas Thomas$/i.test(first)) return 'Didymos Judas Thomas';
+  if (/^Sun Tzu$/i.test(first)) return 'Sun Tzu';
+  const parts = first.split(/\s+/).filter(Boolean);
+  return parts[parts.length - 1] || first;
 }
 
-function bookCoverFace(b, t) {
+function spineSize(b) {
+  const h = hashStr(b.slug);
+  const titleLen = String(b.title || '').length;
+  let width = 36 + (h % 13);
+  if (titleLen >= 55) width = Math.max(width, 44);
+  if (titleLen >= 100) width = 48;
+  width = Math.min(48, Math.max(36, width));
+  let height = 172 + (h % 53);
+  if (titleLen > 28) height += Math.min(280, Math.round((titleLen - 28) * 2.2));
+  return { width, height };
+}
+
+function bookSpineFace(b, t) {
   const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
   const trackName = String(t.name).toUpperCase();
+  const size = spineSize(b);
   return {
     cloth,
     trackName,
-    html: `<span class="book-cover-edge" aria-hidden="true"></span>
-              <span class="book-cover-track">${esc(trackName)}</span>
-              <span class="book-cover-title">${esc(b.title)}</span>
-              <span class="book-cover-author">${esc(coverAuthor(b.author))}</span>
-              <span class="book-cover-read" aria-hidden="true"></span>`,
+    size,
+    html: `<span class="spine-title">${esc(b.title)}</span>
+              <span class="spine-surname">${esc(spineSurname(b.author))}</span>
+              <span class="spine-read" aria-hidden="true"></span>`,
   };
+}
+
+function spineStyle(face) {
+  return `--spine-w:${face.size.width}px;--spine-h:${face.size.height}px;--cover-cloth:${face.cloth.fill};--cover-border:${face.cloth.border}`;
 }
 
 function libraryBookItem(b, t) {
   const meta = bookSearchMeta(b);
-  const call = b.callNo ? `<span class="call-no">${esc(b.callNo)}</span>` : '';
   const attrs = ` data-title="${esc(b.title)}" data-author="${esc(b.author)}" data-track-names="${esc(meta.trackNames)}" data-topics="${esc(meta.topicNames)}"${b.callNo ? ` data-call-no="${esc(b.callNo)}"` : ''}`;
-  const face = bookCoverFace(b, t);
-  const cover = `<span class="book-cover library-cover" style="--cover-cloth:${face.cloth.fill};--cover-border:${face.cloth.border}">
+  const face = bookSpineFace(b, t);
+  const spine = `<span class="spine library-spine" style="${spineStyle(face)}">
               ${face.html}
-            </span>${call}`;
+            </span>`;
   return isPublished(b)
-    ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}">${cover}</a></li>`
-    : `<li${attrs}><span class="row">${cover}</span></li>`;
+    ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}" title="${esc(b.title)} — ${esc(b.author)}">${spine}</a></li>`
+    : `<li${attrs}><span class="row">${spine}</span></li>`;
 }
 
 function estimateReadMinutes(src) {
@@ -588,6 +619,7 @@ function layout({
   <link rel="stylesheet" href="${assetHref('styles.css')}" />${head}
 </head>
 <body>
+  <canvas class="site-graph" data-site-graph aria-hidden="true"></canvas>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
@@ -614,6 +646,7 @@ ${body.trim()}
       ${footerHtml(footer)}
     </div>
   </footer>
+  <script src="${assetHref('hero-graph.js')}" defer></script>
   <script src="${assetHref('search.js')}" defer></script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>
@@ -731,9 +764,9 @@ for (const id of SHELF_ORDER) {
 }
 
 function spineBookMarkup(b, t) {
-  const face = bookCoverFace(b, t);
+  const face = bookSpineFace(b, t);
   const href = isPublished(b) ? guideHref(b) : '/library';
-  return `            <a class="book-cover arch-cover" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(face.trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--cover-cloth:${face.cloth.fill};--cover-border:${face.cloth.border}" title="${esc(b.title)} — ${esc(b.author)}">
+  return `            <a class="spine arch-spine" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(face.trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="${spineStyle(face)}" title="${esc(b.title)} — ${esc(b.author)}">
               ${face.html}
             </a>`;
 }
@@ -792,7 +825,7 @@ ${shelf.books.map(({ b, t }) => spineBookMarkup(b, t)).join('\n')}
           </div>`).join('\n')}
         </div>
         <div class="arch-bookcase-readout" data-spine-readout aria-live="polite">
-          <span data-spine-readout-text data-default="HOVER A COVER // ${spineWallBookCount} BOOKS">HOVER A COVER // ${spineWallBookCount} BOOKS</span>
+          <span data-spine-readout-text data-default="HOVER A SPINE // ${spineWallBookCount} BOOKS">HOVER A SPINE // ${spineWallBookCount} BOOKS</span>
           <a class="arch-bookcase-open" data-spine-readout-open hidden>Open guide →</a>
         </div>
       </div>`;
@@ -1227,9 +1260,8 @@ function continueBarMarkup() {
 vars.continue_bar = continueBarMarkup();
 
 const HOME_SCRIPTS = `
-  <script src="${assetHref('hero-graph.js')}" defer></script>
   <script src="${assetHref('spine-wall.js')}" defer></script>
-  <script src="${assetHref('cover-fit.js')}" defer></script>
+  <script src="${assetHref('spine-fit.js')}" defer></script>
   <script src="${assetHref('curriculum-map.js')}" defer></script>`;
 
 const STATIC_PAGES = [
@@ -1368,7 +1400,7 @@ ${scienceResources.map((resource) => scienceResourceCard(resource)).join('\n')}
 pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
-  head: `\n  <script src="${assetHref('library.js')}" defer></script>\n  <script src="${assetHref('cover-fit.js')}" defer></script>` + PROGRESS_SCRIPT,
+  head: `\n  <script src="${assetHref('library.js')}" defer></script>\n  <script src="${assetHref('spine-fit.js')}" defer></script>` + PROGRESS_SCRIPT,
   description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus free science resources. Published reading guides are linked; drafts are listed without a page yet.`,
   canonicalPath: '/library',
   body: `
@@ -1431,9 +1463,12 @@ ${rest.map((p) => pathCardMarkup(p, { compact: true })).join('\n')}
 ${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}" data-track-label="${esc(t.name)}" data-track-short="${esc(shortTrackName(t))}">
           <h2><a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a></h2>
           <p class="desc">${esc(t.description)}</p>
-          <ul class="toc-list">
+          <div class="library-shelf">
+            <ul class="toc-list">
 ${booksInTrack(t.id).map((b) => '            ' + libraryBookItem(b, t)).join('\n')}
-          </ul>
+            </ul>
+            <div class="arch-shelf-plank" aria-hidden="true"></div>
+          </div>
         </div>`).join('\n\n')}
       </div>
     </div>
@@ -1843,7 +1878,7 @@ fs.writeFileSync(path.join(OUT, studyManifestName), studyManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'cover-fit.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
+  'spine-wall.js', 'spine-fit.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
   'study-page.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
