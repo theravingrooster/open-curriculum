@@ -153,6 +153,81 @@
         { "slug": "crowley-diary-of-a-drug-fiend", "bridge": "Addiction treated as a life without direction." },
         { "slug": "turner-diaries", "bridge": "Close on an extremist novel that recruits by calling the government an occupying force and sanctifying escalating violence." }
       ]
+    },
+    {
+      "slug": "thinking-further",
+      "number": "10",
+      "title": "Models, Motives & Hidden Knowledge",
+      "goal": "Durable models of judgment, the motives under them, and knowledge that is kept out of public reach.",
+      "steps": [
+        { "slug": "parrish-mental-models", "bridge": "Start with durable ideas carried across disciplines, and the point where each model stops applying." },
+        { "slug": "wilson-strangers-redirect", "bridge": "Turn that skepticism inward: much of judgment runs below introspection, and people explain themselves with stories they construct." },
+        { "slug": "saad-consuming-instinct", "bridge": "Carry those motives into what people buy, and the evolved drives underneath consumption." },
+        { "slug": "gladwell-revenge-tipping-point", "bridge": "See how a behavior spreads once a few people and a shared story carry it." },
+        { "slug": "hawking-brief-history", "bridge": "Step out to physics, where two successful theories of the universe still contradict each other." },
+        { "slug": "leibniz-monadology", "bridge": "An older attempt to say what reality is made of, built from reason rather than measurement." },
+        { "slug": "taleb-incerto", "bridge": "Return to decisions under uncertainty: rare events do most of the damage, and forecasts will not catch them." },
+        { "slug": "laughlin-crime-of-reason", "bridge": "Close on knowledge being pulled out of public reach and turned into private property or state secrets." }
+      ]
+    },
+    {
+      "slug": "investing-further",
+      "number": "11",
+      "title": "Finding & Holding Compounders",
+      "goal": "How ordinary households accumulate wealth, and how to find companies worth holding.",
+      "steps": [
+        { "slug": "stanley-millionaire-next-door", "bridge": "Start with how ordinary households actually accumulate wealth, by living well below their means." },
+        { "slug": "lynch-one-up", "bridge": "Take that habit into stock picking, where an ordinary observer can notice a promising company before professionals do." },
+        { "slug": "pabrai-dhandho", "bridge": "Narrow the search to bets with a small downside and a large upside." },
+        { "slug": "mayer-100-baggers", "bridge": "Look for companies that can reinvest high returns for many years, and the discipline of holding them." },
+        { "slug": "david-pharmagellan", "bridge": "Apply that valuation discipline to early-stage drugs, where each uncertain input has to be written down." },
+        { "slug": "hurst-generation-desperation", "bridge": "Close on what it costs when a lottery-like market bet feels like the only way to build wealth." }
+      ]
+    },
+    {
+      "slug": "trading-further",
+      "number": "12",
+      "title": "Trading Habits & Speculative Manias",
+      "goal": "The habits that keep a trader alive, and the manias that wipe out the ones who ignore them.",
+      "steps": [
+        { "slug": "stevenson-trading-game", "bridge": "Start with a young trader who made a fortune betting that the economy after 2008 would not recover." },
+        { "slug": "paul-losing-a-million", "bridge": "Study the ways traders lose, including the pride that keeps a bad position open." },
+        { "slug": "douglas-trading-in-the-zone", "bridge": "Treat an edge as a probability across a long series of trades, not a verdict on any one trade." },
+        { "slug": "schwager-market-wizards", "bridge": "See what exceptional traders share: habits of risk and emotional control, not one method." },
+        { "slug": "roth-leaps", "bridge": "Use longer-dated options so direction and time can be judged separately." },
+        { "slug": "spitznagel-safe-haven", "bridge": "Accept small losses now to avoid the large loss that ends compounding." },
+        { "slug": "chancellor-devil", "bridge": "Speculation is a permanent feature of capitalism, returning with new instruments and new excuses." },
+        { "slug": "cassidy-dot-con", "bridge": "Close on the late-1990s internet boom, a real technology turned into a speculative bubble." }
+      ]
+    },
+    {
+      "slug": "self-further",
+      "number": "13",
+      "title": "Purpose, Fear & Mastery",
+      "goal": "Ordering a life, facing fear, and building skill over a long apprenticeship.",
+      "steps": [
+        { "slug": "peterson-12-rules", "bridge": "Start with a bearable life built by ordering one's own conduct." },
+        { "slug": "tolle-power-of-now", "bridge": "A rival account: suffering comes from identifying with the mind's stream of thought." },
+        { "slug": "gospel-of-thomas", "bridge": "An older claim that understanding, rather than belief or obedience, is what saves." },
+        { "slug": "deida-superior-man", "bridge": "Hold to a deepest purpose while meeting work and desire with an open heart." },
+        { "slug": "greene-mastery", "bridge": "Mastery as a long apprenticeship that turns experience into intuition." },
+        { "slug": "greene-50th-law", "bridge": "Fear is the obstacle, and overcoming it widens control." },
+        { "slug": "greene-art-of-seduction", "bridge": "Close on seduction as a form of power that works by indirection." }
+      ]
+    },
+    {
+      "slug": "power-further",
+      "number": "14",
+      "title": "Conflict, Capital & Captured Institutions",
+      "goal": "Quieter forms of conflict, and institutions whose incentives protect the people who hold them.",
+      "steps": [
+        { "slug": "greene-33-strategies", "bridge": "Start with conflict conducted by quieter means than open war." },
+        { "slug": "baker-how-to-rule-the-world", "bridge": "See a university that picks and trains a thin slice of students for Silicon Valley power." },
+        { "slug": "rosa-smart-money", "bridge": "Shift to a rivalry between the United States and China fought through finance and technology." },
+        { "slug": "huff-truth-about-wuhan", "bridge": "Read one insider's contested account that COVID-19 began as a lab leak and that officials buried its origin." },
+        { "slug": "proctor-racial-hygiene", "bridge": "See physicians who designed and administered Nazi racial policy." },
+        { "slug": "proctor-nazi-war-on-cancer", "bridge": "Close on cancer research that grew from the same vision of a pure racial body that drove those crimes." }
+      ]
     }
   ]
 }
