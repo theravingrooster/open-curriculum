@@ -1,8 +1,8 @@
-// Shrink each spine title and surname until the full wording fits the spine.
+// Shrink each spine title, surname, and library track name until the full wording fits.
 (function () {
   function overflows(el) {
     if (el.scrollHeight - el.clientHeight > 1 || el.scrollWidth - el.clientWidth > 1) return true;
-    var lines = el.querySelectorAll('.spine-title-line');
+    var lines = el.querySelectorAll('.spine-title-line, .shelf-spine-code-line');
     for (var i = 0; i < lines.length; i++) {
       if (lines[i].scrollHeight - lines[i].clientHeight > 1 || lines[i].scrollWidth - lines[i].clientWidth > 1) {
         return true;
@@ -12,7 +12,7 @@
   }
 
   function fitText(el) {
-    var minPx = el.classList.contains('spine-surname') ? 4.4 : 5.5;
+    var minPx = el.classList.contains('spine-surname') ? 4.4 : 4.2;
     el.style.fontSize = '';
     var size = parseFloat(window.getComputedStyle(el).fontSize) || 11;
     var guard = 0;
@@ -27,7 +27,7 @@
   }
 
   function fitAll() {
-    var nodes = document.querySelectorAll('.spine-title, .spine-surname');
+    var nodes = document.querySelectorAll('.spine-title, .spine-surname, .shelf-spine-code');
     for (var i = 0; i < nodes.length; i++) fitText(nodes[i]);
   }
 
