@@ -1112,9 +1112,12 @@ h2 {
   white-space: nowrap;
 }
 .spine-title.is-wrapped {
-  font-size: 0.5rem;
+  font-size: 0.56rem;
   letter-spacing: 0.015em;
   gap: 2px;
+}
+.spine-title.is-wrapped-3 {
+  font-size: 0.48rem;
 }
 .spine-surname {
   position: relative;
