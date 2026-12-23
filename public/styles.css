@@ -2576,9 +2576,9 @@ article.reading .guide-body h2 ~ h2 {
 }
 .byline-portrait {
   display: block;
-  width: 1.35rem;
-  height: 1.35rem;
-  flex: 0 0 1.35rem;
+  width: 32px;
+  height: 32px;
+  flex: 0 0 32px;
   object-fit: contain;
   object-position: center bottom;
   border: 1px solid #1f1f1f;

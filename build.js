@@ -1685,14 +1685,10 @@ function markdown(src, ctx) {
 
 function guideBylineHtml(b) {
   const text = `${esc(b.author)}, ${esc(b.year)}`;
-  const portraits = splitAuthors(b.author)
-    .map((name) => authorByName.get(name))
-    .filter((a) => a && a.portrait);
-  if (!portraits.length) return `<p class="byline">${text}</p>`;
-  const faces = portraits.map((a) =>
-    `<img class="byline-portrait" src="../${esc(a.portrait)}" alt="" width="24" height="24" decoding="async" />`
-  ).join('');
-  return `<p class="byline"><span class="byline-portraits">${faces}</span><span class="byline-text">${text}</span></p>`;
+  const first = authorByName.get(splitAuthors(b.author)[0]);
+  if (!first || !first.portrait) return `<p class="byline">${text}</p>`;
+  const face = `<img class="byline-portrait" src="../${esc(first.portrait)}" alt="" width="32" height="32" decoding="async" />`;
+  return `<p class="byline"><span class="byline-portraits">${face}</span><span class="byline-text">${text}</span></p>`;
 }
 
 books.filter(isPublished).forEach((b) => {
