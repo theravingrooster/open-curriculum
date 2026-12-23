@@ -1,10 +1,8 @@
-// Homepage hero: faint 2D knowledge graph in the nine track cloth colors.
+// Sitewide faint 2D knowledge graph in the nine track cloth colors.
 // Decorative only — no labels, hit-testing, or pointer capture.
 (function () {
-  var canvas = document.querySelector('[data-hero-graph]');
+  var canvas = document.querySelector('[data-site-graph]');
   if (!canvas) return;
-  var hero = canvas.closest('.hero-home');
-  if (!hero) return;
   var ctx = canvas.getContext('2d');
   if (!ctx) return;
 
@@ -29,7 +27,6 @@
   var dpr = 1;
   var raf = 0;
   var lastTs = 0;
-  var visible = true;
   var pageVisible = document.visibilityState !== 'hidden';
 
   function mulberry32(seed) {
@@ -44,9 +41,9 @@
   }
 
   function nodeCount() {
-    if (cssW < 520) return 36;
-    if (cssW < 900) return 48;
-    return 63;
+    if (cssW < 520) return 42;
+    if (cssW < 900) return 58;
+    return 78;
   }
 
   function buildGraph() {
@@ -108,9 +105,8 @@
   }
 
   function resize() {
-    var rect = hero.getBoundingClientRect();
-    var nextW = Math.max(1, Math.round(rect.width));
-    var nextH = Math.max(1, Math.round(rect.height));
+    var nextW = Math.max(1, Math.round(window.innerWidth));
+    var nextH = Math.max(1, Math.round(window.innerHeight));
     var nextDpr = Math.min(window.devicePixelRatio || 1, 2);
     if (nextW === cssW && nextH === cssH && nextDpr === dpr && nodes.length) {
       draw();
@@ -152,14 +148,14 @@
       ctx.moveTo(a.x, a.y);
       ctx.lineTo(b.x, b.y);
       ctx.strokeStyle = a.track.border;
-      ctx.globalAlpha = 0.16;
+      ctx.globalAlpha = 0.15;
       ctx.stroke();
     }
 
     for (var i = 0; i < nodes.length; i++) {
       var n = nodes[i];
       var s = n.r;
-      ctx.globalAlpha = 0.34;
+      ctx.globalAlpha = 0.35;
       ctx.fillStyle = n.track.border;
       ctx.fillRect(n.x - s, n.y - s, s * 2, s * 2);
       ctx.globalAlpha = 0.22;
@@ -170,7 +166,7 @@
   }
 
   function shouldRun() {
-    return !reduceMotion && visible && pageVisible;
+    return !reduceMotion && pageVisible;
   }
 
   function stop() {
@@ -211,19 +207,7 @@
   resize();
   start();
 
-  if (typeof ResizeObserver === 'function') {
-    new ResizeObserver(function () { resize(); }).observe(hero);
-  } else {
-    window.addEventListener('resize', resize);
-  }
-
-  if (typeof IntersectionObserver === 'function') {
-    new IntersectionObserver(function (entries) {
-      visible = !!(entries[0] && entries[0].isIntersecting);
-      if (visible) start();
-      else stop();
-    }, { threshold: 0 }).observe(hero);
-  }
+  window.addEventListener('resize', resize);
 
   document.addEventListener('visibilitychange', function () {
     pageVisible = document.visibilityState !== 'hidden';

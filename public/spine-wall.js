@@ -10,7 +10,7 @@
   if (!readout || !books.length) return;
 
   var defaultText = readout.getAttribute('data-default') ||
-    ('HOVER A COVER // ' + books.length + ' BOOKS');
+    ('HOVER A SPINE // ' + books.length + ' BOOKS');
   var selected = null;
   var coarseQuery = window.matchMedia('(hover: none), (pointer: coarse), (max-width: 720px)');
   var mobileQuery = window.matchMedia('(max-width: 720px)');
