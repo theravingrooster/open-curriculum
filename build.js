@@ -408,30 +408,59 @@ function spineSize(b) {
   return { width, height };
 }
 
-function spineTitleLines(title) {
-  const text = String(title || '').trim();
-  if (text.length < 26) return [text];
-  const words = text.split(/\s+/).filter(Boolean);
-  if (words.length < 2) return [text];
-  const target = text.length / 2;
-  let acc = '';
-  let splitAt = 1;
-  let best = Infinity;
-  for (let i = 0; i < words.length - 1; i++) {
-    acc = acc ? `${acc} ${words[i]}` : words[i];
-    const delta = Math.abs(acc.length - target);
-    if (delta < best) {
-      best = delta;
-      splitAt = i + 1;
+function splitSpineTitleLines(words, lineCount) {
+  if (lineCount <= 1 || words.length < 2) return [words.join(' ')];
+  if (lineCount === 2 || words.length === 2) {
+    const text = words.join(' ');
+    const target = text.length / 2;
+    let acc = '';
+    let splitAt = 1;
+    let best = Infinity;
+    for (let i = 0; i < words.length - 1; i++) {
+      acc = acc ? `${acc} ${words[i]}` : words[i];
+      const delta = Math.abs(acc.length - target);
+      if (delta < best) {
+        best = delta;
+        splitAt = i + 1;
+      }
+    }
+    return [words.slice(0, splitAt).join(' '), words.slice(splitAt).join(' ')];
+  }
+  let best = null;
+  for (let i = 1; i < words.length - 1; i++) {
+    for (let j = i + 1; j < words.length; j++) {
+      const lines = [
+        words.slice(0, i).join(' '),
+        words.slice(i, j).join(' '),
+        words.slice(j).join(' '),
+      ];
+      const lens = lines.map((line) => line.length);
+      const max = Math.max(...lens);
+      const min = Math.min(...lens);
+      const score = max * 1000 + (max - min);
+      if (!best || score < best.score) best = { score, lines };
     }
   }
-  return [words.slice(0, splitAt).join(' '), words.slice(splitAt).join(' ')];
+  return best.lines;
 }
 
-function spineTitleMarkup(title) {
-  const lines = spineTitleLines(title);
+function spineTitleLines(title, size) {
+  const text = String(title || '').trim();
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length < 2) return [text];
+  const height = size && size.height ? size.height : 196;
+  const width = size && size.width ? size.width : 40;
+  const availH = height - 95;
+  if (text.length >= 50 && width >= 46) return splitSpineTitleLines(words, 3);
+  if (text.length >= 16 || text.length * 5.8 > availH) return splitSpineTitleLines(words, 2);
+  return [text];
+}
+
+function spineTitleMarkup(title, size) {
+  const lines = spineTitleLines(title, size);
   const wrap = lines.length > 1 ? ' is-wrapped' : '';
-  return `<span class="spine-title${wrap}">${lines.map((line) => `<span class="spine-title-line">${esc(line)}</span>`).join('')}</span>`;
+  const wrap3 = lines.length > 2 ? ' is-wrapped-3' : '';
+  return `<span class="spine-title${wrap}${wrap3}">${lines.map((line) => `<span class="spine-title-line">${esc(line)}</span>`).join('')}</span>`;
 }
 
 function bookSpineFace(b, t) {
@@ -442,7 +471,7 @@ function bookSpineFace(b, t) {
     cloth,
     trackName,
     size,
-    html: `${spineTitleMarkup(spineTitle(b))}
+    html: `${spineTitleMarkup(spineTitle(b), size)}
               <span class="spine-surname">${esc(spineSurname(b.author))}</span>
               <span class="spine-read" aria-hidden="true"></span>`,
   };
