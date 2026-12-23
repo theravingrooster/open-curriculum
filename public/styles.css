@@ -1030,7 +1030,9 @@ h2 {
   align-items: flex-start;
   width: 118px;
   height: 176px;
-  flex: 0 0 118px;
+  min-width: 118px;
+  min-height: 176px;
+  flex: none;
   padding: 0.62rem 0.58rem 0.58rem 0.82rem;
   border: 1px solid var(--cover-border, #385385);
   border-radius: 6px;
@@ -1121,6 +1123,9 @@ h2 {
 }
 .book-cover.is-read .book-cover-read,
 a.is-read .book-cover .book-cover-read { display: block; }
+.arch-cover {
+  flex: 0 0 118px;
+}
 .arch-cover:hover,
 .arch-cover:focus-visible,
 .arch-cover.is-selected {
@@ -3266,7 +3271,7 @@ footer.site a:hover {
     padding-top: 0.15rem;
   }
   .toc-list {
-    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    grid-template-columns: repeat(auto-fill, 118px);
     justify-items: start;
   }
 
