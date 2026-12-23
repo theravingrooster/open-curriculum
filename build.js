@@ -178,7 +178,7 @@ for (const route of biologyRoutes.routes || []) {
 const readingPaths = Array.isArray(readingPathsData.paths) ? readingPathsData.paths : [];
 if (readingPaths.length !== 5) errors.push(`data/reading-paths.json: expected 5 paths, found ${readingPaths.length}`);
 const pathBySlug = new Map();
-const expectedPathCounts = { foundations: 10, markets: 10, power: 9, thinking: 8, 'human-nature': 8 };
+const expectedPathCounts = { foundations: 10, markets: 10, power: 9, thinking: 10, 'human-nature': 8 };
 let pathStepTotal = 0;
 readingPaths.forEach((p, i) => {
   for (const k of ['slug', 'number', 'title', 'goal']) {
@@ -208,7 +208,7 @@ readingPaths.forEach((p, i) => {
     else if (!isPublished(b)) errors.push(`data/reading-paths.json: ${p.slug}: "${step.slug}" is not published`);
   });
 });
-if (pathStepTotal !== 45) errors.push(`data/reading-paths.json: expected 45 steps, found ${pathStepTotal}`);
+if (pathStepTotal !== 47) errors.push(`data/reading-paths.json: expected 47 steps, found ${pathStepTotal}`);
 
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 const TRACK_CODES = {

@@ -67,3 +67,4 @@ Precedent does the work. Each man broke a rule the last had bent, and the Republ
 
 - [[machiavelli-prince]] — a Renaissance reading of the same ancient examples, drawing the opposite lessons about virtue.
 - [[greene-human-nature]] — a modern attempt to explain the character traits Plutarch observes in his subjects.
+- [[aesop-fables]] — short stories about how the weak survive the strong and how people deceive themselves.

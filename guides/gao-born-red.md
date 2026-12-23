@@ -58,3 +58,4 @@ The sequence is plain. License comes from above. The first targets are the local
 
 - [[chang-halliday-mao]] — the leader who launched the Cultural Revolution, in a hostile biography.
 - [[hessler-river-town]] — a provincial Chinese town a generation later, after the revolution's ideals had faded.
+- [[gladwell-revenge-tipping-point]] — how spreaders, group proportions, and shared stories turn behavior into a social epidemic.

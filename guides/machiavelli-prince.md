@@ -71,5 +71,5 @@ A method that works in one climate fails when the climate changes, and people ra
 ## Related
 
 - [[greene-48-laws]] — Machiavelli's principles reworked as modern rules of power.
-- [[greene-33-strategies]] — the strategy of conflict that Machiavelli treats as the prince's only art.
+- [[sun-tzu-art-of-war]] — war treated as calculation: know both sides, deceive the enemy, and finish before a long war ruins the winner.
 - [[plutarch-lives]] — the ancient lives of statesmen from which Machiavelli drew many of his models.

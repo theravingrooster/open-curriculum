@@ -71,3 +71,4 @@ A non-disparagement clause buys silence from one person. It does not bind everyo
 
 - [[hao-empire-of-ai]] — another account of a technology company accumulating power with little accountability.
 - [[wilson-god-and-larry-ellison]] — an earlier portrait of a technology founder's unchecked power over his company.
+- [[gallagher-turn-down-a-billion]] — Snapchat's founder refusing Facebook's buyout, and the secrecy and cofounder conflict that followed.

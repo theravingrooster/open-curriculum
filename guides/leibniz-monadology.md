@@ -86,3 +86,4 @@ Leibniz's optimism is a conclusion from premises about God and reason, so to rej
 
 - [[hawking-brief-history]] — a physicist's attempt to explain why the universe exists and how it began.
 - [[wilson-strangers-redirect]] — modern research on the unconscious mind, which Leibniz's distinction between perception and consciousness anticipated.
+- [[gospel-of-thomas]] — a sayings collection that places the kingdom of God inside the person who seeks to know himself.

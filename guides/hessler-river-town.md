@@ -65,3 +65,4 @@ For Hessler the dam stood for the scale and confidence of a state that could rem
 
 - [[gao-born-red]] — the Cultural Revolution, a generation earlier, seen by a Chinese teenager.
 - [[chang-halliday-mao]] — the leader whose campaigns shaped the lives Hessler encountered.
+- [[ang-chinas-gilded-age]] — why China's boom and widespread corruption grew together once different kinds of graft are separated.

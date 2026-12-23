@@ -73,3 +73,4 @@ Run the checklist for a few days before changing anything. The boxes that stay e
 
 - [[sonnenburg-good-gut]] — the gut microbes that explain part of why fiber-rich plant foods matter.
 - [[slater-starving-to-heal]] — the opposite intervention: a patient's account of treating disease by not eating at all.
+- [[hallowell-crazybusy]] — how prolonged overload and interruption damage adult attention, and what restores focus.

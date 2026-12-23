@@ -49,3 +49,4 @@ Once dissent can be labeled harassment, the code becomes a weapon against whoeve
 
 - [[thiel-zero-to-one]] — Thiel's later, business-focused case for thinking against consensus.
 - [[huxley-brave-new-world]] — a society that engineers its members' beliefs and calls the result contentment.
+- [[baker-how-to-rule-the-world]] — Stanford as a recruiting machine for Silicon Valley, and the incentives that protect senior researchers.

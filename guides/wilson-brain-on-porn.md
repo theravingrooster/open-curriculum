@@ -72,3 +72,4 @@ The American DSM-5 and the World Health Organization's ICD-11 both decline to li
 
 - [[sonnenburg-good-gut]] — another case that modern environments mismatch systems evolved for scarcity.
 - [[greene-art-of-seduction]] — the psychology of desire and the pull of the unattainable.
+- [[saad-consuming-instinct]] — consumer choices traced to evolved drives for survival, reproduction, kin, and cooperation.

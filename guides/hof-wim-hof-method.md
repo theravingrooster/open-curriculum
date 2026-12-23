@@ -71,3 +71,4 @@ Keep the two claims apart when you decide what to do. "This changes inflammation
 
 - [[slater-starving-to-heal]] — another self-applied protocol, fasting, presented as a way to activate the body's own healing.
 - [[greger-how-not-to-die]] — diet as a lever on chronic disease, with a larger evidence base.
+- [[itzler-living-with-a-seal]] — a month of deliberate hardship that resets what one businessman treats as difficult.

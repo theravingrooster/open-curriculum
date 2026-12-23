@@ -61,3 +61,4 @@ They take a chapter heading from a remark Mao made at a party meeting in Wuchang
 
 - [[gao-born-red]] — one teenager's experience of the Cultural Revolution Mao unleashed.
 - [[hessler-river-town]] — the China that emerged after Mao, seen from a provincial town in the 1990s.
+- [[rosa-smart-money]] — the later US–China rivalry fought through finance and central-bank digital currencies.

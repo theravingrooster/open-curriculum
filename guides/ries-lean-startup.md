@@ -74,3 +74,4 @@ Large companies can use the same methods if leaders protect the teams doing the 
 
 - [[thiel-zero-to-one]] — the case for bold, definite plans over incremental experiment.
 - [[horowitz-hard-thing]] — what happens to a company when its product is not good enough and it must fight to survive.
+- [[godin-tribes]] — the claim that the scarce thing is a leader willing to gather people around a challenge to the status quo.
