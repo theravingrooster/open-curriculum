@@ -1450,8 +1450,8 @@ ul.credits .title { font-weight: 600; }
 }
 .path-step {
   display: grid;
-  grid-template-columns: 16px auto minmax(0, 1fr);
-  gap: 0.55rem 0.75rem;
+  grid-template-columns: 44px auto minmax(0, 1fr);
+  gap: 0.55rem 0.55rem;
   align-items: start;
   padding: 1.05rem 0 1.15rem;
   min-width: 0;
@@ -1459,26 +1459,44 @@ ul.credits .title { font-weight: 600; }
 .path-step + .path-step { border-top: 1px solid #1f1f1f; }
 .path-read-check.read-toggle {
   appearance: none;
-  width: 16px;
-  height: 16px;
-  min-width: 16px;
-  min-height: 16px;
-  margin: 0.2rem 0 0;
+  position: relative;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  margin: -0.35rem 0 0 -0.15rem;
   padding: 0;
-  border: 1px solid #1f1f1f;
+  border: 0;
   border-radius: 0;
-  background: #0e0e0e;
+  background: transparent;
   color: transparent;
   font-size: 0;
   line-height: 0;
   letter-spacing: 0;
   cursor: pointer;
 }
-.path-read-check.read-toggle:hover { border-color: var(--ink); color: transparent; background: #0e0e0e; }
+.path-read-check.read-toggle::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  margin: -8px 0 0 -8px;
+  border: 1px solid #1f1f1f;
+  background: #0e0e0e;
+  box-sizing: border-box;
+}
+.path-read-check.read-toggle:hover { color: transparent; background: transparent; }
+.path-read-check.read-toggle:hover::before { border-color: var(--ink); }
 .path-read-check.read-toggle.is-read {
+  border-color: transparent;
+  background: transparent;
+  color: transparent;
+}
+.path-read-check.read-toggle.is-read::before {
   border-color: #E63B2E;
   background: #E63B2E;
-  color: transparent;
 }
 .path-step-num {
   font-family: var(--mono);
@@ -1555,11 +1573,39 @@ ul.credits .title { font-weight: 600; }
 @media (max-width: 720px) {
   .library-path-grid { grid-template-columns: 1fr; }
   .path-step {
-    grid-template-columns: 16px minmax(0, 1fr);
-    gap: 0.45rem 0.65rem;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 0.15rem 0.2rem;
+    align-items: center;
+    padding: 0.7rem 0 0.8rem;
   }
-  .path-step-num { grid-column: 2; }
-  .path-step-body { grid-column: 2; }
+  .path-step-body { display: contents; }
+  .path-step-num {
+    grid-column: 1;
+    grid-row: 1;
+    padding-top: 0;
+    align-self: end;
+  }
+  .path-step-track {
+    grid-column: 2;
+    grid-row: 1;
+    margin: 0;
+    align-self: end;
+  }
+  .path-read-check.read-toggle {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0;
+  }
+  .path-step-title {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+  }
+  .path-bridge {
+    grid-column: 2;
+    grid-row: 3;
+    margin-top: 0.15rem;
+  }
   .path-strip {
     display: flex;
     flex-direction: column;
@@ -1696,6 +1742,13 @@ ul.credits .title { font-weight: 600; }
     padding-bottom: 0.15rem;
     margin-inline: -0.15rem;
     padding-inline: 0.15rem;
+  }
+  .graph-filters.filter-chips {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+    margin-inline: 0;
+    padding-inline: 0;
   }
 }
 
@@ -1918,10 +1971,10 @@ ul.credits .title { font-weight: 600; }
 }
 .shelf-spine {
   flex: 0 0 auto;
-  width: 2.35rem;
-  height: var(--spine-h, 88px);
+  width: 2.7rem;
+  height: var(--spine-h, 164px);
   margin: 0;
-  padding: 0.45rem 0.15rem;
+  padding: 0.5rem 0.18rem 0.4rem;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -1945,9 +1998,13 @@ ul.credits .title { font-weight: 600; }
   writing-mode: vertical-rl;
   transform: rotate(180deg);
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.52rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  max-height: 128px;
+  overflow: hidden;
 }
 .shelf-spine-count {
   font-family: var(--mono);
@@ -3129,21 +3186,21 @@ footer.site a:hover {
 }
 .graph-toolbar {
   display: flex;
-  flex-wrap: nowrap;
-  align-items: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 0.5rem 0.75rem;
   margin-bottom: 0.55rem;
-  overflow-x: auto;
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: thin;
+  overflow-x: visible;
+  max-width: 100%;
 }
 .graph-filters {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 0.3rem;
-  flex: 1 1 auto;
+  flex: 1 1 16rem;
   min-width: 0;
+  max-width: 100%;
 }
 .graph-tools {
   display: flex;
@@ -3368,9 +3425,24 @@ footer.site a:hover {
   nav { gap: 0.28rem; }
   nav a { font-size: 0.52rem; letter-spacing: 0.02em; }
   .nav-search-btn { margin-left: 0.12rem; }
+  .graph-toolbar,
+  .graph-filters,
+  .graph-tools {
+    max-width: 100%;
+  }
   .graph-filters .filter-chip {
-    font-size: 0.58rem;
-    padding: 0.35rem 0.45rem;
+    font-size: 0.62rem;
+    padding: 0.38rem 0.5rem;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .graph-tools {
+    flex-wrap: wrap;
+  }
+  .path-step,
+  .path-step-title,
+  .path-bridge {
+    max-width: 100%;
   }
   .graph-stage {
     height: min(46vh, 340px);

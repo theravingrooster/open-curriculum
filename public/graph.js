@@ -329,6 +329,43 @@
     }
 
     ctx.restore();
+
+    var labeled = selected();
+    if (labeled && (!matchIds || matchIds[labeled.id])) drawNodeTitle(labeled);
+  }
+
+  function drawNodeTitle(n) {
+    var sx = n.x * view.scale + view.x;
+    var sy = n.y * view.scale + view.y;
+    var title = String(n.title || '');
+    ctx.font = '600 12px Archivo, "Helvetica Neue", Helvetica, Arial, sans-serif';
+    ctx.textAlign = 'left';
+    ctx.textBaseline = 'middle';
+    var maxText = Math.min(260, Math.max(80, cssW - 28));
+    var shown = title;
+    if (ctx.measureText(shown).width > maxText) {
+      while (shown.length > 1 && ctx.measureText(shown + '…').width > maxText) {
+        shown = shown.slice(0, -1);
+      }
+      shown += '…';
+    }
+    var padX = 7;
+    var tw = ctx.measureText(shown).width;
+    var boxW = Math.ceil(tw + padX * 2);
+    var boxH = 22;
+    var lx = Math.round(sx + 12);
+    var ly = Math.round(sy - boxH - 10);
+    if (lx + boxW > cssW - 6) lx = Math.round(sx - boxW - 12);
+    if (lx < 6) lx = 6;
+    if (ly < 6) ly = Math.round(sy + 12);
+    if (ly + boxH > cssH - 6) ly = cssH - boxH - 6;
+    ctx.fillStyle = '#0c0c0c';
+    ctx.fillRect(lx, ly, boxW, boxH);
+    ctx.strokeStyle = '#E63B2E';
+    ctx.lineWidth = 1;
+    ctx.strokeRect(lx + 0.5, ly + 0.5, boxW - 1, boxH - 1);
+    ctx.fillStyle = '#f4f4f2';
+    ctx.fillText(shown, lx + padX, ly + boxH / 2);
   }
 
   function frame(now) {
