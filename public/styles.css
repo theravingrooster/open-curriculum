@@ -1084,7 +1084,7 @@ h2 {
   position: relative;
   z-index: 1;
   display: flex;
-  flex-direction: row;
+  flex-direction: row-reverse;
   align-items: stretch;
   justify-content: center;
   gap: 1px;
