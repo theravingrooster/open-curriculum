@@ -12,9 +12,11 @@ Live target: Vercel, linked to this repo.
 - `public/` — `styles.css` and favicon.
 - `assets/` — author portraits.
 - `data/authors.json` — portrait and license credit per author. The author list itself comes from the books in `data/curriculum.json`.
+- `data/study-prompts.json` — Test Yourself questions and optional Read Against pairings for the 102 core books (every book whose tracks do not include `feynman`). Shape: `{ "<slug>": { "testYourself": [ { "question", "answer" }, ... three items ], "readAgainst": { "slug", "line" } } }`. `readAgainst` is omitted when no core book genuinely argues the other side. The opposing `slug` must be a different core book.
 - `build.js` — generates the library, track pages, topics, home track cards and guide pages into `dist/`.
 - `scripts/check-links.js` — fails if any internal link in `dist/` is broken.
-- `vercel.json` — Vercel runs `npm test` (build, then link check) and serves `dist/` with clean URLs.
+- `scripts/check-study-prompts.js` — fails if a core slug is missing, a guide lacks exactly three questions, or a Read Against slug is not a core book.
+- `vercel.json` — Vercel runs `npm test` (build, then link check, then study-prompt check) and serves `dist/` with clean URLs.
 
 ## Stack decision (do not quietly change this)
 

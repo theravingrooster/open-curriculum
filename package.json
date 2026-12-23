@@ -5,7 +5,7 @@
   "scripts": {
     "build": "node build.js",
     "check": "node scripts/check-links.js",
-    "test": "node build.js && node scripts/check-links.js"
+    "test": "node build.js && node scripts/check-links.js && node scripts/check-study-prompts.js"
   },
   "engines": {
     "node": "24.x"
