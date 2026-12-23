@@ -30,6 +30,7 @@ const hashedAssets = Object.fromEntries([
   ['graph.js', 'public/graph.js'],
   ['search.js', 'public/search.js'],
   ['study.js', 'public/study.js'],
+  ['study-page.js', 'public/study-page.js'],
 ].map(([key, srcRel]) => {
   const content = readBuf(srcRel);
   return [key, { srcRel, content, name: hashedBasename(key, content) }];
@@ -366,6 +367,8 @@ function tagReadingLinks(html) {
 const PROGRESS_SCRIPT = `\n  <script src="${assetHref('progress.js')}" defer></script>`;
 const PROGRESS_SCRIPT_NESTED = `\n  <script src="${assetHref('progress.js', '../')}" defer></script>`;
 const STUDY_SCRIPT_NESTED = `\n  <script src="${assetHref('study.js', '../')}" defer></script>`;
+const STUDY_SCRIPT = `\n  <script src="${assetHref('study.js')}" defer></script>`;
+const STUDY_PAGE_SCRIPT = `\n  <script src="${assetHref('study-page.js')}" defer></script>`;
 
 function readingNeighbors(b) {
   const primary = trackById.get(b.tracks[0]);
@@ -914,6 +917,36 @@ const graphData = {
   edgeCount: curatedEdgeCount,
 };
 
+function libraryTrackChips() {
+  return `<div class="filter-chips" role="group" aria-label="Show books from">
+          <button type="button" class="filter-chip is-active" data-track="all" aria-pressed="true">All</button>
+${bookTracks.map((t) => {
+    const cloth = SPINE_CLOTH_BY_TRACK[t.id];
+    return `          <button type="button" class="filter-chip" data-track="${t.id}" aria-pressed="false" style="--track-fill:${cloth.fill};--track-border:${cloth.border}">${esc(t.name.replace(/^The /, ''))}</button>`;
+  }).join('\n')}
+        </div>`;
+}
+
+function pathCardMarkup(p, { compact = false } = {}) {
+  const slugs = (p.steps || []).map((s) => s.slug).join(',');
+  const n = (p.steps || []).length;
+  if (compact) {
+    return `        <a class="path-row" href="/paths/${esc(p.slug)}" data-path-slugs="${esc(slugs)}">
+          <span class="path-row-kicker">PATH ${esc(p.number)}</span>
+          <span class="path-row-title">${esc(p.title)}</span>
+          <span class="path-row-meta">${n} BOOKS</span>
+          <span class="path-row-progress" data-path-progress>0 / ${n} READ</span>
+        </a>`;
+  }
+  return `        <a class="path-card" href="/paths/${esc(p.slug)}" data-path-slugs="${esc(slugs)}">
+          <span class="path-card-kicker">PATH ${esc(p.number)}</span>
+          <span class="path-card-title">${esc(p.title)}</span>
+          <span class="path-card-meta">${n} BOOKS</span>
+          <span class="path-card-goal">${esc(p.goal)}</span>
+          <span class="path-card-progress" data-path-progress>0 / ${n} READ</span>
+        </a>`;
+}
+
 function libraryShelfBar() {
   const spines = [
     ...shelvesByRank.map((t) => {
@@ -1141,9 +1174,28 @@ const pathsManifest = {
 const pathsManifestJson = Buffer.from(JSON.stringify(pathsManifest));
 const pathsManifestName = `paths-data.${contentHash(pathsManifestJson)}.json`;
 
+const studyManifest = {
+  books: Object.fromEntries(coreBooks.filter(isPublished).map((b) => {
+    const items = studyPromptsBySlug[b.slug] && studyPromptsBySlug[b.slug].testYourself;
+    return [b.slug, {
+      title: b.title,
+      author: b.author,
+      href: guideHref(b),
+      questions: Array.isArray(items)
+        ? items.map((item) => ({ question: item.question, answer: item.answer }))
+        : [],
+    }];
+  })),
+};
+const studyManifestJson = Buffer.from(JSON.stringify(studyManifest));
+const studyManifestName = `study-data.${contentHash(studyManifestJson)}.json`;
+
 function continueBarMarkup() {
   return `<p class="continue-bar" data-continue-bar data-paths-src="/${pathsManifestName}" hidden>
-    <a data-continue-link href="/library">CONTINUE →</a>
+    <span class="continue-bar-inner">
+      <a data-continue-link href="/library" hidden>CONTINUE →</a>
+      <a class="continue-bar-study" href="/study">STUDY</a>
+    </span>
   </p>`;
 }
 vars.continue_bar = continueBarMarkup();
@@ -1301,7 +1353,10 @@ pages.set('library.html', layout({
       ${libraryShelfBar()}
       <div class="library-search">
         <label class="sr-only" for="library-search">Search books</label>
-        <input id="library-search" type="search" placeholder="Search by title, author, track, or topic…" autocomplete="off" />
+        <input id="library-search" type="search" placeholder="Search books…" autocomplete="off" />
+      </div>
+      <div class="library-track-chips" data-library-track-chips>
+        ${libraryTrackChips()}
       </div>
     </div>
   </div>
@@ -1309,32 +1364,23 @@ pages.set('library.html', layout({
   <section class="library-paths" id="reading-paths">
     <div class="wrap">
       <p class="kicker">READING PATHS</p>
-      <div class="library-path-grid">
-${readingPaths.map((p) => {
-    const slugs = (p.steps || []).map((s) => s.slug).join(',');
-    const n = (p.steps || []).length;
-    return `        <a class="path-card" href="/paths/${esc(p.slug)}" data-path-slugs="${esc(slugs)}">
-          <span class="path-card-kicker">PATH ${esc(p.number)}</span>
-          <span class="path-card-title">${esc(p.title)}</span>
-          <span class="path-card-meta">${n} BOOKS</span>
-          <span class="path-card-goal">${esc(p.goal)}</span>
-          <span class="path-card-progress" data-path-progress>0 / ${n} READ</span>
-        </a>`;
-  }).join('\n')}
+${(() => {
+    const featured = readingPaths.find((p) => p.slug === 'foundations') || readingPaths[0];
+    const rest = readingPaths.filter((p) => p !== featured);
+    return `      <div class="library-path-featured">
+${featured ? pathCardMarkup(featured) : ''}
       </div>
+      <div class="library-path-rows">
+${rest.map((p) => pathCardMarkup(p, { compact: true })).join('\n')}
+      </div>`;
+  })()}
     </div>
   </section>
 
   <section class="library-filter">
     <div class="wrap">
       <div class="filter-bar" data-filter-bar>
-        <div class="filter-chips" role="group" aria-label="Show books from">
-          <button type="button" class="filter-chip is-active" data-track="all" aria-pressed="true">All</button>
-${bookTracks.map((t) => {
-    const cloth = SPINE_CLOTH_BY_TRACK[t.id];
-    return `          <button type="button" class="filter-chip" data-track="${t.id}" aria-pressed="false" style="--track-fill:${cloth.fill};--track-border:${cloth.border}">${esc(t.name.replace(/^The /, ''))}</button>`;
-  }).join('\n')}
-        </div>
+        ${libraryTrackChips()}
         <button type="button" class="filter-chip filter-toggle" data-filter-toggle hidden aria-expanded="false">Filters</button>
       </div>
       <div class="library-status" aria-live="polite">
@@ -1512,6 +1558,7 @@ function internalPageTitle(href) {
   if (path === '/science') return 'Free Science Resources';
   if (path === '/mission') return 'Mission';
   if (path === '/credits') return 'Credits';
+  if (path === '/study') return 'Study';
   const track = path.match(/^\/tracks\/([a-z0-9-]+)$/);
   if (track) {
     const t = trackById.get(track[1]);
@@ -1673,11 +1720,44 @@ ${testYourselfHtml(b.slug)}
     ${studyActions(b.slug)}
 ${guideNoteHtml(b.slug)}
 ${studyIoHtml()}
+    <p class="guide-study-link"><a href="/study">STUDY →</a></p>
 ${guideNavHtml(prev, next)}
     <nav class="path-strip" data-path-strip data-reading-slug="${esc(b.slug)}" data-paths-src="/${pathsManifestName}" hidden aria-label="Reading path"></nav>
   </article>`,
   }));
 });
+
+pages.set('study.html', layout({
+  title: `Study — ${SITE}`,
+  head: PROGRESS_SCRIPT + STUDY_SCRIPT + STUDY_PAGE_SCRIPT,
+  description: 'Review Test Yourself questions from books you marked read, and reread the notes you wrote on the guides.',
+  canonicalPath: '/study',
+  noindex: true,
+  body: `
+  ${continueBarMarkup()}
+  <div class="hero study-hero">
+    <div class="wrap">
+      <p class="kicker">// STUDY</p>
+      <h1>Review and notes.</h1>
+      <p class="lede">Questions from books you marked read, and the notes you wrote on the guides.</p>
+    </div>
+  </div>
+
+  <section class="study-page">
+    <div class="wrap" data-study-page data-study-src="/${studyManifestName}">
+      <div class="study-tabs" role="tablist" aria-label="Study">
+        <button type="button" class="study-tab is-active" role="tab" id="study-tab-review" aria-controls="study-panel-review" aria-selected="true" tabindex="0">REVIEW</button>
+        <button type="button" class="study-tab" role="tab" id="study-tab-notes" aria-controls="study-panel-notes" aria-selected="false" tabindex="-1">NOTES</button>
+      </div>
+      <div class="study-panel" role="tabpanel" id="study-panel-review" aria-labelledby="study-tab-review" data-study-review>
+        <p class="study-empty">Loading review…</p>
+      </div>
+      <div class="study-panel" role="tabpanel" id="study-panel-notes" aria-labelledby="study-tab-notes" data-study-notes hidden>
+        <p class="study-empty">Loading notes…</p>
+      </div>
+    </div>
+  </section>`,
+}));
 
 pages.set('404.html', layout({
   title: `Page not found — ${SITE}`,
@@ -1719,10 +1799,12 @@ for (const [key, asset] of Object.entries(hashedAssets)) {
 
 fs.writeFileSync(path.join(OUT, searchIndexName), searchIndexJson);
 fs.writeFileSync(path.join(OUT, pathsManifestName), pathsManifestJson);
+fs.writeFileSync(path.join(OUT, studyManifestName), studyManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
   'spine-wall.js', 'curriculum-map.js', 'graph.js', 'search.js', 'study.js',
+  'study-page.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
   if (hashedPublic.has(name)) continue;
@@ -1756,6 +1838,7 @@ const sitemapPaths = [
   '/science',
   '/mission',
   '/credits',
+  '/study',
   ...bookTracks.map((t) => `/tracks/${t.id}`),
   ...readingPaths.map((p) => `/paths/${p.slug}`),
   ...books.filter(isPublished).map((b) => `/readings/${b.slug}`),

@@ -149,6 +149,13 @@
       b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
     apply();
+    var chipRow = document.querySelector('.library-track-chips');
+    if (chipRow && getComputedStyle(chipRow).display !== 'none') {
+      var activeChip = chipRow.querySelector('.filter-chip.is-active');
+      if (activeChip && activeChip.scrollIntoView) {
+        activeChip.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+      }
+    }
     if (updateUrl) syncUrl();
   }
 

@@ -212,18 +212,35 @@
     };
   }
 
+  function hasNotes() {
+    try {
+      const raw = localStorage.getItem('oc-notes');
+      if (!raw) return false;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return false;
+      return Object.keys(parsed).some((slug) => typeof parsed[slug] === 'string' && parsed[slug].trim());
+    } catch (e) {
+      return false;
+    }
+  }
+
   function applyContinue(slugs) {
     const bar = document.querySelector('[data-continue-bar]');
     if (!bar) return;
     const link = bar.querySelector('[data-continue-link]');
     const target = continueTarget(slugs);
-    if (!target || !link) {
-      bar.hidden = true;
-      return;
+    if (target && link) {
+      link.setAttribute('href', target.href);
+      link.textContent = target.label;
+      link.hidden = false;
+    } else if (link) {
+      link.hidden = true;
     }
-    link.setAttribute('href', target.href);
-    link.textContent = target.label;
-    bar.hidden = false;
+    const studyLink = bar.querySelector('.continue-bar-study');
+    const onStudy = /^\/study\/?$/.test(location.pathname);
+    if (studyLink) studyLink.hidden = onStudy;
+    const showStudy = !!(studyLink && !studyLink.hidden && (slugs.length || hasNotes() || target));
+    bar.hidden = !(target || showStudy);
   }
 
   function loadContinue() {
