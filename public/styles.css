@@ -2509,6 +2509,7 @@ article.reading > .guide-study-actions {
 .test-yourself-item:last-child { border-bottom: 0; }
 .test-yourself-q {
   display: flex;
+  flex-wrap: nowrap;
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
@@ -2525,6 +2526,7 @@ article.reading > .guide-study-actions {
   cursor: pointer;
 }
 .test-yourself-q-text {
+  flex: 1 1 auto;
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -3354,9 +3356,6 @@ footer.site a:hover {
   .guide-study-actions .read-toggle,
   .guide-study-actions .note-toggle {
     max-width: 100%;
-  }
-  .test-yourself-q {
-    flex-wrap: wrap;
   }
   .test-yourself-q,
   .test-yourself-a,
