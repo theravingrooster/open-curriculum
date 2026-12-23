@@ -109,7 +109,12 @@
     updateFilterCollapse(rawQ);
 
     if (countEl) {
-      if (!rawQ && currentTrack === 'all') {
+      // Track filters already report the count in the status line under the spines.
+      var hideCount = currentTrack !== 'all';
+      countEl.hidden = hideCount;
+      if (hideCount) {
+        countEl.textContent = '';
+      } else if (!rawQ) {
         countEl.textContent = visible + ' readings';
       } else if (visible === pool) {
         countEl.textContent = visible + ' results';

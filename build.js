@@ -1351,7 +1351,7 @@ pages.set('library.html', layout({
       <h1>Every book, by track.</h1>
       <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus free science resources.</p>
       ${libraryShelfBar()}
-      <p class="library-filter-status" data-library-filter-status hidden>
+      <p class="library-filter-status" data-library-filter-status hidden aria-live="polite">
         <span data-library-filter-label></span>
         <button type="button" class="library-filter-clear" data-library-filter-clear>CLEAR</button>
       </p>
