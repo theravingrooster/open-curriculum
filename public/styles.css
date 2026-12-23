@@ -120,6 +120,7 @@ header.site nav {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
+  position: relative;
   font-family: var(--display);
   font-weight: 700;
   font-size: 1.05rem;
@@ -1100,10 +1101,9 @@ h2 {
 .book-cover-author {
   position: relative;
   z-index: 1;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  line-clamp: 2;
+  display: block;
+  width: 100%;
+  max-height: 2.5em;
   overflow: hidden;
   flex: 0 0 auto;
   margin: auto 0 0;
@@ -3823,6 +3823,25 @@ body.library-is-filtered .library-list {
   }
   .graph-search {
     width: 7.5rem;
+  }
+}
+
+@media (max-width: 389px) {
+  /* Below 390px the brand is the open-book mark; the words stay in the accessible name. */
+  .brand {
+    gap: 0;
+    flex: 0 0 auto;
+  }
+  .brand-name {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
   }
 }
 
