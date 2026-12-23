@@ -1048,6 +1048,31 @@ function pathCardMarkup(p, { compact = false } = {}) {
         </a>`;
 }
 
+function shelfTrackNameLines(name) {
+  const text = String(name || '').trim();
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length < 2) return [text];
+  const target = text.length / 2;
+  let acc = '';
+  let splitAt = 1;
+  let best = Infinity;
+  for (let i = 0; i < words.length - 1; i++) {
+    acc = acc ? `${acc} ${words[i]}` : words[i];
+    const delta = Math.abs(acc.length - target);
+    if (delta < best) {
+      best = delta;
+      splitAt = i + 1;
+    }
+  }
+  return [words.slice(0, splitAt).join(' '), words.slice(splitAt).join(' ')];
+}
+
+function shelfTrackNameMarkup(name) {
+  const lines = shelfTrackNameLines(name);
+  const wrap = lines.length > 1 ? ' is-wrapped' : '';
+  return `<span class="shelf-spine-code${wrap}">${lines.map((line) => `<span class="shelf-spine-code-line">${esc(line)}</span>`).join('')}</span>`;
+}
+
 function libraryShelfBar() {
   const spines = [
     ...shelvesByRank.map((t) => {
@@ -1058,9 +1083,9 @@ function libraryShelfBar() {
   ];
   return `<div class="shelf-bar" aria-label="Browse by track" data-shelf-bar>
 ${spines.map((s, i) => {
-    const h = 156 + ((i * 11) % 20);
+    const h = 184 + ((i * 11) % 20);
     return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px;--spine-cloth:${s.fill};--spine-border:${s.border}" aria-pressed="false" aria-label="${esc(s.name)}, ${s.count} books" title="${esc(s.name)}">
-          <span class="shelf-spine-code">${esc(s.name)}</span>
+          ${shelfTrackNameMarkup(s.name)}
           <span class="shelf-spine-count">${s.count}</span>
         </button>`;
   }).join('\n')}
