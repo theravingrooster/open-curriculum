@@ -347,6 +347,33 @@ function bookItem(b) {
     : `<li${attrs}><span class="row">${inner}</span></li>`;
 }
 
+function bookCoverFace(b, t) {
+  const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
+  const trackName = String(t.name).toUpperCase();
+  return {
+    cloth,
+    trackName,
+    html: `<span class="book-cover-edge" aria-hidden="true"></span>
+              <span class="book-cover-track">${esc(trackName)}</span>
+              <span class="book-cover-title">${esc(b.title)}</span>
+              <span class="book-cover-author">${esc(b.author)}</span>
+              <span class="book-cover-read" aria-hidden="true"></span>`,
+  };
+}
+
+function libraryBookItem(b, t) {
+  const meta = bookSearchMeta(b);
+  const call = b.callNo ? `<span class="call-no">${esc(b.callNo)}</span>` : '';
+  const attrs = ` data-title="${esc(b.title)}" data-author="${esc(b.author)}" data-track-names="${esc(meta.trackNames)}" data-topics="${esc(meta.topicNames)}"${b.callNo ? ` data-call-no="${esc(b.callNo)}"` : ''}`;
+  const face = bookCoverFace(b, t);
+  const cover = `<span class="book-cover library-cover" style="--cover-cloth:${face.cloth.fill};--cover-border:${face.cloth.border}">
+              ${face.html}
+            </span>${call}`;
+  return isPublished(b)
+    ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}">${cover}</a></li>`
+    : `<li${attrs}><span class="row">${cover}</span></li>`;
+}
+
 function estimateReadMinutes(src) {
   const words = String(src).replace(/[#*[\]()`_>-]/g, ' ').split(/\s+/).filter(Boolean).length;
   return Math.max(1, Math.round(words / 200));
@@ -686,38 +713,11 @@ for (const id of SHELF_ORDER) {
   if (!SPINE_CLOTH_BY_TRACK[id]) errors.push(`spine cloth: missing track color for "${id}"`);
 }
 
-function hashStr(s) {
-  let h = 2166136261;
-  for (let i = 0; i < String(s).length; i++) {
-    h ^= String(s).charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return h >>> 0;
-}
-
-function spineShortTitle(title) {
-  let t = String(title)
-    .replace(/^The\s+/i, '')
-    .replace(/^A\s+/i, '')
-    .replace(/^An\s+/i, '')
-    .trim();
-  if (t.length <= 28) return t.toUpperCase();
-  const cut = t.slice(0, 28);
-  const last = cut.lastIndexOf(' ');
-  return `${(last > 10 ? cut.slice(0, last) : cut).trimEnd().toUpperCase()}`;
-}
-
 function spineBookMarkup(b, t) {
-  const h = hashStr(b.slug);
-  const height = 135 + (h % 56); // 135–190
-  const width = 26 + ((h >>> 8) % 4); // 26–29
-  const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
-  const short = spineShortTitle(b.title);
-  const trackName = String(t.name).toUpperCase();
+  const face = bookCoverFace(b, t);
   const href = isPublished(b) ? guideHref(b) : '/library';
-  return `            <a class="arch-spine" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--spine-h:${height}px;--spine-w:${width}px;--spine-cloth:${cloth.fill};--spine-border:${cloth.border}" title="${esc(b.title)} — ${esc(b.author)}">
-              <span class="arch-spine-title">${esc(short)}</span>
-              <span class="arch-spine-band" aria-hidden="true"></span>
+  return `            <a class="book-cover arch-cover" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(face.trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="--cover-cloth:${face.cloth.fill};--cover-border:${face.cloth.border}" title="${esc(b.title)} — ${esc(b.author)}">
+              ${face.html}
             </a>`;
 }
 
@@ -775,7 +775,7 @@ ${shelf.books.map(({ b, t }) => spineBookMarkup(b, t)).join('\n')}
           </div>`).join('\n')}
         </div>
         <div class="arch-bookcase-readout" data-spine-readout aria-live="polite">
-          <span data-spine-readout-text data-default="HOVER A SPINE // ${spineWallBookCount} BOOKS">HOVER A SPINE // ${spineWallBookCount} BOOKS</span>
+          <span data-spine-readout-text data-default="HOVER A COVER // ${spineWallBookCount} BOOKS">HOVER A COVER // ${spineWallBookCount} BOOKS</span>
           <a class="arch-bookcase-open" data-spine-readout-open hidden>Open guide →</a>
         </div>
       </div>`;
@@ -1414,7 +1414,7 @@ ${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}" data-track-
           <h2><a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a></h2>
           <p class="desc">${esc(t.description)}</p>
           <ul class="toc-list">
-${booksInTrack(t.id).map((b) => '            ' + bookItem(b)).join('\n')}
+${booksInTrack(t.id).map((b) => '            ' + libraryBookItem(b, t)).join('\n')}
           </ul>
         </div>`).join('\n\n')}
       </div>
