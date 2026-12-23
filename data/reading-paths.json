@@ -86,6 +86,73 @@
         { "slug": "jorgenson-naval", "bridge": "Tie skill and judgment to long-term leverage, autonomy, and choosing games worth compounding." },
         { "slug": "itzler-living-with-a-seal", "bridge": "End with a concrete stress test of comfort: see how much reserve capacity sits behind the point where you normally quit." }
       ]
+    },
+    {
+      "slug": "body",
+      "number": "06",
+      "title": "Body & Medicine",
+      "goal": "Clinical error, cancer, diet, and the habits that wear down attention.",
+      "steps": [
+        { "slug": "gawande-better-complications", "bridge": "Start inside the hospital, where clinicians improve by studying their own errors instead of hiding them." },
+        { "slug": "mukherjee-emperor-of-all-maladies", "bridge": "Follow that into cancer, where patients were bet on ever more radical treatments before trials showed whether those treatments worked." },
+        { "slug": "imber-genius-on-the-edge", "bridge": "See the surgical tradition behind those operations, and the cost of treating more as better." },
+        { "slug": "greger-how-not-to-die", "bridge": "Move from the operating room to diet, and weigh the claim that whole plant foods are the main lever on the leading killers." },
+        { "slug": "sonnenburg-good-gut", "bridge": "Narrow that diet claim to the gut and the plants that feed its microbes." },
+        { "slug": "slater-starving-to-heal", "bridge": "Read a rival diet story: one woman's account of supervised dry fasting." },
+        { "slug": "hof-wim-hof-method", "bridge": "Leave food for cold and breath, and separate what practice can show from what it promises." },
+        { "slug": "wilson-brain-on-porn", "bridge": "Turn to a habit that captures a reward system built for scarcity." },
+        { "slug": "hallowell-crazybusy", "bridge": "Close on attention, and what prolonged overload does to an adult mind." }
+      ]
+    },
+    {
+      "slug": "companies",
+      "number": "07",
+      "title": "Companies & Founders",
+      "goal": "How founders test, concentrate, and run companies, and who pays when the founder is wrong.",
+      "steps": [
+        { "slug": "ries-lean-startup", "bridge": "Start with a company as a stack of guesses that only a small test can settle." },
+        { "slug": "thiel-zero-to-one", "bridge": "Take the other side: a definite plan and a monopoly built from a small market beat endless experiment." },
+        { "slug": "godin-tribes", "bridge": "Ask who gathers people around a challenge to the status quo once the product exists." },
+        { "slug": "ridge-any-dumb-ass", "bridge": "Look inside the company at a culture where people report their own mistakes without being punished." },
+        { "slug": "dalio-principles", "bridge": "See one founder try to run a firm as a machine of written rules and open disagreement." },
+        { "slug": "horowitz-hard-thing", "bridge": "Then watch that machine meet a crisis no formula covers." },
+        { "slug": "wilson-god-and-larry-ellison", "bridge": "A founder who treated the company as an extension of his own will." },
+        { "slug": "gallagher-turn-down-a-billion", "bridge": "A founder who refused a buyout and paid for secrecy and cofounder conflict." },
+        { "slug": "wynn-williams-careless-people", "bridge": "An insider on what happens when a platform's growth outruns any check on its leaders." },
+        { "slug": "hao-empire-of-ai", "bridge": "Close on the resources and people absorbed by the companies now building AI." }
+      ]
+    },
+    {
+      "slug": "history",
+      "number": "08",
+      "title": "History & Culture",
+      "goal": "Rulers, crime families, and the social orders that outlast the people who built them.",
+      "steps": [
+        { "slug": "plutarch-lives", "bridge": "Start with rulers and generals, and the character that made and ruined them." },
+        { "slug": "talese-honor-thy-father", "bridge": "A crime family bound by codes of honor that also produced its internal war." },
+        { "slug": "talese-thy-neighbors-wife", "bridge": "Postwar Americans testing open marriage and trying to split sex from possession." },
+        { "slug": "chang-halliday-mao", "bridge": "Shift to twentieth-century China and a ruler whose will is treated as the cause of mass death." },
+        { "slug": "gao-born-red", "bridge": "The Cultural Revolution from inside a school, where the situation licensed teenagers to attack authority." },
+        { "slug": "hessler-river-town", "bridge": "A later China, seen from a river town in the years of opening." },
+        { "slug": "ang-chinas-gilded-age", "bridge": "Close on why China's boom and widespread corruption grew together." }
+      ]
+    },
+    {
+      "slug": "literature",
+      "number": "09",
+      "title": "Literature",
+      "goal": "Novels about observation, divided selves, and societies that reward numbness or violence.",
+      "steps": [
+        { "slug": "doyle-sherlock-holmes", "bridge": "Start with a detective who trusts observation over legend." },
+        { "slug": "stevenson-jekyll-and-hyde", "bridge": "A man splits his nature so one side can act without the other bearing the cost." },
+        { "slug": "camus-the-stranger", "bridge": "A killer condemned less for the killing than for refusing the emotions society expects." },
+        { "slug": "dostoevsky-crime-and-punishment", "bridge": "The other murderer, destroyed by conscience and changed through suffering and confession." },
+        { "slug": "huxley-brave-new-world", "bridge": "A state that buys stability by abolishing suffering." },
+        { "slug": "ellis-less-than-zero", "bridge": "Pleasure and money producing numbness." },
+        { "slug": "ellis-american-psycho", "bridge": "The same numbness taken to its end, in a world that sees only surfaces." },
+        { "slug": "crowley-diary-of-a-drug-fiend", "bridge": "Addiction treated as a life without direction." },
+        { "slug": "turner-diaries", "bridge": "Close on an extremist novel that recruits by calling the government an occupying force and sanctifying escalating violence." }
+      ]
     }
   ]
 }

@@ -83,4 +83,3 @@ Popper says a failed prediction hits the theory and rescue attempts lower its sc
 - [[popper-conjectures]] — the falsificationist picture of science that Kuhn's account of normal science was written against.
 - [[deutsch-beginning-of-infinity]] — a Popperian case that progress comes from hard-to-vary explanations, not from paradigm loyalty.
 - [[proctor-agnotology]] — how communities and funders can keep inconvenient anomalies from becoming public knowledge.
-- [[laughlin-different-universe]] — a working physicist's claim that successful laws can be sealed off from the deeper theory beneath them.
