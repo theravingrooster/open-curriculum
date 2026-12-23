@@ -476,6 +476,8 @@ body.search-open { overflow: hidden; }
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.continue-bar-prefix,
+.continue-bar-arrow { display: inline; }
 .continue-bar a[hidden] { display: none; }
 .continue-bar-study {
   flex: 0 0 auto;
@@ -1648,10 +1650,43 @@ ul.credits .title { font-weight: 600; }
   .library-filter .filter-chips,
   .library-filter .filter-toggle { display: none; }
   .path-row {
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    gap: 0.4rem 0.55rem;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    gap: 0.18rem 0.55rem;
+    align-items: start;
+  }
+  .path-row-kicker {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+    padding-top: 0.12rem;
+  }
+  .path-row-title {
+    grid-column: 2;
+    grid-row: 1;
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: unset;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+  .path-row-progress {
+    grid-column: 2;
+    grid-row: 2;
   }
   .path-row-meta { display: none; }
+  .continue-bar-inner { align-items: flex-start; }
+  .continue-bar-prefix,
+  .continue-bar-arrow { display: none; }
+  .continue-bar a[data-continue-link] {
+    flex: 1 1 auto;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: unset;
+    overflow-wrap: break-word;
+  }
+  .continue-bar-study { padding-top: 0.05rem; }
   .path-step {
     grid-template-columns: 44px minmax(0, 1fr);
     gap: 0.15rem 0.2rem;

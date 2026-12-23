@@ -195,7 +195,7 @@
       if (!book) continue;
       return {
         href: `/readings/${slug}?path=${encodeURIComponent(path.slug)}`,
-        label: `CONTINUE // PATH ${path.number} · STEP ${padStep(idx + 1)} — ${book.title} →`,
+        label: `PATH ${path.number} · STEP ${padStep(idx + 1)} — ${book.title}`,
       };
     }
     const last = loadLastSlug() || slugs[slugs.length - 1];
@@ -208,7 +208,7 @@
     const book = books[fallback];
     return {
       href: book.href || `/readings/${fallback}`,
-      label: `CONTINUE // ${book.track} · NEXT — ${book.title} →`,
+      label: `${book.track} · NEXT — ${book.title}`,
     };
   }
 
@@ -231,7 +231,16 @@
     const target = continueTarget(slugs);
     if (target && link) {
       link.setAttribute('href', target.href);
-      link.textContent = target.label;
+      link.replaceChildren();
+      const prefix = document.createElement('span');
+      prefix.className = 'continue-bar-prefix';
+      prefix.textContent = 'CONTINUE // ';
+      link.appendChild(prefix);
+      link.appendChild(document.createTextNode(target.label));
+      const arrow = document.createElement('span');
+      arrow.className = 'continue-bar-arrow';
+      arrow.textContent = ' →';
+      link.appendChild(arrow);
       link.hidden = false;
     } else if (link) {
       link.hidden = true;
