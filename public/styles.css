@@ -2424,7 +2424,11 @@ article.reading h1 {
   gap: 0.75rem 1rem;
   margin: 0 0 1.1rem;
 }
-.reading-meta .byline { margin: 0; }
+.reading-meta .byline {
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+}
 .kicker-with-track {
   display: flex;
   align-items: center;
@@ -2553,7 +2557,43 @@ article.reading .guide-body h2 ~ h2 {
   border-top: 1px solid var(--rule);
   padding-top: 28px;
 }
-.byline { color: var(--ink-soft); font-family: var(--mono); font-size: 0.88rem; }
+.byline {
+  color: var(--ink-soft);
+  font-family: var(--mono);
+  font-size: 0.88rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.byline-portraits {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.28rem;
+  flex: 0 0 auto;
+  padding-top: 0.08rem;
+}
+.byline-portrait {
+  display: block;
+  width: 1.35rem;
+  height: 1.35rem;
+  flex: 0 0 1.35rem;
+  object-fit: contain;
+  object-position: center bottom;
+  border: 1px solid #1f1f1f;
+  border-radius: 0;
+  background: #0a0a0a;
+  filter: grayscale(1) contrast(1.25);
+}
+.byline-text {
+  min-width: 0;
+  flex: 1 1 auto;
+  overflow-wrap: break-word;
+}
+@media (max-width: 720px) {
+  .reading-meta .byline { width: 100%; }
+}
 article.reading p { margin: 0.85rem 0; }
 article.reading ul, article.reading ol { padding-left: 1.2rem; }
 article.reading li { margin: 0.3rem 0; }
