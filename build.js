@@ -678,7 +678,7 @@ const PHYSICS_CORE_SLUGS = new Set(['hawking-brief-history', 'laughlin-different
 for (const b of graphCoreBooks) {
   if (!b.hasGuide) continue;
   const src = read(b.guidePath);
-  const citesScience = /\/science\b/.test(src) || /\[\[feynman-/.test(src) || PHYSICS_CORE_SLUGS.has(b.slug);
+  const citesScience = /\/science\b/.test(src) || /\[\[\/science\]\]/.test(src) || /\[\[feynman-/.test(src) || PHYSICS_CORE_SLUGS.has(b.slug);
   if (citesScience) {
     const key = [b.slug, SCIENCE_HUB_ID].sort().join('|');
     if (!refEdgeKeys.has(key)) {
@@ -921,7 +921,7 @@ function stripGuideForSearch(src) {
   return String(src)
     .replace(/\r/g, '')
     .replace(/\[\[([a-z0-9-]+)\|([^\]]+)\]\]/g, '$2')
-    .replace(/\[\[([a-z0-9-]+)\]\]/g, (_, slug) => (retiredScienceTitle(slug) || bookBySlug.get(slug)?.title || slug.replace(/-/g, ' ')))
+    .replace(/\[\[(\/?[a-z0-9/-]+)\]\]/g, (_, target) => (wikiPlainTitle(target) || target.replace(/-/g, ' ')))
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .replace(/^#{1,6}\s+/gm, '')
     .replace(/^\s*[-*]\s+/gm, '')
@@ -1350,7 +1350,8 @@ ${credited.map((a) => `      <li><strong>${esc(a.name)}</strong> — portrait by
 // ---------- guides ----------
 
 // Minimal Markdown: ## / ### headings, "- " bullets, paragraphs, *em*, [text](url),
-// and [[slug]] for a book in the data file (linked if published, plain title if draft).
+// [[slug]] for a book in the data file (linked if published, plain title if draft),
+// and [[/science]] (or another internal path) for a site page.
 function retiredScienceTitle(slug) {
   if (slug === 'feynman-lectures-1') return 'The Feynman Lectures on Physics, Volume I';
   if (slug === 'feynman-lectures-2') return 'The Feynman Lectures on Physics, Volume II';
@@ -1359,13 +1360,49 @@ function retiredScienceTitle(slug) {
   return null;
 }
 
+function internalPageTitle(href) {
+  const path = String(href || '').replace(/\/+$/, '') || '/';
+  if (path === '/') return SITE;
+  if (path === '/library') return 'Library';
+  if (path === '/graph') return 'Graph';
+  if (path === '/science') return 'Free Science Resources';
+  if (path === '/mission') return 'Mission';
+  if (path === '/credits') return 'Credits';
+  const track = path.match(/^\/tracks\/([a-z0-9-]+)$/);
+  if (track) {
+    const t = trackById.get(track[1]);
+    return t ? t.name : null;
+  }
+  const readingPath = path.match(/^\/paths\/([a-z0-9-]+)$/);
+  if (readingPath) {
+    const p = pathBySlug.get(readingPath[1]);
+    return p ? p.title : null;
+  }
+  const reading = path.match(/^\/readings\/([a-z0-9-]+)$/);
+  if (reading) {
+    const b = bookBySlug.get(reading[1]);
+    return b && isPublished(b) && !b.hidden ? b.title : null;
+  }
+  return null;
+}
+
+function wikiPlainTitle(target) {
+  if (String(target).startsWith('/')) return internalPageTitle(target);
+  return retiredScienceTitle(target) || bookBySlug.get(target)?.title || null;
+}
+
 function inline(s, ctx) {
   return esc(s)
-    .replace(/\[\[([a-z0-9-]+)\]\]/g, (m, slug) => {
-      const retired = retiredScienceTitle(slug);
+    .replace(/\[\[(\/?[a-z0-9/-]+)\]\]/g, (m, target) => {
+      if (target.startsWith('/')) {
+        const title = internalPageTitle(target);
+        if (!title) { errors.push(`${ctx}: [[${target}]] is not an internal page`); return m; }
+        return `<a href="${esc(target)}">${esc(title)}</a>`;
+      }
+      const retired = retiredScienceTitle(target);
       if (retired) return `<a href="/science"><em>${esc(retired)}</em></a>`;
-      const b = bookBySlug.get(slug);
-      if (!b) { errors.push(`${ctx}: [[${slug}]] is not a book in data/curriculum.json`); return m; }
+      const b = bookBySlug.get(target);
+      if (!b) { errors.push(`${ctx}: [[${target}]] is not a book in data/curriculum.json`); return m; }
       return isPublished(b) && !b.hidden ? `<a href="${guideHref(b)}"><em>${esc(b.title)}</em></a>` : `<em>${esc(b.title)}</em>`;
     })
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, '<a href="$2">$1</a>')
@@ -1376,7 +1413,7 @@ function inline(s, ctx) {
 
 function stripMdHeading(s) {
   return s
-    .replace(/\[\[([a-z0-9-]+)\]\]/g, (_, slug) => (retiredScienceTitle(slug) || bookBySlug.get(slug)?.title || slug))
+    .replace(/\[\[(\/?[a-z0-9/-]+)\]\]/g, (_, target) => (wikiPlainTitle(target) || target))
     .replace(/\*([^*\n]+)\*/g, '$1')
     .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
     .trim();
