@@ -285,6 +285,16 @@
       "source": "/tracks/feynman.html",
       "destination": "/science",
       "permanent": true
+    },
+    {
+      "source": "/readings/feynman-:path*",
+      "destination": "/science",
+      "permanent": true
+    },
+    {
+      "source": "/readings/feynman-:path*.html",
+      "destination": "/science",
+      "permanent": true
     }
   ]
 }

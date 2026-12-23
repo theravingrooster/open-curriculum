@@ -69,6 +69,6 @@ Training works against seeing this. Laughlin says students raised only on reduct
 
 ## Related
 
-- [[feynman-lectures-1]] — the atomic bottom-up picture that Laughlin treats as necessary but incomplete once collective phases appear.
+- [[/science]] — the atomic bottom-up picture that Laughlin treats as necessary but incomplete once collective phases appear.
 - [[hawking-brief-history]] — a search for unified fundamental law at cosmological scales, the program Laughlin questions for everyday matter.
 - [[laughlin-crime-of-reason]] — Laughlin's later argument that economic and legal barriers, not just physics, hide knowledge from public reach.
