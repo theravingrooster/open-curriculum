@@ -82,12 +82,7 @@ for (const file of files) {
     }
     if (!target) { broken.push(`${rel}: ${raw}`); continue; }
     if (frag && target.endsWith('.html') && !idsOf(target).has(frag)) {
-      // /science#physics and /science#biology are tab routes handled in science.js.
-      // The panels themselves use panel-physics / panel-biology so native hash
-      // scrolling does not jump past the header and tab switcher.
-      const sciencePage = path.join(DIST, 'science.html');
-      const scienceTabHash = target === sciencePage && (frag === 'physics' || frag === 'biology');
-      if (!scienceTabHash) broken.push(`${rel}: ${raw} (no id="${frag}")`);
+      broken.push(`${rel}: ${raw} (no id="${frag}")`);
     }
   }
 }

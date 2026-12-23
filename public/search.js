@@ -132,15 +132,20 @@
     return out;
   }
 
+  function snippetLen() {
+    return window.matchMedia('(max-width: 768px)').matches ? 68 : SNIPPET_LEN;
+  }
+
   function snippetHtml(item, phrase, tokens) {
     var text = String(item.text || '');
     var idx = firstMatchIndex(text, phrase, tokens);
+    var limit = snippetLen();
     var start = 0;
-    var end = Math.min(text.length, SNIPPET_LEN);
+    var end = Math.min(text.length, limit);
     if (idx >= 0) {
-      start = Math.max(0, idx - Math.floor((SNIPPET_LEN - Math.min(phrase.length || tokens[0].length, 40)) / 2));
-      end = Math.min(text.length, start + SNIPPET_LEN);
-      if (end - start < SNIPPET_LEN) start = Math.max(0, end - SNIPPET_LEN);
+      start = Math.max(0, idx - Math.floor((limit - Math.min(phrase.length || tokens[0].length, 40)) / 2));
+      end = Math.min(text.length, start + limit);
+      if (end - start < limit) start = Math.max(0, end - limit);
       if (start > 0) {
         var space = text.indexOf(' ', start);
         if (space !== -1 && space < idx) start = space + 1;
@@ -171,8 +176,8 @@
       '<div class="search-sheet" role="dialog" aria-modal="true" aria-labelledby="search-dialog-title">' +
         '<h2 id="search-dialog-title" class="sr-only">Search curriculum</h2>' +
         '<div class="search-header">' +
-          '<label class="sr-only" for="curriculum-search-input">Search concepts, books, authors, chapters</label>' +
-          '<input id="curriculum-search-input" class="search-input" type="search" placeholder="Search concepts, books, authors, chapters..." autocomplete="off" spellcheck="false" />' +
+          '<label class="sr-only" for="curriculum-search-input">Search concepts, books, authors, science resources</label>' +
+          '<input id="curriculum-search-input" class="search-input" type="search" placeholder="Search concepts, books, authors, science resources..." autocomplete="off" spellcheck="false" />' +
           '<span class="search-count" data-search-count aria-live="polite"></span>' +
           '<button type="button" class="search-close" data-search-close aria-label="Close search">' +
             '<span class="search-close-esc">ESC</span><span class="search-close-x" aria-hidden="true">×</span>' +

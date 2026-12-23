@@ -1,0 +1,98 @@
+{
+  "resources": [
+    {
+      "id": "feynman-lectures",
+      "subject": "Physics",
+      "title": "The Feynman Lectures on Physics",
+      "url": "https://www.feynmanlectures.caltech.edu/",
+      "source": "CALTECH",
+      "color": "#385385",
+      "reason": "Mechanics, electromagnetism, and quantum mechanics from first principles. (Vols. I–III)"
+    },
+    {
+      "id": "openstax-biology-2e",
+      "subject": "Biology",
+      "title": "OpenStax Biology 2e",
+      "url": "https://openstax.org/details/books/biology-2e",
+      "source": "OPENSTAX",
+      "color": "#365e44",
+      "reason": "Full peer-reviewed college biology, from cell chemistry and genetics to evolution and physiology."
+    },
+    {
+      "id": "openstax-chemistry-2e",
+      "subject": "Chemistry",
+      "title": "OpenStax Chemistry 2e",
+      "url": "https://openstax.org/details/books/chemistry-2e",
+      "source": "OPENSTAX",
+      "color": "#6b5230",
+      "reason": "Atomic structure, bonding, thermodynamics, kinetics, and equilibrium."
+    },
+    {
+      "id": "openstax-organic-chemistry",
+      "subject": "Organic Chemistry",
+      "title": "OpenStax Organic Chemistry",
+      "url": "https://openstax.org/details/books/organic-chemistry",
+      "source": "OPENSTAX",
+      "color": "#694538",
+      "reason": "Reaction mechanisms, stereochemistry, and synthesis. A classic text now free online. (McMurry, 10th ed.)"
+    },
+    {
+      "id": "openstax-anatomy-physiology-2e",
+      "subject": "Anatomy & Physiology",
+      "title": "OpenStax Anatomy and Physiology 2e",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source": "OPENSTAX",
+      "color": "#70363d",
+      "reason": "How human organ systems actually work, pairing directly with the Body & Medicine track."
+    },
+    {
+      "id": "openstax-calculus-1",
+      "subject": "Calculus",
+      "title": "OpenStax Calculus, Volume 1",
+      "url": "https://openstax.org/details/books/calculus-volume-1",
+      "source": "OPENSTAX",
+      "color": "#325c64",
+      "reason": "Limits, derivatives, and integration. The math floor for physics and modeling.",
+      "more": [
+        { "label": "Volume 2", "url": "https://openstax.org/details/books/calculus-volume-2" },
+        { "label": "Volume 3", "url": "https://openstax.org/details/books/calculus-volume-3" }
+      ]
+    },
+    {
+      "id": "openstax-introductory-statistics-2e",
+      "subject": "Statistics",
+      "title": "OpenStax Introductory Statistics 2e",
+      "url": "https://openstax.org/details/books/introductory-statistics-2e",
+      "source": "OPENSTAX",
+      "color": "#4b5e38",
+      "reason": "Probability, distributions, hypothesis testing, and regression."
+    },
+    {
+      "id": "openstax-astronomy-2e",
+      "subject": "Astronomy",
+      "title": "OpenStax Astronomy 2e",
+      "url": "https://openstax.org/details/books/astronomy-2e",
+      "source": "OPENSTAX",
+      "color": "#404270",
+      "reason": "Orbital mechanics, stellar evolution, and cosmology."
+    },
+    {
+      "id": "3blue1brown",
+      "subject": "Visual Math",
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "source": "3BLUE1BROWN",
+      "color": "#563b66",
+      "reason": "Linear algebra, calculus, and neural networks taught through geometric intuition rather than symbol pushing."
+    },
+    {
+      "id": "mit-ocw",
+      "subject": "Full Courses & Problem Sets",
+      "title": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "source": "MIT OCW",
+      "color": "#8a6232",
+      "reason": "Complete MIT syllabi, lectures, and exams across physics, biology, math, and computer science."
+    }
+  ]
+}

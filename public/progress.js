@@ -1,6 +1,23 @@
 // Study progress: marks reading guides read in localStorage (key oc-read-slugs).
 (function () {
   const KEY = 'oc-read-slugs';
+  const LAST_KEY = 'oc-last-slug';
+  let continueCatalog = null;
+
+  function loadLastSlug() {
+    try {
+      return localStorage.getItem(LAST_KEY) || '';
+    } catch (e) {
+      return '';
+    }
+  }
+
+  function saveLastSlug(slug) {
+    if (!slug) return;
+    try {
+      localStorage.setItem(LAST_KEY, slug);
+    } catch (e) { /* private browsing */ }
+  }
 
   function loadSlugs() {
     try {
@@ -134,6 +151,91 @@
       badge.textContent = `${read} / ${list.length}`;
     });
     applyPathProgress(slugs);
+    applyShelfRead(slugs);
+    applyContinue(slugs);
+  }
+
+  function applyShelfRead(slugs) {
+    const show = slugs.length > 0;
+    document.querySelectorAll('[data-shelf-slugs]').forEach((shelf) => {
+      const node = shelf.querySelector('[data-shelf-read]');
+      if (!node) return;
+      if (!show) {
+        node.textContent = '';
+        node.hidden = true;
+        return;
+      }
+      const list = splitSlugs(shelf.getAttribute('data-shelf-slugs'));
+      const read = list.filter((s) => slugs.includes(s)).length;
+      node.textContent = `${read} READ`;
+      node.hidden = false;
+    });
+  }
+
+  function pathRecency(path, slugs) {
+    let best = -1;
+    (path.steps || []).forEach((slug) => {
+      const i = slugs.lastIndexOf(slug);
+      if (i > best) best = i;
+    });
+    return best;
+  }
+
+  function continueTarget(slugs) {
+    if (!slugs.length || !continueCatalog) return null;
+    const books = continueCatalog.books || {};
+    const started = (continueCatalog.paths || [])
+      .filter((p) => (p.steps || []).some((s) => slugs.includes(s)))
+      .sort((a, b) => pathRecency(b, slugs) - pathRecency(a, slugs));
+    for (const path of started) {
+      const idx = (path.steps || []).findIndex((s) => !slugs.includes(s));
+      if (idx < 0) continue;
+      const slug = path.steps[idx];
+      const book = books[slug];
+      if (!book) continue;
+      return {
+        href: `/readings/${slug}?path=${encodeURIComponent(path.slug)}`,
+        label: `CONTINUE // PATH ${path.number} · STEP ${padStep(idx + 1)} — ${book.title} →`,
+      };
+    }
+    const last = loadLastSlug() || slugs[slugs.length - 1];
+    const lastBook = books[last];
+    const trackId = lastBook && lastBook.trackId;
+    const trackSlugs = (trackId && continueCatalog.tracks && continueCatalog.tracks[trackId]) || [];
+    const nextInTrack = trackSlugs.find((s) => !slugs.includes(s) && books[s] && books[s].href !== '/library');
+    const fallback = nextInTrack || Object.keys(books).find((s) => !slugs.includes(s) && books[s] && books[s].href !== '/library');
+    if (!fallback) return null;
+    const book = books[fallback];
+    return {
+      href: book.href || `/readings/${fallback}`,
+      label: `CONTINUE // ${book.track} · NEXT — ${book.title} →`,
+    };
+  }
+
+  function applyContinue(slugs) {
+    const bar = document.querySelector('[data-continue-bar]');
+    if (!bar) return;
+    const link = bar.querySelector('[data-continue-link]');
+    const target = continueTarget(slugs);
+    if (!target || !link) {
+      bar.hidden = true;
+      return;
+    }
+    link.setAttribute('href', target.href);
+    link.textContent = target.label;
+    bar.hidden = false;
+  }
+
+  function loadContinue() {
+    const bar = document.querySelector('[data-continue-bar]');
+    if (!bar) return;
+    const src = bar.getAttribute('data-paths-src');
+    if (!src) return;
+    fetch(src).then((res) => (res.ok ? res.json() : null)).then((manifest) => {
+      if (!manifest) return;
+      continueCatalog = manifest;
+      apply(loadSlugs());
+    }).catch(() => { /* offline or missing manifest */ });
   }
 
   function renderPathStrip(manifest) {
@@ -168,6 +270,8 @@
         <a class="btn ghost path-strip-btn" href="${nextHref}">${nextLabel}</a>
       </div>`;
     strip.hidden = false;
+    const guideNav = document.querySelector('.guide-nav');
+    if (guideNav) guideNav.hidden = true;
     apply(loadSlugs());
   }
 
@@ -186,10 +290,15 @@
     if (!btn) return;
     const slug = btn.getAttribute('data-reading-slug');
     if (!slug) return;
+    saveLastSlug(slug);
     const slugs = loadSlugs();
     apply(setRead(slug, !slugs.includes(slug)));
   });
 
+  const guideToggle = document.querySelector('.read-toggle[data-reading-slug]');
+  if (guideToggle) saveLastSlug(guideToggle.getAttribute('data-reading-slug'));
+
   apply(loadSlugs());
   loadPathStrip();
+  loadContinue();
 })();
