@@ -73,3 +73,4 @@ Explaining also costs something. Hours spent on the story of what went wrong com
 
 - [[thiel-zero-to-one]] — what a startup should be built to achieve, from another investor of the same era.
 - [[ries-lean-startup]] — a method for avoiding the product failures that put Horowitz's company in crisis.
+- [[ridge-any-dumb-ass]] — a CEO on building a culture where people report their own mistakes without being punished.

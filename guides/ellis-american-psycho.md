@@ -75,3 +75,4 @@ A life organized around emptiness offers no way out from inside it. Escape, if i
 
 - [[ellis-less-than-zero]] — Ellis's first novel, on the same emptiness among the wealthy young.
 - [[dostoevsky-crime-and-punishment]] — a murderer destroyed by his conscience, set against one who has none.
+- [[camus-the-stranger]] — a killer condemned less for the killing than for refusing the emotions society expects.

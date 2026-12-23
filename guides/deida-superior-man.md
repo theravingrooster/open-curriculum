@@ -80,3 +80,4 @@ Sexual energy is directional in Deida's model. Discharge without cultivation pro
 
 - [[greene-art-of-seduction]] — attraction as a game of polarity and desire, approached as strategy rather than spirituality.
 - [[tolle-power-of-now]] — the same call to stop living for a future completion and to be present now.
+- [[peterson-12-rules]] — a case for ordering one's own conduct and choosing meaningful sacrifice over immediate comfort.

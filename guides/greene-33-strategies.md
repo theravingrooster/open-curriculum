@@ -61,4 +61,4 @@ In daily life open conflict is socially expensive, so most struggles look like t
 
 - [[machiavelli-prince]] — the earlier argument that a ruler must master war and indirect methods.
 - [[greene-48-laws]] — Greene's rules of power, of which this book is the strategic counterpart.
-- [[greene-50th-law]] — the fearlessness Greene argues these strategies require.
+- [[schelling-strategy-of-conflict]] — the formal account of threats, commitments, and bargaining behind the strategic moves Greene describes.

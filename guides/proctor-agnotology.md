@@ -62,3 +62,4 @@ Tuana's case shows the same pattern at a smaller scale. What a field declines to
 
 - [[kahneman-thinking]] — ignorance produced inside individual minds, by bias, rather than by institutions.
 - [[taleb-incerto]] — why people who bear no cost for being wrong can sustain error indefinitely.
+- [[huff-truth-about-wuhan]] — an insider's claim that the institutions funding COVID-19 research buried the question of its origin.

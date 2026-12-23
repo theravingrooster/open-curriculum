@@ -69,3 +69,4 @@ The ending offers no redemption, only departure. Clay has seen what his world do
 
 - [[ellis-american-psycho]] — Ellis's later, more violent satire of the same emptiness among wealthy adults.
 - [[huxley-brave-new-world]] — a society in which constant pleasure has replaced feeling, imagined as a deliberate design.
+- [[talese-honor-thy-father]] — a crime family bound by codes of honor that also produced its internal war.

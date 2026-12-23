@@ -63,4 +63,4 @@ In a bust, survivors are companies with real revenues and the capital to wait. J
 
 - [[chancellor-devil]] — the long history of speculative manias, of which this was the latest.
 - [[lewis-big-short]] — the next bubble, built on mortgages, and the conflicts that sustained it.
-- [[graham-intelligent-investor]] — the discipline of valuing a business by its earnings, which the boom abandoned.
+- [[einhorn-fooling-some]] — a short seller who exposed years of misstated finances and was attacked for saying so.

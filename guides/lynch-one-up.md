@@ -64,5 +64,5 @@ He offers the sketch half in jest. The serious claim is that nobody can predict 
 ## Related
 
 - [[graham-intelligent-investor]] — the value framework that Lynch's growth-adjusted approach builds on.
-- [[schwager-market-wizards]] — other exceptional records, and the question of how many investors can repeat them.
+- [[mayer-100-baggers]] — a study of stocks that multiplied a hundredfold and the long reinvestment that produced those runs.
 - [[essays-of-warren-buffett]] — another case for understanding the business behind the stock.

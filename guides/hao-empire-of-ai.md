@@ -73,3 +73,4 @@ Both cases also show the terms can move. The switch to air cooling and the redes
 
 - [[wynn-williams-careless-people]] — an insider's account of another technology company's power and indifference to its effects.
 - [[thiel-zero-to-one]] — the case for building monopolies, the strategy Hao sees AI companies pursuing.
+- [[isaacson-elon-musk]] — a founder who deletes inherited requirements and reasons from physics, and the people who pay for that temperament.

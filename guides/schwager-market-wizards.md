@@ -61,3 +61,4 @@ High returns alone can come from luck or leverage. High returns with shallow dra
 
 - [[taleb-fooled]] — the case that many impressive trading records are survivors of chance.
 - [[lefevre-reminiscences]] — the classic fictionalized memoir of a speculator, an earlier account of the same craft.
+- [[stanley-millionaire-next-door]] — the other route to wealth: ordinary people who accumulated it by spending less than they earned.

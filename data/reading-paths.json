@@ -57,13 +57,15 @@
       "slug": "thinking",
       "number": "04",
       "title": "Clear Thinking & Evidence",
-      "goal": "Separating signal from noise across probability, physics, funded research, and clinical medicine.",
+      "goal": "Separating signal from noise across probability, the way science itself changes, funded research, and clinical medicine.",
       "steps": [
         { "slug": "taleb-fooled", "bridge": "Start with survivorship bias and randomness so you stop mistaking lucky runs for proof." },
         { "slug": "kahneman-thinking", "bridge": "Map the systematic biases that make fast human judgment overconfident." },
         { "slug": "noise", "bridge": "Add the missing half of error: even without bias, two experts reading the same file give wildly different answers." },
         { "slug": "popper-conjectures", "bridge": "Use falsification as your filter: a theory that can explain every outcome explains nothing." },
-        { "slug": "laughlin-different-universe", "bridge": "Check the limits of reductionism by seeing how emergent physical laws govern real systems from the top down." },
+        { "slug": "kuhn-structure", "bridge": "Take the other side of Popper: ordinary science is puzzle-solving inside a shared framework, and the community defends that framework until anomalies pile up." },
+        { "slug": "deutsch-beginning-of-infinity", "bridge": "Come back to Popper with a harder test: a good explanation is hard to vary, and progress depends on societies that let criticism work." },
+        { "slug": "laughlin-different-universe", "bridge": "Carry that test into physics: some laws of real systems emerge from the top down and do not reduce cleanly to the particles underneath." },
         { "slug": "proctor-agnotology", "bridge": "Learn to audit the funding and incentives behind published research before trusting a consensus." },
         { "slug": "gawande-better-complications", "bridge": "Bring evidence into the clinic: see why medicine fails under complexity and why simple checklists beat heroics." },
         { "slug": "mukherjee-emperor-of-all-maladies", "bridge": "Trace a century of cancer research to see how real scientific progress actually moves and why it stalls." }

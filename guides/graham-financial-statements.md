@@ -58,3 +58,4 @@ Coverage is the cushion between earnings and obligations. The more variable the 
 
 - [[graham-intelligent-investor]] — Graham's guide to investing, which relies on reading statements this way.
 - [[essays-of-warren-buffett]] — owner earnings and intrinsic value, Buffett's refinements of Graham's measures.
+- [[david-pharmagellan]] — forecasting and valuing biotech companies whose worth depends on trials that may fail.

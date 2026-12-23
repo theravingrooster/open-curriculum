@@ -66,3 +66,4 @@ For decades, patients paid for that untested theory with muscle, lymph nodes and
 
 - [[mukherjee-emperor-of-all-maladies]] — the history of cancer treatment, including the rise and fall of Halsted's radical mastectomy.
 - [[gawande-better-complications]] — a modern surgeon on how surgical practice improves and fails.
+- [[doyle-sherlock-holmes]] — a detective who trusts observation over legend and pays for that habit with cocaine.

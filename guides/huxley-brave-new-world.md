@@ -70,3 +70,4 @@ Freedom includes the freedom to struggle, fail and suffer. A choice that removes
 
 - [[proctor-agnotology]] — ignorance produced on purpose, the World State's method studied as a real phenomenon.
 - [[dostoevsky-crime-and-punishment]] — suffering as a source of meaning, the claim John makes against Mond.
+- [[turner-diaries]] — an extremist novel that recruits by calling the government an occupying force and sanctifying escalating violence.
