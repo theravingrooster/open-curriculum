@@ -1067,6 +1067,7 @@ h2 {
   position: relative;
   z-index: 1;
   display: block;
+  flex: 0 0 auto;
   margin: 0 0 0.42rem;
   font-family: var(--mono);
   font-size: 0.42rem;
@@ -1079,11 +1080,14 @@ h2 {
 .book-cover-title {
   position: relative;
   z-index: 1;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 5;
-  line-clamp: 5;
+  display: block;
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
   overflow: hidden;
+  overflow-wrap: normal;
+  word-break: normal;
+  hyphens: manual;
   margin: 0;
   font-family: var(--display);
   font-size: 0.86rem;
@@ -1101,7 +1105,8 @@ h2 {
   -webkit-line-clamp: 2;
   line-clamp: 2;
   overflow: hidden;
-  margin: 0.38rem 0 0;
+  flex: 0 0 auto;
+  margin: auto 0 0;
   font-family: var(--serif);
   font-style: italic;
   font-weight: 400;

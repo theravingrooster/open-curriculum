@@ -26,6 +26,7 @@ const hashedAssets = Object.fromEntries([
   ['progress.js', 'public/progress.js'],
   ['library.js', 'public/library.js'],
   ['spine-wall.js', 'public/spine-wall.js'],
+  ['cover-fit.js', 'public/cover-fit.js'],
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
   ['hero-graph.js', 'public/hero-graph.js'],
@@ -37,15 +38,19 @@ const hashedAssets = Object.fromEntries([
   return [key, { srcRel, content, name: hashedBasename(key, content) }];
 }));
 
-function assetHref(key, prefix = '') {
-  return `${prefix}${hashedAssets[key].name}`;
+function assetHref(key) {
+  return `/${hashedAssets[key].name}`;
 }
 
 // Favicon stays at /favicon.svg so /favicon.ico can keep rewriting to it.
 // The query hash changes with the file bytes so returning visitors skip a cached diamond.
 const FAVICON_HASH = contentHash(readBuf('public/favicon.svg'));
-function faviconHref(prefix = '') {
-  return `${prefix}favicon.svg?v=${FAVICON_HASH}`;
+function faviconHref() {
+  return `/favicon.svg?v=${FAVICON_HASH}`;
+}
+const APPLE_TOUCH_HASH = contentHash(readBuf('public/apple-touch-icon.png'));
+function appleTouchHref() {
+  return `/apple-touch-icon.png?v=${APPLE_TOUCH_HASH}`;
 }
 
 const data = JSON.parse(read('data/curriculum.json'));
@@ -401,9 +406,9 @@ function tagReadingLinks(html) {
 }
 
 const PROGRESS_SCRIPT = `\n  <script src="${assetHref('progress.js')}" defer></script>`;
-const PROGRESS_SCRIPT_NESTED = `\n  <script src="${assetHref('progress.js', '../')}" defer></script>`;
-const STUDY_SCRIPT_NESTED = `\n  <script src="${assetHref('study.js', '../')}" defer></script>`;
-const STUDY_SCRIPT = `\n  <script src="${assetHref('study.js')}" defer></script>`;
+const PROGRESS_SCRIPT_NESTED = PROGRESS_SCRIPT;
+const STUDY_SCRIPT_NESTED = `\n  <script src="${assetHref('study.js')}" defer></script>`;
+const STUDY_SCRIPT = STUDY_SCRIPT_NESTED;
 const STUDY_PAGE_SCRIPT = `\n  <script src="${assetHref('study-page.js')}" defer></script>`;
 
 function readingNeighbors(b) {
@@ -562,22 +567,22 @@ function layout({
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/svg+xml" href="${faviconHref(prefix)}" />
-  <link rel="apple-touch-icon" href="${faviconHref(prefix)}" />
+  <link rel="icon" type="image/svg+xml" href="${faviconHref()}" />
+  <link rel="apple-touch-icon" href="${appleTouchHref()}" />
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="${assetHref('styles.css', prefix)}" />${head}
+  <link rel="stylesheet" href="${assetHref('styles.css')}" />${head}
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="/"><img class="brand-mark" src="${faviconHref(prefix)}" alt="" />The Open Curriculum</a>
+      <a class="brand" href="/"><img class="brand-mark" src="${faviconHref()}" alt="" />The Open Curriculum</a>
       <nav>
 ${nav}
-        <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`${prefix}${searchIndexName}`)}">
+        <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`/${searchIndexName}`)}">
           <span class="nav-search-copy"><span class="nav-search-label">SEARCH</span> <kbd class="nav-search-kbd">⌘K</kbd></span>
           <svg class="nav-search-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
             <circle cx="6.5" cy="6.5" r="4.25" fill="none" stroke="currentColor" stroke-width="1.4" />
@@ -597,7 +602,7 @@ ${body.trim()}
       ${footerHtml(footer)}
     </div>
   </footer>
-  <script src="${assetHref('search.js', prefix)}" defer></script>
+  <script src="${assetHref('search.js')}" defer></script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
@@ -1212,6 +1217,7 @@ vars.continue_bar = continueBarMarkup();
 const HOME_SCRIPTS = `
   <script src="${assetHref('hero-graph.js')}" defer></script>
   <script src="${assetHref('spine-wall.js')}" defer></script>
+  <script src="${assetHref('cover-fit.js')}" defer></script>
   <script src="${assetHref('curriculum-map.js')}" defer></script>`;
 
 const STATIC_PAGES = [
@@ -1350,7 +1356,7 @@ ${scienceResources.map((resource) => scienceResourceCard(resource)).join('\n')}
 pages.set('library.html', layout({
   title: `Library — ${SITE}`,
   active: 'library',
-  head: `\n  <script src="${assetHref('library.js')}" defer></script>` + PROGRESS_SCRIPT,
+  head: `\n  <script src="${assetHref('library.js')}" defer></script>\n  <script src="${assetHref('cover-fit.js')}" defer></script>` + PROGRESS_SCRIPT,
   description: `Browse ${coreBooks.length} books across ${bookTracks.length} tracks, plus free science resources. Published reading guides are linked; drafts are listed without a page yet.`,
   canonicalPath: '/library',
   body: `
@@ -1825,13 +1831,14 @@ fs.writeFileSync(path.join(OUT, studyManifestName), studyManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
+  'spine-wall.js', 'cover-fit.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
   'study-page.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {
   if (hashedPublic.has(name)) continue;
   fs.cpSync(path.join(ROOT, 'public', name), path.join(OUT, name), { recursive: true });
 }
+fs.copyFileSync(path.join(OUT, 'apple-touch-icon.png'), path.join(OUT, 'apple-touch-icon-precomposed.png'));
 
 function copyAssets(srcDir, destDir) {
   fs.mkdirSync(destDir, { recursive: true });
