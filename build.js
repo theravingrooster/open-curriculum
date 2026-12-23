@@ -1351,6 +1351,10 @@ pages.set('library.html', layout({
       <h1>Every book, by track.</h1>
       <p class="lede">${coreBooks.length} books across ${bookTracks.length} tracks, plus free science resources.</p>
       ${libraryShelfBar()}
+      <p class="library-filter-status" data-library-filter-status hidden>
+        <span data-library-filter-label></span>
+        <button type="button" class="library-filter-clear" data-library-filter-clear>CLEAR</button>
+      </p>
       <div class="library-search">
         <label class="sr-only" for="library-search">Search books</label>
         <input id="library-search" type="search" placeholder="Search books…" autocomplete="off" />
@@ -1396,7 +1400,7 @@ ${rest.map((p) => pathCardMarkup(p, { compact: true })).join('\n')}
   <section class="library-list">
     <div class="wrap">
       <div class="toc">
-${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}" data-track-label="${esc(t.name)}">
+${bookTracks.map((t) => `        <div class="toc-track" id="${t.id}" data-track-label="${esc(t.name)}" data-track-short="${esc(shortTrackName(t))}">
           <h2><a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a></h2>
           <p class="desc">${esc(t.description)}</p>
           <ul class="toc-list">

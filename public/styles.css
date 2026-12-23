@@ -1640,6 +1640,7 @@ ul.credits .title { font-weight: 600; }
     margin-top: 1rem;
     max-width: 100%;
   }
+  .library-filter-status { order: 10; }
   .library-track-chips .filter-chips {
     flex-wrap: nowrap;
     overflow-x: auto;
@@ -3308,6 +3309,57 @@ footer.site a:hover {
   }
   .bookcase-shelf.can-scroll-left::before { opacity: 1; }
   .bookcase-shelf.can-scroll-right::after { opacity: 1; }
+}
+
+/* Track filter status sits under the spines so a click is visible at once. */
+.library-hero .wrap {
+  display: flex;
+  flex-direction: column;
+}
+.library-filter-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem 0.85rem;
+  margin: 0.85rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.library-filter-status[hidden] { display: none; }
+.library-filter-clear {
+  appearance: none;
+  margin: 0;
+  padding: 0.2rem 0.15rem;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.library-filter-clear:hover,
+.library-filter-clear:focus-visible {
+  color: var(--accent-soft);
+}
+.library-paths[hidden] { display: none; }
+body.library-is-filtered .library-hero {
+  padding-bottom: 1.1rem;
+}
+body.library-is-filtered .library-filter {
+  padding-top: 0.35rem;
+}
+body.library-is-filtered .library-filter .filter-bar {
+  display: none;
+}
+body.library-is-filtered .library-list {
+  padding-top: 0.35rem;
 }
 
 /* Library search */

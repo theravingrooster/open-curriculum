@@ -12,6 +12,10 @@
   var emptyEl = document.querySelector('[data-library-empty]');
   var emptyMsg = document.querySelector('[data-empty-message]');
   var resetBtn = document.querySelector('[data-library-reset]');
+  var pathsEl = document.getElementById('reading-paths');
+  var filterStatus = document.querySelector('[data-library-filter-status]');
+  var filterLabel = document.querySelector('[data-library-filter-label]');
+  var filterClear = document.querySelector('[data-library-filter-clear]');
   if (!chips.length && !search && !spines.length) return;
 
   var currentTrack = 'all';
@@ -132,6 +136,31 @@
         emptyMsg.textContent = '';
       }
     }
+
+    updateBrowseLayout(rawQ, visible);
+  }
+
+  function trackShortName(id) {
+    var section = document.getElementById(id);
+    if (!section) return id;
+    return section.getAttribute('data-track-short') || section.getAttribute('data-track-label') || id;
+  }
+
+  function updateBrowseLayout(rawQ, visible) {
+    var filtering = currentTrack !== 'all' || !!rawQ;
+    if (pathsEl) pathsEl.hidden = filtering;
+    document.body.classList.toggle('library-is-filtered', filtering);
+
+    if (!filterStatus || !filterLabel) return;
+    var showStatus = currentTrack !== 'all';
+    filterStatus.hidden = !showStatus;
+    if (!showStatus) {
+      filterLabel.textContent = '';
+      return;
+    }
+    var n = visible;
+    var unit = n === 1 ? 'BOOK' : 'BOOKS';
+    filterLabel.textContent = trackShortName(currentTrack).toUpperCase() + ' · ' + n + ' ' + unit;
   }
 
   function show(id, updateUrl) {
@@ -183,6 +212,12 @@
       filtersForcedOpen = false;
       show('all', true);
       if (search) search.focus();
+    });
+  }
+
+  if (filterClear) {
+    filterClear.addEventListener('click', function () {
+      show('all', true);
     });
   }
 
