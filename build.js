@@ -28,6 +28,7 @@ const hashedAssets = Object.fromEntries([
   ['spine-wall.js', 'public/spine-wall.js'],
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
+  ['hero-graph.js', 'public/hero-graph.js'],
   ['search.js', 'public/search.js'],
   ['study.js', 'public/study.js'],
   ['study-page.js', 'public/study-page.js'],
@@ -38,6 +39,13 @@ const hashedAssets = Object.fromEntries([
 
 function assetHref(key, prefix = '') {
   return `${prefix}${hashedAssets[key].name}`;
+}
+
+// Favicon stays at /favicon.svg so /favicon.ico can keep rewriting to it.
+// The query hash changes with the file bytes so returning visitors skip a cached diamond.
+const FAVICON_HASH = contentHash(readBuf('public/favicon.svg'));
+function faviconHref(prefix = '') {
+  return `${prefix}favicon.svg?v=${FAVICON_HASH}`;
 }
 
 const data = JSON.parse(read('data/curriculum.json'));
@@ -275,7 +283,8 @@ function truncateDescription(s, max = 160) {
   return `${(last > 90 ? cut.slice(0, last) : cut).trimEnd()}…`;
 }
 
-const OG_IMAGE = `${SITE_URL}/assets/og-card.png`;
+const OG_IMAGE_HASH = contentHash(readBuf('assets/og-card.png'));
+const OG_IMAGE = `${SITE_URL}/assets/og-card.png?v=${OG_IMAGE_HASH}`;
 const OG_IMAGE_ALT = 'The Open Curriculum — 102 Core Books, 9 Tracks, and Free Science Resources';
 
 function seoMeta({ title, description, canonicalPath, ogType = 'website', noindex = false }) {
@@ -526,8 +535,8 @@ function layout({
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg" />
-  <link rel="apple-touch-icon" href="${prefix}favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="${faviconHref(prefix)}" />
+  <link rel="apple-touch-icon" href="${faviconHref(prefix)}" />
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -538,7 +547,7 @@ function layout({
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="/"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
+      <a class="brand" href="/"><img class="brand-mark" src="${faviconHref(prefix)}" alt="" />The Open Curriculum</a>
       <nav>
 ${nav}
         <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`${prefix}${searchIndexName}`)}">
@@ -1201,11 +1210,12 @@ function continueBarMarkup() {
 vars.continue_bar = continueBarMarkup();
 
 const HOME_SCRIPTS = `
+  <script src="${assetHref('hero-graph.js')}" defer></script>
   <script src="${assetHref('spine-wall.js')}" defer></script>
   <script src="${assetHref('curriculum-map.js')}" defer></script>`;
 
 const STATIC_PAGES = [
-  { src: 'index.html', title: `${SITE} — The establishment syllabus is broken`, active: 'home',
+  { src: 'index.html', title: `${SITE} — No credentials. All knowledge.`, active: 'home',
     head: HOME_SCRIPTS,
     description: `${coreBooks.length} primary books and free science resources—self-directed, zero fluff.`,
     canonicalPath: '/' },
@@ -1815,7 +1825,7 @@ fs.writeFileSync(path.join(OUT, studyManifestName), studyManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'search.js', 'study.js',
+  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
   'study-page.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {

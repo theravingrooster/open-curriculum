@@ -2,7 +2,7 @@
 """Generate the 1200×630 Open Graph card at assets/og-card.png.
 
 Matches Design & UX: obsidian canvas, inset archival frame, vermilion accent,
-homepage headline, and nine track-cloth bars.
+homepage headline, open-book mark, and nine track-cloth bars.
 
 Usage: python3 scripts/og-card.py
 Needs Pillow. Uses Archivo, IBM Plex Mono, and IBM Plex Sans when available
@@ -18,6 +18,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "og-card.png"
+FAVICON = ROOT / "public" / "favicon.svg"
 FONT_CACHE = Path("/tmp/open-curriculum-og-fonts")
 
 W, H = 1200, 630
@@ -109,6 +110,28 @@ def load_font(kind: str, size: int, weight: int | None = None) -> ImageFont.Free
     return font
 
 
+def draw_open_book_mark(img: Image.Image, x: int, y: int, size: int) -> None:
+    """Rasterize the exact public/favicon.svg mark onto the card."""
+    svg = FAVICON.read_text(encoding="utf-8")
+    if 'viewBox="0 0 32 32"' not in svg or "#E63B2E" not in svg or "#f4f4f2" not in svg:
+        raise SystemExit(f"{FAVICON} is not the locked open-book mark")
+
+    scale = 8
+    canvas = Image.new("RGBA", (size * scale, size * scale), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(canvas)
+    unit = (size * scale) / 32
+
+    def pt(px: float, py: float) -> tuple[float, float]:
+        return (px * unit, py * unit)
+
+    # Exact geometry from public/favicon.svg.
+    draw.polygon([pt(2, 7), pt(14, 10), pt(14, 27), pt(2, 24)], fill="#f4f4f2")
+    draw.polygon([pt(30, 7), pt(18, 10), pt(18, 27), pt(30, 24)], fill="#f4f4f2")
+    draw.rectangle([14.5 * unit, 4 * unit, 17.5 * unit, 28 * unit], fill="#E63B2E")
+    mark = canvas.resize((size, size), Image.Resampling.LANCZOS)
+    img.paste(mark, (x, y), mark)
+
+
 def wrap_text(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.ImageFont, max_width: int) -> list[str]:
     words = text.split()
     lines: list[str] = []
@@ -148,20 +171,37 @@ def draw_card() -> Image.Image:
     sans = load_font("sans", 24, weight=400)
 
     eyebrow = "// THE OPEN CURRICULUM"
-    headline = "The establishment syllabus is broken."
+    headline = "No credentials. All knowledge."
     subhead = "102 primary books · free science resources · $0 tuition."
 
     y = INSET + 48
-    draw.text((content_left, y), eyebrow, font=mono, fill=ACCENT)
+    mark_size = 32
+    eyebrow_bbox = draw.textbbox((0, 0), eyebrow, font=mono)
+    eyebrow_h = eyebrow_bbox[3] - eyebrow_bbox[1]
+    mark_y = y + max(0, (eyebrow_h - mark_size) // 2) - 2
+    draw_open_book_mark(img, content_left, mark_y, mark_size)
+    draw.text((content_left + mark_size + 12, y), eyebrow, font=mono, fill=ACCENT)
 
     y = INSET + 108
-    # Prefer a balanced two-line break over a greedy wrap that leaves "is" hanging.
+    # Prefer a balanced two-line break over a greedy wrap that leaves a short last word.
     if draw.textlength(headline, font=display) <= content_width:
         headline_lines = [headline]
-    elif draw.textlength("syllabus is broken.", font=display) <= content_width:
-        headline_lines = ["The establishment", "syllabus is broken."]
     else:
-        headline_lines = wrap_text(draw, headline, display, content_width)
+        words = headline.split()
+        balanced = None
+        for i in range(1, len(words)):
+            left = " ".join(words[:i])
+            right = " ".join(words[i:])
+            if (
+                draw.textlength(left, font=display) <= content_width
+                and draw.textlength(right, font=display) <= content_width
+            ):
+                score = abs(
+                    draw.textlength(left, font=display) - draw.textlength(right, font=display)
+                )
+                if balanced is None or score < balanced[0]:
+                    balanced = (score, [left, right])
+        headline_lines = balanced[1] if balanced else wrap_text(draw, headline, display, content_width)
     leading = 70
     for i, line in enumerate(headline_lines):
         draw.text((content_left, y + i * leading), line, font=display, fill=INK)
