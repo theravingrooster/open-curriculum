@@ -1683,6 +1683,18 @@ function markdown(src, ctx) {
   return { html: out.join('\n'), toc };
 }
 
+function guideBylineHtml(b) {
+  const text = `${esc(b.author)}, ${esc(b.year)}`;
+  const portraits = splitAuthors(b.author)
+    .map((name) => authorByName.get(name))
+    .filter((a) => a && a.portrait);
+  if (!portraits.length) return `<p class="byline">${text}</p>`;
+  const faces = portraits.map((a) =>
+    `<img class="byline-portrait" src="../${esc(a.portrait)}" alt="" width="24" height="24" decoding="async" />`
+  ).join('');
+  return `<p class="byline"><span class="byline-portraits">${faces}</span><span class="byline-text">${text}</span></p>`;
+}
+
 books.filter(isPublished).forEach((b) => {
   const src = read(b.guidePath);
   const { html: rawGuideBody, toc } = markdown(src, b.guidePath);
@@ -1708,7 +1720,7 @@ books.filter(isPublished).forEach((b) => {
     <p class="kicker kicker-with-track">${kicker}</p>
     <h1>${esc(b.title)}</h1>
     <div class="reading-meta">
-      <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
+      ${guideBylineHtml(b)}
     </div>
     ${dossier}
 ${tocHtml}
