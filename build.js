@@ -41,6 +41,13 @@ function assetHref(key, prefix = '') {
   return `${prefix}${hashedAssets[key].name}`;
 }
 
+// Favicon stays at /favicon.svg so /favicon.ico can keep rewriting to it.
+// The query hash changes with the file bytes so returning visitors skip a cached diamond.
+const FAVICON_HASH = contentHash(readBuf('public/favicon.svg'));
+function faviconHref(prefix = '') {
+  return `${prefix}favicon.svg?v=${FAVICON_HASH}`;
+}
+
 const data = JSON.parse(read('data/curriculum.json'));
 const scienceResourcesData = JSON.parse(read('data/science-resources.json'));
 const readingPathsData = JSON.parse(read('data/reading-paths.json'));
@@ -527,8 +534,8 @@ function layout({
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <link rel="icon" type="image/svg+xml" href="${prefix}favicon.svg" />
-  <link rel="apple-touch-icon" href="${prefix}favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="${faviconHref(prefix)}" />
+  <link rel="apple-touch-icon" href="${faviconHref(prefix)}" />
   <title>${esc(title)}</title>${seoHead}
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -539,7 +546,7 @@ function layout({
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="site">
     <div class="wrap">
-      <a class="brand" href="/"><img class="brand-mark" src="${prefix}favicon.svg" alt="" />The Open Curriculum</a>
+      <a class="brand" href="/"><img class="brand-mark" src="${faviconHref(prefix)}" alt="" />The Open Curriculum</a>
       <nav>
 ${nav}
         <button type="button" class="nav-search-btn" aria-label="Search curriculum (Command+K)" data-search-index="${esc(`${prefix}${searchIndexName}`)}">

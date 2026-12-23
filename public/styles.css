@@ -133,7 +133,7 @@ header.site nav {
   height: 1.4rem;
   display: block;
   flex: 0 0 auto;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: var(--radius);
 }
 
