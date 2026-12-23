@@ -10,12 +10,17 @@
   if (!readout || !books.length) return;
 
   var defaultText = readout.getAttribute('data-default') ||
-    ('HOVER A SPINE // ' + books.length + ' BOOKS');
+    ('HOVER A COVER // ' + books.length + ' BOOKS');
   var selected = null;
   var coarseQuery = window.matchMedia('(hover: none), (pointer: coarse), (max-width: 720px)');
+  var mobileQuery = window.matchMedia('(max-width: 720px)');
 
   function isTouchMode() {
     return coarseQuery.matches;
+  }
+
+  function isMobileReadout() {
+    return mobileQuery.matches;
   }
 
   function hideOpen() {
@@ -24,11 +29,31 @@
     openLink.removeAttribute('href');
   }
 
-  function show(book, withOpen) {
+  function setReadout(book) {
+    if (!book) {
+      readout.textContent = defaultText;
+      return;
+    }
     var track = book.getAttribute('data-track') || '—';
     var title = book.getAttribute('data-title') || '';
     var author = book.getAttribute('data-author') || '';
+    if (isMobileReadout()) {
+      readout.replaceChildren();
+      var titleEl = document.createElement('span');
+      titleEl.className = 'arch-bookcase-readout-title';
+      titleEl.textContent = title;
+      var trackEl = document.createElement('span');
+      trackEl.className = 'arch-bookcase-readout-track';
+      trackEl.textContent = track;
+      readout.appendChild(titleEl);
+      readout.appendChild(trackEl);
+      return;
+    }
     readout.textContent = track + ' // ' + title + ' — ' + author;
+  }
+
+  function show(book, withOpen) {
+    setReadout(book);
     if (withOpen && openLink) {
       var href = book.getAttribute('href') || '';
       if (href && href !== '/library') {
@@ -52,7 +77,7 @@
     if (focused) show(focused, false);
     else if (selected && isTouchMode()) show(selected, true);
     else {
-      readout.textContent = defaultText;
+      setReadout(null);
       hideOpen();
     }
   }
@@ -83,7 +108,7 @@
     if (!isTouchMode() || !selected) return;
     if (root.contains(event.target)) return;
     clearSelection();
-    readout.textContent = defaultText;
+    setReadout(null);
     hideOpen();
   });
 
@@ -105,12 +130,27 @@
   }
 
   shelves.forEach(bindShelf);
+  function refreshReadout() {
+    if (selected && isTouchMode()) show(selected, true);
+    else if (!selected) {
+      var focused = root.querySelector('[data-spine-book]:focus-visible');
+      if (focused) show(focused, isTouchMode());
+      else {
+        setReadout(null);
+        hideOpen();
+      }
+    }
+  }
   if (typeof coarseQuery.addEventListener === 'function') {
     coarseQuery.addEventListener('change', function () {
       if (!isTouchMode()) {
         clearSelection();
         hideOpen();
       }
+      refreshReadout();
     });
+  }
+  if (typeof mobileQuery.addEventListener === 'function') {
+    mobileQuery.addEventListener('change', refreshReadout);
   }
 })();
