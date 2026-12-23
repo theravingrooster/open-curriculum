@@ -79,6 +79,465 @@
       "quote": "It is much safer to be feared than loved, when, of the two, either must be dispensed with.",
       "quoteSource": "The Prince, ch. 17 (tr. W. K. Marriott)",
       "quoteBook": "machiavelli-prince"
+    },
+    "Charlie Munger": {
+      "portrait": "assets/portraits/charlie-munger.webp",
+      "credit": {
+        "creator": "Nick",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg"
+      }
+    },
+    "Robert B. Cialdini": {
+      "portrait": "assets/portraits/robert-b-cialdini.webp",
+      "credit": {
+        "creator": "Viktorbuehler",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg"
+      }
+    },
+    "Robert Greene": {
+      "portrait": "assets/portraits/robert-greene.webp",
+      "credit": {
+        "creator": "Author Robert Greene",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Greene_B%26W.jpg"
+      }
+    },
+    "Robert N. Proctor": {
+      "portrait": "assets/portraits/robert-n-proctor.webp",
+      "credit": {
+        "creator": "Sage Ross",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_N._Proctor,_2009_(cropped).jpg"
+      }
+    },
+    "Londa Schiebinger": {
+      "portrait": "assets/portraits/londa-schiebinger.webp",
+      "credit": {
+        "creator": "Michael Holloway",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Londa_Schiebinger_2018_(facecrop).png"
+      }
+    },
+    "Olivier Sibony": {
+      "portrait": "assets/portraits/olivier-sibony.webp",
+      "credit": {
+        "creator": "Olivier Sibony",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Olivier_Sibony.jpg"
+      }
+    },
+    "Cass R. Sunstein": {
+      "portrait": "assets/portraits/cass-r-sunstein.webp",
+      "credit": {
+        "creator": "Matthew W. Hutchins, Harvard Law Record",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cass_Sunstein_in_2008_(3x4_cropped).jpg"
+      }
+    },
+    "Thomas S. Kuhn": {
+      "portrait": "assets/portraits/thomas-s-kuhn.webp",
+      "credit": {
+        "creator": "Bob Bielk",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Thomas_Kuhn_(1977)_(cropped).jpg"
+      }
+    },
+    "David Deutsch": {
+      "portrait": "assets/portraits/david-deutsch.webp",
+      "credit": {
+        "creator": "Simon Benjamin",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Deutsch.jpg"
+      }
+    },
+    "Ben Horowitz": {
+      "portrait": "assets/portraits/ben-horowitz.webp",
+      "credit": {
+        "creator": "TechCrunch",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(42713740520)_(cropped).jpg"
+      }
+    },
+    "Blake Masters": {
+      "portrait": "assets/portraits/blake-masters.webp",
+      "credit": {
+        "creator": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:BlakeMasters_(cropped).jpg"
+      }
+    },
+    "Edwin Lefèvre": {
+      "portrait": "assets/portraits/edwin-lefevre.webp",
+      "credit": {
+        "creator": "Unknown",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Edwin_Lef%C3%A8vre.jpg"
+      }
+    },
+    "Atul Gawande": {
+      "portrait": "assets/portraits/atul-gawande.webp",
+      "credit": {
+        "creator": "United States Agency for International Development",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Atul_Gawande,_USAID_Assistant_Administrator.jpg"
+      }
+    },
+    "Michael Greger": {
+      "portrait": "assets/portraits/michael-greger.webp",
+      "credit": {
+        "creator": "copyright holder, released via Wikimedia VRT",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Dr_greger.png"
+      }
+    },
+    "Wim Hof": {
+      "portrait": "assets/portraits/wim-hof.webp",
+      "credit": {
+        "creator": "Stefan Brending (2eight)",
+        "license": "CC BY-SA 3.0 de",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:2019_Wim_Hof_-_by_2eight_-_DSC6933.jpg"
+      }
+    },
+    "David O. Sacks": {
+      "portrait": "assets/portraits/david-o-sacks.webp",
+      "credit": {
+        "creator": "The White House",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:David_Sacks_in_March_2025.jpg"
+      }
+    },
+    "50 Cent": {
+      "portrait": "assets/portraits/50-cent.webp",
+      "credit": {
+        "creator": "Senior Airman Nia Jacobs",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Curtis_%2250_Cent%22_Jackson_visits_Barksdale_AFB_(5)_(cropped).jpg"
+      }
+    },
+    "Eric Ries": {
+      "portrait": "assets/portraits/eric-ries.webp",
+      "credit": {
+        "creator": "Margot Duane",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eric_Ries2.jpg"
+      }
+    },
+    "Aldous Huxley": {
+      "portrait": "assets/portraits/aldous-huxley.webp",
+      "credit": {
+        "creator": "Unknown",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Aldous_Huxley_1947.png"
+      }
+    },
+    "Plutarch": {
+      "portrait": "assets/portraits/plutarch.webp",
+      "credit": {
+        "creator": "Odysses",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Plutarch_of_Chaeronea-03.jpg"
+      }
+    },
+    "Jung Chang": {
+      "portrait": "assets/portraits/jung-chang.webp",
+      "credit": {
+        "creator": "Christian Ursilva",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jung_Chang_by_Christian_Ursilva_(3x4_cropped).jpg"
+      }
+    },
+    "Fyodor Dostoevsky": {
+      "portrait": "assets/portraits/fyodor-dostoevsky.webp",
+      "credit": {
+        "creator": "Vasily Perov",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
+      }
+    },
+    "Bret Easton Ellis": {
+      "portrait": "assets/portraits/bret-easton-ellis.webp",
+      "credit": {
+        "creator": "Mark Coggins",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Ellis.jpg"
+      }
+    },
+    "Eckhart Tolle": {
+      "portrait": "assets/portraits/eckhart-tolle.webp",
+      "credit": {
+        "creator": "Kyle Hoobin (twitter.com/kylehoobin)",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Eckhart_Tolle_front.jpg"
+      }
+    },
+    "Dale Carnegie": {
+      "portrait": "assets/portraits/dale-carnegie.webp",
+      "credit": {
+        "creator": "Unknown",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Dale_Carnegie_(1937).jpg"
+      }
+    },
+    "Michael Lewis": {
+      "portrait": "assets/portraits/michael-lewis.webp",
+      "credit": {
+        "creator": "Justin Hoch",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Michael_Lewis_2009.jpg"
+      }
+    },
+    "Gary Stevenson": {
+      "portrait": "assets/portraits/gary-stevenson.webp",
+      "credit": {
+        "creator": "Room for Discussion",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gary_stevenson_2024_1.jpg"
+      }
+    },
+    "Ray Dalio": {
+      "portrait": "assets/portraits/ray-dalio.webp",
+      "credit": {
+        "creator": "Web Summit",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg"
+      }
+    },
+    "Seth Godin": {
+      "portrait": "assets/portraits/seth-godin.webp",
+      "credit": {
+        "creator": "Joi Ito",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Seth_Godin_in_2009.jpg"
+      }
+    },
+    "Karen Hao": {
+      "portrait": "assets/portraits/karen-hao.webp",
+      "credit": {
+        "creator": "Sdkb",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Karen_Hao_at_author_talk_on_%22Empire_of_AI_Dreams_and_Nightmares_in_Sam_Altman%27s_OpenAI%22_at_Politics_and_Prose.jpg"
+      }
+    },
+    "Sarah Wynn-Williams": {
+      "portrait": "assets/portraits/sarah-wynn-williams.webp",
+      "credit": {
+        "creator": "Tom Trevatt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Sarah_Wynn-Williams.jpg"
+      }
+    },
+    "Malcolm Gladwell": {
+      "portrait": "assets/portraits/malcolm-gladwell.webp",
+      "credit": {
+        "creator": "Bea Phi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Malcolm_Gladwell,_author,_at_SXSW_2025_02_(cropped).jpg"
+      }
+    },
+    "Stephen Hawking": {
+      "portrait": "assets/portraits/stephen-hawking.webp",
+      "credit": {
+        "creator": "NASA/Paul Alers",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Stephen_hawking_2008_nasa_cropped.jpg"
+      }
+    },
+    "Gottfried Wilhelm Leibniz": {
+      "portrait": "assets/portraits/gottfried-wilhelm-leibniz.webp",
+      "credit": {
+        "creator": "Christoph Bernhard Francke",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg"
+      }
+    },
+    "Gad Saad": {
+      "portrait": "assets/portraits/gad-saad.webp",
+      "credit": {
+        "creator": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Gad_Saad_(53423985165)_(cropped).jpg"
+      }
+    },
+    "Robert B. Laughlin": {
+      "portrait": "assets/portraits/robert-b-laughlin.webp",
+      "credit": {
+        "creator": "Markus Pössel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_B_Laughlin.jpg"
+      }
+    },
+    "Siddhartha Mukherjee": {
+      "portrait": "assets/portraits/siddhartha-mukherjee.webp",
+      "credit": {
+        "creator": "Moody College of Communication",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Siddhartha_Mukherjee.jpg"
+      }
+    },
+    "Sun Tzu": {
+      "portrait": "assets/portraits/sun-tzu.webp",
+      "credit": {
+        "creator": "Unknown, Qing Palace Collection",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg"
+      }
+    },
+    "Yuen Yuen Ang": {
+      "portrait": "assets/portraits/yuen-yuen-ang.webp",
+      "credit": {
+        "creator": "SOAS University of London",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Yuen_Yuen_Ang_in_the_video_%27DLD_Annual_Lecture_2024_Adaptive_political_economy_Toward_a_new_paradigm_by_Prof._Yuen_Yuen_Ang%27.png"
+      }
+    },
+    "Gay Talese": {
+      "portrait": "assets/portraits/gay-talese.webp",
+      "credit": {
+        "creator": "David Shankbone",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "source": "https://commons.wikimedia.org/wiki/File:Gay_Talese_by_David_Shankbone.jpg"
+      }
+    },
+    "Jesse Itzler": {
+      "portrait": "assets/portraits/jesse-itzler.webp",
+      "credit": {
+        "creator": "Art of Charm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jesse_Itzler_on_The_Art_of_Charm.jpg"
+      }
+    },
+    "Robert Louis Stevenson": {
+      "portrait": "assets/portraits/robert-louis-stevenson.webp",
+      "credit": {
+        "creator": "Henry Walter Barnett",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Robert_Louis_Stevenson_by_Henry_Walter_Barnett_bw.jpg"
+      }
+    },
+    "Albert Camus": {
+      "portrait": "assets/portraits/albert-camus.webp",
+      "credit": {
+        "creator": "United Press International",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg"
+      }
+    },
+    "Aleister Crowley": {
+      "portrait": "assets/portraits/aleister-crowley.webp",
+      "credit": {
+        "creator": "Unknown",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Aleister_Crowley,_thinker.jpg"
+      }
+    },
+    "Aesop": {
+      "portrait": "assets/portraits/aesop.webp",
+      "credit": {
+        "creator": "Diego Velázquez",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Esopo_(Museo_del_Prado,_1639-41).jpg"
+      }
+    },
+    "Arthur Conan Doyle": {
+      "portrait": "assets/portraits/arthur-conan-doyle.webp",
+      "credit": {
+        "creator": "Walter Benington",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png"
+      }
+    },
+    "Edward M. Hallowell": {
+      "portrait": "assets/portraits/edward-m-hallowell.webp",
+      "credit": {
+        "creator": "Jess943",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Edward_Hallowell.jpg"
+      }
+    },
+    "William Luther Pierce (as Andrew Macdonald)": {
+      "portrait": "assets/portraits/william-luther-pierce-as-andrew-macdonald.webp",
+      "credit": {
+        "creator": "Robert Hartnell",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:William_Luther_Pierce_(cropped).jpg"
+      }
+    },
+    "Jordan B. Peterson": {
+      "portrait": "assets/portraits/jordan-b-peterson.webp",
+      "credit": {
+        "creator": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jordan_Peterson_in_2018_(3x4_cropped).jpg"
+      }
+    },
+    "Walter Isaacson": {
+      "portrait": "assets/portraits/walter-isaacson.webp",
+      "credit": {
+        "creator": "David Shankbone",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Walter_Isaacson_VF_2012_Shankbone_2.JPG"
+      }
+    },
+    "Mohnish Pabrai": {
+      "portrait": "assets/portraits/mohnish-pabrai.webp",
+      "credit": {
+        "creator": "AbrahamAumann",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Guy_Spier_with_Mohnish_Pabrai.jpg"
+      }
     }
   }
 }
