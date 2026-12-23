@@ -28,6 +28,7 @@ const hashedAssets = Object.fromEntries([
   ['spine-wall.js', 'public/spine-wall.js'],
   ['curriculum-map.js', 'public/curriculum-map.js'],
   ['graph.js', 'public/graph.js'],
+  ['hero-graph.js', 'public/hero-graph.js'],
   ['search.js', 'public/search.js'],
   ['study.js', 'public/study.js'],
   ['study-page.js', 'public/study-page.js'],
@@ -1201,11 +1202,12 @@ function continueBarMarkup() {
 vars.continue_bar = continueBarMarkup();
 
 const HOME_SCRIPTS = `
+  <script src="${assetHref('hero-graph.js')}" defer></script>
   <script src="${assetHref('spine-wall.js')}" defer></script>
   <script src="${assetHref('curriculum-map.js')}" defer></script>`;
 
 const STATIC_PAGES = [
-  { src: 'index.html', title: `${SITE} — The establishment syllabus is broken`, active: 'home',
+  { src: 'index.html', title: `${SITE} — No credentials. All knowledge.`, active: 'home',
     head: HOME_SCRIPTS,
     description: `${coreBooks.length} primary books and free science resources—self-directed, zero fluff.`,
     canonicalPath: '/' },
@@ -1815,7 +1817,7 @@ fs.writeFileSync(path.join(OUT, studyManifestName), studyManifestJson);
 
 const hashedPublic = new Set([
   'styles.css', 'progress.js', 'library.js',
-  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'search.js', 'study.js',
+  'spine-wall.js', 'curriculum-map.js', 'graph.js', 'hero-graph.js', 'search.js', 'study.js',
   'study-page.js',
 ]);
 for (const name of fs.readdirSync(path.join(ROOT, 'public'))) {

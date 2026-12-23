@@ -148,20 +148,32 @@ def draw_card() -> Image.Image:
     sans = load_font("sans", 24, weight=400)
 
     eyebrow = "// THE OPEN CURRICULUM"
-    headline = "The establishment syllabus is broken."
+    headline = "No credentials. All knowledge."
     subhead = "102 primary books · free science resources · $0 tuition."
 
     y = INSET + 48
     draw.text((content_left, y), eyebrow, font=mono, fill=ACCENT)
 
     y = INSET + 108
-    # Prefer a balanced two-line break over a greedy wrap that leaves "is" hanging.
+    # Prefer a balanced two-line break over a greedy wrap that leaves a short last word.
     if draw.textlength(headline, font=display) <= content_width:
         headline_lines = [headline]
-    elif draw.textlength("syllabus is broken.", font=display) <= content_width:
-        headline_lines = ["The establishment", "syllabus is broken."]
     else:
-        headline_lines = wrap_text(draw, headline, display, content_width)
+        words = headline.split()
+        balanced = None
+        for i in range(1, len(words)):
+            left = " ".join(words[:i])
+            right = " ".join(words[i:])
+            if (
+                draw.textlength(left, font=display) <= content_width
+                and draw.textlength(right, font=display) <= content_width
+            ):
+                score = abs(
+                    draw.textlength(left, font=display) - draw.textlength(right, font=display)
+                )
+                if balanced is None or score < balanced[0]:
+                    balanced = (score, [left, right])
+        headline_lines = balanced[1] if balanced else wrap_text(draw, headline, display, content_width)
     leading = 70
     for i, line in enumerate(headline_lines):
         draw.text((content_left, y + i * leading), line, font=display, fill=INK)
