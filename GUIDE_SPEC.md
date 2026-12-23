@@ -18,7 +18,7 @@ Rank ideas by how much they change a decision, and how non-obvious they are. An 
    - The concrete situation or decision it changes.
    Do not label those pieces with stock phrases such as "The mechanism is..." or "Implication:". 100–250 words each.
 5. Limits. Where the argument breaks: what's been contested, what hasn't held up, where it doesn't generalize. Two or three points, stated as facts.
-6. Related. 2–3 other books from the curriculum data file that extend or challenge this one. Title, plus one clause on the connection. Link published guides; show drafts as plain text.
+6. Related. 2–3 other books from the curriculum data file that extend or challenge this one. Title, plus one clause on the connection. Link published guides; show drafts as plain text. A Related entry may also point at an internal page such as `/science`, using `[[/science]]` or a markdown link to that path.
 
 ## Fiction guides
 Books in a fiction track (Literature) use a different structure. Everything else in this spec applies, except that the ideas belong to the story, not to an argument.
@@ -27,7 +27,7 @@ Books in a fiction track (Literature) use a different structure. Everything else
 3. The main ideas. 5–7 bullets, under 200 words in total: the ideas the story dramatizes.
 4. Ideas. 4–8 sections, one per idea. Each section weaves together the idea, how the story carries it (scene, character or turn of plot), and what it changes in how the reader sees the world. Do not label those pieces with stock phrases such as "Implication:". 100–250 words each.
 5. Where it falls short. Two or three points, stated as facts: dated assumptions, what history or science later showed, blind spots.
-6. Related. 2–3 books, fiction or nonfiction, as above.
+6. Related. 2–3 books, fiction or nonfiction, as above. An internal page link is allowed here too.
 
 ## Writing rules
 - Every sentence carries information. If removing a sentence loses nothing, remove it.
