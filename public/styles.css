@@ -1014,7 +1014,7 @@ h2 {
   display: flex;
   align-items: flex-end;
   gap: 4px;
-  min-height: 248px;
+  min-height: 220px;
   padding: 18px 8px 8px;
   overflow-x: auto;
   overflow-y: hidden;
@@ -1083,12 +1083,15 @@ h2 {
 .spine-title {
   position: relative;
   z-index: 1;
-  display: block;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  justify-content: center;
+  gap: 1px;
   flex: 1 1 auto;
   min-height: 0;
   width: 100%;
   overflow: hidden;
-  writing-mode: vertical-rl;
   transform: rotate(180deg);
   font-family: var(--display);
   font-size: 0.62rem;
@@ -1098,7 +1101,19 @@ h2 {
   text-transform: uppercase;
   text-align: center;
   color: #f4efe4;
-  white-space: normal;
+}
+.spine-title-line {
+  display: block;
+  flex: 0 0 auto;
+  height: 100%;
+  overflow: hidden;
+  writing-mode: vertical-rl;
+  white-space: nowrap;
+}
+.spine-title.is-wrapped {
+  font-size: 0.5rem;
+  letter-spacing: 0.015em;
+  gap: 2px;
 }
 .spine-surname {
   position: relative;
@@ -2423,7 +2438,7 @@ ul.credits .title { font-weight: 600; }
   display: flex;
   align-items: flex-end;
   gap: 4px;
-  min-height: 248px;
+  min-height: 220px;
   overflow-x: auto;
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;
@@ -3306,7 +3321,7 @@ footer.site a:hover {
     padding-top: 0.15rem;
   }
   .toc-list {
-    min-height: 236px;
+    min-height: 216px;
     padding: 14px 2px 8px;
   }
 
@@ -3346,7 +3361,7 @@ footer.site a:hover {
   .arch-shelf-label { flex: 1 1 11rem; }
   .arch-shelf-meta { margin-left: auto; }
   .arch-shelf-row {
-    min-height: 248px;
+    min-height: 220px;
     padding: 16px 0.45rem 8px;
     gap: 4px;
   }

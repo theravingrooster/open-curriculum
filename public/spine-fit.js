@@ -1,7 +1,14 @@
 // Shrink each spine title and surname until the full wording fits the spine.
 (function () {
   function overflows(el) {
-    return el.scrollHeight - el.clientHeight > 1 || el.scrollWidth - el.clientWidth > 1;
+    if (el.scrollHeight - el.clientHeight > 1 || el.scrollWidth - el.clientWidth > 1) return true;
+    var lines = el.querySelectorAll('.spine-title-line');
+    for (var i = 0; i < lines.length; i++) {
+      if (lines[i].scrollHeight - lines[i].clientHeight > 1 || lines[i].scrollWidth - lines[i].clientWidth > 1) {
+        return true;
+      }
+    }
+    return false;
   }
 
   function fitText(el) {
@@ -13,6 +20,9 @@
       size -= 0.25;
       el.style.fontSize = size + 'px';
       guard += 1;
+    }
+    if (overflows(el) && size > minPx) {
+      el.style.fontSize = minPx + 'px';
     }
   }
 

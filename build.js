@@ -364,7 +364,8 @@ function hashStr(s) {
 
 // Spine feet show the first-named author's surname. Editor, translator, and
 // attribution notes stay on the guide. The Gospel of Thomas keeps the full
-// traditional name rather than a Western last-token surname.
+// traditional name rather than a Western last-token surname. Gao Yuan is
+// Chinese order, so Gao is the family name.
 function spineSurname(field) {
   const cleaned = String(field || '')
     .replace(/^Attributed to\s+/i, '')
@@ -376,20 +377,61 @@ function spineSurname(field) {
   if (!first) return '';
   if (/^Didymos Judas Thomas$/i.test(first)) return 'Didymos Judas Thomas';
   if (/^Sun Tzu$/i.test(first)) return 'Sun Tzu';
+  if (/^Gao Yuan$/i.test(first)) return 'Gao';
   const parts = first.split(/\s+/).filter(Boolean);
   return parts[parts.length - 1] || first;
 }
 
+// Lettering on the spine only. Guides, search, readout, and accessible names
+// keep the full combined title from the data file.
+const SPINE_TITLE_BY_SLUG = {
+  'schwager-market-wizards': 'Market Wizards',
+  'taleb-incerto': 'Incerto',
+  'doyle-sherlock-holmes': 'Sherlock Holmes',
+};
+
+function spineTitle(b) {
+  return SPINE_TITLE_BY_SLUG[b.slug] || String(b.title || '');
+}
+
 function spineSize(b) {
   const h = hashStr(b.slug);
-  const titleLen = String(b.title || '').length;
+  const titleLen = spineTitle(b).length;
   let width = 36 + (h % 13);
-  if (titleLen >= 55) width = Math.max(width, 44);
-  if (titleLen >= 100) width = 48;
+  if (titleLen >= 40) width = Math.max(width, 42);
+  if (titleLen >= 55) width = 48;
   width = Math.min(48, Math.max(36, width));
-  let height = 172 + (h % 53);
-  if (titleLen > 28) height += Math.min(280, Math.round((titleLen - 28) * 2.2));
+  let height = 160 + (h % 41);
+  if (titleLen >= 26) height = Math.max(height, 184 + (h % 17));
+  if (titleLen >= 40) height = Math.max(height, 192 + (h % 9));
+  height = Math.min(200, Math.max(160, height));
   return { width, height };
+}
+
+function spineTitleLines(title) {
+  const text = String(title || '').trim();
+  if (text.length < 26) return [text];
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length < 2) return [text];
+  const target = text.length / 2;
+  let acc = '';
+  let splitAt = 1;
+  let best = Infinity;
+  for (let i = 0; i < words.length - 1; i++) {
+    acc = acc ? `${acc} ${words[i]}` : words[i];
+    const delta = Math.abs(acc.length - target);
+    if (delta < best) {
+      best = delta;
+      splitAt = i + 1;
+    }
+  }
+  return [words.slice(0, splitAt).join(' '), words.slice(splitAt).join(' ')];
+}
+
+function spineTitleMarkup(title) {
+  const lines = spineTitleLines(title);
+  const wrap = lines.length > 1 ? ' is-wrapped' : '';
+  return `<span class="spine-title${wrap}">${lines.map((line) => `<span class="spine-title-line">${esc(line)}</span>`).join('')}</span>`;
 }
 
 function bookSpineFace(b, t) {
@@ -400,7 +442,7 @@ function bookSpineFace(b, t) {
     cloth,
     trackName,
     size,
-    html: `<span class="spine-title">${esc(b.title)}</span>
+    html: `${spineTitleMarkup(spineTitle(b))}
               <span class="spine-surname">${esc(spineSurname(b.author))}</span>
               <span class="spine-read" aria-hidden="true"></span>`,
   };
@@ -418,8 +460,8 @@ function libraryBookItem(b, t) {
               ${face.html}
             </span>`;
   return isPublished(b)
-    ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}" title="${esc(b.title)} — ${esc(b.author)}">${spine}</a></li>`
-    : `<li${attrs}><span class="row">${spine}</span></li>`;
+    ? `<li${attrs}><a href="${guideHref(b)}" data-reading-slug="${esc(b.slug)}" title="${esc(b.title)} — ${esc(b.author)}" aria-label="${esc(b.title)} — ${esc(b.author)}">${spine}</a></li>`
+    : `<li${attrs}><span class="row" aria-label="${esc(b.title)} — ${esc(b.author)}">${spine}</span></li>`;
 }
 
 function estimateReadMinutes(src) {
@@ -766,7 +808,7 @@ for (const id of SHELF_ORDER) {
 function spineBookMarkup(b, t) {
   const face = bookSpineFace(b, t);
   const href = isPublished(b) ? guideHref(b) : '/library';
-  return `            <a class="spine arch-spine" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(face.trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="${spineStyle(face)}" title="${esc(b.title)} — ${esc(b.author)}">
+  return `            <a class="spine arch-spine" href="${esc(href)}" data-spine-book data-reading-slug="${esc(b.slug)}" data-track="${esc(face.trackName)}" data-title="${esc(String(b.title).toUpperCase())}" data-author="${esc(String(b.author).toUpperCase())}" style="${spineStyle(face)}" title="${esc(b.title)} — ${esc(b.author)}" aria-label="${esc(b.title)} — ${esc(b.author)}">
               ${face.html}
             </a>`;
 }
