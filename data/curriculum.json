@@ -87,6 +87,16 @@
       "id": "inner-field",
       "name": "The inner field",
       "description": "Unconscious, attention, how to live."
+    },
+    {
+      "id": "science",
+      "name": "Nature and knowledge",
+      "description": "Physics, cosmology, and how scientific knowledge is built and revised."
+    },
+    {
+      "id": "body",
+      "name": "Body and medicine",
+      "description": "Health, disease, and what the evidence supports."
     }
   ],
   "books": [
@@ -268,7 +278,7 @@
       ],
       "level": 4,
       "topics": [
-        "influence"
+        "science"
       ],
       "status": "published"
     },
@@ -282,7 +292,7 @@
       ],
       "level": 4,
       "topics": [
-        "influence"
+        "science"
       ],
       "status": "published"
     },
@@ -296,7 +306,7 @@
       ],
       "level": 4,
       "topics": [
-        "influence"
+        "science"
       ],
       "status": "published"
     },
@@ -510,7 +520,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -524,7 +534,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -538,7 +548,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -552,7 +562,7 @@
       ],
       "level": 1,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -566,7 +576,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -1152,7 +1162,7 @@
       ],
       "level": 1,
       "topics": [
-        "inner-field"
+        "science"
       ],
       "status": "published"
     },
@@ -1198,7 +1208,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "science"
       ],
       "status": "published"
     },
@@ -1212,7 +1222,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -1226,7 +1236,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -1240,7 +1250,7 @@
       ],
       "level": 1,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
@@ -1384,7 +1394,7 @@
       ],
       "level": 1,
       "topics": [
-        "influence"
+        "inner-field"
       ],
       "status": "published"
     },
@@ -2914,7 +2924,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "science"
       ],
       "status": "published"
     },
@@ -2928,7 +2938,7 @@
       ],
       "level": 2,
       "topics": [
-        "inner-field"
+        "body"
       ],
       "status": "published"
     },
