@@ -384,8 +384,13 @@ function noteToggle() {
   return `<button type="button" class="note-toggle" data-note-toggle aria-expanded="false" aria-controls="guide-note">Add note</button>`;
 }
 
-function studyActions(slug) {
-  return `<div class="guide-study-actions">${readToggle(slug)}${noteToggle()}</div>`;
+function freeEditionAction(b) {
+  if (!b || !b.freeEdition || !b.freeEdition.url) return '';
+  return `<a class="free-edition-link" href="${esc(b.freeEdition.url)}" target="_blank" rel="noopener">READ FREE EDITION ↗</a>`;
+}
+
+function studyActions(slug, extra) {
+  return `<div class="guide-study-actions">${readToggle(slug)}${extra || ''}${noteToggle()}</div>`;
 }
 
 function testYourselfHtml(slug) {
@@ -395,13 +400,13 @@ function testYourselfHtml(slug) {
     const qid = `test-q-${i + 1}`;
     const aid = `test-a-${i + 1}`;
     return `      <div class="test-yourself-item">
-        <button type="button" class="test-yourself-q" id="${qid}" aria-expanded="false" aria-controls="${aid}">${esc(item.question)}</button>
+        <button type="button" class="test-yourself-q" id="${qid}" aria-expanded="false" aria-controls="${aid}"><span class="test-yourself-q-text">${esc(item.question)}</span><span class="test-yourself-hint">SHOW ANSWER</span></button>
         <p class="test-yourself-a" id="${aid}" hidden>${esc(item.answer)}</p>
       </div>`;
   }).join('\n');
   return `
     <details class="test-yourself">
-      <summary>TEST YOURSELF</summary>
+      <summary><span class="test-yourself-label">TEST YOURSELF</span><span class="test-yourself-cue" aria-hidden="true">+</span></summary>
       <div class="test-yourself-list">
 ${rows}
       </div>
@@ -468,7 +473,7 @@ function guideDossierBar(b, minutes) {
         <span class="guide-dossier-item">${esc(level)}</span>
         <span class="guide-dossier-item">~${minutes} MIN READ</span>
       </div>
-      ${studyActions(b.slug)}
+      ${studyActions(b.slug, freeEditionAction(b))}
     </div>`;
 }
 
@@ -1638,9 +1643,6 @@ books.filter(isPublished).forEach((b) => {
   const cloth = trackCloth(b.tracks[0]);
   const kickerLinks = tracksOf.map((t) => `<a href="${trackHref(t)}">${t.label} — ${esc(t.name)}</a>`).join(' · ');
   const kicker = `${trackSwatchHtml(cloth)}${kickerLinks}`;
-  const freeEditionLink = b.freeEdition && b.freeEdition.url
-    ? `\n      <p class="free-edition"><a href="${esc(b.freeEdition.url)}" target="_blank" rel="noopener">${esc(b.freeEdition.label || 'Read the free text')}</a></p>`
-    : '';
   pages.set(`readings/${b.slug}.html`, layout({
     title: `${b.title} — ${SITE}`,
     prefix: '../',
@@ -1654,9 +1656,7 @@ books.filter(isPublished).forEach((b) => {
     <p class="kicker kicker-with-track">${kicker}</p>
     <h1>${esc(b.title)}</h1>
     <div class="reading-meta">
-      <div class="reading-meta-copy">
-        <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>${freeEditionLink}
-      </div>
+      <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
     </div>
     ${dossier}
 ${tocHtml}

@@ -192,6 +192,8 @@
       const open = q.getAttribute('aria-expanded') === 'true';
       q.setAttribute('aria-expanded', open ? 'false' : 'true');
       answer.hidden = open;
+      const hint = q.querySelector('.test-yourself-hint');
+      if (hint) hint.textContent = open ? 'SHOW ANSWER' : 'HIDE ANSWER';
       return;
     }
 
@@ -248,6 +250,15 @@
       reader.readAsText(file);
     });
   }
+
+  document.querySelectorAll('details.test-yourself').forEach((block) => {
+    const cue = block.querySelector('.test-yourself-cue');
+    const syncCue = () => {
+      if (cue) cue.textContent = block.open ? '−' : '+';
+    };
+    block.addEventListener('toggle', syncCue);
+    syncCue();
+  });
 
   restoreNote();
 })();

@@ -238,16 +238,34 @@
     }).catch(() => { /* offline or missing manifest */ });
   }
 
+  function setGuideReadTogglesHidden(hidden) {
+    document.querySelectorAll('.guide-study-actions .read-toggle').forEach((btn) => {
+      btn.hidden = hidden;
+    });
+  }
+
   function renderPathStrip(manifest) {
     const strip = document.querySelector('[data-path-strip]');
-    if (!strip || !manifest || !Array.isArray(manifest.paths)) return;
+    if (!strip || !manifest || !Array.isArray(manifest.paths)) {
+      setGuideReadTogglesHidden(false);
+      return;
+    }
     const pathSlug = new URLSearchParams(window.location.search || '').get('path');
-    if (!pathSlug) return;
+    if (!pathSlug) {
+      setGuideReadTogglesHidden(false);
+      return;
+    }
     const path = manifest.paths.find((p) => p && p.slug === pathSlug);
-    if (!path || !Array.isArray(path.steps) || !path.steps.length) return;
+    if (!path || !Array.isArray(path.steps) || !path.steps.length) {
+      setGuideReadTogglesHidden(false);
+      return;
+    }
     const bookSlug = strip.getAttribute('data-reading-slug');
     const idx = path.steps.indexOf(bookSlug);
-    if (idx < 0) return;
+    if (idx < 0) {
+      setGuideReadTogglesHidden(false);
+      return;
+    }
     const total = path.steps.length;
     const stepNo = padStep(idx + 1);
     const totalNo = padStep(total);
@@ -272,6 +290,7 @@
     strip.hidden = false;
     const guideNav = document.querySelector('.guide-nav');
     if (guideNav) guideNav.hidden = true;
+    setGuideReadTogglesHidden(true);
     apply(loadSlugs());
   }
 
@@ -280,9 +299,12 @@
     if (!strip) return;
     const src = strip.getAttribute('data-paths-src');
     if (!src) return;
+    const pathSlug = new URLSearchParams(window.location.search || '').get('path');
+    if (pathSlug) setGuideReadTogglesHidden(true);
     fetch(src).then((res) => (res.ok ? res.json() : null)).then((manifest) => {
       if (manifest) renderPathStrip(manifest);
-    }).catch(() => { /* offline or missing manifest */ });
+      else setGuideReadTogglesHidden(false);
+    }).catch(() => { setGuideReadTogglesHidden(false); });
   }
 
   document.addEventListener('click', (e) => {
@@ -295,8 +317,12 @@
     apply(setRead(slug, !slugs.includes(slug)));
   });
 
-  const guideToggle = document.querySelector('.read-toggle[data-reading-slug]');
-  if (guideToggle) saveLastSlug(guideToggle.getAttribute('data-reading-slug'));
+  const readingPage = document.querySelector('[data-reading-page]');
+  if (readingPage) saveLastSlug(readingPage.getAttribute('data-reading-page'));
+  else {
+    const guideToggle = document.querySelector('.read-toggle[data-reading-slug]');
+    if (guideToggle) saveLastSlug(guideToggle.getAttribute('data-reading-slug'));
+  }
 
   apply(loadSlugs());
   loadPathStrip();
