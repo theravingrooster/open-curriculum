@@ -283,7 +283,8 @@ function truncateDescription(s, max = 160) {
   return `${(last > 90 ? cut.slice(0, last) : cut).trimEnd()}…`;
 }
 
-const OG_IMAGE = `${SITE_URL}/assets/og-card.png`;
+const OG_IMAGE_HASH = contentHash(readBuf('assets/og-card.png'));
+const OG_IMAGE = `${SITE_URL}/assets/og-card.png?v=${OG_IMAGE_HASH}`;
 const OG_IMAGE_ALT = 'The Open Curriculum — 102 Core Books, 9 Tracks, and Free Science Resources';
 
 function seoMeta({ title, description, canonicalPath, ogType = 'website', noindex = false }) {
