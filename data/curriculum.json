@@ -99,7 +99,9 @@
         "thinking"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -111,7 +113,9 @@
         "thinking"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -137,7 +141,9 @@
         "thinking"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -163,7 +169,9 @@
         "self"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -175,7 +183,9 @@
         "thinking"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -187,7 +197,9 @@
         "thinking"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -199,7 +211,9 @@
         "thinking"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -211,7 +225,9 @@
         "thinking"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -223,7 +239,9 @@
         "thinking"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -235,7 +253,9 @@
         "power"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -247,7 +267,9 @@
         "thinking"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -259,7 +281,9 @@
         "thinking"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -271,7 +295,9 @@
         "thinking"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -297,7 +323,9 @@
         "investing"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -337,7 +365,9 @@
         "investing"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -377,7 +407,9 @@
         "self"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -406,7 +438,11 @@
       "topics": [
         "investor"
       ],
-      "status": "published"
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/60979",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "schwager-market-wizards",
@@ -445,7 +481,9 @@
         "trading"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -457,7 +495,9 @@
         "trading"
       ],
       "level": 4,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -469,7 +509,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -481,7 +523,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -493,7 +537,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -505,7 +551,9 @@
         "body"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -517,7 +565,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -532,7 +582,11 @@
       "topics": [
         "states"
       ],
-      "status": "published"
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/1232",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "greene-48-laws",
@@ -557,7 +611,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -583,7 +639,9 @@
         "self"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -609,7 +667,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -621,7 +681,9 @@
         "self"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -633,7 +695,9 @@
         "self"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -659,7 +723,9 @@
         "literature"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -671,8 +737,14 @@
         "history"
       ],
       "level": 2,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "states"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/674",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "chang-halliday-mao",
@@ -683,7 +755,9 @@
         "history"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -695,7 +769,9 @@
         "history"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -707,7 +783,9 @@
         "history"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -733,8 +811,14 @@
         "literature"
       ],
       "level": 2,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "inner-field"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/2554",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "ellis-less-than-zero",
@@ -745,7 +829,9 @@
         "literature"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -757,7 +843,9 @@
         "literature"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -769,7 +857,9 @@
         "self"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -977,7 +1067,9 @@
         "companies"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -989,7 +1081,9 @@
         "companies"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -1015,7 +1109,9 @@
         "companies"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -1027,7 +1123,9 @@
         "companies"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -1039,7 +1137,9 @@
         "thinking"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -1051,7 +1151,9 @@
         "thinking"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1063,8 +1165,14 @@
         "thinking"
       ],
       "level": 4,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "inner-field"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://en.wikisource.org/wiki/Monadology_(Leibniz,_tr._Hedge)",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "saad-consuming-instinct",
@@ -1075,7 +1183,9 @@
         "thinking"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -1087,7 +1197,9 @@
         "thinking"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1099,7 +1211,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1111,7 +1225,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1123,7 +1239,9 @@
         "body"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1138,7 +1256,11 @@
       "topics": [
         "states"
       ],
-      "status": "published"
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/132",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "rosa-smart-money",
@@ -1149,7 +1271,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "investor"
+      ],
       "status": "published"
     },
     {
@@ -1161,7 +1285,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -1173,7 +1299,9 @@
         "power"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -1185,7 +1313,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -1197,7 +1327,9 @@
         "power"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -1209,7 +1341,9 @@
         "history"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1221,7 +1355,9 @@
         "history"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "states"
+      ],
       "status": "published"
     },
     {
@@ -1233,7 +1369,9 @@
         "self"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "operator"
+      ],
       "status": "published"
     },
     {
@@ -1245,7 +1383,9 @@
         "self"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -1307,8 +1447,14 @@
         "literature"
       ],
       "level": 1,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "inner-field"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/43",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "camus-the-stranger",
@@ -1319,7 +1465,9 @@
         "literature"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -1331,8 +1479,14 @@
         "literature"
       ],
       "level": 3,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "inner-field"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://archive.org/details/b29826433",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "aesop-fables",
@@ -1343,8 +1497,14 @@
         "literature"
       ],
       "level": 1,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "influence"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/21",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "doyle-sherlock-holmes",
@@ -1355,8 +1515,14 @@
         "literature"
       ],
       "level": 1,
-      "topics": [],
-      "status": "published"
+      "topics": [
+        "inner-field"
+      ],
+      "status": "published",
+      "freeEdition": {
+        "url": "https://www.gutenberg.org/ebooks/244",
+        "label": "Read the free text"
+      }
     },
     {
       "slug": "feynman-i-01",
@@ -2747,7 +2913,9 @@
         "thinking"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -2759,7 +2927,9 @@
         "body"
       ],
       "level": 2,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {
@@ -2771,7 +2941,9 @@
         "literature"
       ],
       "level": 3,
-      "topics": [],
+      "topics": [
+        "influence"
+      ],
       "status": "published"
     },
     {
@@ -2783,7 +2955,9 @@
         "self"
       ],
       "level": 1,
-      "topics": [],
+      "topics": [
+        "inner-field"
+      ],
       "status": "published"
     },
     {

@@ -2159,6 +2159,17 @@ article.reading h1 {
   margin: 0 0 1.1rem;
 }
 .reading-meta .byline { margin: 0; }
+.reading-meta-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.3rem;
+}
+.reading-meta .free-edition {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.88rem;
+}
 .kicker-with-track {
   display: flex;
   align-items: center;

@@ -78,6 +78,14 @@ allBooks.forEach((b, i) => {
   if (!Array.isArray(b.tracks) || b.tracks.length === 0) errors.push(`book ${b.slug}: needs at least one track`);
   for (const t of b.tracks || []) if (!trackById.has(t)) errors.push(`book ${b.slug}: unknown track "${t}"`);
   for (const t of b.topics || []) if (!topicById.has(t)) errors.push(`book ${b.slug}: unknown topic "${t}"`);
+  if (b.freeEdition !== undefined) {
+    if (!b.freeEdition || typeof b.freeEdition !== 'object' || Array.isArray(b.freeEdition)) {
+      errors.push(`book ${b.slug}: freeEdition must be an object with url and label`);
+    } else {
+      if (!b.freeEdition.url || !/^https:\/\//.test(b.freeEdition.url)) errors.push(`book ${b.slug}: freeEdition.url must be an https URL`);
+      if (!b.freeEdition.label) errors.push(`book ${b.slug}: freeEdition.label is required`);
+    }
+  }
   b.guidePath = `guides/${b.slug}.md`;
   b.hasGuide = fs.existsSync(path.join(ROOT, b.guidePath));
   if (b.status === 'published' && !b.hasGuide) errors.push(`book ${b.slug}: published but ${b.guidePath} does not exist`);
@@ -1824,6 +1832,9 @@ books.filter(isPublished).forEach((b) => {
   const volumeLink = feynman && !feynman.isChapter
     ? `\n    <p class="volume-chapters-link"><a href="/science#${feynman.sectionId}">Browse Volume ${feynman.roman} chapters →</a></p>`
     : '';
+  const freeEditionLink = !feynman && b.freeEdition && b.freeEdition.url
+    ? `\n      <p class="free-edition"><a href="${esc(b.freeEdition.url)}" target="_blank" rel="noopener">${esc(b.freeEdition.label || 'Read the free text')}</a></p>`
+    : '';
   pages.set(`readings/${b.slug}.html`, layout({
     title: `${b.title} — ${SITE}`,
     prefix: '../',
@@ -1837,7 +1848,9 @@ books.filter(isPublished).forEach((b) => {
     <p class="kicker kicker-with-track">${kicker}</p>
     <h1>${esc(b.title)}</h1>
     <div class="reading-meta">
-      <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>
+      <div class="reading-meta-copy">
+        <p class="byline">${esc(b.author)}, ${esc(b.year)}</p>${freeEditionLink}
+      </div>
     </div>${volumeLink}
     ${dossier}
 ${tocHtml}
