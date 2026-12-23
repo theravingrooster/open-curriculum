@@ -919,14 +919,14 @@ function libraryShelfBar() {
     ...shelvesByRank.map((t) => {
       const count = booksInTrack(t.id).length;
       const cloth = SPINE_CLOTH_BY_TRACK[t.id] || { fill: '#272624', border: '#3f3d3a' };
-      return { id: t.id, code: t.code, shelfIndex: t.shelfIndex, shelfLabel: t.shelfLabel, count, fill: cloth.fill, border: cloth.border };
+      return { id: t.id, code: t.code, name: shortTrackName(t), shelfIndex: t.shelfIndex, shelfLabel: t.shelfLabel, count, fill: cloth.fill, border: cloth.border };
     }),
   ];
-  return `<div class="shelf-bar" aria-label="Browse by shelf" data-shelf-bar>
+  return `<div class="shelf-bar" aria-label="Browse by track" data-shelf-bar>
 ${spines.map((s, i) => {
-    const h = 72 + ((i * 17) % 36);
-    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px;--spine-cloth:${s.fill};--spine-border:${s.border}" aria-pressed="false" title="${esc(s.shelfLabel)}">
-          <span class="shelf-spine-code">${esc(s.shelfIndex)}</span>
+    const h = 156 + ((i * 11) % 20);
+    return `        <button type="button" class="shelf-spine" data-track="${esc(s.id)}" style="--spine-h:${h}px;--spine-cloth:${s.fill};--spine-border:${s.border}" aria-pressed="false" aria-label="${esc(s.name)}, ${s.count} books" title="${esc(s.name)}">
+          <span class="shelf-spine-code">${esc(s.name)}</span>
           <span class="shelf-spine-count">${s.count}</span>
         </button>`;
   }).join('\n')}
@@ -1183,13 +1183,18 @@ const GRAPH_CLOTH_BY_CODE = Object.fromEntries([
   ...bookTracks.map((t) => [t.code, SPINE_CLOTH_BY_TRACK[t.id]]),
   ['SCI', { fill: '#1f2f4d', border: '#385385' }],
 ]);
+const GRAPH_FILTER_LABELS = Object.fromEntries([
+  ['ALL', 'All'],
+  ...bookTracks.map((t) => [t.code, shortTrackName(t)]),
+  ['SCI', 'Science'],
+]);
 const graphFilterChips = GRAPH_FILTERS.map((code, i) => {
-  const label = code === 'ALL' ? 'All' : code;
+  const label = GRAPH_FILTER_LABELS[code] || code;
   const active = i === 0 ? ' is-active' : '';
   const pressed = i === 0 ? 'true' : 'false';
   const cloth = GRAPH_CLOTH_BY_CODE[code];
   const style = cloth ? ` style="--track-fill:${cloth.fill};--track-border:${cloth.border}"` : '';
-  return `          <button type="button" class="filter-chip${active}" data-graph-filter="${code}" aria-pressed="${pressed}"${style}>${label}</button>`;
+  return `          <button type="button" class="filter-chip${active}" data-graph-filter="${code}" aria-pressed="${pressed}"${style}>${esc(label)}</button>`;
 }).join('\n');
 
 pages.set('graph.html', layout({
