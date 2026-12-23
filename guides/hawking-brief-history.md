@@ -72,4 +72,4 @@ The distinction underneath it is more useful than the quote. Knowing the laws th
 
 - [[leibniz-monadology]] — an earlier attempt to explain why there is a universe at all, from first principles.
 - [[parrish-mental-models]] — thinking from first principles, the habit physics depends on.
-- [[/science]] — the physics behind the story, taught from first principles by one of its masters.
+- [[feynman-lectures-1]] — the physics behind the story, taught from first principles by one of its masters.
