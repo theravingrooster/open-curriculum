@@ -1,0 +1,1926 @@
+{
+  "taleb-fooled": {
+    "testYourself": [
+      {
+        "question": "Why does Taleb treat $10 million won at Russian roulette as a different asset from $10 million earned in dentistry?",
+        "answer": "Five of the six chambers leave a rich player and one leaves a funeral, so the printed win hides the other lives. The dentist's other lives are almost all fine, while the gambler's include death."
+      },
+      {
+        "question": "In Taleb's toy of 10,000 unskilled managers, why do about 313 five-year winners look like geniuses?",
+        "answer": "Each year half the managers are dropped after a coin-flip loss, so chance alone produces a streak. The failures leave the sample, and the survivors collect the interviews and the money."
+      },
+      {
+        "question": "If a trader thinks the market is 70 percent likely to rise 1 percent and 30 percent likely to fall 10 percent, why is being short still the better bet?",
+        "answer": "Hit rate and payoff size are different numbers. The expected result of that mix is minus 2.3 percent, so the less likely fall still dominates."
+      }
+    ],
+    "readAgainst": {
+      "slug": "stanley-millionaire-next-door",
+      "line": "Stanley treats the measured habits of millionaires as a method others can copy, while Taleb argues that studies of winners drop the people who did the same things and failed."
+    }
+  },
+  "kahneman-thinking": {
+    "testYourself": [
+      {
+        "question": "When the real question is hard, what does System 1 do instead of answering it?",
+        "answer": "It quietly substitutes an easier question and hands over a confident answer. System 2 is slow and lazy, and it usually stamps what System 1 proposed."
+      },
+      {
+        "question": "Why do simple formulas beat expert judgment in most noisy fields?",
+        "answer": "Experts are often surest where they are least accurate, and luck explains more performance than people admit. Forecasts improve when they start from what happened in similar cases."
+      },
+      {
+        "question": "How do people score gains and losses, and how does memory grade an episode?",
+        "answer": "People score outcomes as gains and losses from a reference point, and losses weigh about twice as much as gains. Memory grades an episode by its peak and its ending, not its length."
+      }
+    ],
+    "readAgainst": {
+      "slug": "klein-sources-of-power",
+      "line": "Kahneman treats fast intuition as a source of regular error, while Klein finds that experienced people under time pressure usually act on recognition without comparing options."
+    }
+  },
+  "munger-almanack": {
+    "testYourself": [
+      {
+        "question": "What does Munger mean by a latticework of mental models?",
+        "answer": "Judgment depends on carrying the few big ideas from every basic discipline, on the order of eighty or ninety that do most of the work. One model turns every problem into a nail."
+      },
+      {
+        "question": "Why does Munger say that over long periods a stock earns roughly the return on capital of the business?",
+        "answer": "The business is the return, so quality at a fair price beats cheap mediocrity. Time helps a good business and erodes a poor one bought cheap."
+      },
+      {
+        "question": "When does Munger say to bet heavily, and what should you do the rest of the time?",
+        "answer": "Make few large bets only when the odds are clearly favorable. Do nothing the rest of the time."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-incerto",
+      "line": "Munger argues for a few large concentrated bets when the odds are clearly favorable, while Taleb's barbell caps ruin first and keeps most capital very safe beside many small bets with open upside."
+    }
+  },
+  "parrish-mental-models": {
+    "testYourself": [
+      {
+        "question": "When does a mental model help, according to the series?",
+        "answer": "A model is a simplified map. It helps only while you remember what it left out and where your own competence ends."
+      },
+      {
+        "question": "How can one zero wipe out every other gain?",
+        "answer": "Mathematics shows that compounding, sampling and regression correct intuition, and that a single wipeout can erase a string of earlier gains. Survival has to come before the average result."
+      },
+      {
+        "question": "What do systems need besides feedback and bottlenecks?",
+        "answer": "Systems run on feedback, bottlenecks, scale and emergence. They also need a margin of safety, because the map is never the territory."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-incerto",
+      "line": "Parrish treats durable models as the path to better decisions, while Taleb argues that models built for normal conditions break when rare, extreme events dominate."
+    }
+  },
+  "cialdini-influence": {
+    "testYourself": [
+      {
+        "question": "What is a click-whirr response, and why can it be used against the person using it?",
+        "answer": "People decide by fixed responses to single cues, which saves effort. A person who knows how to fire those cues can get a yes without the target judging the request on the merits."
+      },
+      {
+        "question": "How does commitment and consistency bend later choices?",
+        "answer": "Once a person takes a stand, later choices get bent to stay consistent with it. The first small commitment is the lever."
+      },
+      {
+        "question": "Why does scarcity raise perceived value?",
+        "answer": "People treat what is scarce as more valuable, so a deadline or a limited supply can move a yes that the merits would not. The 2021 edition adds unity: people favor those they count as one of us."
+      }
+    ],
+    "readAgainst": {
+      "slug": "carnegie-how-to-win-friends",
+      "line": "Cialdini shows how automatic shortcuts produce a yes without the merits, while Carnegie argues that lasting influence comes from sincere appreciation and letting the other person own the conclusion."
+    }
+  },
+  "greene-human-nature": {
+    "testYourself": [
+      {
+        "question": "Why does Greene say character shows in patterns rather than in what people say?",
+        "answer": "People present a face. Character shows in patterns repeated over time, not in statements or first impressions."
+      },
+      {
+        "question": "What happens if a person denies the dark side of envy, grandiosity and aggression?",
+        "answer": "Everyone has that dark side. Denying it lets it act unseen, so the person is ruled by forces they refuse to name."
+      },
+      {
+        "question": "How does turning attention outward help someone read and persuade people?",
+        "answer": "Everyone is self-absorbed to some degree. Turning that attention outward is how you read motives and stay calm instead of being ruled by them."
+      }
+    ],
+    "readAgainst": {
+      "slug": "carnegie-how-to-win-friends",
+      "line": "Greene treats social life as a field of envy, aggression and hidden motive, while Carnegie treats cooperation as something sincere interest and appreciation can win."
+    }
+  },
+  "proctor-agnotology": {
+    "testYourself": [
+      {
+        "question": "What three forms of ignorance does Proctor distinguish?",
+        "answer": "Ignorance can be a native state that research begins from, a lost realm that attention leaves out, or a strategic ploy built on purpose. The third is manufactured, not merely missing."
+      },
+      {
+        "question": "What did a tobacco company memo of 1969 say about doubt?",
+        "answer": "It said, \"Doubt is our product.\" Industries manufacture doubt to delay regulation after the facts are already in."
+      },
+      {
+        "question": "How does classification create ignorance?",
+        "answer": "Governments remove knowledge through classification, which creates an unseen body of knowledge beside the open one. What the public cannot see cannot be used to check the official story."
+      }
+    ],
+    "readAgainst": {
+      "slug": "deutsch-beginning-of-infinity",
+      "line": "Deutsch treats every evil not forbidden by physics as missing knowledge, while Proctor shows that ignorance is often manufactured on purpose after the relevant knowledge already exists."
+    }
+  },
+  "klein-sources-of-power": {
+    "testYourself": [
+      {
+        "question": "In Klein's fire-commander study, how often did experienced commanders compare options?",
+        "answer": "In over 80 percent of the decisions, nobody compared options at all. They recognized the situation, and a workable action came with that recognition."
+      },
+      {
+        "question": "Why did a lieutenant pull his crew out of a kitchen fire before the floor collapsed?",
+        "answer": "The room was hotter and quieter than a kitchen fire should be, and water had little effect. The mismatch between expectation and perception was the signal, even though he could not name it at the time."
+      },
+      {
+        "question": "How does an expert test a single option without shopping among alternatives?",
+        "answer": "The expert runs the action in the mind and adjusts or drops it if the simulation fails. Klein calls that singular evaluation."
+      }
+    ],
+    "readAgainst": {
+      "slug": "kahneman-thinking",
+      "line": "Klein argues that expert intuition under time pressure is reliable pattern recognition, while Kahneman treats unaided intuition as a source of regular, confident error."
+    }
+  },
+  "noise": {
+    "testYourself": [
+      {
+        "question": "How can noise be measured without knowing the right answer?",
+        "answer": "Compare different people's judgments of the same case. The scatter around the average is noise, and it can be measured even when the true value is unknown."
+      },
+      {
+        "question": "What three kinds of noise do the authors separate?",
+        "answer": "Level noise is each judge's average severity, pattern noise is each judge's odd reaction to particular cases, and occasion noise is the judge's state on a given day."
+      },
+      {
+        "question": "What does decision hygiene do that a pep talk does not?",
+        "answer": "It cuts noise by keeping judgments independent and pooled, splitting decisions into separate assessments, and delaying the overall impression. Changing how judgments are made beats asking people to try harder."
+      }
+    ],
+    "readAgainst": {
+      "slug": "klein-sources-of-power",
+      "line": "Noise argues that unaided professional judgment is noisier than anyone expects and that simple rules usually predict better, while Klein argues that expert intuition is reliable in settings with repeated practice and clear feedback."
+    }
+  },
+  "wilson-strangers-redirect": {
+    "testYourself": [
+      {
+        "question": "Why does introspection fail as a window on the adaptive unconscious?",
+        "answer": "Introspection does not watch unconscious processing. It builds a plausible explanation and mistakes the explanation for an observation."
+      },
+      {
+        "question": "Why can analyzing the reasons for a preference make a decision worse?",
+        "answer": "The reasons that come to mind are not the ones that formed the preference. Thinking too much about reasons pulls the choice toward what is easy to say."
+      },
+      {
+        "question": "What is story editing, and why does Wilson prefer it to large programs?",
+        "answer": "Behavior changes when the story a person tells about a situation changes. Small well-timed edits last longer than large programs, and some well-intentioned programs backfire."
+      }
+    ],
+    "readAgainst": {
+      "slug": "tolle-power-of-now",
+      "line": "Wilson finds that introspection cannot reach the adaptive unconscious and mostly invents a story, while Tolle treats watching thought as the path out of identifying with the mind."
+    }
+  },
+  "taleb-incerto": {
+    "testYourself": [
+      {
+        "question": "What three traits define a Black Swan?",
+        "answer": "It is rare, it hits hard, and it gets a tidy explanation only after it has happened. Forecasts built on the recent past will not catch it."
+      },
+      {
+        "question": "How does the barbell cap ruin?",
+        "answer": "Hold very safe assets beside small bets with open upside, and avoid the middle that looks moderate and can still be wiped out. Cap ruin first, then look for gain."
+      },
+      {
+        "question": "What does skin in the game require of anyone who decides for others?",
+        "answer": "Anyone who decides for others should share the downside of the risks they impose. People who bear no cost for being wrong can sustain error indefinitely."
+      }
+    ],
+    "readAgainst": {
+      "slug": "munger-almanack",
+      "line": "Taleb tells the investor to cap ruin and keep most capital safe beside small bets with open upside, while Munger tells the investor to make a few large concentrated bets when the odds are clearly favorable."
+    }
+  },
+  "schelling-strategy-of-conflict": {
+    "testYourself": [
+      {
+        "question": "Why does Schelling treat most conflict as bargaining?",
+        "answer": "The parties share an interest in avoiding mutual damage, so outcomes depend less on raw strength than on commitments, threats and shared expectations."
+      },
+      {
+        "question": "How can giving up options win a negotiation?",
+        "answer": "A party that visibly binds itself constrains the opponent. The commitment works because the other side can see that the bound party cannot cheaply back down."
+      },
+      {
+        "question": "How can a threat too costly to carry out still be made credible?",
+        "answer": "Create a shared risk that events will slip out of control. The threat that leaves something to chance can deter when a promise of certain retaliation would not."
+      }
+    ],
+    "readAgainst": {
+      "slug": "machiavelli-prince",
+      "line": "Schelling treats conflict as bargaining among parties who share an interest in avoiding mutual damage, while Machiavelli treats keeping power as a matter of force, fear and deception when the alternative is losing."
+    }
+  },
+  "popper-conjectures": {
+    "testYourself": [
+      {
+        "question": "When does a theory count as scientific, on Popper's test?",
+        "answer": "A theory is scientific if some possible observation could show it false. A theory that every possible event confirms is empty, not strong."
+      },
+      {
+        "question": "When do confirmations count?",
+        "answer": "Confirmations count only when they come from risky predictions, ones that could have failed. Stacking observations that a theory was built to fit does not make it stronger."
+      },
+      {
+        "question": "Why does Popper reject utopian blueprints in politics?",
+        "answer": "In politics, fight concrete evils piece by piece. Utopian blueprints tend to produce violence because they cannot be corrected without wrecking the plan."
+      }
+    ],
+    "readAgainst": {
+      "slug": "kuhn-structure",
+      "line": "Popper says science grows by bold conjectures that critics try to refute, while Kuhn says most working science is puzzle-solving inside a shared framework that the community defends."
+    }
+  },
+  "kuhn-structure": {
+    "testYourself": [
+      {
+        "question": "In normal science, who is blamed when a puzzle fails?",
+        "answer": "A failed puzzle is charged to the researcher, not the framework. That assignment of blame keeps the community working and later makes a real anomaly visible."
+      },
+      {
+        "question": "What makes competing paradigms incommensurable?",
+        "answer": "They lack a fully shared measure, so choice is not a clean deduction from neutral facts. Each sees different problems and uses different standards."
+      },
+      {
+        "question": "What do textbooks do after a revolution?",
+        "answer": "They rewrite the past and present science as cumulative progress. The losers of the last fight disappear from the story students learn."
+      }
+    ],
+    "readAgainst": {
+      "slug": "popper-conjectures",
+      "line": "Kuhn says ordinary science defends its paradigm and charges failed puzzles to the researcher, while Popper says a scientific theory earns its status by surviving attempts to refute it."
+    }
+  },
+  "deutsch-beginning-of-infinity": {
+    "testYourself": [
+      {
+        "question": "What makes an explanation good, in Deutsch's sense?",
+        "answer": "A good explanation is hard to vary: each detail does work, and changing it spoils the account. A bad explanation can swap details and still seem to cover the same appearances."
+      },
+      {
+        "question": "What does Deutsch mean by saying people are universal explainers?",
+        "answer": "A universal computer can simulate any physical process the laws allow, given enough time and memory. People can create explanations of anything the laws of physics permit."
+      },
+      {
+        "question": "What is optimism, in Deutsch's sense?",
+        "answer": "All evils are due to insufficient knowledge. Problems are inevitable and soluble, and every evil not forbidden by the laws of physics is a problem of missing knowledge."
+      }
+    ],
+    "readAgainst": {
+      "slug": "kuhn-structure",
+      "line": "Deutsch says progress comes from hard-to-vary explanations that survive criticism, while Kuhn says scientific communities keep a paradigm by treating failed puzzles as the researcher's fault."
+    }
+  },
+  "graham-intelligent-investor": {
+    "testYourself": [
+      {
+        "question": "What three tests does Graham set for an investment operation?",
+        "answer": "It rests on thorough analysis, safety of principal and an adequate return. Anything else is speculation."
+      },
+      {
+        "question": "How should an investor treat Mr. Market's daily quote?",
+        "answer": "Use the quote when it is foolish, and ignore it the rest of the time. The market's moods are offers you can take or leave, not a measure of value."
+      },
+      {
+        "question": "What is the margin of safety?",
+        "answer": "It is a gap between price and value wide enough to absorb error and bad luck. Paying less than a security is worth is the investor's main defense."
+      }
+    ],
+    "readAgainst": {
+      "slug": "fisher-common-stocks",
+      "line": "Graham tells the investor to pay less than a security is worth and to treat price as the main defense, while Fisher tells the investor to find a few outstanding growth companies and sell almost never."
+    }
+  },
+  "graham-financial-statements": {
+    "testYourself": [
+      {
+        "question": "What do working capital and the current ratio show?",
+        "answer": "They show whether near-term bills can be paid. A company that cannot cover those bills is not financially strong, whatever the story around the stock."
+      },
+      {
+        "question": "Why does the income account, not the balance sheet, reveal the value of intangibles?",
+        "answer": "Intangibles are worth what they earn. The balance sheet can carry a number that earning power does not support."
+      },
+      {
+        "question": "When are bonds and preferred stock safe?",
+        "answer": "Only if earnings cover fixed charges by a wide enough margin. A thin cover means the senior claim is not safe, even if the coupon is being paid today."
+      }
+    ],
+    "readAgainst": {
+      "slug": "essays-of-warren-buffett",
+      "line": "Graham treats book value and the statements as the main evidence of what a shareholder owns, while Buffett treats intrinsic value as the discounted cash a business can produce and says book value only approximates it."
+    }
+  },
+  "lynch-one-up": {
+    "testYourself": [
+      {
+        "question": "What is the amateur's edge of proximity?",
+        "answer": "Amateurs see products at work and in shops before Wall Street notices. Noticing is not enough: buying without research is poker without looking at the cards."
+      },
+      {
+        "question": "Where do tenbaggers often start?",
+        "answer": "Stocks that rise tenfold often start as dull companies with dull names in dull industries. The crowd's boredom is part of the opening."
+      },
+      {
+        "question": "As a rule of thumb, how should price sit against growth?",
+        "answer": "Fair value puts the price-earnings ratio near the growth rate. A stock growing fast can still be expensive if the multiple runs far ahead of that growth."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-fooled",
+      "line": "Lynch argues that an ordinary investor who studies companies can beat most professionals, while Taleb argues that a winning record often records luck and that the failures drop out of the sample."
+    }
+  },
+  "fisher-common-stocks": {
+    "testYourself": [
+      {
+        "question": "What is scuttlebutt?",
+        "answer": "Learn a company from its competitors, customers, suppliers and former employees. The grapevine knows what the annual report leaves out."
+      },
+      {
+        "question": "When does Fisher say to buy an outstanding company?",
+        "answer": "Buy when a temporary, solvable problem knocks down earnings. Do not buy on a forecast of the economy."
+      },
+      {
+        "question": "Why does Fisher give dividends the least weight?",
+        "answer": "Excellent managers usually do more for owners by reinvesting earnings. A high payout can mean the company has run out of good uses for the cash."
+      }
+    ],
+    "readAgainst": {
+      "slug": "graham-intelligent-investor",
+      "line": "Fisher says the large returns sit in a few outstanding companies held for a long time, while Graham says the investor's main defense is paying less than a security is worth."
+    }
+  },
+  "essays-of-warren-buffett": {
+    "testYourself": [
+      {
+        "question": "What is intrinsic value, in Buffett's use?",
+        "answer": "It is the discounted cash a business can produce over its remaining life. Book value and reported earnings only approximate it."
+      },
+      {
+        "question": "Why does a wonderful business at a fair price beat a fair business at a wonderful price?",
+        "answer": "Time helps the first and erodes the second. A cheap mediocre business can stay mediocre, while a good business compounds."
+      },
+      {
+        "question": "When do repurchases help owners?",
+        "answer": "Repurchases help owners only below intrinsic value. Buying back stock above that value transfers wealth from remaining owners to the sellers."
+      }
+    ],
+    "readAgainst": {
+      "slug": "graham-intelligent-investor",
+      "line": "Buffett says a wonderful business at a fair price beats a fair business at a wonderful price, while Graham's central defense is buying with a margin of safety below value."
+    }
+  },
+  "horowitz-hard-thing": {
+    "testYourself": [
+      {
+        "question": "What is the Struggle, and why does Horowitz treat it as normal?",
+        "answer": "Every founder hits a stretch when the vision falls apart and self-doubt takes over. It is a normal stage of the job, and great companies are made in it."
+      },
+      {
+        "question": "How does a wartime CEO differ from a peacetime CEO?",
+        "answer": "A company facing a threat to its existence needs a wartime CEO, who behaves very differently from a peacetime one. The habits that work when the company is safe can kill it when survival is at stake."
+      },
+      {
+        "question": "What are lead bullets, and why do they beat a silver bullet?",
+        "answer": "A company losing in its main market rarely has a silver bullet available. It needs many lead bullets: hard, unglamorous work on the core problem."
+      }
+    ],
+    "readAgainst": {
+      "slug": "dalio-principles",
+      "line": "Horowitz says no formula gets a company through a crisis and the hardest problems have no clean answers, while Dalio says good outcomes come from written rules, radical transparency and an idea meritocracy."
+    }
+  },
+  "thiel-zero-to-one": {
+    "testYourself": [
+      {
+        "question": "Why does Thiel say competition destroys profits?",
+        "answer": "Every lasting business is a monopoly in some sense, and every failed one failed to escape competition. Going from one to n copies what works and competes the profit away."
+      },
+      {
+        "question": "What is a secret, in Thiel's use?",
+        "answer": "Great companies are built on secrets, important truths that few people believe. A valuable truth others have missed is the start of a monopoly."
+      },
+      {
+        "question": "Why does a definite plan beat leaving the future to chance?",
+        "answer": "Returns follow a power law: a few outcomes dwarf all the others. A founder who treats the future as a lottery has already given up the job of building something new."
+      }
+    ],
+    "readAgainst": {
+      "slug": "ries-lean-startup",
+      "line": "Thiel argues for a definite plan, a secret and a monopoly built from a small market, while Ries argues that the plan is a stack of guesses to be tested with the smallest possible product."
+    }
+  },
+  "waitzkin-art-of-learning": {
+    "testYourself": [
+      {
+        "question": "What does Waitzkin mean by numbers to leave numbers?",
+        "answer": "Technique starts as conscious rules, then sinks in until it runs without counting. Depth on one technique teaches the principles behind many."
+      },
+      {
+        "question": "How does soft-zone focus differ from hard-zone focus?",
+        "answer": "Hard-zone focus needs silence and snaps when the world interrupts. Soft-zone focus bends with disruption and can use it."
+      },
+      {
+        "question": "Why does a first mistake rarely kill a game?",
+        "answer": "The chain of errors after it does, because the player refuses the new position. New skill is bought with repeated defeat, and protecting the ego by avoiding stronger opponents stops the purchase."
+      }
+    ],
+    "readAgainst": {
+      "slug": "kahneman-thinking",
+      "line": "Waitzkin treats expert intuition as something practice can build until technique runs without thought, while Kahneman treats unaided intuition as a source of regular error in noisy fields."
+    }
+  },
+  "greenblatt-genius": {
+    "testYourself": [
+      {
+        "question": "Why do spinoffs tend to beat the market at first?",
+        "answer": "Holders who never wanted the shares dump them. Institutions that cannot or will not own the new stock create a gap a careful reader of filings can use."
+      },
+      {
+        "question": "What makes a spinoff especially interesting?",
+        "answer": "The best spinoffs are the ones institutions dislike and insiders want. Follow insider incentives, not the crowd's first reaction."
+      },
+      {
+        "question": "How many well-researched positions does Greenblatt say are enough?",
+        "answer": "Six to eight well-researched positions are enough. Past that, extra diversification adds little."
+      }
+    ]
+  },
+  "lefevre-reminiscences": {
+    "testYourself": [
+      {
+        "question": "Where does the large money sit, according to Livingston?",
+        "answer": "The large profits sit in the main swing, not in the daily wiggles, and they go to the trader who sits still. Waiting for the large move is the job."
+      },
+      {
+        "question": "What should a speculator do with a loss, and what should he never do?",
+        "answer": "Take a loss immediately and never average down. Hold what is making money and sell what is losing it."
+      },
+      {
+        "question": "Why are tips and other people's views so dangerous?",
+        "answer": "Tips, inside talk and other people's views are the most dangerous thing a speculator can take in. Even a gifted speculator goes broke by walking away from his own rules."
+      }
+    ],
+    "readAgainst": {
+      "slug": "graham-intelligent-investor",
+      "line": "Lefevre's speculator wins by reading price action, sitting with the large move and cutting losses, while Graham says anything that is not thorough analysis, safety of principal and an adequate return is speculation."
+    }
+  },
+  "schwager-market-wizards": {
+    "testYourself": [
+      {
+        "question": "What do exceptional traders share if they do not share a method?",
+        "answer": "They share habits: an edge that fits the person using it, losses kept small by rules set in advance, and a willingness to treat losing and emotional control as part of the job. The useful thing to copy is the habit, not the trade."
+      },
+      {
+        "question": "How do most traders fail on size?",
+        "answer": "Most traders fail by betting too large. Risk on a trade should be small and fixed before entry."
+      },
+      {
+        "question": "What shape of record is harder to fake with luck?",
+        "answer": "The strongest records pair high returns with shallow drawdowns. A smooth path with small losses is harder to produce by chance than a wild run of gains."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-fooled",
+      "line": "Schwager treats the habits of interviewed winners as something a trader can copy, while Taleb argues that many impressive records are survivors of chance and that the losers left the sample."
+    }
+  },
+  "douglas-trading-in-the-zone": {
+    "testYourself": [
+      {
+        "question": "Why does Douglas say any single trade can go either way?",
+        "answer": "From the market's side, anything can happen, and every moment is unique. An edge is only a higher probability, and profit shows up across a series, never on one trade."
+      },
+      {
+        "question": "What four fears drive most trading errors?",
+        "answer": "Fear of being wrong, of losing money, of missing out and of leaving money on the table. Those fears stop a trader from acting on an edge."
+      },
+      {
+        "question": "How should a trader treat an edge, on the casino comparison?",
+        "answer": "Treat an edge as a probability across a long series the way a casino does. Consistency requires replacing the beliefs that produce fear and hesitation."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-fooled",
+      "line": "Douglas assumes a trader can have an edge and should think like a casino across a long series, while Taleb argues that a good record may reflect luck and that rare losses can wipe out a method that wins often."
+    }
+  },
+  "chancellor-devil": {
+    "testYourself": [
+      {
+        "question": "Why does Chancellor say speculation is a permanent feature of capitalism?",
+        "answer": "It returns in every era with new instruments and new excuses. Neither markets nor regulators have tamed it for long."
+      },
+      {
+        "question": "What story does each mania arrive with?",
+        "answer": "Each mania arrives with a new-era story: a technology, a market or an instrument that supposedly makes the old rules obsolete."
+      },
+      {
+        "question": "What happens to regulation after each crash?",
+        "answer": "Each crash brings regulation, and speculation eventually slips the restraints. The restraints last until the next new-era story."
+      }
+    ]
+  },
+  "spitznagel-safe-haven": {
+    "testYourself": [
+      {
+        "question": "What is the difference between shi and li?",
+        "answer": "Shi, positional advantage, beats li, the immediate gain. The best investments take a roundabout path and accept small losses now for a later advantage."
+      },
+      {
+        "question": "Why does compound return depend more on avoiding large losses than on the average return?",
+        "answer": "Geometric, compound return is what the investor lives through. Large losses destroy it, even if the arithmetic average still looks fine."
+      },
+      {
+        "question": "What test does a useful safe haven have to pass?",
+        "answer": "A useful safe haven raises the whole portfolio's compound return. Most popular havens fail that test, and cheap crash insurance passes it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "mayer-100-baggers",
+      "line": "Spitznagel argues that compound return depends far more on avoiding large losses than on the average return, while Mayer argues that capturing a 100-bagger requires holding through deep declines, including falls of half or more."
+    }
+  },
+  "gawande-better-complications": {
+    "testYourself": [
+      {
+        "question": "Who pays for a doctor's learning curve?",
+        "answer": "Doctors get good by practising on patients. Someone pays for that learning curve, and it is rarely the patient with choices."
+      },
+      {
+        "question": "Where do most serious medical errors come from?",
+        "answer": "Most serious errors come from how the work is set up. Blaming the individual leaves the trap in place for the next one."
+      },
+      {
+        "question": "How did counting results change childbirth and cystic fibrosis care?",
+        "answer": "The Apgar score did it for childbirth, and center-by-center data did it for cystic fibrosis. Counting results changes behavior."
+      }
+    ]
+  },
+  "greger-how-not-to-die": {
+    "testYourself": [
+      {
+        "question": "What does Greger say kills and disables more Americans than smoking?",
+        "answer": "What Americans eat, according to the Global Burden of Disease estimates he cites. Diet is the leading risk, ahead of smoking."
+      },
+      {
+        "question": "How does the traffic light sort food?",
+        "answer": "Unprocessed plants are green, processed plants and unprocessed animal foods are yellow, and ultra-processed food and processed meat are red."
+      },
+      {
+        "question": "Why does a fully plant-based diet require a vitamin B12 supplement?",
+        "answer": "Cut out animal products entirely and you need a vitamin B12 supplement. Plants do not reliably supply it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "slater-starving-to-heal",
+      "line": "Greger argues that a diet built on whole plant foods does more against the leading killers than any other single treatment, while Slater argues that supervised dry fasting, with no food and no water, ended a chronic illness that other treatments had failed to touch."
+    }
+  },
+  "sonnenburg-good-gut": {
+    "testYourself": [
+      {
+        "question": "What do gut microbes live on?",
+        "answer": "They live on microbiota-accessible carbohydrates, the fiber human digestion cannot break down. Most Americans eat far too little of it."
+      },
+      {
+        "question": "What caused what the authors call a mass extinction in the gut?",
+        "answer": "Low-fiber food, too many antibiotics and over-sterilized living. The community that helps run immunity, weight and possibly mood has been starved and killed."
+      },
+      {
+        "question": "How strong is the human evidence that moving gut microbes moves obesity?",
+        "answer": "In mice, moving gut microbes can move obesity and change behavior. In people, the evidence is much weaker."
+      }
+    ],
+    "readAgainst": {
+      "slug": "slater-starving-to-heal",
+      "line": "The Sonnenburgs argue that the main way to restore the gut is to eat far more fiber from many kinds of plants, while Slater argues that prolonged dry fasting, taking in neither food nor water, is what cleared her chronic illness."
+    }
+  },
+  "hof-wim-hof-method": {
+    "testYourself": [
+      {
+        "question": "What are the three parts of the method?",
+        "answer": "Breathing, cold and the mind. Hof treats them as one daily discipline, not a menu."
+      },
+      {
+        "question": "How does the cold practice start?",
+        "answer": "Cold starts small: 30 seconds at the end of a warm shower, building to two minutes over four weeks."
+      },
+      {
+        "question": "Where must the breathing never be done, and why?",
+        "answer": "Never do the breathing in or near water, or while driving. It can knock you out without warning, and that has proved fatal in water."
+      }
+    ]
+  },
+  "slater-starving-to-heal": {
+    "testYourself": [
+      {
+        "question": "What is dry fasting, as Filonov practices it?",
+        "answer": "No food and no water. Under supervision Slater built up from 36 hours to nine days."
+      },
+      {
+        "question": "What is Filonov's theory of why fasting heals?",
+        "answer": "Inflammation drives chronic illness, and a fasting body consumes its own damaged and infected cells. The body is the doctor."
+      },
+      {
+        "question": "What do reviewers say a single recovery does and does not justify?",
+        "answer": "One recovery is a reason to run a trial. It is not a reason to stop drinking water at home, and reviewers judged the practice dangerous without close medical supervision."
+      }
+    ],
+    "readAgainst": {
+      "slug": "greger-how-not-to-die",
+      "line": "Slater argues that supervised dry fasting can end a chronic illness by letting the body clear damaged cells, while Greger argues that whole plant foods, not abstinence from food, are the main lever against chronic disease."
+    }
+  },
+  "machiavelli-prince": {
+    "testYourself": [
+      {
+        "question": "What is the effectual truth?",
+        "answer": "Judge politics by what actually happens under real incentives, not by imagined ideal states. Playing by textbook morals in a world that does not will get you ruined."
+      },
+      {
+        "question": "When is cruelty well used?",
+        "answer": "One sharp, necessary round of harshness can stabilize a state. Drip-feed cruelty over time destroys it."
+      },
+      {
+        "question": "Why is it better to be feared than loved, and what must a prince still avoid?",
+        "answer": "Fear beats love when you cannot have both, yet hatred is fatal. A prince who becomes hated loses the people he needs."
+      }
+    ],
+    "readAgainst": {
+      "slug": "plutarch-lives",
+      "line": "Machiavelli says a ruler must use hardness and deception and look virtuous while doing it, while Plutarch says character and virtue decide a public life and that some traits ruin a man and his city."
+    }
+  },
+  "greene-48-laws": {
+    "testYourself": [
+      {
+        "question": "Why must a courtier never outshine the master?",
+        "answer": "Never make a superior feel inferior. Fouquet's lavish feast for Louis XIV ended in prison."
+      },
+      {
+        "question": "Why should a player conceal intentions and say little?",
+        "answer": "What others cannot read, they cannot oppose. Hide intentions and say less than necessary."
+      },
+      {
+        "question": "Why does Greene say to appeal to interest rather than mercy?",
+        "answer": "Appeal to self-interest, not mercy or gratitude. People who lean on honesty and good intentions lose power to people who judge others by what their actions do."
+      }
+    ],
+    "readAgainst": {
+      "slug": "carnegie-how-to-win-friends",
+      "line": "Greene says people who lean on honesty and good intentions lose power, while Carnegie says the way to win cooperation is to stop criticizing and give sincere appreciation."
+    }
+  },
+  "sacks-thiel-diversity-myth": {
+    "testYourself": [
+      {
+        "question": "What did replacing Western Culture at Stanford in 1988 change, on the authors' account?",
+        "answer": "It was not a bigger reading list. It was a shift from transmitting a tradition to engineering social change."
+      },
+      {
+        "question": "What did \"diversity\" mean under that account?",
+        "answer": "Same opinions, different demographics. The brand said diversity; the operating system said conformity."
+      },
+      {
+        "question": "How did speech codes give the orthodoxy teeth?",
+        "answer": "Speech codes and harassment rules enforced the required story. Accusations of bigotry did the rest of the work."
+      }
+    ]
+  },
+  "greene-art-of-seduction": {
+    "testYourself": [
+      {
+        "question": "What does every seductive type depend on?",
+        "answer": "Mystery and withholding. Seduction is a game of psychology, not beauty, and the methods apply to politics and selling as well as romance."
+      },
+      {
+        "question": "What are the four phases of the process?",
+        "answer": "Arousing interest, creating pleasure and confusion, deepening the effect, and closing. Each target lacks something, and identifying what that is decides the approach."
+      },
+      {
+        "question": "Why is indirection the governing principle?",
+        "answer": "People resist open pressure and yield to what seems to come from themselves. Mass seduction works by entertainment and apparent spontaneity, never by an obvious sale."
+      }
+    ],
+    "readAgainst": {
+      "slug": "carnegie-how-to-win-friends",
+      "line": "Greene treats seduction as power by indirection, confusion and withholding, while Carnegie treats influence as sincere interest and letting the other person feel the idea is theirs."
+    }
+  },
+  "deida-superior-man": {
+    "testYourself": [
+      {
+        "question": "Why does Deida say a man's purpose comes before his relationship?",
+        "answer": "A man with a masculine core finds fulfillment in living his deepest purpose with an open heart. He has to free himself of other people's expectations to find that purpose."
+      },
+      {
+        "question": "What does attraction depend on, in Deida's account?",
+        "answer": "The polarity between masculine and feminine energies, which he treats as sexual essences rather than sexes. Sameness kills the charge."
+      },
+      {
+        "question": "What are the three stages of a relationship?",
+        "answer": "Fixed traditional roles, 50/50 independence, and freely chosen polarity. The third stage is chosen, not imposed."
+      }
+    ],
+    "readAgainst": {
+      "slug": "talese-thy-neighbors-wife",
+      "line": "Deida says attraction depends on polarity and a man's purpose held above the relationship, while Talese describes postwar Americans testing open marriage and trying to split sex from possession and jealousy."
+    }
+  },
+  "greene-33-strategies": {
+    "testYourself": [
+      {
+        "question": "Why does Greene say conflict is not optional?",
+        "answer": "People who deny it get used by people who accept it. Daily life is conflict by quieter means."
+      },
+      {
+        "question": "Where is the first fight?",
+        "answer": "Inside your own head: confusion, old habits, panic, complacency. Mental discipline comes before any move against an opponent."
+      },
+      {
+        "question": "How does offense start?",
+        "answer": "Offense starts from the end and works backward, aims at the opponent's center of gravity, and closes on terms that stick."
+      }
+    ],
+    "readAgainst": {
+      "slug": "schelling-strategy-of-conflict",
+      "line": "Greene treats daily life as war and says people who pretend conflict is optional keep losing, while Schelling treats most conflict as bargaining in which both sides share an interest in avoiding mutual damage."
+    }
+  },
+  "huff-truth-about-wuhan": {
+    "testYourself": [
+      {
+        "question": "What does Huff claim about the origin of SARS-CoV-2?",
+        "answer": "In his account it was made more dangerous in a lab and escaped from Wuhan under weak biosafety. He says the US paid for that work through EcoHealth Alliance."
+      },
+      {
+        "question": "What does Huff say officials did once the pandemic hit?",
+        "answer": "Officials who knew the risks suppressed the lab-origin story. He calls that the biggest lie in history."
+      },
+      {
+        "question": "What policy does Huff draw from the episode?",
+        "answer": "Do not fund dangerous research where you cannot secure it, and hold the approvers to account."
+      }
+    ]
+  },
+  "greene-mastery": {
+    "testYourself": [
+      {
+        "question": "What is a Life's Task?",
+        "answer": "Each person has a primal inclination, visible in childhood, that points toward a Life's Task. Finding it is the first step."
+      },
+      {
+        "question": "What is the goal of apprenticeship?",
+        "answer": "A changed mind, not money or status. Apprenticeship has three stages: deep observation, skills acquisition and experimentation."
+      },
+      {
+        "question": "What must an apprentice do with a mentor's ideas?",
+        "answer": "A mentor compresses years of learning. The apprentice still has to transform the mentor's ideas and then leave."
+      }
+    ]
+  },
+  "greene-50th-law": {
+    "testYourself": [
+      {
+        "question": "What does Greene call the greatest obstacle to power?",
+        "answer": "Fear. People cannot control what happens to them, but they can control the attitude they meet it with."
+      },
+      {
+        "question": "Why is wishful thinking a form of fear?",
+        "answer": "See reality as it is, especially when it is ugly. Looking away is how fear steers the decision."
+      },
+      {
+        "question": "What does working for others mean, in this book's terms?",
+        "answer": "Working for others means being owned by them. Aim for ownership in every arrangement."
+      }
+    ],
+    "readAgainst": {
+      "slug": "carnegie-how-to-win-friends",
+      "line": "The 50th Law treats fearlessness, realism and confrontation as the path to a wider margin of control, while Carnegie treats influence as agreeableness, appreciation and never winning an argument."
+    }
+  },
+  "ries-lean-startup": {
+    "testYourself": [
+      {
+        "question": "What is a startup's unit of progress?",
+        "answer": "Validated learning about customers. Counting features shipped is not progress if nothing has been proven about what customers will do."
+      },
+      {
+        "question": "What is a minimum viable product for?",
+        "answer": "It tests leap-of-faith assumptions with the least effort, above all that customers will value the product and that it has a way to grow."
+      },
+      {
+        "question": "When should a company pivot?",
+        "answer": "When the evidence says the strategy is failing, change one fundamental hypothesis and keep what has been learned. Vanity metrics flatter everyone; innovation accounting uses actionable ones."
+      }
+    ],
+    "readAgainst": {
+      "slug": "thiel-zero-to-one",
+      "line": "Ries treats the plan as a stack of guesses to be tested and pivoted, while Thiel argues that a definite plan, a secret and a monopoly beat incremental experiment."
+    }
+  },
+  "huxley-brave-new-world": {
+    "testYourself": [
+      {
+        "question": "Why is pleasure the cheapest form of control in the World State?",
+        "answer": "People kept happy do not organize for freedom. Constant distraction and easy relief leave no room for the inner life that freedom depends on."
+      },
+      {
+        "question": "How does conditioning beat persuasion?",
+        "answer": "Conditioning that works below conscious thought beats persuasion, because nobody experiences it as control. People are manufactured before birth and trained in childhood."
+      },
+      {
+        "question": "What does John claim against Mond?",
+        "answer": "Choosing freedom means choosing the right to be unhappy. A society that has abolished suffering has also abolished much of what makes life worth living."
+      }
+    ],
+    "readAgainst": {
+      "slug": "dostoevsky-crime-and-punishment",
+      "line": "Huxley's World State treats the abolition of suffering as the price of stability, while Dostoevsky's novel treats suffering, confession and love as the path by which a person is changed."
+    }
+  },
+  "plutarch-lives": {
+    "testYourself": [
+      {
+        "question": "Why does Plutarch say a joke or a stray remark can expose more than a battle?",
+        "answer": "A life is not a campaign history. Character shows in small choices more than in famous battles."
+      },
+      {
+        "question": "How can a founder's habits lock a city's institutions?",
+        "answer": "Sparta and Athens show that a lawgiver's habits can last for generations. The city keeps the founder's character after the founder is gone."
+      },
+      {
+        "question": "Why is peak fortune a bad scoreboard?",
+        "answer": "Happiness can be judged only when a life is finished. Ambition, adaptability and confidence can make a statesman useful and then destroy him."
+      }
+    ],
+    "readAgainst": {
+      "slug": "machiavelli-prince",
+      "line": "Plutarch says character and virtue decide a public life, while Machiavelli says a ruler who scores himself against how people should behave, rather than how they do, will be ruined."
+    }
+  },
+  "chang-halliday-mao": {
+    "testYourself": [
+      {
+        "question": "What peacetime death toll do Chang and Halliday assign to Mao?",
+        "answer": "Well over 70 million deaths. They argue he was responsible as China's ruler for more peacetime deaths than any other twentieth-century leader."
+      },
+      {
+        "question": "How do they treat the Great Leap famine?",
+        "answer": "As a choice: food left the country to pay for weapons while tens of millions starved. They do not treat it as a tragic error by a flawed idealist."
+      },
+      {
+        "question": "What do specialists say about many of the book's sources?",
+        "answer": "Many of the book's sources cannot be checked, and specialists have rejected a long list of its claims. The portrait is possible, in one critic's phrase, but not plausible."
+      }
+    ],
+    "readAgainst": {
+      "slug": "gao-born-red",
+      "line": "Chang and Halliday treat Mao's character and intent as the cause of the mass deaths, while Gao argues that Cultural Revolution cruelty came less from ideology than from a situation that licensed teenagers to attack authority."
+    }
+  },
+  "gao-born-red": {
+    "testYourself": [
+      {
+        "question": "Who carried out much of the Cultural Revolution's violence, in Gao's account?",
+        "answer": "Ordinary teenagers. Schoolchildren mixed play, idealism and cruelty in the same campaign."
+      },
+      {
+        "question": "What happened once students were licensed to attack teachers and officials?",
+        "answer": "Local authority collapsed fast and completely. Rival factions then turned the fight into an end in itself, then into armed clashes and torture."
+      },
+      {
+        "question": "Did being born red protect a student?",
+        "answer": "No. The right family background offered no lasting shield once the targets kept changing, and for Gao the way out was leaving, not reform."
+      }
+    ],
+    "readAgainst": {
+      "slug": "chang-halliday-mao",
+      "line": "Gao argues that Cultural Revolution cruelty came less from ideology than from the situation itself, while Chang and Halliday treat Mao's ruthless character and intent as the driving cause."
+    }
+  },
+  "hessler-river-town": {
+    "testYourself": [
+      {
+        "question": "What does learning the language do for an outsider in Fuling?",
+        "answer": "Language turns an outsider from a spectacle into a participant with a local identity. Understanding began only by staying long enough and accepting the role the town assigned him."
+      },
+      {
+        "question": "How did national humiliation enter ordinary conversation?",
+        "answer": "National humiliation by foreign powers was felt as a personal injury and could enter any conversation. Hostility to foreigners was real and then, slowly, gave way to acceptance."
+      },
+      {
+        "question": "What did the Three Gorges Dam show about the state?",
+        "answer": "A state willing to remake landscapes and move millions in the name of development. Daily life was moving toward markets while family memory still carried the revolution's scars."
+      }
+    ]
+  },
+  "roth-leaps": {
+    "testYourself": [
+      {
+        "question": "What changes when an option lasts two or three years instead of dying inside about eight months?",
+        "answer": "A long-dated contract can carry an investment opinion, a hedge, an income plan or a repair. The buyer must be right about direction and size, and no longer about speed."
+      },
+      {
+        "question": "What is the true cost of a deep-in-the-money LEAPS call used as a share surrogate?",
+        "answer": "The true cost is the time value, not the premium. The call can stand in for shares with far less capital."
+      },
+      {
+        "question": "What should be written before the order?",
+        "answer": "Thesis, structure, break-even, maximum loss, exits and the roll date. A holding can be reduced or repaired rather than simply kept or sold."
+      }
+    ]
+  },
+  "dostoevsky-crime-and-punishment": {
+    "testYourself": [
+      {
+        "question": "How does Raskolnikov reason himself into murder?",
+        "answer": "With arithmetic: one death against a hundred lives saved. The reasoning collapses when it meets a real person."
+      },
+      {
+        "question": "When does punishment begin?",
+        "answer": "Inside the criminal, long before the law arrives. Isolation from other people is its form."
+      },
+      {
+        "question": "What finally changes Raskolnikov?",
+        "answer": "Life, not theory. Redemption comes through suffering, confession and love, not through argument."
+      }
+    ],
+    "readAgainst": {
+      "slug": "camus-the-stranger",
+      "line": "Dostoevsky's murderer is destroyed by conscience and changed through suffering and confession, while Camus's Meursault feels no such guilt and is condemned less for the killing than for refusing to perform the expected emotions."
+    }
+  },
+  "ellis-less-than-zero": {
+    "testYourself": [
+      {
+        "question": "What does wealth without purpose or care produce in Clay's circle?",
+        "answer": "Numbness, not freedom. A privileged generation so numbed by money, pleasure and neglect that nothing, not even atrocity, can move them."
+      },
+      {
+        "question": "What happens when nothing is denied to people?",
+        "answer": "They come to believe they have the right to take anything, including other people. Constant stimulation turns even death and suffering into spectacle."
+      },
+      {
+        "question": "Why is watching without acting a moral choice?",
+        "answer": "Passivity makes the watcher part of what happens. The only escape the novel offers is to leave."
+      }
+    ],
+    "readAgainst": {
+      "slug": "huxley-brave-new-world",
+      "line": "Ellis shows pleasure and money producing numbness and a claimed right to take anything, while Huxley's World State uses pleasure to produce contentment and keep people from organizing for freedom."
+    }
+  },
+  "ellis-american-psycho": {
+    "testYourself": [
+      {
+        "question": "What is identity reduced to in Bateman's world?",
+        "answer": "Brands, possessions and status markers. People who define themselves by the same markers become interchangeable, to others and to themselves."
+      },
+      {
+        "question": "Why can Bateman confess without anyone noticing?",
+        "answer": "A society that sees only surfaces cannot see evil, even when it confesses. The culture is so absorbed in surfaces and status that a killer can speak openly and still go unheard."
+      },
+      {
+        "question": "What does the novel leave uncertain?",
+        "answer": "Whether the murders happen at all. There is no exit, and no punishment, from a world that does not register what is happening in it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "dostoevsky-crime-and-punishment",
+      "line": "Bateman lives in a world with no conscience left to punish him, while Raskolnikov is destroyed by his own conscience long before the law arrives."
+    }
+  },
+  "tolle-power-of-now": {
+    "testYourself": [
+      {
+        "question": "What does Tolle say you are, if you are not your mind?",
+        "answer": "The awareness that notices thought. Watching thoughts without judging them separates you from them."
+      },
+      {
+        "question": "What is the difference between clock time and psychological time?",
+        "answer": "Clock time, for practical planning, is useful. Psychological time, living in past and future, is the cause of most anxiety."
+      },
+      {
+        "question": "What is surrender, and why is it not passivity?",
+        "answer": "Peace comes from accepting the present moment. You can still leave a situation, change it or accept it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "wilson-strangers-redirect",
+      "line": "Tolle says suffering ends when a person observes thought instead of being it, while Wilson finds that introspection cannot watch unconscious processing and mostly invents a plausible story."
+    }
+  },
+  "carnegie-how-to-win-friends": {
+    "testYourself": [
+      {
+        "question": "Why does criticism fail?",
+        "answer": "People justify themselves even when plainly wrong. Criticism produces resentment, not change."
+      },
+      {
+        "question": "What is the deepest human craving Carnegie names?",
+        "answer": "To feel important and appreciated. Sincere appreciation is the strongest lever, and flattery is its counterfeit."
+      },
+      {
+        "question": "Why does Carnegie say nobody wins an argument?",
+        "answer": "The loser resents the defeat and holds the same opinion. Persuasion works by beginning in a friendly way, getting early agreement, and letting the other person feel the idea is theirs."
+      }
+    ],
+    "readAgainst": {
+      "slug": "greene-48-laws",
+      "line": "Carnegie says lasting influence comes from sincere appreciation and never winning an argument, while Greene says people who lean on honesty and good intentions lose power."
+    }
+  },
+  "lowenstein-when-genius-failed": {
+    "testYourself": [
+      {
+        "question": "What did LTCM bet on, and why did leverage matter?",
+        "answer": "That small price gaps between related securities would close. Each trade earned little, so leverage made the returns large."
+      },
+      {
+        "question": "What happens at about 25 to 1 leverage if assets fall 4 percent?",
+        "answer": "A 4 percent loss on assets wipes out the equity. Leverage turns small errors into ruin."
+      },
+      {
+        "question": "What failed in the models during the 1998 crisis?",
+        "answer": "The models assumed normal distributions and stable correlations. In a crisis both assumptions failed at once, and liquidity vanished just when a leveraged fund needed it most."
+      }
+    ]
+  },
+  "lewis-big-short": {
+    "testYourself": [
+      {
+        "question": "How were weak home loans turned into securities stamped safe?",
+        "answer": "Subprime mortgages were packed into bonds, and the riskiest slices of those bonds were packed again into new securities rated as safe."
+      },
+      {
+        "question": "Why could rating models be gamed?",
+        "answer": "The agencies were paid by the banks whose products they rated. Pay rewarded making the loans and selling the securities, not caring whether the loans were any good."
+      },
+      {
+        "question": "How did the outsiders see the crisis coming?",
+        "answer": "They opened the securities and looked at the loans inside. Being right early hurt almost as much as being wrong, because the bets cost money for years."
+      }
+    ]
+  },
+  "mayer-100-baggers": {
+    "testYourself": [
+      {
+        "question": "What two engines drive a 100-bagger's return?",
+        "answer": "Earnings growth, and a rise in the multiple the market pays for those earnings."
+      },
+      {
+        "question": "What is the central trait Mayer finds?",
+        "answer": "A high return on capital, earned again and again and reinvested over a long period. Owner-operators with large stakes in their companies outperform."
+      },
+      {
+        "question": "How far did nearly all 100-baggers fall on the way?",
+        "answer": "Nearly all fell by half or more. Most took decades, and not selling is the hard part."
+      }
+    ],
+    "readAgainst": {
+      "slug": "spitznagel-safe-haven",
+      "line": "Mayer says the hardest part of a 100-bagger is holding through deep declines, while Spitznagel says compound return depends far more on avoiding large losses than on the average return."
+    }
+  },
+  "pabrai-dhandho": {
+    "testYourself": [
+      {
+        "question": "What is the ideal Dhandho bet?",
+        "answer": "It pays well if it works and loses little if it fails. Minimize risk while maximizing return."
+      },
+      {
+        "question": "How do low risk and high uncertainty differ?",
+        "answer": "They are different, and markets confuse them. That confusion creates bargains in distressed businesses trading far below value."
+      },
+      {
+        "question": "Why does Pabrai favor copycats over innovators?",
+        "answer": "Copycats who adopt proven ideas often earn more than the innovators. Prefer existing, simple businesses to speculative new ones."
+      }
+    ],
+    "readAgainst": {
+      "slug": "thiel-zero-to-one",
+      "line": "Pabrai says copycats who adopt proven ideas often earn more than innovators, while Thiel says progress comes from making new things and that copying what works competes the profit away."
+    }
+  },
+  "stanley-millionaire-next-door": {
+    "testYourself": [
+      {
+        "question": "Why is wealth not the same as income?",
+        "answer": "Many high earners have little wealth, and many millionaires have modest incomes. The typical millionaire is a self-made business owner who lives in an ordinary house and spends little on status goods."
+      },
+      {
+        "question": "What does the wealth formula do?",
+        "answer": "It predicts expected wealth from age and income, separating prodigious accumulators from under accumulators."
+      },
+      {
+        "question": "What is economic outpatient care?",
+        "answer": "Gifts from parents to adult children that reduce the children's own accumulation. Financial independence matters more to millionaires than displaying social status."
+      }
+    ],
+    "readAgainst": {
+      "slug": "taleb-fooled",
+      "line": "Stanley treats the habits of millionaires as something that can be measured and copied, while Taleb argues that studies of the successful drop the people who behaved the same way and did not become wealthy."
+    }
+  },
+  "cassidy-dot-con": {
+    "testYourself": [
+      {
+        "question": "What did the stock market do with a real internet revolution?",
+        "answer": "It treated a real technology as a reason to abandon valuation. Stocks were priced beyond anything the businesses could justify."
+      },
+      {
+        "question": "How did stock analysts become promoters?",
+        "answer": "They were paid in effect by the investment-banking business their ratings helped win. Each participant profited if the boom continued and had little reason to stop it."
+      },
+      {
+        "question": "Who bore the losses when the bubble burst?",
+        "answer": "Ordinary investors who arrived last. Initial public offerings of companies with no profits soared on day one and pulled in more buyers."
+      }
+    ],
+    "readAgainst": {
+      "slug": "lynch-one-up",
+      "line": "Cassidy shows ordinary investors pulled last into stocks priced beyond anything the businesses could justify, while Lynch argues that an amateur who studies companies can notice promising stocks before professionals do."
+    }
+  },
+  "paul-losing-a-million": {
+    "testYourself": [
+      {
+        "question": "Why does copying winners teach little?",
+        "answer": "Winners made money in conflicting ways. Losers share a short list of causes, so the useful study is losing."
+      },
+      {
+        "question": "What two kinds of loss does Paul separate?",
+        "answer": "Money lost is an external, objective loss, while self-esteem lost is an internal, subjective one. Mixing them is ruinous."
+      },
+      {
+        "question": "What happens when a trader treats a position as a score of intelligence?",
+        "answer": "The trader takes profits early and holds losers too long. Write the plan in advance: what you will do, and when you will get out."
+      }
+    ],
+    "readAgainst": {
+      "slug": "schwager-market-wizards",
+      "line": "Paul says copying winners teaches little because winners made money in conflicting ways, while Schwager interviews exceptional traders and treats their shared habits as the useful thing to copy."
+    }
+  },
+  "stevenson-trading-game": {
+    "testYourself": [
+      {
+        "question": "What skill does a trading desk pay for?",
+        "answer": "Guessing where prices will go. It does not pay for understanding or improving the economy."
+      },
+      {
+        "question": "Why did Stevenson bet that interest rates would stay low after 2008?",
+        "answer": "His case was that inequality drains demand, because money piled up among the rich is saved and put into assets rather than spent. The useful signals came from watching ordinary life, not from economic theory."
+      },
+      {
+        "question": "What remedy does Stevenson argue for?",
+        "answer": "Inequality, in his view, is the central economic problem, and a wealth tax is the remedy. He decided that the system paying him was the problem."
+      }
+    ]
+  },
+  "hurst-generation-desperation": {
+    "testYourself": [
+      {
+        "question": "Why can a lottery-like bet feel more rational than saving?",
+        "answer": "For a generation with little security and little prospect of building wealth the slow way, a long-shot bet can feel like the only path to security."
+      },
+      {
+        "question": "What did early success lead Hurst to do?",
+        "answer": "Borrow to bet bigger, turning a loss of winnings into real debt. Options on a few stocks can multiply a small stake quickly and lose it just as quickly."
+      },
+      {
+        "question": "What does Hurst call desperation capitalism?",
+        "answer": "The pursuit of money as the only escape from insecurity. He turned small savings into $1.2 million through risky options trades, then lost it all."
+      }
+    ],
+    "readAgainst": {
+      "slug": "stanley-millionaire-next-door",
+      "line": "Hurst shows a generation treating lottery-like market bets as more rational than saving, while Stanley shows most millionaires accumulating wealth by living well below their means."
+    }
+  },
+  "einhorn-fooling-some": {
+    "testYourself": [
+      {
+        "question": "What did Einhorn argue Allied Capital was doing?",
+        "answer": "Carrying troubled investments at inflated values instead of marking them down. Business Loan Express, a subsidiary, made fraudulent loans guaranteed by a government agency."
+      },
+      {
+        "question": "What happened when he said so in public?",
+        "answer": "The company attacked him, and regulators investigated him rather than the company. Allied obtained his phone records through a private investigator's pretexting."
+      },
+      {
+        "question": "How does the system treat short sellers who expose fraud?",
+        "answer": "As villains. An investor who exposes the problem by selling short should expect to be attacked, investigated and ignored long before he is proved right."
+      }
+    ]
+  },
+  "david-pharmagellan": {
+    "testYourself": [
+      {
+        "question": "Why does a forecast earn its keep?",
+        "answer": "It forces the builders to state assumptions and let others challenge them. An early-stage drug is worth whatever a chain of uncertain inputs says it is worth."
+      },
+      {
+        "question": "What does revenue split into?",
+        "answer": "Patient population, adherence, price, market share, launch curve and loss of exclusivity. Each input should be pinned to published evidence on how drugs have actually performed."
+      },
+      {
+        "question": "What does valuation do to future cash flows?",
+        "answer": "It haircuts them for the chance the drug fails and for the time value of money. New drugs take years to reach peak sales, and the launch curve changes an asset's value a great deal."
+      }
+    ]
+  },
+  "dalio-principles": {
+    "testYourself": [
+      {
+        "question": "What is Pain + Reflection = Progress?",
+        "answer": "Mistakes teach the most, but only the ones you are willing to look at. A rule on paper can be tested and fixed; a hunch cannot."
+      },
+      {
+        "question": "What are the five steps, in order?",
+        "answer": "Set goals, spot problems, diagnose them, design a fix, push it through. Skipping a step hides the real problem."
+      },
+      {
+        "question": "How does an idea meritocracy weight a person's vote?",
+        "answer": "By believability, meaning as much as their record has earned. Radical transparency lets everyone see the truth, and the best idea wins."
+      }
+    ],
+    "readAgainst": {
+      "slug": "horowitz-hard-thing",
+      "line": "Dalio says a company can be run as a machine where written rules and the best idea win, while Horowitz says no formula gets a company through a crisis and the hardest problems have no clean answers."
+    }
+  },
+  "godin-tribes": {
+    "testYourself": [
+      {
+        "question": "What is a tribe?",
+        "answer": "A group of people connected to one another, to a leader and to an idea. The internet made tribes easy to form, so access and permission are no longer what is scarce."
+      },
+      {
+        "question": "How does leadership differ from management?",
+        "answer": "Management handles resources to get known work done. Leadership creates change."
+      },
+      {
+        "question": "Why do most people who could lead not lead?",
+        "answer": "Fear of criticism, not a lack of skill or permission. Tribes are led by heretics, the people who challenge the accepted way of doing things."
+      }
+    ]
+  },
+  "hao-empire-of-ai": {
+    "testYourself": [
+      {
+        "question": "In what sense does Hao say AI companies work like empires?",
+        "answer": "In structure, not just by metaphor: they seize resources, exploit labor and monopolize knowledge. They excuse it with a quasi-religious belief that artificial general intelligence is coming."
+      },
+      {
+        "question": "What happened to OpenAI's founding purpose?",
+        "answer": "It was founded as an open, nonprofit counterweight to the big technology companies. The need for money turned it into one of them."
+      },
+      {
+        "question": "Where do the costs of scale land?",
+        "answer": "Far from Silicon Valley, on data labelers in Kenya and on towns in Chile facing data centers. The bill for data, labor and computing power is mostly paid by someone else."
+      }
+    ],
+    "readAgainst": {
+      "slug": "thiel-zero-to-one",
+      "line": "Hao treats the monopoly and resource grab of leading AI companies as an empire paid for by other people, while Thiel treats monopoly as the condition under which a company that makes something new gets paid."
+    }
+  },
+  "wynn-williams-careless-people": {
+    "testYourself": [
+      {
+        "question": "What did Facebook do in pursuit of China, in the author's account?",
+        "answer": "It spent years trying to get into China and built censorship tools for its government along the way."
+      },
+      {
+        "question": "What failed in Myanmar?",
+        "answer": "The company failed to moderate hate speech that fed violence against the Rohingya. A company with global reach can change politics and human rights in countries its leaders barely understand."
+      },
+      {
+        "question": "Why was the culture at the top careless, in her account?",
+        "answer": "Other people paid for its mistakes. The culture was insular, entitled and indifferent."
+      }
+    ]
+  },
+  "ridge-any-dumb-ass": {
+    "testYourself": [
+      {
+        "question": "What does Ridge use instead of the word failure?",
+        "answer": "Learning moment: an outcome, good or bad, that gets shared so everyone benefits. Fear stops people from learning."
+      },
+      {
+        "question": "What are the most useful words a leader can say?",
+        "answer": "\"I don't know.\" Running a company well does not take genius; it takes a culture where people can admit what they don't know."
+      },
+      {
+        "question": "Why rank the company's values in order?",
+        "answer": "So people know which one wins when two collide. Managers should coach people toward success, not sit in judgment and grade them."
+      }
+    ],
+    "readAgainst": {
+      "slug": "horowitz-hard-thing",
+      "line": "Ridge says the leader's job is to build a culture and coach people instead of commanding them, while Horowitz says a company facing a threat to its existence needs a wartime CEO who behaves very differently."
+    }
+  },
+  "wilson-god-and-larry-ellison": {
+    "testYourself": [
+      {
+        "question": "What database idea did Ellison build Oracle on?",
+        "answer": "A database idea that IBM researchers had published and IBM was slow to sell. Oracle's early success came from aggressive selling, often of features nobody had built yet."
+      },
+      {
+        "question": "What produced the 1990 accounting crisis?",
+        "answer": "The same sales culture: revenue was booked before it was earned. The company survived because it brought in managers who imposed the financial discipline Ellison had not."
+      },
+      {
+        "question": "What does a company built around one personality get?",
+        "answer": "That personality's strengths and its flaws, and it cannot order one without the other. A founder's myth can shape a company as much as its products do."
+      }
+    ]
+  },
+  "gallagher-turn-down-a-billion": {
+    "testYourself": [
+      {
+        "question": "Why were incumbents badly placed to see demand for disappearing messages?",
+        "answer": "Sharing that disappears was a new behavior, and incumbents built on permanent posts were badly placed to see it. Teenagers can show where a market is going before the numbers do."
+      },
+      {
+        "question": "What two things does turning down a huge offer take?",
+        "answer": "A belief that the company is worth more alone, and the control to act on it. Spiegel refused to sell when Facebook offered billions."
+      },
+      {
+        "question": "What happens to a company that wins on product alone?",
+        "answer": "Features can be copied. A company that wins on product alone has to keep inventing."
+      }
+    ]
+  },
+  "gladwell-revenge-tipping-point": {
+    "testYourself": [
+      {
+        "question": "What drives epidemics of behavior?",
+        "answer": "A very small number of superspreaders. Social epidemics are shaped by forces that can be identified and managed."
+      },
+      {
+        "question": "What is an overstory?",
+        "answer": "The shared narrative of a place and time, which shapes what people do beneath it. A change in a culture's story can open a new path."
+      },
+      {
+        "question": "What is the magic third?",
+        "answer": "A threshold, around one-third, at which the mix of groups inside a community changes how its members behave. Institutions practice social engineering by deliberately controlling those proportions."
+      }
+    ]
+  },
+  "hawking-brief-history": {
+    "testYourself": [
+      {
+        "question": "What is gravity, in the picture Hawking gives?",
+        "answer": "Matter and energy bend space and time, and that bending is gravity. Space and time are not a fixed stage."
+      },
+      {
+        "question": "Why are black holes not completely black?",
+        "answer": "Quantum effects make them radiate, shrink and slowly evaporate."
+      },
+      {
+        "question": "What does the no-boundary proposal say about a beginning?",
+        "answer": "The universe may have no boundary or edge in time, in which case it needed no special beginning. A complete unified theory of general relativity and quantum mechanics is still the goal, and nobody has it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "laughlin-different-universe",
+      "line": "Hawking says the unfinished job of science is to merge general relativity and quantum mechanics into one theory of how the universe began, while Laughlin argues that everyday laws emerge from organization and that breaking things into smaller pieces is often the wrong way to learn how they work."
+    }
+  },
+  "leibniz-monadology": {
+    "testYourself": [
+      {
+        "question": "What are monads?",
+        "answer": "Simple indivisible substances, the true elements of reality. Whatever is composite must be made of simple things without parts."
+      },
+      {
+        "question": "Do monads act on one another?",
+        "answer": "No. Each monad changes only from within, and God coordinates all of them in advance so each mirrors the whole universe from its own point of view."
+      },
+      {
+        "question": "What two principles does all reasoning rest on?",
+        "answer": "Contradiction, and sufficient reason: nothing happens without a reason why it is so and not otherwise. Of all the worlds God could have created, this one is the best."
+      }
+    ],
+    "readAgainst": {
+      "slug": "hawking-brief-history",
+      "line": "Leibniz explains the universe as monads coordinated by God in the best of all possible worlds, while Hawking seeks a physical theory that can account for how the universe began without a special beginning."
+    }
+  },
+  "saad-consuming-instinct": {
+    "testYourself": [
+      {
+        "question": "What four Darwinian drives does consumption follow?",
+        "answer": "Survival, reproduction, care for kin and cooperation with friends. Consumer behavior that looks arbitrary or purely cultural follows those drives."
+      },
+      {
+        "question": "Why do people buy luxury goods, on Saad's account?",
+        "answer": "Much consumption is mating display. Luxury goods signal status and resources to potential partners and rivals."
+      },
+      {
+        "question": "Why does Saad reject the blank slate?",
+        "answer": "Marketing and social science that treat the mind as a blank slate miss the biology that drives choices. Tastes that served survival in scarcity persist in abundance."
+      }
+    ]
+  },
+  "laughlin-crime-of-reason": {
+    "testYourself": [
+      {
+        "question": "What is happening to the most valuable information?",
+        "answer": "It is increasingly private property or a state secret. Learning and reasoning about certain subjects, even independently, is becoming dangerous or illegal."
+      },
+      {
+        "question": "What can patents now cover besides inventions?",
+        "answer": "Sales techniques, hiring strategies and gene sequences. Information is often labeled technical so that it can be locked away, rather than locked away because it is technical."
+      },
+      {
+        "question": "What dark age does Laughlin warn of?",
+        "answer": "A new dark age in which useful knowledge belongs to a few. An innocent insight, reached independently, can infringe a patent or threaten national security."
+      }
+    ],
+    "readAgainst": {
+      "slug": "thiel-zero-to-one",
+      "line": "Laughlin warns that locking knowledge away as property or secrets could produce a new dark age, while Thiel treats secrets and proprietary technology as the foundation of a company that escapes competition."
+    }
+  },
+  "mukherjee-emperor-of-all-maladies": {
+    "testYourself": [
+      {
+        "question": "Why did cancer become a leading killer?",
+        "answer": "People stopped dying of other things first. Cancer is as old as recorded medicine, and it is many diseases built from the same machinery that lets normal cells grow."
+      },
+      {
+        "question": "What did randomized trials settle that authority could not?",
+        "answer": "Some of the most respected treatments failed them. For decades treatment meant more tissue cut out and more poison put in, often with no proof that more was better."
+      },
+      {
+        "question": "What has saved more lives than many treatments?",
+        "answer": "Preventing cancer, above all by ending smoking. Once researchers knew which gene was broken, they could build drugs aimed at it."
+      }
+    ],
+    "readAgainst": {
+      "slug": "imber-genius-on-the-edge",
+      "line": "Mukherjee argues that progress came when doctors stopped betting patients on more radical treatment and started testing what worked, while Imber's Halsted built modern surgery around slow, radical operations whose cancer procedure later saved no more lives than smaller surgery."
+    }
+  },
+  "imber-genius-on-the-edge": {
+    "testYourself": [
+      {
+        "question": "What did Halsted's 1884 cocaine experiments produce?",
+        "answer": "He tested cocaine as an anesthetic on himself and his assistants. He came out a pioneer of local anesthesia and an addict."
+      },
+      {
+        "question": "What did the treatment for cocaine do?",
+        "answer": "The treatment was morphine. It swapped one dependence for another that lasted the rest of his life."
+      },
+      {
+        "question": "What happened to the radical mastectomy?",
+        "answer": "It was standard for most of a century before trials showed it saved no more lives than smaller surgery. Colleagues knew of the addiction and kept quiet until Osler's private history was published in 1969."
+      }
+    ],
+    "readAgainst": {
+      "slug": "mukherjee-emperor-of-all-maladies",
+      "line": "Imber credits Halsted with building modern American surgery and the residency, while Mukherjee treats radical surgery as one of the bold theories patients were bet on before trials showed that more was not better."
+    }
+  },
+  "wilson-brain-on-porn": {
+    "testYourself": [
+      {
+        "question": "What changed with internet pornography?",
+        "answer": "Supply: novelty used to run out, and now the next video is one click away. Online pornography acts as a supernormal stimulus, an exaggerated copy of a natural reward that can beat the real thing."
+      },
+      {
+        "question": "What does dopamine drive, and why does endless novelty matter?",
+        "answer": "Dopamine drives the pursuit of novelty, so an endless supply can push the reward system into patterns that resemble addiction. Heavy users can need more extreme material to feel the same arousal."
+      },
+      {
+        "question": "How strong is the scientific case?",
+        "answer": "Contested. Some brain-imaging studies find differences in heavy users, but they are small and correlational, and major diagnostic manuals do not recognize pornography addiction as such."
+      }
+    ],
+    "readAgainst": {
+      "slug": "crowley-diary-of-a-drug-fiend",
+      "line": "Wilson treats heavy pornography use as a reward system hijacked by supernormal stimuli, while Crowley's novel argues that addiction is a symptom of a life without direction and that the cure is will, not prohibition."
+    }
+  },
+  "sun-tzu-art-of-war": {
+    "testYourself": [
+      {
+        "question": "What is the highest win?",
+        "answer": "Beating the enemy without a fight, by wrecking their plans and alliances first. Do not start a war until you have scored, in advance, who is actually likely to win."
+      },
+      {
+        "question": "What does all warfare run on?",
+        "answer": "Deception. Skip strength, hit weakness, and change shape with the ground the way water does."
+      },
+      {
+        "question": "Why does a long war ruin even the side that wins?",
+        "answer": "Long wars bankrupt the state. Speed and thrift beat brilliance that drags, and passion is a tax on judgment."
+      }
+    ],
+    "readAgainst": {
+      "slug": "schelling-strategy-of-conflict",
+      "line": "Sun Tzu treats war as calculation to win, including deception and striking weakness, while Schelling treats most conflict as bargaining among parties who share an interest in avoiding mutual damage."
+    }
+  },
+  "rosa-smart-money": {
+    "testYourself": [
+      {
+        "question": "What is the US-China fight, in Rosa's account?",
+        "answer": "A new cold war fought through finance and tech more than tanks. Central bank digital currencies are weapons in it."
+      },
+      {
+        "question": "Why does China's digital yuan matter beyond domestic surveillance?",
+        "answer": "As a way to peel the developing world off the dollar. Western panic fixated on surveillance and missed the larger play of trade without the dollar."
+      },
+      {
+        "question": "Why is doing nothing still a choice?",
+        "answer": "Who clears the trade owns more power than who prints the speech. Doing nothing usually means inheriting someone else's architecture."
+      }
+    ]
+  },
+  "baker-how-to-rule-the-world": {
+    "testYourself": [
+      {
+        "question": "How does Stanford treat students, on Baker's account?",
+        "answer": "Less like a school than like a business that picks and trains a thin slice of students for Silicon Valley power. A small set gets early capital, invitations and investor attention."
+      },
+      {
+        "question": "How do institutions answer internal criticism?",
+        "answer": "With denial and lawyers first, then a controlled investigation. The same machine that recruits undergraduates into venture circles also shields people already inside."
+      },
+      {
+        "question": "What did losing the presidency not cut off?",
+        "answer": "Capital. After resigning, the former president still raised roughly a billion for a new company, which tells you what the office was and was not protecting."
+      }
+    ]
+  },
+  "ang-chinas-gilded-age": {
+    "testYourself": [
+      {
+        "question": "What four types of corruption does Ang's 2 by 2 produce?",
+        "answer": "Petty theft, grand theft, speed money and access money. Theft versus exchange is crossed with non-elite versus elite."
+      },
+      {
+        "question": "How does access money act like steroids?",
+        "answer": "It can spur investment while breeding distortions, financial risk and inequality. Theft is toxic; speed money is a costly painkiller."
+      },
+      {
+        "question": "How are rank-and-file Chinese bureaucrats paid?",
+        "answer": "On a dual track: fixed national salary plus local allowances and agency fee perks. That creates a golden-goose reason to grow the tax base."
+      }
+    ]
+  },
+  "proctor-nazi-war-on-cancer": {
+    "testYourself": [
+      {
+        "question": "What early evidence did German scientists produce under the Nazis?",
+        "answer": "Early, strong evidence linking smoking to lung cancer. The regime also ran the era's most forceful anti-smoking campaign."
+      },
+      {
+        "question": "What workplace cause of cancer did Nazi health authorities recognize?",
+        "answer": "Asbestos, among others. Officials also promoted whole-grain bread and opposed food dyes and pesticides they suspected of causing cancer."
+      },
+      {
+        "question": "What larger claim does Proctor draw from those campaigns?",
+        "answer": "Good science is no guarantee of good politics or morals. Those achievements grew from the same vision of a pure, healthy racial body that drove the regime's crimes."
+      }
+    ]
+  },
+  "proctor-racial-hygiene": {
+    "testYourself": [
+      {
+        "question": "Did Nazi racial policy arrive as a sudden imposition from outside medicine?",
+        "answer": "No. Physicians and biologists built racial hygiene before the Nazis took power, and the regime adopted an existing research program."
+      },
+      {
+        "question": "Who decided who would be sterilized under the 1933 law?",
+        "answer": "Genetic Health Courts. Medical authorities wrote and executed the law."
+      },
+      {
+        "question": "How many died in the 1939 euthanasia program in Germany before public protest stopped the official program in 1941?",
+        "answer": "Roughly 100,000 patients in mental institutions, killed under medical supervision. Earlier eugenic statutes sterilized; the German continuum moved from sterilization into killing."
+      }
+    ]
+  },
+  "talese-thy-neighbors-wife": {
+    "testYourself": [
+      {
+        "question": "When did the sexual revolution start, in Talese's account?",
+        "answer": "In private lives after the Second World War, well before the 1960s. Ordinary people testing law, marriage and desire drove that change as much as famous publishers and activists did."
+      },
+      {
+        "question": "What did Playboy do?",
+        "answer": "Magazines and entrepreneurs turned sex into a mass-market product, and Playboy was the most influential. Obscenity law and public morality moved slowly and lagged behind private behavior."
+      },
+      {
+        "question": "What did open marriage and communal experiments test?",
+        "answer": "Whether sex could be split from possession and jealousy. Total immersion can show a reporter what interviews hide, and it also compromises the observer."
+      }
+    ],
+    "readAgainst": {
+      "slug": "deida-superior-man",
+      "line": "Talese describes Americans testing open marriage and trying to split sex from possession, while Deida says attraction depends on polarity and a man's purpose held above the relationship."
+    }
+  },
+  "talese-honor-thy-father": {
+    "testYourself": [
+      {
+        "question": "What started the Banana War of 1964 to 1969?",
+        "answer": "Joseph Bonanno elevated his son Bill, not an attack from outsiders. The family was less a mythic criminal empire than a father-son relationship under pressure."
+      },
+      {
+        "question": "Why did Bill's ordinary surface fail to hold?",
+        "answer": "His life looked ordinary: University of Arizona, ROTC, American habits. The inheritance made ordinary life impossible."
+      },
+      {
+        "question": "What does Talese say the Mafia was not?",
+        "answer": "Not uniquely Italian: in his closing argument it was one immigrant gang among others, and others would follow. Loyalty and betrayal are the same story told from opposite chairs."
+      }
+    ]
+  },
+  "jorgenson-naval": {
+    "testYourself": [
+      {
+        "question": "What is wealth, as distinct from money or status?",
+        "answer": "Assets that earn while you sleep. Seek wealth rather than money or status."
+      },
+      {
+        "question": "What is specific knowledge?",
+        "answer": "Skills that come from your own interests and cannot easily be taught or replaced. Code and media let one person's work reach millions without anyone's permission."
+      },
+      {
+        "question": "How is happiness treated?",
+        "answer": "As a skill that can be learned, largely by wanting less. Each desire is a source of unhappiness until it is met."
+      }
+    ],
+    "readAgainst": {
+      "slug": "stanley-millionaire-next-door",
+      "line": "Naval treats wealth as owning assets multiplied by leverage such as code, media and capital, while Stanley treats wealth as living well below income and accumulating slowly."
+    }
+  },
+  "itzler-living-with-a-seal": {
+    "testYourself": [
+      {
+        "question": "What holds most people inside their real limits?",
+        "answer": "Comfort and routine. A successful life can sit on autopilot far inside what a person can actually do."
+      },
+      {
+        "question": "What is the 40 percent rule?",
+        "answer": "When you feel completely spent, you have used only a fraction of what you have, about 40 percent. The mind gives up before the body does."
+      },
+      {
+        "question": "Why do hard tasks done daily carry over?",
+        "answer": "Hard, unpleasant tasks done daily build a tolerance for difficulty that carries over into the rest of life. An outside enforcer can push you past the limits you would set for yourself."
+      }
+    ],
+    "readAgainst": {
+      "slug": "hallowell-crazybusy",
+      "line": "Itzler says most people live far inside their limits and should do hard, unpleasant things every day, while Hallowell says recovery from overload depends on dropping commitments and protecting calm focus."
+    }
+  },
+  "gospel-of-thomas": {
+    "testYourself": [
+      {
+        "question": "What do the sayings themselves offer?",
+        "answer": "The path: whoever finds their interpretation will not experience death. Salvation comes from understanding, not from belief in events or obedience to rules."
+      },
+      {
+        "question": "Where is the kingdom?",
+        "answer": "Already present, within people and spread throughout the world. It is inside you and outside you, already present but unseen."
+      },
+      {
+        "question": "What happens if what is within a person is not brought forth?",
+        "answer": "It destroys them. Self-knowledge is the beginning of spiritual life, and not knowing oneself is a kind of poverty."
+      }
+    ],
+    "readAgainst": {
+      "slug": "stevenson-jekyll-and-hyde",
+      "line": "Thomas says wholeness comes from knowing yourself and bringing forth what is within, while Jekyll tries to split his nature in two and finds that the hidden side takes over."
+    }
+  },
+  "stevenson-jekyll-and-hyde": {
+    "testYourself": [
+      {
+        "question": "What does pretending that a person contains only good impulses do?",
+        "answer": "It does not remove the evil but hides it. Every person contains both good and evil impulses."
+      },
+      {
+        "question": "What happens when one part of the self can sin without the other bearing the consequences?",
+        "answer": "The fantasy ends in the bad side taking over. Indulged impulses grow stronger with use."
+      },
+      {
+        "question": "Why does a whole social circle keep some secrets?",
+        "answer": "It prefers not to look. Respectability can be a mask, and a reputation for virtue gives the wish for concealment a strong motive."
+      }
+    ],
+    "readAgainst": {
+      "slug": "gospel-of-thomas",
+      "line": "Jekyll tries to divide his nature so one part can sin without the other bearing the cost, while Thomas says what is within a person must be brought forth or it destroys them."
+    }
+  },
+  "camus-the-stranger": {
+    "testYourself": [
+      {
+        "question": "What is the absurd, in Camus's use?",
+        "answer": "The clash between our demand for meaning and the world's silence. Life has no meaning given from outside it."
+      },
+      {
+        "question": "Why is Meursault treated as a threat?",
+        "answer": "He refuses to perform expected feelings on cue. A person who refuses to perform is treated as a threat, whatever else they have done."
+      },
+      {
+        "question": "What do institutions judge people by?",
+        "answer": "The story they can tell about them, not by the facts. Honesty about one's feelings can coexist with moral blindness."
+      }
+    ],
+    "readAgainst": {
+      "slug": "dostoevsky-crime-and-punishment",
+      "line": "Meursault refuses to pretend that life has a meaning it does not have and feels no guilt of the kind that destroys Raskolnikov, while Dostoevsky's murderer is changed through suffering, confession and love."
+    }
+  },
+  "crowley-diary-of-a-drug-fiend": {
+    "testYourself": [
+      {
+        "question": "What do drugs promise, and what do they deliver?",
+        "answer": "A heightened life, and its opposite. Addiction feeds on a life without purpose, and the drug fills the place of a missing aim."
+      },
+      {
+        "question": "Why does prohibition fail as a cure?",
+        "answer": "It cuts the supply but does not cure the craving. It drives users into squalor and crime."
+      },
+      {
+        "question": "What is the cure the novel argues for?",
+        "answer": "Discovering one's true will, the work a person is meant to do. Mastery of a drug, rather than abstinence imposed from outside, is the goal."
+      }
+    ],
+    "readAgainst": {
+      "slug": "wilson-brain-on-porn",
+      "line": "Crowley's novel argues that addiction is a life without direction and that the cure is will, while Wilson argues that supernormal stimuli can hijack a reward system evolved for scarcity."
+    }
+  },
+  "aesop-fables": {
+    "testYourself": [
+      {
+        "question": "What beats talent and short-term pleasure in the fables?",
+        "answer": "Steady effort and foresight. The tortoise's pace is the standing example."
+      },
+      {
+        "question": "What happens to a liar?",
+        "answer": "A liar loses the power to be believed, even when telling the truth. The boy who cried wolf is the case."
+      },
+      {
+        "question": "What does the north wind and the sun show about persuasion?",
+        "answer": "Persuasion achieves what force cannot. The wind fails to strip the cloak; the sun succeeds."
+      }
+    ]
+  },
+  "doyle-sherlock-holmes": {
+    "testYourself": [
+      {
+        "question": "What is worth storing in the brain attic?",
+        "answer": "Knowledge is worth storing only if it is useful. A mind cluttered with facts works worse."
+      },
+      {
+        "question": "What remains after the impossible is eliminated?",
+        "answer": "Whatever remains, however improbable, must be the truth. Careful observation of small details reveals what others overlook."
+      },
+      {
+        "question": "What happens to a mind built for problems when it has none?",
+        "answer": "It suffers. A mind that lives only for problems rebels at stagnation."
+      }
+    ]
+  },
+  "laughlin-different-universe": {
+    "testYourself": [
+      {
+        "question": "What does \"more is different\" mean?",
+        "answer": "Each level of complexity brings new laws that are not just the sum of the level below. Once particles organize, the large-scale rules become exact and stop depending on the small-scale details."
+      },
+      {
+        "question": "What is a protectorate?",
+        "answer": "A domain whose behavior is set by an organizing principle and sealed off from the atomic chaos underneath. Measuring the speed of sound does not reveal the atomic potential."
+      },
+      {
+        "question": "Why does deriving large-scale law from a deeper theory often fail?",
+        "answer": "The large-scale law is protected from the details you are deriving it from. Laughlin argues that the hunt for one final theory misreads what science at human scale actually uses."
+      }
+    ],
+    "readAgainst": {
+      "slug": "hawking-brief-history",
+      "line": "Laughlin argues that everyday laws emerge from organization and that the hunt for one final theory misreads science at human scale, while Hawking says the unfinished job is to merge the fundamental theories into one account of the universe."
+    }
+  },
+  "hallowell-crazybusy": {
+    "testYourself": [
+      {
+        "question": "What is the difference between F-state and C-state?",
+        "answer": "F-state is frantic, frenzied, forgetful, frustrated and furious, the feel of overload. C-state is calm, clear, concentrated, curious and courteous, what attention needs."
+      },
+      {
+        "question": "How does attention deficit trait differ from ADHD?",
+        "answer": "It is produced by the environment and lifts when load drops. Lifelong ADHD does not."
+      },
+      {
+        "question": "What is the treatment for overload?",
+        "answer": "Dropping commitments and protecting calm focus, not squeezing more out of the same overcrowded schedule. Multitasking is costly switching, and tools that shorten tasks also raise the number of tasks."
+      }
+    ],
+    "readAgainst": {
+      "slug": "itzler-living-with-a-seal",
+      "line": "Hallowell says recovery from overload depends on dropping commitments and protecting calm focus, while Itzler says most people live far inside their limits and should do hard, unpleasant things every day."
+    }
+  },
+  "turner-diaries": {
+    "testYourself": [
+      {
+        "question": "What does the diary form do to each atrocity?",
+        "answer": "It creates intimacy and makes each atrocity read as reluctant necessity rather than as propaganda. A recovered journal pretends to be evidence rather than persuasion."
+      },
+      {
+        "question": "How does violence climb in the plot?",
+        "answer": "In stages, from sabotage to mass public killings to thermonuclear war. Each government response is used to prove the System's evil and to justify harsher tactics."
+      },
+      {
+        "question": "How did the novel influence real violence?",
+        "answer": "The Order's 1980s campaign and Timothy McVeigh's Oklahoma City bombing both drew on the text. Influence here is selection and coordination of a small cohort already primed by grievance, not mass persuasion."
+      }
+    ],
+    "readAgainst": {
+      "slug": "proctor-racial-hygiene",
+      "line": "The Turner Diaries sanctifies escalating racial violence as reluctant necessity and heroic duty, while Racial Hygiene shows how a racial state used medicine to make sterilization and killing look like professional policy."
+    }
+  },
+  "peterson-12-rules": {
+    "testYourself": [
+      {
+        "question": "Where does health require a person to stand?",
+        "answer": "On the border between order, the known and hierarchical, and chaos, the unknown and dangerous. A bearable life is built by voluntarily ordering one's own conduct there."
+      },
+      {
+        "question": "What comes before credible criticism of the world?",
+        "answer": "Set your own house in order before attributing suffering to the world. Local competence comes before reforming everything else."
+      },
+      {
+        "question": "Where does meaning come from?",
+        "answer": "From shouldering a worthwhile burden. Happiness is a side effect and cannot be steered directly."
+      }
+    ],
+    "readAgainst": {
+      "slug": "tolle-power-of-now",
+      "line": "Peterson says a bearable life requires responsibility, truth and meaningful sacrifice, while Tolle says suffering ends by becoming present and observing thought rather than identifying with the mind."
+    }
+  },
+  "isaacson-elon-musk": {
+    "testYourself": [
+      {
+        "question": "What does first-principles reasoning require of a requirement?",
+        "answer": "Trace every requirement to a named person and a physical constraint, and delete whatever fails the test. The algorithm is question, delete, simplify, accelerate, then automate, in that order."
+      },
+      {
+        "question": "Why do Musk's companies keep nearly dying?",
+        "answer": "He puts the remaining cash on a single engineering bet. The temperament that enforces the method also produces punishing crises and high attrition."
+      },
+      {
+        "question": "What is demon mode?",
+        "answer": "Isaacson's name for the stretches of personal attack, humiliation of staff and contempt for empathy that arrive with crash deadlines. Isaacson records it side by side with the industrial results as parts of one man."
+      }
+    ]
+  }
+}
