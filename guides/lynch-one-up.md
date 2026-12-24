@@ -58,8 +58,10 @@ He offers the sketch half in jest. The serious claim is that nobody can predict 
 
 ## Limits
 
-- Lynch has said more than once that readers misread him. In the 2000 edition's introduction he wrote that he does not advise buying stock in a favorite store just because you like shopping there, and in a later interview he said he never told people to buy a company's stock because they liked its coffee.
-- His results are hard to copy. Lynch told *Barron's* in 1990 that most investors would be better off in an index fund. Later Magellan managers did not match him: under Robert Stansky, from 1996 to 2005, the fund failed to match its benchmark.
+- Proximity is a lead, not an edge. Noticing L'eggs, Taco Bell or Dunkin' Donuts tells you a product is selling. It does not tell you the stock is cheap, the growth will last, or the price already assumes that success.
+- The six buckets work only if the classification stays current. A fast grower becomes a stalwart. A cyclical at the top of the cycle can look like a grower. The sell rule fails when the company has quietly changed buckets.
+- Putting the price-earnings ratio near the growth rate is a rule of thumb. It ignores debt, dilution and growth bought with acquisitions. A multiple that matches last year's growth can still be expensive if that growth was rented.
+- The Magellan record was Lynch's, with Fidelity's staff and a market that still held many neglected small companies. Under Robert Stansky, from 1996 to 2005, the fund failed to match its benchmark. Lynch told *Barron's* in 1990 that most investors would be better off in an index fund.
 
 ## Related
 

@@ -65,9 +65,10 @@ Both cases also show the terms can move. The switch to air cooling and the redes
 
 ## Limits
 
-- One of the water figures was badly wrong. The researcher Andy Masley showed that the book overstated a planned data center's water use relative to the town of Cerrillos by a factor of about 1,000, and Hao acknowledged the error. Masley and other critics argue that the book's whole case on water is weaker than it looks.
-- The empire framing gets stretched. Critics argue that the analogy to colonial empires is sometimes forced, since an AI company is not a state, and that the labor chapters lean on moving individual stories selected to fit it.
-- OpenAI did not cooperate, and it shows in the sourcing. The portrait of Altman is darker than in other accounts published at the same time, and much of it rests on people hostile to him.
+- One water figure was badly wrong. The book overstated a planned data center's water use relative to Cerrillos by a factor of about 1,000, and Hao acknowledged the error. A chapter that leans on a number that far off is weaker than it sounds.
+- The empire analogy is structural and sometimes forced. An AI company is not a state. Taking data, labor, land, energy and water from people with little leverage is a real cost pattern. Calling the firm a colonial empire can stretch the comparison.
+- OpenAI declined to cooperate. Hao worked around that with more than 300 interviews. The portrait of Altman is darker than other accounts from the same period, and much of it rests on people hostile to him. Hostility can still select for the worst version.
+- Individual labor stories carry the moral weight, including Mophat Okinyi in Kenya and labelers in Venezuela. A selected story shows that harm happened. It does not show how typical that harm is across the labeling industry.
 
 ## Related
 

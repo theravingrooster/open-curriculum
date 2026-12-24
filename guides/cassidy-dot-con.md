@@ -55,9 +55,10 @@ In a bust, survivors are companies with real revenues and the capital to wait. J
 
 ## Limits
 
-- It adds little new reporting. Reviewers noted that much of the book retells stories already told in the press, and one found it never quite identifies the con of its title.
-- Its framing benefits from hindsight. The internet did transform the economy, and some boom-era companies, such as Amazon, became enormously valuable, so not every high price of the period was a delusion.
-- When the bubble began is disputed. Some economic research suggests the stock market as a whole was not clearly overvalued until about 1998, later than narratives that date the mania from Netscape in 1995.
+- Much of the book retells stories already in the press: Netscape's first day, Meeker, Blodget, theGlobe.com, Greenspan. The value is the incentive map of who was paid to keep the boom going. It is not a body of new reporting.
+- The title promises a con. The boom was a bubble sustained by aligned incentives. Entrepreneurs, venture capitalists, banks, analysts and journalists were paid if the story continued. That is a mania with beneficiaries. It is not the same as a coordinated fraud.
+- Hindsight makes every high price look like a delusion. The internet did transform the economy, and some boom-era companies, such as Amazon, became enormously valuable. Not every high price of the period was empty.
+- Dating the mania from Netscape in 1995 is a narrative choice. On some measures the stock market as a whole was not clearly overvalued until about 1998. If the broad market was not yet a bubble then, the early chapters describe a sector mania more than a market-wide one.
 
 ## Related
 

@@ -53,9 +53,10 @@ His participation became part of the story around the book. Critics attacked it.
 
 ## Limits
 
-- The viewpoint is male. Critics have argued that the book sees the sexual revolution mainly through men's experience and gives women's lives a secondary place.
-- The author's involvement complicates reliability. Reviewers questioned both the ethics of the research and how far participation colored the account.
-- Events overtook the book. Published in 1980, it appeared just before the first reports of AIDS in 1981, which transformed American attitudes to sexual freedom in ways the book could not anticipate.
+- The sexual revolution is told mainly through men's desire, men's businesses and men's experiments. Women appear as partners, subjects and casualties more than as people driving the change. A history that centers Hefner, Sandstone and Talese's own encounters misses how women negotiated the same loosening of rules.
+- Talese took part: massage parlors, months at Sandstone, and sexual relationships during the research, while married to Nan Talese. A reporter who joins the scene helps create it. The reader cannot separate what was observed from what the observer's presence produced.
+- The method follows particular people over years. Wife-swappers, *Playboy* and Sandstone are vivid cases. They are not a sample of how ordinary Americans lived, and they cannot show how widespread the private change was.
+- Published in 1980, the book treats sexual freedom as the direction of travel. The first reports of AIDS in 1981 changed the costs of that freedom. An account finished just before that shock cannot include the reversal that followed.
 
 ## Related
 

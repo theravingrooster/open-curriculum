@@ -59,9 +59,10 @@ The charity pledge does not change the structure of the trade. Einhorn still pro
 
 ## Limits
 
-- The account is one-sided and comes from an interested party. Einhorn profited from Allied's decline, and Allied denied his allegations; the SEC's finding was a record-keeping and controls violation without a fine, not a finding of fraud.
-- Reviewers found the book overlong and self-regarding. *Forbes* wrote that it reads like a laundry list of his grievances, and a CFA Institute review, while praising the research, criticized the self-congratulation.
-- Detail can overwhelm the argument. Much of the book traces filings, valuations and correspondence at a level only specialists will follow.
+- Einhorn is the short seller. He profits if Allied falls, and the book is his account of a fight he was in. Allied denied the allegations. Interest does not settle the marks. The reader is hearing one side's reconstruction.
+- The SEC's June 2007 order found record-keeping and internal-control violations in valuing private investments from 2001 to 2003. Allied neither admitted nor denied the findings and paid no fine. That is not a finding of fraud. The 2010 sale to Ares at about $3.47 fits overstated assets. It is not a court verdict on every charge.
+- Harrington's guilty plea and 27 indictments showed fraud at Business Loan Express. The Justice Department declined to join Einhorn's whistle-blower suit. Fraud at a guaranteed-loan shop does not prove every parent-company mark Einhorn attacked.
+- The structural lesson is clear: self-marked illiquid assets, a critic recast as a villain, and a regulator that moves slowly. Much of the book traces filings at specialist depth.
 
 ## Related
 

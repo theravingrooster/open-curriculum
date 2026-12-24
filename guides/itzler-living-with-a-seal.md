@@ -59,9 +59,10 @@ The live-in month also shows the cost of that refusal. Itzler had money, a spous
 
 ## Limits
 
-- It is one person's diary. The book is an entertaining account of a single month, not a training program, and offers no evidence about whether its methods work for others.
-- Its central rule is a motivational line. The 40 percent figure is a way of speaking, not a measured fact about human capacity, and pushing past pain can cause injury.
-- Its setup is unusual. Hiring a live-in Navy SEAL for a month depends on wealth and free time that few readers have, and reviewers found the book light, profane and self-regarding.
+- The book is one man's diary of 31 days. It shows what happened in one apartment. It offers no evidence that the same month would change anyone else, and no comparison with people who trained hard without a live-in enforcer.
+- The 40 percent figure is a line the SEAL used, not a measurement of human capacity. The feeling of being finished often arrives early. Treating 40 percent as a fact invites people to ignore pain that is injury.
+- The setup depends on wealth and free time. Itzler could house a stranger for a month, pause a career that could absorb the disruption, and hire enforcement he would not supply himself. The book does not show a cheaper substitute that works.
+- Extreme performance shows an upper bound. Copying Goggins's volume is not the transferable lesson. Refusing the first quit signal is, and that refusal is also the part most easily overdone.
 
 ## Related
 

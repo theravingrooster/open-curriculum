@@ -69,9 +69,10 @@ Poke had failed, and this copy worked. Poke asked people to come to a new app. I
 
 ## Limits
 
-- It lacks inside access. Without interviews with Spiegel or his senior team, the later chapters lean on earlier reporting, leaked emails and secondary sources, and reviewers found the sourcing thinner as the company grew more private.
-- It leans toward admiration. *Publishers Weekly* noted that readers may not share Gallagher's view of Spiegel as brilliant, and a *Washington Post* review found moments of hero worship.
-- It ends in 2017. It stops before Snapchat's troubled 2018 redesign and its later recovery, so its account of the contest with Instagram breaks off partway through.
+- Snap took no part. Gallagher could not interview Spiegel or his senior colleagues. Documents, leaked emails and court filings show what happened more reliably than why. Claims about Spiegel's private reasoning, including why he turned down about $3 billion, are reconstruction.
+- The 2017 listing at about $24 billion makes the refusal look wise after the fact. A later price does not prove the choice was safe in 2013, when the company had little revenue and the $3 billion was certain.
+- The account ends at the 2017 listing. It stops before Snapchat's troubled 2018 redesign and its later recovery, so the contest with Instagram Stories breaks off partway through. A book about turning down a bid cannot finish the story of whether independence paid.
+- The cofounder cut out, the $157.5 million settlement, the FTC privacy settlement and the non-voting shares are in the book. They sit beside a portrait that still treats Spiegel's nerve as the center of the story.
 
 ## Related
 

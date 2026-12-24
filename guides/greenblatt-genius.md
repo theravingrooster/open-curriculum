@@ -57,8 +57,10 @@ Each added stock removes less risk than the last, while diluting the best ideas 
 
 ## Limits
 
-- The book helped crowd the trade. GreenWood Investors argued that interest in special situations peaked around 2004 and that by 2014 and 2015 spinoffs no longer sold off as the book describes, so returns were no longer categorically great. Academic work disagrees: John McConnell and colleagues found that spinoffs from 2001 to 2013 still beat their benchmarks.
-- The title oversells the method. Reviewers have called it poorly named. The strategy needs close reading of filings, judgment of management incentives and concentrated positions, which is far more work and risk than the title suggests.
+- The edge depends on forced selling by holders who never chose the shares. Once enough investors read the same filings and wait for the dump, the early discount shrinks. A method that works because institutions ignore a corner stops working when the corner fills up.
+- The title sells ease. The work is reading Form 10s, judging insider pay, and holding a few concentrated positions through ugly early trading. Stubs and LEAPS can go to zero.
+- The spinoff evidence is a Penn State study covering 25 years to 1988: spinoffs beat peers and the S&P 500 by about 10 percent a year in their first three years. A historical average is not a standing offer. Later spinoffs still beat benchmarks in one 2001 to 2013 study. Crowding can still shrink the gap.
+- Gotham Capital's roughly 50 percent annual compound from 1985 to 1994 is before the general partner's share, from a small early fund. Size and competition are different conditions from the ones that produced that record.
 
 ## Related
 
