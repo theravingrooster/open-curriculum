@@ -59,9 +59,10 @@ Read the domestic intimacy as evidence of proximity, and keep separate how far p
 
 ## Limits
 
-- Access is the foundation and the risk. Talese lived with Bill Bonanno and other family members for periods and traveled to Sicily. Outsiders could not have gathered that detail. The subjects could also shape the portrait.
-- Talese argues that the Mafia matches earlier and later immigrant gangs. He states the parallel. He does not document it in equal detail.
-- This is a family narrative. A systematic account of the Commission, the other four families, or the economics of the organization is not here.
+- The detail comes from access. Talese lived with Bill Bonanno and other family members and traveled to Sicily. Outsiders could not have gathered that texture. The subjects could also shape the portrait.
+- Talese stays close to the son's side of the table. The factions who nearly killed Bill in Brooklyn do not get equal time. Loyalty and betrayal look different from those chairs.
+- The closing claim that Italian organized crime was one immigrant gang among others, as Irish gangs had been and as other groups would be, is stated as a parallel. The book does not document those earlier or later gangs in anything like the Bonanno detail.
+- This is a family narrative of succession, honor and assimilation. A systematic account of the Commission, the other four New York families, or the economics of the organization is not here. Framing the Banana War as a father-son fight can underplay money and territory.
 
 ## Related
 

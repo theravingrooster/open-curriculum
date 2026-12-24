@@ -72,9 +72,10 @@ Switching is costly. It is not parallel processing. Mail, calls and documents at
 
 ## Limits
 
-- Attention deficit trait helps clinicians, yet it is not a standard DSM diagnosis. Prevalence claims lack epidemiological backing, and in practice the line with mild ADHD can blur.
-- The advice is sensible life design, not a protocol tested against control groups. Hallowell cites cases, not effect sizes.
-- Cutting commitments does not treat serious mood disorders, trauma, or full ADHD that needs medication. Childhood-onset impairment still needs specialist assessment.
+- Attention deficit trait is Hallowell's clinical name, not a standard DSM diagnosis. His estimate that a majority of knowledge workers show trait patterns is qualitative, drawn from outpatient practice, not from population surveys. Without a measured prevalence, the trait can be applied to almost any overloaded adult.
+- In practice the line with mild ADHD blurs. Distractibility, procrastination and impulsive speech look similar. Trait lifts when load drops. Childhood-onset impairment still needs specialist assessment, because cutting commitments will not fix a condition that often still needs medication.
+- The ten principles are sensible life design. Hallowell cites cases, not effect sizes, and the program was not tested against control groups. A patient who improved after cancelling meetings may have improved for other reasons the notes do not isolate.
+- Subtraction assumes the person can cancel commitments. Many cannot. The job, the caregiving and the debt stay. Advice to drop what does not matter fails when the load is not optional.
 
 ## Related
 

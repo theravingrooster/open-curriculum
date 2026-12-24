@@ -51,8 +51,10 @@ Coverage is the cushion between earnings and obligations. The more variable the 
 
 ## Limits
 
-- The cases belong to another era. The Rational Walk called the book an excellent primer and noted that its examples come from 1930s industrials, railroads and utilities, before modern accounting standards and before most of today's industries existed.
-- Book value has lost much of its force. Baruch Lev and Feng Gu argued in *The End of Accounting* (2016) that reported earnings and book value explain a far smaller share of market value than in the 1950s, largely because accounting ignores intangible investment. In his 2018 letter Buffett said the annual change in Berkshire's book value had lost the relevance it once had.
+- The cases belong to 1930s industrials, railroads and utilities. Those firms owned plant, inventory and receivables the balance sheet could roughly capture. Businesses built on software, brands and people do not fit the same line items cleanly.
+- Book value and net current asset value were conservative floors when tangible assets dominated. When the valuable assets never appear on the books, a low book value is not a bargain. Reported earnings and book value now explain a far smaller share of market value than in the 1950s, because accounting ignores intangible investment.
+- Buffett wrote in 2018 that the annual change in Berkshire's book value had lost the relevance it once had. A measure Graham treated as central can fade even for a firm that still reads statements carefully.
+- Multi-year averages still beat a single dressed-up year. They do not catch a business whose economics changed last year, or a firm that charges real losses to surplus. The two-to-one current ratio is a convention that varies by business.
 
 ## Related
 

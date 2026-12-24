@@ -84,8 +84,10 @@ Seeing yourself as a product of your generation loosens its hold. Seeing life as
 
 ## Limits
 
-- Each law rests mainly on historical anecdotes chosen to illustrate it, not on controlled evidence. *Kirkus Reviews* called the book a follow-on to Greene's "garbled but popular" *48 Laws of Power*, said it depicts human behavior as mostly rotten in keeping with a "neo-Machiavellian program," and noted that the Stoics covered similar ground in the much shorter *Enchiridion*.
-- The book's categories are Greene's own synthesis, not clinical or research classifications. The narcissistic spectrum, the toxic types and the envier types are not diagnostic categories, and the book offers no test of how well they predict behavior.
+- Each law rests mainly on historical stories chosen because they fit the law. A tale of Pericles, Newton or Nixon can illustrate a pattern. It cannot show that the pattern predicts the next person.
+- The narcissistic spectrum, the toxic types and the envier types are Greene's own labels. They are not clinical or research categories, and the book offers no test of how well they forecast behavior.
+- Motive is inferred from records written for other purposes, then treated as the hidden cause. Stalin's charm, Hughes's compulsion and Eisner's grandiosity are reconstructions. A reconstruction that fits the ending is not evidence of the inner force Greene names.
+- The practical habit, notice emotion and delay action, can stand without the laws. The book does not show that people who sort others into its types make better decisions than people who simply watch repeated conduct under stress.
 
 ## Related
 

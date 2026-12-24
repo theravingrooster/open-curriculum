@@ -63,8 +63,10 @@ Freedom includes the freedom to struggle, fail and suffer. A choice that removes
 
 ## Where it falls short
 
-- Huxley himself named the novel's chief flaw. In a foreword written in 1946, he said that John is offered only two alternatives, an insane utopia or a primitive and brutal life on the reservation, and that if he rewrote the book he would add a third: a sane, decentralized community in which freedom and stability coexist. The novel's binary makes Mond's bargain look more necessary than Huxley later believed it was.
-- The conditioning the novel imagines has proved weaker than Huxley supposed. Sleep-teaching, the hypnopaedia on which much of the World State depends, was tested by Charles Simon and William Emmons in 1956, who found that people learned essentially nothing from material played to them once they were confirmed to be asleep. Pleasure, caste and distraction remain the live parts of the warning. The sleep slogans do not.
+- John is offered two lives: engineered comfort, or a harsh reservation. In a 1946 foreword Huxley said that binary made Mond's bargain look more necessary than it was, and that a rewrite would add a third path, a sane decentralized community in which freedom and stability coexist.
+- Sleep-teaching carries much of the conditioning plot. Charles Simon and William Emmons tested hypnopaedia in 1956 and found that people learned essentially nothing once they were confirmed to be asleep. Pleasure, caste and distraction remain the live parts of the warning. The sleep slogans do not.
+- The Savage is a romantic outsider, not a workable alternative. Shakespeare, self-punishment and suicide show what the World State cannot tolerate. They do not show how a free person would live inside an industrial order.
+- Almost nobody inside the World State can want otherwise, so dissent arrives from outside and dies as spectacle. A warning that depends on a visitor from the reservation understates how people inside comfortable systems still notice and resent.
 
 ## Related
 

@@ -55,8 +55,10 @@ Tuana's case shows the same pattern at a smaller scale. What a field declines to
 
 ## Limits
 
-- The field's descriptive and normative aims sit uneasily together. The philosopher Manuela Fernández Pinto argued in *Social Studies of Science* in 2015 that agnotology carries implicit judgments about which ignorance is wrong, and needs an explicit framework for making them.
-- As an edited volume, the book collects cases more than it builds a single theory. The philosopher Susan Dieleman, reviewing it alongside another collection on the epistemology of ignorance, argued that each book succeeds best at the task the other set itself.
+- The volume collects cases more than it builds one theory. Tobacco doubt, classified science, the peacock flower and white ignorance show that ignorance can be made. They do not give a test for telling a manufactured gap from ordinary unfinished research.
+- Calling ignorance strategic requires a judgment about intent and about which ignorance is harmful. The book describes gaps clearly. It is thinner on how to decide, in a live fight, which side is manufacturing doubt.
+- Native ignorance, selective attention and deliberate deceit can look the same from outside. A lab that never studied a harm and a lab that hid a harm both leave a hole. Without a way to separate those causes, the label can be applied after the fact to almost any missing knowledge.
+- The strongest cases are historical. A current controversy still requires the incentive work the chapters imply: who profits from delay, who pays for the missing study, and who controls the file.
 
 ## Related
 

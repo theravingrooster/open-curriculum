@@ -53,8 +53,10 @@ The authors also separate kinds of market participation: investing, trading, spe
 
 ## Limits
 
-- It offers no method for making money. As *Publishers Weekly* noted, its point that small losses are inevitable provides no guidance on more basic questions, so it works better as a cautionary account than a system.
-- Its lessons rest on one man's collapse. The psychological stages and categories are drawn from experience and analogy rather than from research on how traders actually behave.
+- The book teaches how losses happen. It does not teach how to make money. A plan that names the exit still leaves the trader with no method for choosing a position, sizing it, or judging whether the analysis was sound.
+- The lessons rest on one collapse. Paul lost about $1.6 million in soybean oil in 1983, then generalized from that fall. One man's ruin can show a pattern. It cannot show how often traders fail for psychological reasons rather than bad analysis.
+- The stages of grief are an analogy, not a measured sequence. Denial, anger, bargaining, depression and acceptance name the delay. They do not show that traders move through those stages in order.
+- A written plan helps only if the analysis underneath it is worth following. A trader who personalizes a bad thesis and then follows the plan still holds a loser.
 
 ## Related
 
