@@ -172,7 +172,7 @@ def draw_card() -> Image.Image:
 
     eyebrow = "// THE OPEN CURRICULUM"
     headline = "No credentials. All knowledge."
-    subhead = "102 primary books · free science resources · $0 tuition."
+    subhead = "103 primary books · free science resources · $0 tuition."
 
     y = INSET + 48
     mark_size = 32

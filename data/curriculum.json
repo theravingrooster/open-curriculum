@@ -505,6 +505,20 @@
       "status": "published"
     },
     {
+      "slug": "patterson-chaos-kings",
+      "title": "Chaos Kings",
+      "author": "Scott Patterson",
+      "year": 2023,
+      "tracks": [
+        "trading"
+      ],
+      "level": 3,
+      "topics": [
+        "investor"
+      ],
+      "status": "published"
+    },
+    {
       "slug": "gawande-better-complications",
       "title": "Better + Complications",
       "author": "Atul Gawande",

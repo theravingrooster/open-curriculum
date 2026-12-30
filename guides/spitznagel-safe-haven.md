@@ -68,5 +68,5 @@ A small, cheap position that pays many times over in a crash removes the large l
 ## Related
 
 - [[taleb-incerto]] — the theory of rare events, fragility and ruin on which this strategy rests.
+- [[patterson-chaos-kings]] — the reporter's account of how this crash-insurance strategy became a fund, and of the rival claim that some crashes can be forecast.
 - [[roth-leaps]] — the long-dated options used in hedging strategies of this kind.
-- [[chancellor-devil]] — the history of the distortions and crashes the strategy is built to survive.
