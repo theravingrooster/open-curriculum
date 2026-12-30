@@ -571,6 +571,22 @@
       "line": "Spitznagel argues that compound return depends far more on avoiding large losses than on the average return, while Mayer argues that capturing a 100-bagger requires holding through deep declines, including falls of half or more."
     }
   },
+  "patterson-chaos-kings": {
+    "testYourself": [
+      {
+        "question": "How do Taleb and Spitznagel respond to crashes they say cannot be forecast?",
+        "answer": "They buy cheap deep out-of-the-money index puts. Most expire worthless. A crash makes the same puts pay many times the premium, so the buyer does not need to name the week of the break."
+      },
+      {
+        "question": "What is a Dragon King, and how does Sornette's view differ from the Black Swan camp?",
+        "answer": "A Dragon King is an extreme event that grows out of a detectable bubble. Sornette claims some crashes can be forecast from those traces. Taleb and Spitznagel claim the disasters that matter cannot be seen coming and must be insured instead."
+      },
+      {
+        "question": "What do Universa's reported 105 percent and 4,000 percent figures actually measure?",
+        "answer": "They are returns on the small hedge allocation, not on a client's whole portfolio. A 4,000 percent gain on a thin insurance sleeve is not a 4,000 percent gain on the assets the sleeve was protecting."
+      }
+    ]
+  },
   "gawande-better-complications": {
     "testYourself": [
       {
