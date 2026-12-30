@@ -15,7 +15,7 @@ The crashes that do the most damage cannot be timed, so the durable response is 
 
 Patterson, a Wall Street Journal reporter who also wrote *The Quants* and *Dark Pools*, sets one camp around Nassim Nicholas Taleb and Mark Spitznagel. Their claim is that the disasters that matter cannot be seen coming. A Black Swan sits outside ordinary expectation, hits hard, and looks obvious only afterward. A diversified stock-and-bond book, or an attempt to time the market, does not deal with that kind of shock. In a true crash, correlations jump and the supposed ballast fails with the rest.
 
-The practical answer is crash insurance, not a forecast. Buy cheap deep out-of-the-money puts on a stock index: options that pay only if the market falls a long way. Most of the time the puts expire worthless, and the premium is a small, repeated loss. When the index plunges, the same puts can pay many times what they cost. The buyer does not need to know the week of the break. The buyer needs the policy in force when it starts. Publishers Weekly compared the payoff to fire insurance that pays far more than a house is worth if the house burns.
+The practical answer is crash insurance, not a forecast. Buy cheap deep out-of-the-money puts on a stock index: options that pay only if the market falls a long way. Most of the time the puts expire worthless, and the premium is a small, repeated loss. When the index plunges, the same puts can pay many times what they cost. The buyer does not need to know the week of the break. The buyer needs the policy in force when it starts.
 
 The hedge is meant to sit beside a large equity holding, not replace it. A small allocation to protection lets the rest of the portfolio stay invested. The cost is the bleed of premiums in calm years. The payoff is survival, and cash, when others are forced to sell. The strategy is built for the person who can look idle until the break.
 
@@ -37,7 +37,7 @@ The same crash produced other cheap hedges. In early 2020 Bill Ackman bought cre
 
 ## Dragon Kings
 
-Didier Sornette, a French mathematician, rejects the claim that the big disaster must always surprise. Some extreme events, which he calls Dragon Kings, grow out of bubbles that leave detectable traces. The crash is the climax of a process that has been building, not a bolt from a clear sky. From what he calls his Financial Crisis Observatory in Zurich, Sornette tries to estimate when those instabilities are ripe. Publishers Weekly notes that he predicted the housing bubble of the mid-2000s.
+Didier Sornette, a French mathematician, rejects the claim that the big disaster must always surprise. Some extreme events, which he calls Dragon Kings, grow out of bubbles that leave detectable traces. The crash is the climax of a process that has been building, not a bolt from a clear sky. From what he calls his Financial Crisis Observatory in Zurich, Sornette tries to estimate when those instabilities are ripe. Patterson credits him with forecasting the mid-2000s housing bubble.
 
 If Sornette is right, insurance is not the only defense. A forecast can tell an investor when to cut risk, or when protection is worth more. If Taleb is right, the forecast is another model that will fail on the event that matters, and the only robust defense is a payoff that does not depend on having named the date. False alarms have a cost too. A forecaster who cries bubble through a long boom will be ignored when the real break comes.
 
@@ -45,7 +45,7 @@ Patterson stages the two views as rival camps. One says chaos cannot be predicte
 
 ## Beyond the trading floor
 
-The later chapters widen the same argument to climate, pandemics, and other systemic risks. A single crash can be survived. A cluster of shocks, disease, closures, broken supply chains, and inflation, can break a system that was built for one stress at a time. Taleb, in Patterson's account, grows more pessimistic and treats climate as a source of further extremes.
+The later chapters widen the same argument to climate, pandemics, and other systemic risks. A single crash can be survived. A cluster of shocks, disease, closures, broken supply chains, and inflation, can break a system that was built for one stress at a time.
 
 The precautionary move is to act before the tail arrives, because ruin does not reverse. That is the same logic as the put: pay now so that a later shock does not end the game. Applied to climate or a pandemic, the logic leaves the trading desk. The book then has to cover politics, energy, and public health with the same tools it used on index options. Insurance that pays a trader in a crash does not, by itself, rebuild a grid, a supply chain, or a public-health system.
 
